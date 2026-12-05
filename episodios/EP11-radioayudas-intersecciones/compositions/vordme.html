@@ -1,0 +1,100 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-paper { top: 568px; height: 340px; }
+    .v-card { top: 928px; }
+    #v-c1 { border-color: var(--cyan); }
+    #v-c1 .k-k { color: var(--cyan); }
+    #v-c2 { border-color: var(--magenta); }
+    #v-c2 .k-k { color: var(--magenta); }
+    #v-c3 { border-color: var(--amber); }
+    #v-c3 .k-k { color: var(--amber); }
+    #v-c4 { border-color: var(--green); }
+    #v-c4 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="vordme" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">VOR Y DME</div>
+      <div id="v-tit" class="k-tit">Lo más común</div>
+
+      <!-- Carta en ruta baja (esquemática, simbología FAA Chart Users' Guide) -->
+      <div id="v-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="20" y1="110" x2="620" y2="110" stroke="var(--chart-ink)" stroke-width="4" />
+          <polygon points="420,88 442,126 398,126" fill="var(--chart-ink)" />
+          <text x="420" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">SABAT</text>
+          <!-- VORTAC en ruta (origen de la distancia DME) -->
+          <g>
+            <polygon points="50,90 68,100 68,120 50,130 32,120 32,100" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" />
+            <circle cx="50" cy="110" r="4" fill="var(--chart-ink)" />
+          </g>
+          <!-- VOR fuera de ruta y radial con flecha junto a la intersección -->
+          <g id="v-off">
+            <line x1="200" y1="300" x2="414" y2="124" stroke="var(--chart-ink)" stroke-width="3" stroke-dasharray="12 8" />
+            <polygon points="200,278 218,288 218,308 200,318 182,308 182,288" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" />
+            <circle cx="200" cy="298" r="4" fill="var(--chart-ink)" />
+            <text x="236" y="322" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">VOR fuera de ruta</text>
+          </g>
+          <polygon id="v-arr" points="398,138 374,148 386,166" fill="var(--chart-ink)" />
+          <circle id="v-arr-hl" cx="386" cy="150" r="30" fill="none" stroke="var(--cyan)" stroke-width="4" />
+          <!-- DME: punta de flecha vacía -->
+          <g id="v-dme">
+            <polygon points="392,110 364,96 364,124" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
+            <circle cx="378" cy="110" r="30" fill="none" stroke="var(--magenta)" stroke-width="4" />
+          </g>
+          <!-- Distancia acumulada en símbolo D -->
+          <g id="v-d">
+            <path d="M190 150 H222 A26 26 0 0 1 222 202 H190 Z" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" />
+            <text x="212" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-ink)">15</text>
+            <path d="M60 140 V150 H400 V140" fill="none" stroke="var(--amber)" stroke-width="3" />
+          </g>
+          <!-- GPS -->
+          <g id="v-gps">
+            <rect x="470" y="160" width="150" height="52" rx="10" fill="var(--green)" />
+            <text x="545" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">GPS IFR</text>
+          </g>
+          <text x="626" y="280" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Esquema</text>
+        </svg>
+      </div>
+
+      <div id="v-c1" class="k-card v-card"><span class="k-k">VOR FUERA DE RUTA</span>La <b>flecha junto a la intersección</b> indica qué radioayuda usar.</div>
+      <div id="v-c2" class="k-card v-card"><span class="k-k">DME</span>Punta de flecha <b>vacía</b>: puedes identificar la intersección <b>por distancia</b>.</div>
+      <div id="v-c3" class="k-card v-card"><span class="k-k">VARIOS TRAMOS</span>La distancia <b>total</b> va dentro de un símbolo en forma de <b>D</b>.</div>
+      <div id="v-c4" class="k-card v-card"><span class="k-k">GPS</span>Un <b>GPS IFR aprobado</b> también sirve para reportar intersecciones.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"comun":"común-0.1","vor":"vor-0.1","flecha":"flecha@1-0.1","usar":"usar@2-0.1","dme":"eme-0.1","vacia":"vacía-0.1","dist":"distancia@1-0.1","suma":"suma-0.1","total":"total-0.1","quince":"quince-0.1","gps":"ge-0.1"};
+    const T = {"comun": 1.257, "vor": 2.186, "flecha": 4.327, "usar": 7.14, "dme": 9.836, "vacia": 11.603, "dist": 14.699, "suma": 17.305, "total": 18.917, "quince": 21.923, "gps": 23.6, "dur": 29.17, "fin": 28.84};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#v-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#v-off", "#v-arr", "#v-arr-hl", "#v-dme", "#v-d", "#v-gps"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // VOR fuera de ruta
+    tl.fromTo("#v-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.comun);
+    tl.to("#v-off", { opacity: 1, duration: 0.4 }, T.vor);
+    tl.to("#v-arr", { opacity: 1, duration: 0.3 }, T.flecha);
+    tl.to("#v-arr-hl", { opacity: 1, duration: 0.3 }, T.flecha + 0.2);
+    tl.to("#v-arr-hl", { opacity: 0, duration: 0.3 }, T.usar + 0.4);
+    // DME
+    tl.to(["#v-c1", "#v-off"], { opacity: 0, duration: 0.25 }, T.dme - 0.4);
+    tl.to("#v-arr", { opacity: 0.3, duration: 0.25 }, T.dme - 0.4);
+    tl.fromTo("#v-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dme);
+    tl.to("#v-dme", { opacity: 1, duration: 0.3 }, T.vacia);
+    // Distancia acumulada
+    tl.to("#v-c2", { opacity: 0, duration: 0.25 }, T.suma - 0.3);
+    tl.fromTo("#v-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.suma);
+    tl.to("#v-d", { opacity: 1, duration: 0.35 }, T.total);
+    tl.fromTo("#v-d", { scale: 1 }, { scale: 1.12, svgOrigin: "206 176", duration: 0.25, yoyo: true, repeat: 1 }, T.quince);
+    // GPS
+    tl.to("#v-c3", { opacity: 0, duration: 0.25 }, T.gps - 0.4);
+    tl.fromTo("#v-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.gps);
+    tl.to("#v-gps", { opacity: 1, duration: 0.3 }, T.gps);
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["vordme"] = tl;
+  </script>
+</template>

@@ -1,0 +1,95 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-paper { top: 568px; height: 340px; }
+    .b-card { top: 928px; }
+    #b-c1 { border-color: var(--cyan); }
+    #b-c1 .k-k { color: var(--cyan); }
+    #b-c2 { border-color: var(--amber); }
+    #b-c2 .k-k { color: var(--amber); }
+    #b-c3 { border-color: var(--chart-tan); }
+    #b-c3 .k-k { color: var(--chart-tan); }
+  </style>
+
+  <div id="root" data-composition-id="cajas" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">CARTA EN RUTA · CAJAS</div>
+      <div id="b-tit" class="k-tit">Lee la caja</div>
+
+      <!-- Cajas de radioayuda redibujadas según la FAA Chart Users' Guide (VORTAC en negro, NDB en marrón) -->
+      <div id="b-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <!-- Caja VORTAC (ejemplo de la guía: ALEXANDRIA 116.1 AEX 108) -->
+          <g id="b-vor">
+            <rect x="30" y="40" width="400" height="120" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" />
+            <rect id="b-h-nom" x="40" y="48" width="244" height="46" rx="4" fill="var(--cyan)" fill-opacity="0.35" />
+            <rect id="b-h-frq" x="40" y="104" width="100" height="46" rx="4" fill="var(--cyan)" fill-opacity="0.35" />
+            <rect id="b-h-id" x="150" y="104" width="86" height="46" rx="4" fill="var(--cyan)" fill-opacity="0.35" />
+            <rect id="b-h-tac" x="314" y="104" width="76" height="46" rx="4" fill="var(--amber)" fill-opacity="0.6" />
+            <text x="48" y="84" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="var(--chart-ink)">ALEXANDRIA</text>
+            <text x="48" y="140" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="var(--chart-ink)">116.1</text>
+            <text x="156" y="140" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="var(--chart-ink)">AEX</text>
+            <g fill="var(--chart-ink)">
+              <rect x="246" y="118" width="6" height="6" /><rect x="256" y="118" width="18" height="6" />
+              <rect x="246" y="128" width="6" height="6" />
+              <rect x="246" y="138" width="18" height="6" /><rect x="268" y="138" width="18" height="6" />
+            </g>
+            <text x="320" y="140" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="var(--chart-ink)">108</text>
+            <polygon points="490,64 522,82 522,118 490,136 458,118 458,82" fill="none" stroke="var(--chart-ink)" stroke-width="4" />
+            <rect x="451" y="91" width="9" height="18" fill="var(--chart-ink)" />
+            <rect x="519" y="91" width="9" height="18" fill="var(--chart-ink)" />
+            <circle cx="490" cy="100" r="5" fill="var(--chart-ink)" />
+            <text x="490" y="180" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">VORTAC</text>
+          </g>
+          <!-- Tabla de emparejamiento TACAN -->
+          <g id="b-tabla">
+            <rect x="420" y="196" width="204" height="56" rx="8" fill="var(--amber)" />
+            <text x="522" y="234" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">TABLA TACAN</text>
+          </g>
+          <!-- Caja NDB (marrón, ejemplo) -->
+          <g id="b-ndb">
+            <rect x="30" y="200" width="300" height="76" fill="#ffffff" stroke="var(--chart-brown)" stroke-width="4" />
+            <text x="46" y="250" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="var(--chart-brown)">ELMAR 335 EL</text>
+            <circle cx="372" cy="238" r="26" fill="none" stroke="var(--chart-brown)" stroke-width="6" stroke-dasharray="3 5" />
+            <circle cx="372" cy="238" r="6" fill="var(--chart-brown)" />
+            <text x="410" y="292" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">(ejemplo)</text>
+          </g>
+          <text x="20" y="324" font-family="JetBrains Mono, monospace" font-size="28" fill="#c2410c">ACTUALIZACIÓN: cartas FAA AIS</text>
+        </svg>
+      </div>
+
+      <div id="b-c1" class="k-card b-card"><span class="k-k">EN CADA CAJA</span><b>Nombre</b>, <b>frecuencia</b> e <b>identificador</b> de tres letras.</div>
+      <div id="b-c2" class="k-card b-card"><span class="k-k">CANAL TACAN</span>Cifras tras el identificador. Solo TACAN: <b>tabla de emparejamiento</b>.</div>
+      <div id="b-c3" class="k-card b-card"><span class="k-k">COLOR</span>VHF/UHF (VOR) en <b>negro</b> · LF/MF (NDB) en <b style="color: var(--chart-tan)">marrón</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"caja":"caja-0.1","nom":"nombre-0.1","frq":"frecuencia@1-0.1","id":"identificador@1-0.1","num":"número-0.1","tac":"tacan@1-0.1","tabla":"tabla-0.1","color":"color-0.1","negro":"negro-0.1","marron":"marrón-0.1"};
+    const T = {"caja": 2.389, "nom": 3.047, "frq": 3.834, "id": 4.608, "num": 7.562, "tac": 11.058, "tabla": 16.592, "color": 20.785, "negro": 25.738, "marron": 30.034, "dur": 31.5, "fin": 31.17};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#b-h-nom", "#b-h-frq", "#b-h-id", "#b-h-tac", "#b-tabla", "#b-ndb"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // Nombre, frecuencia, identificador
+    tl.fromTo("#b-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.caja);
+    tl.to("#b-h-nom", { opacity: 1, duration: 0.25 }, T.nom);
+    tl.to("#b-h-frq", { opacity: 1, duration: 0.25 }, T.frq);
+    tl.to("#b-h-id", { opacity: 1, duration: 0.25 }, T.id);
+    // Canal TACAN
+    tl.to(["#b-c1", "#b-h-nom", "#b-h-frq", "#b-h-id"], { opacity: 0, duration: 0.25 }, T.num - 0.3);
+    tl.fromTo("#b-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.num);
+    tl.to("#b-h-tac", { opacity: 1, duration: 0.25 }, T.tac);
+    tl.to("#b-tabla", { opacity: 1, duration: 0.35 }, T.tabla);
+    // Color
+    tl.to(["#b-c2", "#b-h-tac", "#b-tabla"], { opacity: 0, duration: 0.25 }, T.color - 0.3);
+    tl.fromTo("#b-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.color);
+    tl.fromTo("#b-vor", { scale: 1 }, { scale: 1.04, svgOrigin: "320 100", duration: 0.25, yoyo: true, repeat: 1 }, T.negro);
+    tl.to("#b-ndb", { opacity: 1, duration: 0.35 }, T.marron - 1.2);
+    tl.fromTo("#b-ndb", { scale: 1 }, { scale: 1.06, svgOrigin: "200 238", duration: 0.25, yoyo: true, repeat: 1 }, T.marron);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["cajas"] = tl;
+  </script>
+</template>

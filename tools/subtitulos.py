@@ -16,6 +16,11 @@ from pathlib import Path
 # Secuencias fonéticas -> texto en pantalla (las más largas primero)
 SUSTITUCIONES = [
     ("veintidós millas náuticas", "22 NM"),
+    ("forma de de", "forma de D"),
+    ("dos o tres", "2 o 3"),
+    ("episodio once", "episodio 11"),
+    ("ene de be", "NDB"),
+    ("tacan", "TACAN"),
     ("eme erre a", "MRA"),
     ("eme ce a", "MCA"),
     ("eme a a", "MAA"),

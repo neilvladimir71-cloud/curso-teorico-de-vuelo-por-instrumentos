@@ -1,0 +1,109 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #l-wrap { position: absolute; inset: 0; }
+    #l-paper { top: 568px; height: 340px; }
+    .l-card { top: 928px; }
+    #l-c1 { border-color: var(--cyan); }
+    #l-c1 .k-k { color: var(--cyan); }
+    #l-c2 { border-color: var(--chart-tan); }
+    #l-c2 .k-k { color: var(--chart-tan); }
+    #l-c3 { border-color: var(--magenta); }
+    #l-c3 .k-k { color: var(--magenta); }
+    #l-c4 { border-color: var(--green); }
+    #l-c4 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="ndbloc" data-width="1080" data-height="1920">
+    <div id="l-wrap">
+      <div id="l-chip" class="k-chip">NDB Y LOCALIZADOR</div>
+      <div id="l-tit" class="k-tit">Otras formas</div>
+
+      <!-- Carta en ruta baja (esquemática): intersección por NDB y por localizador -->
+      <div id="l-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="20" y1="110" x2="620" y2="110" stroke="var(--chart-ink)" stroke-width="4" />
+          <polygon points="320,88 342,126 298,126" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" />
+          <text x="420" y="92" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">SABAT</text>
+          <!-- Fuentes posibles -->
+          <g id="l-fuentes" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30">
+            <rect x="40" y="200" width="150" height="56" rx="8" fill="var(--chart-tan)" />
+            <text x="115" y="238" text-anchor="middle" fill="#05080b">NDB</text>
+            <rect x="245" y="200" width="150" height="56" rx="8" fill="var(--magenta)" />
+            <text x="320" y="238" text-anchor="middle" fill="#05080b">LOC</text>
+            <rect x="450" y="200" width="150" height="56" rx="8" fill="var(--cyan)" />
+            <text x="525" y="238" text-anchor="middle" fill="#05080b">VOR</text>
+          </g>
+          <!-- NDB en la misma intersección -->
+          <g id="l-col">
+            <circle cx="320" cy="110" r="44" fill="none" stroke="var(--chart-brown)" stroke-width="7" stroke-dasharray="3 6" />
+            <circle cx="320" cy="110" r="28" fill="none" stroke="var(--chart-brown)" stroke-width="6" stroke-dasharray="3 5" />
+          </g>
+          <g id="l-av"><polygon points="0,-11 32,0 0,11 8,0" fill="var(--magenta)" transform="translate(30 110)" /></g>
+          <!-- Marcación hacia un NDB fuera de ruta -->
+          <g id="l-off">
+            <line x1="110" y1="290" x2="316" y2="116" stroke="var(--chart-brown)" stroke-width="4" stroke-dasharray="12 8" />
+            <circle cx="100" cy="298" r="26" fill="none" stroke="var(--chart-brown)" stroke-width="6" stroke-dasharray="3 5" />
+            <circle cx="100" cy="298" r="6" fill="var(--chart-brown)" />
+            <text x="140" y="314" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-brown)">NDB fuera de ruta</text>
+          </g>
+          <!-- Curso de localizador: punta de flecha con plumas -->
+          <g id="l-loc">
+            <polygon points="320,136 334,300 306,300" fill="var(--chart-ink)" />
+            <path d="M320 250 L352 280 M320 270 L352 300 M320 290 L352 320" stroke="var(--chart-ink)" stroke-width="4" />
+            <text x="372" y="260" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-ink)">LOC</text>
+          </g>
+          <g id="l-bc">
+            <polygon points="320,136 334,300 306,300" fill="var(--chart-ink)" />
+            <path d="M320 250 L288 280 M320 270 L288 300 M320 290 L288 320" stroke="var(--chart-ink)" stroke-width="4" />
+            <text x="368" y="260" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="#c2410c">BC</text>
+            <text x="368" y="296" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">curso posterior</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="l-c1" class="k-card l-card"><span class="k-k">FORMAN INTERSECCIONES</span><b>NDB</b>, <b>localizadores</b> y <b>VOR fuera de ruta</b>.</div>
+      <div id="l-c2" class="k-card l-card"><span class="k-k">CON UN NDB</span>Si está en la intersección, <b>pasar sobre él la marca</b>. También vale una <b>marcación</b> hacia un NDB fuera de ruta.</div>
+      <div id="l-c3" class="k-card l-card"><span class="k-k">LOCALIZADOR</span>Punta de flecha <b>con plumas</b>. Plumas a la izquierda: <b>back course (BC)</b>.</div>
+      <div id="l-c4" class="k-card l-card"><span class="k-k">EN LA CARTA EN RUTA</span>El localizador solo aparece <b>para identificar una intersección</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"sirven":"sirven-0.1","ndb":"ene@1-0.1","loc":"localizadores-0.1","vor":"vor-0.1","veces":"veces-0.2","pasar":"pasar-0.1","marca":"marca-0.1","tamb":"también-0.1","marc":"marcación-0.1","curso":"curso@1-0.1","plumas":"plumas@1-0.1","otro":"otro-0.1","back":"back-0.1","cartas":"cartas-0.1","solo":"solo-0.1"};
+    const T = {"sirven": 1.408, "ndb": 2.014, "loc": 3.059, "vor": 4.233, "veces": 6.235, "pasar": 9.238, "marca": 10.192, "tamb": 11.547, "marc": 12.54, "curso": 16.036, "plumas": 19.545, "otro": 22.267, "back": 25.04, "cartas": 27.13, "solo": 29.233, "dur": 33.7, "fin": 33.37};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#l-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#l-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#l-col", "#l-off", "#l-loc", "#l-bc", "#l-av"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // Tres fuentes
+    tl.fromTo("#l-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sirven);
+    tl.fromTo("#l-fuentes", { opacity: 0.25 }, { opacity: 0.25, duration: 0.01 }, 0);
+    tl.to("#l-fuentes", { opacity: 1, duration: 0.3 }, T.ndb);
+    // NDB en la intersección
+    tl.to(["#l-c1", "#l-fuentes"], { opacity: 0, duration: 0.25 }, T.veces - 0.3);
+    tl.fromTo("#l-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.veces);
+    tl.to(["#l-col", "#l-av"], { opacity: 1, duration: 0.3 }, T.veces);
+    tl.fromTo("#l-av", { x: 0 }, { x: 560, duration: 4, ease: "none" }, T.veces);
+    tl.fromTo("#l-col", { scale: 1 }, { scale: 1.15, svgOrigin: "320 110", duration: 0.25, yoyo: true, repeat: 1 }, T.marca);
+    // Marcación a un NDB fuera de ruta
+    tl.to(["#l-col", "#l-av"], { opacity: 0, duration: 0.3 }, T.tamb);
+    tl.to("#l-off", { opacity: 1, duration: 0.35 }, T.marc);
+    // Localizador
+    tl.to(["#l-c2", "#l-off"], { opacity: 0, duration: 0.25 }, T.curso - 0.3);
+    tl.fromTo("#l-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.curso);
+    tl.to("#l-loc", { opacity: 1, duration: 0.35 }, T.curso + 0.4);
+    tl.fromTo("#l-loc", { scale: 1 }, { scale: 1.06, svgOrigin: "320 300", duration: 0.25, yoyo: true, repeat: 1 }, T.plumas);
+    tl.to("#l-loc", { opacity: 0, duration: 0.3 }, T.otro);
+    tl.to("#l-bc", { opacity: 1, duration: 0.3 }, T.otro);
+    tl.fromTo("#l-bc", { scale: 1 }, { scale: 1.06, svgOrigin: "320 300", duration: 0.25, yoyo: true, repeat: 1 }, T.back);
+    // Solo para identificar intersecciones
+    tl.to("#l-c3", { opacity: 0, duration: 0.25 }, T.cartas - 0.3);
+    tl.fromTo("#l-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cartas);
+    tl.to("#l-bc", { opacity: 0, duration: 0.3 }, T.cartas);
+    tl.to("#l-loc", { opacity: 1, duration: 0.3 }, T.cartas);
+    tl.to("#l-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["ndbloc"] = tl;
+  </script>
+</template>

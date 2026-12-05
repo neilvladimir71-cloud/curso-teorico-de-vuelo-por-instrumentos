@@ -1,0 +1,98 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-paper { top: 568px; height: 340px; }
+    .n-card { top: 928px; }
+    #n-c1 { border-color: var(--cyan); }
+    #n-c1 .k-k { color: var(--cyan); }
+    #n-c2 { border-color: var(--chart-tan); }
+    #n-c2 .k-k { color: var(--chart-tan); }
+    #n-c3 { border-color: var(--magenta); }
+    #n-c3 .k-k { color: var(--magenta); }
+    #n-c4 { border-color: var(--green); }
+    #n-c4 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="radioayudas" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-chip" class="k-chip">RADIOAYUDAS · NAVAIDs</div>
+      <div id="n-tit" class="k-tit">Tus herramientas</div>
+
+      <!-- Símbolos de radioayuda de la carta en ruta (FAA Chart Users' Guide · Radio Aids to Navigation) -->
+      <div id="n-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <!-- VOR -->
+          <g id="n-vor">
+            <rect id="n-vor-hl" x="18" y="40" width="190" height="230" rx="12" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="3" />
+            <polygon points="113,92 145,110 145,146 113,164 81,146 81,110" fill="none" stroke="var(--chart-ink)" stroke-width="4" />
+            <circle cx="113" cy="128" r="5" fill="var(--chart-ink)" />
+            <text x="113" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--chart-ink)">VOR</text>
+            <text x="113" y="256" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">VHF</text>
+          </g>
+          <!-- NDB (marrón, LF/MF) -->
+          <g id="n-ndb">
+            <rect id="n-ndb-hl" x="225" y="40" width="190" height="230" rx="12" fill="var(--chart-tan)" fill-opacity="0.2" stroke="var(--chart-tan)" stroke-width="3" />
+            <circle cx="320" cy="128" r="36" fill="none" stroke="var(--chart-brown)" stroke-width="7" stroke-dasharray="3 6" />
+            <circle cx="320" cy="128" r="20" fill="none" stroke="var(--chart-brown)" stroke-width="6" stroke-dasharray="3 5" />
+            <circle cx="320" cy="128" r="6" fill="var(--chart-brown)" />
+            <text x="320" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--chart-brown)">NDB</text>
+            <text x="320" y="256" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">LF/MF</text>
+          </g>
+          <!-- DME -->
+          <g id="n-dme">
+            <rect id="n-dme-hl" x="432" y="40" width="190" height="230" rx="12" fill="var(--magenta)" fill-opacity="0.14" stroke="var(--magenta)" stroke-width="3" />
+            <rect x="499" y="100" width="56" height="56" fill="none" stroke="var(--chart-ink)" stroke-width="4" />
+            <circle cx="527" cy="128" r="5" fill="var(--chart-ink)" />
+            <text x="527" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--chart-ink)">DME</text>
+            <text x="527" y="256" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">distancia</text>
+          </g>
+          <!-- Voz -->
+          <g id="n-voz">
+            <rect x="170" y="284" width="300" height="46" rx="23" fill="var(--green)" />
+            <text x="320" y="317" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">+ VOZ</text>
+          </g>
+          <text x="626" y="30" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Guía de cartas FAA</text>
+        </svg>
+      </div>
+
+      <div id="n-c1" class="k-card n-card"><span class="k-k">VOR · VHF OMNIDIRECCIONAL</span>La radioayuda <b>principal</b> de las aerovías <b>Victor</b> y las rutas <b>jet</b>.</div>
+      <div id="n-c2" class="k-card n-card"><span class="k-k">NDB · NO DIRECCIONAL</span>Señal tan precisa que permite <b>aproximaciones por sí solo</b>.</div>
+      <div id="n-c3" class="k-card n-card"><span class="k-k">DME · DISTANCIA</span>Te ubica con exactitud sobre un <b>punto de notificación</b> de la aerovía.</div>
+      <div id="n-c4" class="k-card n-card"><span class="k-k">ADEMÁS</span>Muchas radioayudas también <b>transmiten mensajes de voz</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"vic":"victor-0.1","vor":"vor-0.1","mas":"herramientas-0.3","ndb":"ene@1-0.1","aprox":"aproximaciones-0.1","dme":"eme@1-0.15","punto":"punto-0.1","nav":"navegación-0.1","voz":"transmiten-0.1"};
+    const T = {"vic": 2.362, "vor": 4.142, "mas": 9.438, "ndb": 11.521, "aprox": 16.475, "dme": 18.824, "punto": 21.08, "nav": 25.427, "voz": 28.291, "dur": 31.01, "fin": 30.68};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#n-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#n-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#n-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#n-ndb", "#n-dme", "#n-voz", "#n-vor-hl", "#n-ndb-hl", "#n-dme-hl"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // VOR
+    tl.fromTo("#n-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vic);
+    tl.to("#n-vor-hl", { opacity: 1, duration: 0.3 }, T.vor);
+    tl.fromTo("#n-vor", { scale: 1 }, { scale: 1.08, svgOrigin: "113 150", duration: 0.25, yoyo: true, repeat: 1 }, T.vor);
+    // NDB
+    tl.to(["#n-c1", "#n-vor-hl"], { opacity: 0, duration: 0.25 }, T.ndb - 0.3);
+    tl.to("#n-ndb", { opacity: 1, duration: 0.35 }, T.ndb - 0.1);
+    tl.to("#n-ndb-hl", { opacity: 1, duration: 0.3 }, T.ndb);
+    tl.fromTo("#n-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ndb);
+    tl.fromTo("#n-ndb", { scale: 1 }, { scale: 1.08, svgOrigin: "320 150", duration: 0.25, yoyo: true, repeat: 1 }, T.aprox);
+    // DME
+    tl.to(["#n-c2", "#n-ndb-hl"], { opacity: 0, duration: 0.25 }, T.dme - 0.3);
+    tl.to("#n-dme", { opacity: 1, duration: 0.35 }, T.dme - 0.1);
+    tl.to("#n-dme-hl", { opacity: 1, duration: 0.3 }, T.dme);
+    tl.fromTo("#n-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dme);
+    tl.fromTo("#n-dme", { scale: 1 }, { scale: 1.08, svgOrigin: "527 150", duration: 0.25, yoyo: true, repeat: 1 }, T.punto);
+    // Voz
+    tl.to(["#n-c3", "#n-dme-hl"], { opacity: 0, duration: 0.25 }, T.nav - 0.3);
+    tl.fromTo("#n-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.nav);
+    tl.to("#n-voz", { opacity: 1, duration: 0.3 }, T.voz);
+    tl.fromTo("#n-voz", { scale: 1 }, { scale: 1.1, svgOrigin: "320 307", duration: 0.25, yoyo: true, repeat: 1 }, T.voz + 0.3);
+    tl.to("#n-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["radioayudas"] = tl;
+  </script>
+</template>

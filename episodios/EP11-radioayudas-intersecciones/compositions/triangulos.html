@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-paper { top: 568px; height: 340px; }
+    .t-card { top: 928px; }
+    #t-c1 { border-color: var(--cyan); }
+    #t-c1 .k-k { color: var(--cyan); }
+    #t-c2 { border-color: var(--ink-dim); }
+    #t-c2 .k-k { color: var(--ink); }
+    #t-c3 { border-color: var(--amber); }
+    #t-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="triangulos" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">INTERSECCIONES</div>
+      <div id="t-tit" class="k-tit">Mira el triángulo</div>
+
+      <!-- Puntos de notificación (FAA Chart Users' Guide · Airspace Information): △ a solicitud, ▲ obligatorio -->
+      <div id="t-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="20" y1="150" x2="620" y2="150" stroke="var(--chart-ink)" stroke-width="4" />
+          <text x="320" y="136" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-ink)">V23</text>
+          <g id="t-open">
+            <polygon points="170,124 196,168 144,168" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" />
+            <text x="170" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">LAMON</text>
+            <text x="170" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">A SOLICITUD</text>
+          </g>
+          <g id="t-solid">
+            <polygon points="470,124 496,168 444,168" fill="var(--chart-ink)" />
+            <text x="470" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">SABAT</text>
+            <text x="470" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#c2410c">OBLIGATORIO</text>
+          </g>
+          <g id="t-av"><polygon points="0,-11 32,0 0,11 8,0" fill="var(--magenta)" transform="translate(30 150)" /></g>
+          <!-- Reporte de posición y contacto radar -->
+          <g id="t-rep">
+            <rect x="380" y="40" width="180" height="50" rx="10" fill="var(--amber)" />
+            <text x="470" y="75" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">REPORTE</text>
+          </g>
+          <line id="t-tacha" x1="384" y1="88" x2="556" y2="42" stroke="#c2410c" stroke-width="5" />
+          <g id="t-radar">
+            <rect x="120" y="280" width="400" height="48" rx="24" fill="var(--green)" />
+            <text x="320" y="314" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">"CONTACTO RADAR"</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="t-c1" class="k-card t-card"><span class="k-k">SE DEFINEN CON RADIOAYUDAS</span>El <b>símbolo</b> de la intersección te dice qué hacer.</div>
+      <div id="t-c2" class="k-card t-card"><span class="k-k">△ VACÍO · A SOLICITUD</span>Solo reportas si el <b>control te lo pide</b>.</div>
+      <div id="t-c3" class="k-card t-card"><span class="k-k">▲ RELLENO · OBLIGATORIO</span>Reportas al pasar, salvo que el control te informe <b>"contacto radar"</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"def":"definen-0.1","sim":"símbolo-0.1","vacio":"vacío-0.1","pide":"pide-0.1","relleno":"relleno-0.1","oblig":"obligatorio-0.1","pasar":"pasar-0.1","salvo":"salvo-0.1","radar":"radar-0.2"};
+    const T = {"def": 1.849, "sim": 3.655, "vacio": 6.751, "pide": 11.473, "relleno": 13.433, "oblig": 15.342, "pasar": 17.819, "salvo": 18.529, "radar": 21.667, "dur": 23.21, "fin": 22.88};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#t-tacha", "#t-radar"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#t-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.def);
+    tl.fromTo(["#t-open", "#t-solid"], { scale: 1 }, { scale: 1.12, svgOrigin: "320 150", duration: 0.25, yoyo: true, repeat: 1 }, T.sim);
+    // Triángulo vacío
+    tl.to("#t-c1", { opacity: 0, duration: 0.25 }, T.vacio - 0.3);
+    tl.fromTo("#t-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vacio);
+    tl.fromTo("#t-av", { x: 0 }, { x: 140, duration: 1.2, ease: "power1.inOut" }, T.vacio);
+    tl.fromTo("#t-open", { opacity: 1 }, { opacity: 0.45, duration: 0.3, yoyo: true, repeat: 3 }, T.pide - 0.8);
+    // Triángulo relleno
+    tl.to("#t-c2", { opacity: 0, duration: 0.25 }, T.relleno - 0.3);
+    tl.fromTo("#t-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.relleno);
+    tl.to("#t-av", { x: 440, duration: 3, ease: "power1.inOut" }, T.oblig);
+    tl.fromTo("#t-rep", { opacity: 0, scale: 0.6, svgOrigin: "470 65" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, T.pasar);
+    tl.to("#t-radar", { opacity: 1, duration: 0.35 }, T.salvo);
+    tl.to("#t-tacha", { opacity: 1, duration: 0.25 }, T.radar);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["triangulos"] = tl;
+  </script>
+</template>
