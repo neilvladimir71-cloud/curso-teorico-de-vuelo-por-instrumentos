@@ -157,5 +157,5 @@ escenas.append(cierre("13", "Nuevas tecnologías en cabina",
         <rect x="360" y="10" width="200" height="120" rx="14" fill="#0b1218" stroke="var(--green)" stroke-width="4" />
         <text x="460" y="82" text-anchor="middle" {M} font-size="34" fill="var(--green)">EFB</text>""", "nuevas-0.1"))
 
-montar(EP, "12", "INFO DE RUTA", escenas, intro=False)  # entregado antes de la portada
+montar(EP, "12", "INFO DE RUTA", escenas)
 print("EP12 escenas:", [e[0] for e in escenas])

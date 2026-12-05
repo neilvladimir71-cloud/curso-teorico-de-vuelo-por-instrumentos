@@ -163,5 +163,5 @@ escenas.append(cierre("16", "La vista en planta",
         <rect x="360" y="10" width="200" height="120" rx="14" fill="#0b1218" stroke="var(--amber)" stroke-width="4" />
         <text x="460" y="82" text-anchor="middle" {M} font-size="34" fill="var(--amber)">PLAN</text>""", "vista-0.1"))
 
-montar(EP, "15", "CARTA IAP", escenas, intro=False)  # entregado antes de la portada
+montar(EP, "15", "CARTA IAP", escenas)
 print("EP15 escenas:", [e[0] for e in escenas])

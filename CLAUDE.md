@@ -57,7 +57,7 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   aérea", elegida por el usuario) + SFX Pixabay (`media/intro/`). No se rediseña ni se
   sustituye por dibujos sin pedirlo. `escena.montar()` la instala (`intro=True`) y
   `sincronizar.py` retrasa voz, escenas, marco y subtítulos 10 s. El tope de 180 s **incluye** la
-  portada: el guion dispone de ≈ 168 s (≈ 355 palabras). EP01–EP15 se entregaron sin portada.
+  portada: el guion dispone de ≈ 168 s (≈ 355 palabras). EP01–EP15 se re-renderizaron con la portada el 2026-12-05 (EP06, EP09, EP11 y EP12 con recorte de muletillas en el guion para no pasar de 180 s).
 - Fotograma 0: con la portada, es su primer fotograma (la nube real). La **miniatura** se elige al
   publicar con un fotograma del gancho (título del episodio o diagrama clave visible). Nunca negro,
   nunca solo un logo.
@@ -239,4 +239,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP15 renderizados y entregados. Siguiente: EP16 (la vista en planta) según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP15 renderizados y entregados, todos con portada. Siguiente: EP16 (la vista en planta) según [EPISODIOS.md](EPISODIOS.md).

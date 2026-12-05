@@ -20,3 +20,7 @@
 - `check`: sin errores; avisos aceptados: `composition_file_too_large` en `subtitulos.html` (generado) y lectura breve de la caja NOTAM de fondo en tfr. Snapshots revisados.
 - Render delivery 1080×1920 · 30 fps · H.264 + AAC · 175.17 s. `renders/EP06-post.txt` limpio.
 - Pendiente conocido: audio medido, no escuchado.
+
+## Portada de la serie (2026-12-05)
+
+Re-render con la portada de 10 s (`tools/intro.py`, video real de cabina + POR + escudo FlyWithMe). Voz, escenas, marco y subtítulos retrasados 10 s con `sincronizar.py`. Guion recortado (muletillas y transiciones, sin tocar explicaciones ni anclas) y voz regenerada en una sola toma para no pasar de 180 s. Duración final: 178.23 s · 1080×1920 · 30 fps · h264/aac. `check --json` sin errores.

@@ -18,3 +18,7 @@
 - `check`: sin errores ni avisos (salvo `composition_file_too_large` en `subtitulos.html`, generado). Snapshots revisados.
 - Render delivery 1080×1920 · 30 fps · H.264 + AAC · 161.47 s. `renders/EP10-post.txt` limpio.
 - Pendiente conocido: audio medido, no escuchado.
+
+## Portada de la serie (2026-12-05)
+
+Re-render con la portada de 10 s (`tools/intro.py`, video real de cabina + POR + escudo FlyWithMe). Voz, escenas, marco y subtítulos retrasados 10 s con `sincronizar.py`. Duración final: 171.47 s · 1080×1920 · 30 fps · h264/aac. `check --json` sin errores.

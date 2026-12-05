@@ -73,38 +73,41 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="179.32" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="178.18" data-width="1080" data-height="1920">
       <div id="fondo" data-layout-ignore></div>
 
       <!-- Escenas: una por bloque del guion; tiempos = tools/sincronizar.py -->
+      <!-- Portada de la serie (tools/intro.py) -->
+      <div id="intro" class="escena" data-composition-id="intro" data-composition-src="compositions/intro.html"
+        data-start="0" data-duration="10" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="gancho" class="escena" data-composition-id="gancho" data-composition-src="compositions/gancho.html"
-        data-start="0" data-duration="11.16" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="10" data-duration="9.97" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="radioayudas" class="escena" data-composition-id="radioayudas" data-composition-src="compositions/radioayudas.html"
-        data-start="11.16" data-duration="31.01" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="19.97" data-duration="28.13" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="cajas" class="escena" data-composition-id="cajas" data-composition-src="compositions/cajas.html"
-        data-start="42.17" data-duration="31.5" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="48.11" data-duration="30.42" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="triangulos" class="escena" data-composition-id="triangulos" data-composition-src="compositions/triangulos.html"
-        data-start="73.67" data-duration="23.21" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="78.52" data-duration="21.85" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="ndbloc" class="escena" data-composition-id="ndbloc" data-composition-src="compositions/ndbloc.html"
-        data-start="96.88" data-duration="33.7" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="100.38" data-duration="32.93" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="vordme" class="escena" data-composition-id="vordme" data-composition-src="compositions/vordme.html"
-        data-start="130.57" data-duration="29.17" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="133.31" data-duration="25.27" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="cierre" class="escena" data-composition-id="cierre" data-composition-src="compositions/cierre.html"
-        data-start="159.74" data-duration="11.85" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="158.58" data-duration="11.86" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="cta" class="escena" data-composition-id="cta" data-composition-src="compositions/cta.html"
-        data-start="171.59" data-duration="7.73" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="170.44" data-duration="7.74" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
 
       <!-- Marco HUD persistente -->
       <div id="marco" data-composition-id="marco" data-composition-src="compositions/marco.html"
-        data-start="0" data-duration="179.32" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="10" data-duration="168.18" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
 
       <!-- Subtítulos quemados (tools/subtitulos.py) -->
       <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html"
-        data-start="0" data-duration="179.32" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+        data-start="10" data-duration="168.18" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
 
       <!-- Voz en off (tools/narracion.py, edge-tts es-US-AlonsoNeural +2% / -2Hz, una sola toma) -->
       <audio id="narracion" class="clip" src="assets/audio/narracion.mp3"
-        data-start="0" data-duration="177.82" data-track-index="3" data-volume="1"></audio>
+        data-start="10" data-duration="166.68" data-track-index="3" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};

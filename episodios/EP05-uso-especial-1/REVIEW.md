@@ -18,3 +18,7 @@
 - Cita única «Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.»; eliminada la aclaración de diferencias entre países.
 - Voz regenerada (es-US-AlonsoNeural +2 % / -2 Hz, una toma) → sincronizar --cola 1.5 → subtítulos --sin cta → check sin errores.
 - Render delivery 1080×1920 · 30 fps · H.264 + AAC · 79.36 s. `renders/EP05-post.txt` limpio.
+
+## Portada de la serie (2026-12-05)
+
+Re-render con la portada de 10 s (`tools/intro.py`, video real de cabina + POR + escudo FlyWithMe). Voz, escenas, marco y subtítulos retrasados 10 s con `sincronizar.py`. Duración final: 89.37 s · 1080×1920 · 30 fps · h264/aac. `check --json` sin errores.

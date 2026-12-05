@@ -73,34 +73,37 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="133.38" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="143.38" data-width="1080" data-height="1920">
       <div id="fondo" data-layout-ignore></div>
 
       <!-- Escenas: una por bloque del guion; tiempos = tools/sincronizar.py -->
+      <!-- Portada de la serie (tools/intro.py) -->
+      <div id="intro" class="escena" data-composition-id="intro" data-composition-src="compositions/intro.html"
+        data-start="0" data-duration="10" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="gancho" class="escena" data-composition-id="gancho" data-composition-src="compositions/gancho.html"
-        data-start="0" data-duration="10.36" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="10" data-duration="10.36" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="preferentes" class="escena" data-composition-id="preferentes" data-composition-src="compositions/preferentes.html"
-        data-start="10.36" data-duration="35.81" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="20.36" data-duration="35.81" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="tec" class="escena" data-composition-id="tec" data-composition-src="compositions/tec.html"
-        data-start="46.17" data-duration="31.91" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="56.17" data-duration="31.91" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="nrp" class="escena" data-composition-id="nrp" data-composition-src="compositions/nrp.html"
-        data-start="78.08" data-duration="37.37" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="88.08" data-duration="37.37" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="cierre" class="escena" data-composition-id="cierre" data-composition-src="compositions/cierre.html"
-        data-start="115.45" data-duration="10.17" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="125.45" data-duration="10.17" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="cta" class="escena" data-composition-id="cta" data-composition-src="compositions/cta.html"
-        data-start="125.62" data-duration="7.76" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="135.62" data-duration="7.76" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
 
       <!-- Marco HUD persistente -->
       <div id="marco" data-composition-id="marco" data-composition-src="compositions/marco.html"
-        data-start="0" data-duration="133.38" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        data-start="10" data-duration="133.38" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
 
       <!-- Subtítulos quemados (tools/subtitulos.py) -->
       <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html"
-        data-start="0" data-duration="133.38" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+        data-start="10" data-duration="133.38" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
 
       <!-- Voz en off (tools/narracion.py, edge-tts es-US-AlonsoNeural +2% / -2Hz, una sola toma) -->
       <audio id="narracion" class="clip" src="assets/audio/narracion.mp3"
-        data-start="0" data-duration="131.88" data-track-index="3" data-volume="1"></audio>
+        data-start="10" data-duration="131.88" data-track-index="3" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};

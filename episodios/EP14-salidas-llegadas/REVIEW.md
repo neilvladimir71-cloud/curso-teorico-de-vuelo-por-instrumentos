@@ -9,3 +9,7 @@
 - Snapshots revisados; cierre con cita FAA única, CTA textual y firma flyhnd / FlyWithMe · @flyhnd.
 - Render: renders/EP14-salidas-llegadas.mp4 · h264/aac · 1080×1920 · 30 fps · 159,23 s (tope 180 s) · 12,6 MB.
 - Pendiente de escucha humana del audio (no se escuchó en la revisión automática).
+
+## Portada de la serie (2026-12-05)
+
+Re-render con la portada de 10 s (`tools/intro.py`, video real de cabina + POR + escudo FlyWithMe). Voz, escenas, marco y subtítulos retrasados 10 s con `sincronizar.py`. Duración final: 169.23 s · 1080×1920 · 30 fps · h264/aac. `check --json` sin errores.

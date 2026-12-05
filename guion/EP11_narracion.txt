@@ -5,40 +5,41 @@
 # ACTUALIZACIÓN: AeroNav Products -> FAA AIS (cartas).
 # Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
 # Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+# v6 (2026-12-05): recorte de muletillas para que quepa la portada de 10 s (tope 180 s).
 
 ## gancho
-¿Cómo sabe el control que pasaste por un punto en mitad de la aerovía, si ahí abajo no hay ninguna radioayuda? Episodio once: radioayudas e intersecciones.
+¿Cómo sabe el control que pasaste por un punto de la aerovía donde no hay ninguna radioayuda? Episodio once: radioayudas e intersecciones.
 
 ## radioayudas
-Las radioayudas principales de las aerovías Victor y de las rutas jet son los vor, los radiofaros omnidireccionales de muy alta frecuencia.
+Las radioayudas principales de las aerovías Victor y las rutas jet son los vor, los radiofaros omnidireccionales de muy alta frecuencia.
 Pero tienes más herramientas. Un ene de be, radiofaro no direccional, puede dar una señal tan precisa que permite aproximaciones por sí solo,
-y el de eme e te ubica con exactitud sobre un punto de notificación de la aerovía.
-Y aunque su trabajo es la navegación, muchas de estas radioayudas también transmiten mensajes de voz.
+y el de eme e te ubica con exactitud sobre un punto de notificación.
+Su trabajo es la navegación, pero muchas también transmiten voz.
 
 ## cajas
-En la carta, cada radioayuda tiene una caja con su nombre, su frecuencia y su identificador de tres letras.
+En la carta, cada radioayuda tiene una caja con nombre, frecuencia e identificador de tres letras.
 El número de dos o tres cifras que sigue al identificador es el canal tacan,
 y para los sitios que solo tienen tacan, los procedimientos terminales incluyen una tabla de emparejamiento de frecuencias.
-Fíjate también en el color: las radioayudas de muy alta y ultra alta frecuencia, como el vor, van en negro,
+Por color, las radioayudas de muy alta y ultra alta frecuencia, como el vor, van en negro,
 y las de baja y media frecuencia, como el ene de be, van en marrón.
 
 ## triangulos
-Las intersecciones de la aerovía se definen con radioayudas, y su símbolo te dice qué hacer.
+Las intersecciones se definen con radioayudas, y su símbolo te dice qué hacer.
 Un triángulo vacío es un punto de notificación a solicitud: solo reportas si el control te lo pide.
 Un triángulo relleno es un punto de notificación obligatorio, y reportas tu posición al pasar,
-salvo que el control te haya informado que estás en contacto radar.
+salvo que el control te diga que estás en contacto radar.
 
 ## ndbloc
 Para formar una intersección sirven los ene de be, los localizadores y los vor fuera de ruta.
 A veces el ene de be está en la misma intersección, y pasar sobre él la marca. También sirve una marcación hacia un ene de be fuera de ruta.
 El curso de un localizador se dibuja como una punta de flecha con plumas. Si las plumas van del otro lado, indica un curso posterior, o back course.
-Y en las cartas en ruta, el localizador solo aparece cuando sirve para identificar una intersección.
+En las cartas en ruta, el localizador solo aparece si identifica una intersección.
 
 ## vordme
-Aun así, lo más común es usar un vor fuera de ruta. La flecha junto a la intersección te indica qué radioayuda usar.
-La otra forma es el de eme e: una punta de flecha vacía indica que puedes identificar la intersección por distancia.
+Lo más común es usar un vor fuera de ruta. La flecha junto a la intersección te indica qué radioayuda usar.
+La otra forma es el de eme e: una punta de flecha vacía indica que la identificas por distancia.
 Si esa distancia suma varios tramos, el total va dentro de un símbolo con forma de de, como quince.
-Y un ge pe ese i efe erre aprobado también te sirve para reportar intersecciones.
+Un ge pe ese i efe erre aprobado también sirve.
 
 ## cierre
 Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
