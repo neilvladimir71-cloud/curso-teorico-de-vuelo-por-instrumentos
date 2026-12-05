@@ -1,9 +1,9 @@
 """Portada de entrada de la serie (10 s) con video real grabado desde la cabina por flyhnd:
   1. media/intro/nube.mp4   — dentro de la nube, que se abre sobre la costa (salida de las nubes),
   2. media/intro/cabina.mp4 — cabina del helicóptero ya por encima de la capa de nubes.
-A medida que el avance saca la aeronave de la nube, el emblema FlyWithMe se acerca hasta verse en
-grande, queda ≈2 s, se disuelve "atravesándolo" y más adelante aparecen las letras
-"SERIE VUELO POR INSTRUMENTOS".
+A medida que el avance saca la aeronave de la nube, el nombre "SERIE VUELO POR INSTRUMENTOS" se
+acerca hasta verse en grande, queda ≈2 s y se disuelve "atravesándolo"; después llega la firma
+"POR" + escudo FlyWithMe de la misma manera y cierra la portada.
 
 Uso:  python tools/intro.py episodios/EPNN-slug
   - copia los clips a assets/intro/ y escribe compositions/intro.html,
@@ -30,6 +30,7 @@ SONIDOS = [("i-a-rotor", "rotor.m4a", 0.0, 0.26),
            ("i-a-paso", "whoosh.mp3", 7.25, 0.32),              # la aeronave lo atraviesa
            ("i-a-titulo", "impact-bass-2.mp3", 7.8, 0.3),     # entran las letras
            ("i-a-brillo", "sparkle.mp3", 8.75, 0.2)]           # línea ámbar
+POR = "POR"  # firma antes del escudo ("BY" si se prefiere en inglés)
 ARCHIVOS = [NUBE[0], CABINA[0]] + [x[1] for x in SONIDOS]
 
 
@@ -50,7 +51,10 @@ def html():
     .i-vw {{ position: absolute; inset: 0; }}
     .i-vw video {{ position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }}
     #i-w2 {{ opacity: 0; }}
-    #i-logo {{ position: absolute; z-index: 2; left: 244px; top: 380px; width: 520px; height: 520px; clip-path: circle(48.5% at 50% 50%); }}
+    #i-logo {{ position: absolute; z-index: 2; left: 284px; top: 480px; width: 440px; height: 440px; clip-path: circle(48.5% at 50% 50%); }}
+    #i-por {{ position: absolute; z-index: 2; left: 174px; top: 396px; width: 660px; text-align: center;
+      font-family: var(--font-mono); font-weight: 700; font-size: 48px; letter-spacing: 0.3em; color: var(--cyan);
+      text-shadow: 0 2px 12px rgba(5, 8, 11, 0.85); }}
     #i-velo {{ position: absolute; z-index: 1; left: 0; top: 360px; width: 1080px; height: 620px;
       background: radial-gradient(ellipse 60% 50% at 47% 50%, rgba(5, 8, 11, 0.55), rgba(5, 8, 11, 0) 70%); opacity: 0; }}
     #i-titulo {{ position: absolute; z-index: 2; left: 174px; top: 500px; width: 660px; text-align: center; }}
@@ -66,10 +70,11 @@ def html():
     <div id="i-w1" class="i-vw">{video("i-v1", NUBE)}</div>
     <div id="i-w2" class="i-vw">{video("i-v2", CABINA)}</div>
     <div id="i-velo"></div>
+    <div id="i-por">{letras(POR, "i-l i-lp")}</div>
     <img id="i-logo" src="assets/brand/logo.jpg" alt="Emblema flyhnd / FlyWithMe" />
     <div id="i-titulo">
-      <div id="i-serie">{letras("SERIE", "i-l i-ls")}</div>
-      <div id="i-nombre">{letras("VUELO POR", "i-l i-ln")}<br />{letras("INSTRUMENTOS", "i-l i-ln")}</div>
+      <div id="i-serie">SERIE</div>
+      <div id="i-nombre">Vuelo por<br />Instrumentos</div>
       <div id="i-linea"></div>
     </div>
     {audio}
@@ -78,19 +83,20 @@ def html():
   <script>
     const tl = gsap.timeline({{ paused: true }});
     // 0–5.4 s: dentro de la nube, que se abre sobre la costa (video real)
-    // 3.4–5.0 s: a medida que sale, el emblema se acerca desde el fondo hasta verse en grande
-    tl.fromTo("#i-logo", {{ opacity: 0, scale: 0.12 }}, {{ opacity: 1, scale: 1, duration: 1.6, ease: "power2.out" }}, 3.4);
+    // 3.4–5.0 s: a medida que sale, el nombre de la serie se acerca desde el fondo hasta verse en grande
+    tl.fromTo("#i-titulo", {{ opacity: 0, scale: 0.12 }}, {{ opacity: 1, scale: 1, duration: 1.6, ease: "power2.out" }}, 3.4);
+    tl.fromTo("#i-velo", {{ opacity: 0 }}, {{ opacity: 1, duration: 1.0 }}, 3.8);
+    tl.fromTo("#i-linea", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.4, ease: "power2.out" }}, 4.9);
     // 4.8–5.4 s: fundido a la cabina sobre las nubes
     tl.fromTo("#i-w2", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.6, ease: "power1.inOut" }}, 4.8);
-    // 5.0–7.0 s: el emblema queda ≈2 s con un acercamiento lento
-    tl.to("#i-logo", {{ scale: 1.06, duration: 2.0, ease: "none" }}, 5.0);
+    // 5.0–7.0 s: el nombre queda ≈2 s con un acercamiento lento
+    tl.to("#i-titulo", {{ scale: 1.05, duration: 2.0, ease: "none" }}, 5.0);
     // 7.0–7.8 s: transición: la aeronave lo atraviesa y se disuelve
-    tl.to("#i-logo", {{ scale: 2.2, opacity: 0, duration: 0.8, ease: "power2.in" }}, 7.0);
-    // 7.6 s: más adelante aparecen las letras de la serie
-    tl.fromTo("#i-velo", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.5 }}, 7.5);
-    tl.fromTo(".i-ls", {{ opacity: 0, y: 20 }}, {{ opacity: 1, y: 0, duration: 0.3, stagger: 0.05, ease: "power2.out" }}, 7.6);
-    tl.fromTo(".i-ln", {{ opacity: 0, scale: 0.3, y: -30 }}, {{ opacity: 1, scale: 1, y: 0, duration: 0.4, stagger: 0.045, ease: "back.out(1.6)" }}, 7.8);
-    tl.fromTo("#i-linea", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.4, ease: "power2.out" }}, 8.75);
+    tl.to("#i-titulo", {{ scale: 2.2, opacity: 0, duration: 0.8, ease: "power2.in" }}, 7.0);
+    // 7.6 s: firma "por" + escudo FlyWithMe, que llega de la misma manera, desde la distancia
+    tl.fromTo(".i-lp", {{ opacity: 0, y: 20 }}, {{ opacity: 1, y: 0, duration: 0.3, stagger: 0.07, ease: "power2.out" }}, 7.6);
+    tl.fromTo("#i-logo", {{ opacity: 0, scale: 0.12 }}, {{ opacity: 1, scale: 1, duration: 0.9, ease: "back.out(1.4)" }}, 7.75);
+    tl.to("#i-logo", {{ scale: 1.04, duration: 1.0, ease: "none" }}, 8.65);
     // salida hacia la primera escena
     tl.to("#root", {{ opacity: 0, duration: 0.35, ease: "power2.in" }}, {INTRO - 0.37:.2f});
     window.__timelines["intro"] = tl;

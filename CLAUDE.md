@@ -51,8 +51,8 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
 - **Portada de la serie (obligatoria desde EP16)**: cada episodio abre con la portada de 10 s de
   `tools/intro.py`, aprobada por el usuario el 2026-12-05: **video real grabado por flyhnd** desde la
   cabina (`media/intro/nube.mp4`: salida de la nube sobre la costa → `media/intro/cabina.mp4`: cabina
-  del helicóptero sobre la capa), el emblema FlyWithMe se acerca hasta verse en grande, queda ≈ 2 s,
-  se disuelve "atravesándolo" y aparecen letra a letra `SERIE` / `VUELO POR INSTRUMENTOS`. Sonido:
+  del helicóptero sobre la capa), el nombre `SERIE` / `VUELO POR INSTRUMENTOS` se acerca hasta verse
+  en grande, queda ≈ 2 s y se disuelve "atravesándolo"; luego llega la firma `POR` + escudo FlyWithMe. Sonido:
   rotor real de los clips + música `media/intro/musica.m4a` (catálogo HeyGen, opción C "inspiradora
   aérea", elegida por el usuario) + SFX Pixabay (`media/intro/`). No se rediseña ni se
   sustituye por dibujos sin pedirlo. `escena.montar()` la instala (`intro=True`) y
