@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-p1 { top: 568px; height: 340px; }
+    #b-c1 { top: 928px; border-color: var(--cyan); } #b-c1 .k-k { color: var(--cyan); }
+    #b-c2 { top: 928px; border-color: var(--amber); } #b-c2 .k-k { color: var(--amber); }
+    #b-c3 { top: 928px; border-color: var(--amber); } #b-c3 .k-k { color: var(--amber); }
+    #b-c4 { top: 928px; border-color: var(--red); } #b-c4 .k-k { color: var(--red); }
+    #b-c5 { top: 928px; border-color: var(--green); } #b-c5 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="briefing" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">BRIEFING DEL PILOTO</div>
+      <div id="b-tit" class="k-tit">El briefing</div>
+      <div id="b-p1" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#f4efe1" />
+          <g id="b-nav"><rect x="10" y="8" width="200" height="90" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
+            <text x="22" y="44" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">LOC I-XXX</text><text x="22" y="82" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">109.9</text></g>
+          <g id="b-crs"><rect x="220" y="8" width="200" height="90" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
+            <text x="232" y="44" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">APP CRS</text><text x="232" y="82" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">070°</text></g>
+          <g id="b-rwy"><rect x="430" y="8" width="200" height="90" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
+            <text x="442" y="44" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">Rwy Idg</text><text x="442" y="82" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">6004</text></g>
+          <g id="b-not"><rect x="10" y="106" width="620" height="90" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
+            <g id="b-t"><polygon points="60,126 86,172 34,172" fill="var(--chart-ink)" /><text x="60" y="167" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">T</text></g>
+            <g id="b-a"><polygon points="170,126 196,172 144,172" fill="var(--chart-ink)" /><text x="170" y="167" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">A</text></g>
+            <g id="b-na"><polygon points="280,126 306,172 254,172" fill="var(--chart-ink)" /><text x="280" y="167" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">A</text><text x="314" y="170" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-ink)">NA</text></g>
+            <text x="620" y="164" text-anchor="end" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">Notas</text></g>
+          <g id="b-f1"><rect x="10" y="204" width="148" height="96" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" /><text x="22" y="240" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">ATIS</text><text x="22" y="282" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="var(--chart-ink)">127.25</text></g>
+          <g id="b-f2"><rect x="167" y="204" width="148" height="96" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" /><text x="179" y="240" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">APP</text><text x="179" y="282" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="var(--chart-ink)">121.1</text></g>
+          <g id="b-f3"><rect x="324" y="204" width="148" height="96" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" /><text x="336" y="240" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">TWR</text><text x="336" y="282" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="var(--chart-ink)">118.7</text></g>
+          <g id="b-f4"><rect x="481" y="204" width="149" height="96" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" /><text x="493" y="240" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">GND</text><text x="493" y="282" font-family="JetBrains Mono, monospace" font-weight="700" font-size="26" fill="var(--chart-ink)">121.4</text></g>
+          <text x="626" y="332" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">Datos de ejemplo</text>
+        </svg>
+      </div>
+      <div id="b-c1" class="k-card"><span class="k-k">BRIEFING DEL PILOTO</span>Radioayuda, frecuencia, <b>curso final</b> y datos de pista.</div>
+      <div id="b-c2" class="k-card"><span class="k-k">TRIÁNGULO CON T</span>Mínimos de <b>despegue</b> no estándar.</div>
+      <div id="b-c3" class="k-card"><span class="k-k">TRIÁNGULO CON A</span>Mínimos de <b>alternativa</b> no estándar.</div>
+      <div id="b-c4" class="k-card"><span class="k-k">A NA</span><b>No autorizado</b> como alternativa.</div>
+      <div id="b-c5" class="k-card"><span class="k-k">COMUNICACIONES</span>En el <b>orden en que las usarás</b> en la aproximación.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "arriba-0.1", "nav": "radioayuda-0.1", "crs": "curso-0.1", "pista": "datos-0.1", "notas": "notas-0.2", "tri": "triángulo-0.1", "uno": "uno-0.1", "na": "ene-0.3", "frq": "frecuencias-0.2", "orden": "orden-0.1"};
+    const T = {"ini": 0.0, "nav": 2.716, "crs": 5.876, "pista": 6.908, "notas": 9.053, "tri": 10.765, "uno": 14.055, "na": 17.312, "frq": 21.656, "orden": 23.755, "dur": 27.31, "fin": 26.98};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#b-t", "#b-a", "#b-na", "#b-f1", "#b-f2", "#b-f3", "#b-f4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#b-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#b-c1", { opacity: 0, duration: 0.25 }, T.tri - 0.3);
+    tl.fromTo("#b-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tri);
+    tl.to("#b-c2", { opacity: 0, duration: 0.25 }, T.uno - 0.3);
+    tl.fromTo("#b-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.uno);
+    tl.to("#b-c3", { opacity: 0, duration: 0.25 }, T.na - 0.3);
+    tl.fromTo("#b-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.na);
+    tl.to("#b-c4", { opacity: 0, duration: 0.25 }, T.frq - 0.3);
+    tl.fromTo("#b-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.frq);
+    tl.fromTo("#b-nav", { scale: 1 }, { scale: 1.12, svgOrigin: "110 53", duration: 0.25, yoyo: true, repeat: 1 }, T.nav);
+    tl.fromTo("#b-crs", { scale: 1 }, { scale: 1.12, svgOrigin: "320 53", duration: 0.25, yoyo: true, repeat: 1 }, T.crs);
+    tl.fromTo("#b-rwy", { scale: 1 }, { scale: 1.12, svgOrigin: "530 53", duration: 0.25, yoyo: true, repeat: 1 }, T.pista);
+    tl.fromTo("#b-not", { scale: 1 }, { scale: 1.12, svgOrigin: "320 151", duration: 0.25, yoyo: true, repeat: 1 }, T.notas);
+    tl.to("#b-t", { opacity: 1, duration: 0.35 }, T.tri);
+    tl.to("#b-a", { opacity: 1, duration: 0.35 }, T.uno);
+    tl.to("#b-na", { opacity: 1, duration: 0.35 }, T.na);
+    tl.to("#b-f1", { opacity: 1, duration: 0.35 }, T.orden);
+    tl.to("#b-f2", { opacity: 1, duration: 0.35 }, T.orden+0.4);
+    tl.to("#b-f3", { opacity: 1, duration: 0.35 }, T.orden+0.8);
+    tl.to("#b-f4", { opacity: 1, duration: 0.35 }, T.orden+1.2);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["briefing"] = tl;
+  </script>
+</template>

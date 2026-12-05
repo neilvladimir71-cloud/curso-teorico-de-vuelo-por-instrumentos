@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-p1 { top: 568px; height: 340px; }
+    #p-p2 { top: 568px; height: 340px; }
+    #p-c1 { top: 928px; border-color: var(--cyan); } #p-c1 .k-k { color: var(--cyan); }
+    #p-c2 { top: 928px; border-color: var(--green); } #p-c2 .k-k { color: var(--green); }
+    #p-c3 { top: 928px; border-color: var(--amber); } #p-c3 .k-k { color: var(--amber); }
+    #p-c4 { top: 928px; border-color: var(--magenta); } #p-c4 .k-k { color: var(--magenta); }
+    #p-c5 { top: 928px; border-color: var(--cyan); } #p-c5 .k-k { color: var(--cyan); }
+    #p-c6 { top: 928px; border-color: var(--red); } #p-c6 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="dp" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">PROCEDIMIENTOS DE SALIDA</div>
+      <div id="p-tit" class="k-tit">ODP o SID</div>
+      <div id="p-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g id="p-odp"><rect x="30" y="40" width="270" height="200" rx="14" fill="#0b1218" stroke="var(--cyan)" stroke-width="4" />
+            <text x="165" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="44" fill="var(--cyan)">ODP</text>
+            <text x="165" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">salida por</text>
+            <text x="165" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">obstáculos</text></g>
+          <g id="p-sid"><rect x="340" y="40" width="270" height="200" rx="14" fill="#0b1218" stroke="var(--magenta)" stroke-width="4" />
+            <text x="475" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="44" fill="var(--magenta)">SID</text>
+            <text x="475" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">salida</text>
+            <text x="475" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">normalizada</text></g>
+          <g id="p-pro"><rect x="140" y="262" width="360" height="56" rx="10" fill="var(--green)" />
+            <text x="320" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">IMC · obstáculos</text></g>
+        </svg>
+      </div>
+      <div id="p-p2" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <text x="24" y="32" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ADA, OK</text>
+          <text x="24" y="62" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ADA MUNI (ADH)</text>
+          <text x="24" y="92" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">AMDT 3  09127 (FAA)</text>
+          <g id="p-tom"><text x="24" y="126" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">TAKE-OFF MINIMUMS: Rwy 13,</text>
+            <text x="24" y="156" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">300-1¼ or std. w/ min. climb of</text>
+            <text x="24" y="186" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">307' per NM to 1300.</text></g>
+          <g id="p-dep"><text x="24" y="220" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">DEPARTURE PROCEDURE: Rwy 17,</text>
+            <text x="24" y="250" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">climb heading 174° to 1600 before</text>
+            <text x="24" y="280" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">proceeding on course.</text></g>
+          <text x="626" y="330" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#c2410c">Fig. 1-8 · no vigente</text>
+        </svg>
+      </div>
+      <div id="p-c1" class="k-card"><span class="k-k">DOS TIPOS</span><b>ODP</b>: por obstáculos. <b>SID</b>: salida normalizada.</div>
+      <div id="p-c2" class="k-card"><span class="k-k">LOS DOS</span>Te protegen de obstáculos en IMC y <b>reducen comunicaciones y demoras</b>.</div>
+      <div id="p-c3" class="k-card"><span class="k-k">ODP REAL EN TEXTO</span>Ejemplo del manual: mínimos de despegue y <b>procedimiento de salida</b>.</div>
+      <div id="p-c4" class="k-card"><span class="k-k">RECOMENDADO</span>De noche o con mal tiempo: <b>solicita y vuela uno</b>.</div>
+      <div id="p-c5" class="k-card"><span class="k-k">ODP</span>Sin autorización si <b>no te asignan SID ni vectores</b>.</div>
+      <div id="p-c6" class="k-card"><span class="k-k">SID</span><b>Siempre</b> requiere autorización del control.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"tipos": "tipos-0.1", "odp": "obstáculos@1-0.1", "sid": "sid@1-0.1", "prot": "protegen-0.1", "texto": "texto-0.1", "graf": "gráfica-0.1", "noche": "noche-0.3", "odpsin": "un@1-0.1", "sidreq": "pero-0.1"};
+    const T = {"tipos": 0.367, "odp": 3.385, "sid": 8.145, "prot": 9.926, "texto": 17.717, "graf": 18.943, "noche": 26.173, "odpsin": 34.706, "sidreq": 40.111, "dur": 43.51, "fin": 43.18};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.to("#p-p1", { opacity: 0, duration: 0.3 }, T.texto-0.3);
+    tl.fromTo("#p-p2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.texto);
+    tl.fromTo(["#p-pro"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#p-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tipos);
+    tl.to("#p-c1", { opacity: 0, duration: 0.25 }, T.prot - 0.3);
+    tl.fromTo("#p-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.prot);
+    tl.to("#p-c2", { opacity: 0, duration: 0.25 }, T.texto - 0.3);
+    tl.fromTo("#p-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.texto);
+    tl.to("#p-c3", { opacity: 0, duration: 0.25 }, T.noche - 0.3);
+    tl.fromTo("#p-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.noche);
+    tl.to("#p-c4", { opacity: 0, duration: 0.25 }, T.odpsin - 0.3);
+    tl.fromTo("#p-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.odpsin);
+    tl.to("#p-c5", { opacity: 0, duration: 0.25 }, T.sidreq - 0.3);
+    tl.fromTo("#p-c6", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sidreq);
+    tl.fromTo("#p-odp", { scale: 1 }, { scale: 1.12, svgOrigin: "165 140", duration: 0.25, yoyo: true, repeat: 1 }, T.odp);
+    tl.fromTo("#p-sid", { scale: 1 }, { scale: 1.12, svgOrigin: "475 140", duration: 0.25, yoyo: true, repeat: 1 }, T.sid);
+    tl.to("#p-pro", { opacity: 1, duration: 0.35 }, T.prot);
+    tl.fromTo("#p-tom", { scale: 1 }, { scale: 1.12, svgOrigin: "200 156", duration: 0.25, yoyo: true, repeat: 1 }, T.texto+1.4);
+    tl.fromTo("#p-dep", { scale: 1 }, { scale: 1.12, svgOrigin: "220 250", duration: 0.25, yoyo: true, repeat: 1 }, T.graf+1.5);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["dp"] = tl;
+  </script>
+</template>

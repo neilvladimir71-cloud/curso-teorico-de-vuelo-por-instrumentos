@@ -1,0 +1,72 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-p1 { top: 568px; height: 340px; }
+    #e-p2 { top: 568px; height: 340px; }
+    #e-c1 { top: 928px; border-color: var(--cyan); } #e-c1 .k-k { color: var(--cyan); }
+    #e-c2 { top: 928px; border-color: var(--amber); } #e-c2 .k-k { color: var(--amber); }
+    #e-c3 { top: 928px; border-color: var(--chart-blue); } #e-c3 .k-k { color: var(--chart-blue); }
+    #e-c4 { top: 928px; border-color: var(--chart-blue); } #e-c4 .k-k { color: var(--chart-blue); }
+  </style>
+
+  <div id="root" data-composition-id="espera" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">ESPERAS Y LÍMITES ARTCC</div>
+      <div id="e-tit" class="k-tit">Quién te controla</div>
+      <div id="e-p1" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="20" y1="120" x2="620" y2="120" stroke="var(--chart-ink)" stroke-width="4" />
+          <path id="e-hold" d="M330 120 H520 A50 50 0 0 1 520 220 H330 A50 50 0 0 1 330 120 Z" fill="none" stroke="var(--chart-ink)" stroke-width="4" />
+          <polygon points="330,100 350,134 310,134" fill="var(--chart-ink)" />
+          <text x="330" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">SABAT</text>
+          <g id="e-pub"><rect x="120" y="250" width="400" height="52" rx="10" fill="var(--amber)" />
+            <text x="320" y="286" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">"SEGÚN LO PUBLICADO"</text></g>
+          <text x="626" y="326" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">Esquema</text>
+        </svg>
+      </div>
+      <div id="e-p2" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g id="e-art"><path d="M320 20 V280 M320 30 H336 M320 56 H336 M320 82 H336 M320 108 H336 M320 134 H336 M320 160 H336 M320 186 H336 M320 212 H336 M320 238 H336 M320 264 H336" stroke="var(--chart-blue)" stroke-width="4" fill="none" />
+            <text x="300" y="70" text-anchor="end" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-blue)">MEMPHIS</text>
+            <text x="352" y="70" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-blue)">ATLANTA</text></g>
+          <g id="e-rem"><rect x="40" y="170" width="250" height="110" fill="#ffffff" stroke="var(--chart-blue)" stroke-width="4" />
+            <path d="M52 170 V158 M80 170 V158 M108 170 V158 M136 170 V158 M164 170 V158 M192 170 V158 M220 170 V158 M248 170 V158 M276 170 V158" stroke="var(--chart-blue)" stroke-width="4" />
+            <text x="165" y="206" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-blue)">MEMPHIS</text>
+            <text x="165" y="238" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-blue)">Sector</text>
+            <text x="165" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-blue)">000.00</text></g>
+          <text x="626" y="326" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">Guía de cartas FAA</text>
+        </svg>
+      </div>
+      <div id="e-c1" class="k-card"><span class="k-k">ESPERAS EN RUTA</span>Ya casi no hacen falta, pero aún hay <b>esperas publicadas</b> para el flujo del tráfico.</div>
+      <div id="e-c2" class="k-card"><span class="k-k">ESPERA PUBLICADA</span>El controlador puede darte solo la <b>dirección</b> y decir "según lo publicado".</div>
+      <div id="e-c3" class="k-card"><span class="k-k">LÍMITE ARTCC</span>Dentado azul, con el <b>nombre de cada centro</b> en su lado.</div>
+      <div id="e-c4" class="k-card"><span class="k-k">SITIO REMOTO ARTCC</span>Recuadro azul dentado: <b>centro, sector y frecuencia</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"inf": "informatizado-0.6", "si": "si-0.1", "pub": "publicado-0.2", "lim": "límites-0.2", "azul": "dentado-0.1", "nom": "nombre@1-0.1", "sit": "sitios-0.2"};
+    const T = {"inf": 0.023, "si": 8.895, "pub": 14.845, "lim": 16.69, "azul": 22.233, "nom": 23.601, "sit": 27.332, "dur": 34.75, "fin": 34.42};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#e-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.to("#e-p1", { opacity: 0, duration: 0.3 }, T.lim-0.3);
+    tl.fromTo("#e-p2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.lim);
+    tl.fromTo(["#e-pub", "#e-rem"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#e-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.inf);
+    tl.to("#e-c1", { opacity: 0, duration: 0.25 }, T.si - 0.3);
+    tl.fromTo("#e-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.si);
+    tl.to("#e-c2", { opacity: 0, duration: 0.25 }, T.lim - 0.3);
+    tl.fromTo("#e-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lim);
+    tl.to("#e-c3", { opacity: 0, duration: 0.25 }, T.sit - 0.3);
+    tl.fromTo("#e-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sit);
+    tl.fromTo("#e-hold", { scale: 1 }, { scale: 1.12, svgOrigin: "425 170", duration: 0.25, yoyo: true, repeat: 1 }, T.si+0.4);
+    tl.to("#e-pub", { opacity: 1, duration: 0.35 }, T.pub);
+    tl.fromTo("#e-art", { scale: 1 }, { scale: 1.12, svgOrigin: "320 170", duration: 0.25, yoyo: true, repeat: 1 }, T.azul);
+    tl.to("#e-rem", { opacity: 1, duration: 0.35 }, T.sit);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["espera"] = tl;
+  </script>
+</template>

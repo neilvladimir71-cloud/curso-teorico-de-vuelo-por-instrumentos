@@ -1,0 +1,41 @@
+# Guion EP12 · Otra información de ruta + Meteorología y comunicaciones
+# FAA-H-8083-15B, Cap. 1, Other Route Information / Weather Information and Communication Features, págs. 1-9 a 1-10 (Fig. 1-4).
+# Simbología contrastada con FAA Chart Users' Guide (2026-07-09): Changeover Point, Holding Patterns, Radio Aids (FSS solo Alaska, "A" ASOS/AWOS).
+# ACTUALIZACIÓN: AFSS -> FSS (recuadro sombreado hoy solo en Alaska); HIWAS suspendido (2020); TWEB ya no existe; AeroNav Products -> FAA AIS.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Sabes cuándo cambiar de frecuencia entre dos vor, o dónde termina un centro de control y empieza otro? Episodio doce: información de ruta, meteorología y comunicaciones.
+
+## distancias
+El de eme e y el ge pe ese te dan información muy valiosa de la ruta, como la distancia, tu posición y tu velocidad sobre el terreno.
+Sin ese equipo, la carta trae los datos para calcularlo con tiempo y distancia.
+La carta en ruta muestra las distancias de punto a punto, y la distancia de vor a vor va dentro de un recuadro.
+Cuando dos aerovías coinciden, verás la palabra to con el identificador del vor a la izquierda del recuadro.
+
+## cop
+Ahora fíjate en este símbolo: es un punto de cambio, el ce o pe, y sus números te dicen a qué distancia cambiar la frecuencia del vor.
+Puede hacer falta por la recepción de la señal o por interferencias.
+Si en la aerovía no aparece ningún punto de cambio, cambias la frecuencia a mitad de camino entre las dos estaciones.
+Y un punto de cambio en una intersección puede indicar un cambio de curso.
+A veces también verás una equis en un tramo que no es una intersección: es un desglose de distancia o un fijo de navegación por computadora, y también puede indicar un cambio de curso.
+
+## espera
+El control informatizado casi ya no necesita esperas en ruta, pero aún hay esperas publicadas donde hacen falta para el flujo del tráfico.
+Si la espera está en la carta, el controlador puede darte solo la dirección de la espera y decirte "según lo publicado".
+Los límites entre centros de control de ruta, los a erre te ce ce, se dibujan con un dentado azul, y el nombre de cada centro va en su lado de la línea.
+Sus sitios remotos aparecen como recuadros azules dentados con el nombre del centro, el del sector y su frecuencia.
+
+## meteo
+Las radioayudas en ruta también dan meteorología y comunicaciones.
+En el manual, un recuadro sombreado indica una estación de servicio de vuelo asociada a esa radioayuda, con sus frecuencias encima. Hoy esa estación se llama efe ese ese y el recuadro sombreado solo se usa en Alaska.
+Un recuadro de línea fina es un punto remoto de comunicaciones, el erre ce o, con la frecuencia de la estación que lo controla.
+Y algunas radioayudas transmiten meteorología sin parar: una a blanca en el recuadro indica asos o awos.
+El manual también menciona la hache de jaiwas y la te de tiweb, pero ambos servicios ya se suspendieron.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: nuevas tecnologías en cabina.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

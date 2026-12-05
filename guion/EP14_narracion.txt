@@ -1,0 +1,38 @@
+# Guion EP14 · Publicaciones de procedimientos terminales: DP y STAR
+# FAA-H-8083-15B, Cap. 1, Terminal Procedures Publications / Departure Procedures / STARs, pág. 1-12 (Fig. 1-8 y 1-9).
+# Cifras de salida (35 ft, 400 ft, 200 ft/NM) y "NO STAR" contrastados con AIM 5-2-9 y 5-4-1.
+# ACTUALIZACIÓN: AeroNav Products -> FAA AIS (cuadernillos del TPP).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Cómo despegas en plena nube sin chocar con un obstáculo que ni siquiera ves? Episodio catorce: procedimientos de salida y llegadas normalizadas.
+
+## tpp
+Las cartas en ruta te llevan por grandes regiones del espacio aéreo, pero cerca del aeropuerto te guía la publicación de procedimientos terminales, el te pe pe.
+Se publica en cuadernillos por región, y trae las aproximaciones, las llegadas normalizadas, los procedimientos de salida y los diagramas de aeropuerto.
+
+## dp
+Hay dos tipos de procedimientos de salida: los de salida por obstáculos, los o de pe, y las salidas normalizadas por instrumentos, las sid.
+Los dos te protegen de los obstáculos en condiciones instrumentales y además reducen las comunicaciones y las demoras.
+Se publican en texto, en forma gráfica o en ambas, y todos te dan una forma segura de salir del aeropuerto y entrar en la estructura de ruta.
+De noche, con condiciones visuales marginales o en condiciones instrumentales, se recomienda mucho que solicites y vueles uno.
+Un o de pe lo puedes volar sin autorización del control si no te asignaron una sid ni vectores, pero una sid siempre requiere autorización.
+
+## margen
+Todos garantizan el franqueamiento de obstáculos si cumples tres condiciones:
+cruzas el final de la pista a treinta y cinco pies sobre el terreno como mínimo, subes hasta cuatrocientos pies sobre la elevación del aeropuerto antes de virar, y asciendes al menos doscientos pies por milla náutica hasta la altitud asignada, salvo que se exija un gradiente mayor.
+Si el control te saca del procedimiento con vectores, ese gradiente se sigue exigiendo.
+Los o de pe en texto están en la sección de mínimos de despegue del te pe pe, y las sid vienen después de las aproximaciones de cada aeropuerto.
+
+## star
+Al llegar, las star te llevan desde la estructura de ruta hasta un fijo del área terminal desde el que puedes iniciar una aproximación.
+Si no tienes la star correspondiente, escribe no star en el plan de vuelo.
+Aun así, si el controlador está ocupado, puede autorizarte por esa misma ruta y, si hace falta, pedirte que copies todo el texto del procedimiento.
+Las star aparecen en orden alfabético al principio de cada cuadernillo.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la carta de aproximación, su margen y el briefing del piloto.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

@@ -1,0 +1,74 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #w-wrap { position: absolute; inset: 0; }
+    #w-p1 { top: 568px; height: 340px; }
+    #w-c1 { top: 928px; border-color: var(--cyan); } #w-c1 .k-k { color: var(--cyan); }
+    #w-c2 { top: 928px; border-color: var(--ink-dim); } #w-c2 .k-k { color: var(--ink-dim); }
+    #w-c3 { top: 928px; border-color: var(--red); } #w-c3 .k-k { color: var(--red); }
+    #w-c4 { top: 928px; border-color: var(--green); } #w-c4 .k-k { color: var(--green); }
+    #w-c5 { top: 928px; border-color: var(--amber); } #w-c5 .k-k { color: var(--amber); }
+    #w-c6 { top: 928px; border-color: var(--red); } #w-c6 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="meteo" data-width="1080" data-height="1920">
+    <div id="w-wrap">
+      <div id="w-chip" class="k-chip">METEOROLOGÍA Y COMUNICACIONES</div>
+      <div id="w-tit" class="k-tit">Meteo y radio</div>
+      <div id="w-p1" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g id="w-fsss"><rect x="48" y="78" width="330" height="96" fill="#5b5b57" /></g>
+          <rect x="40" y="70" width="330" height="96" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" />
+          <text x="56" y="108" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-ink)">ALEXANDRIA</text>
+          <text x="56" y="150" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--chart-ink)">116.1 AEX</text>
+          <text id="w-frq" x="40" y="56" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">122.35</text>
+          <g id="w-a"><circle cx="370" cy="70" r="22" fill="var(--chart-ink)" /><text x="370" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">A</text></g>
+          <g id="w-ht">
+            <circle cx="470" cy="70" r="22" fill="#5b5b57" /><text x="470" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">H</text>
+            <circle cx="540" cy="70" r="22" fill="#5b5b57" /><text x="540" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">T</text>
+            <path d="M440 100 L570 40" stroke="#c2410c" stroke-width="6" /></g>
+          <g id="w-rco"><text x="420" y="212" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">122.1R</text>
+            <rect x="420" y="224" width="200" height="60" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="2" />
+            <text x="520" y="264" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">RCO</text></g>
+          <text x="40" y="300" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">(ejemplo)</text>
+        </svg>
+      </div>
+      <div id="w-c1" class="k-card"><span class="k-k">RADIOAYUDAS EN RUTA</span>También dan <b>meteorología y comunicaciones</b>.</div>
+      <div id="w-c2" class="k-card"><span class="k-k">RECUADRO SOMBREADO</span>Estación de servicio de vuelo asociada, con sus <b>frecuencias encima</b>.</div>
+      <div id="w-c3" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>AFSS → <b>FSS</b>. El recuadro sombreado hoy <b>solo se usa en Alaska</b>.</div>
+      <div id="w-c4" class="k-card"><span class="k-k">RCO · LÍNEA FINA</span>Punto remoto de comunicaciones con la <b>frecuencia de la estación</b> que lo controla.</div>
+      <div id="w-c5" class="k-card"><span class="k-k">ASOS / AWOS</span>Una <b>A</b> blanca en círculo negro en la esquina del recuadro.</div>
+      <div id="w-c6" class="k-card"><span class="k-k">ACTUALIZACIÓN</span><b>HIWAS</b> (H) se suspendió en 2020 y <b>TWEB</b> (T) ya no existe.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"met": "las@1", "man": "manual@1-0.2", "hoy": "hoy-0.1", "lin": "línea-0.3", "alg": "algunas-0.2", "a": "blanca-0.3", "man2": "manual@2-0.2", "susp": "suspendieron-0.2"};
+    const T = {"met": 0.0, "man": 5.007, "hoy": 13.351, "lin": 19.768, "alg": 27.814, "a": 31.378, "man2": 34.922, "susp": 39.966, "dur": 41.89, "fin": 41.56};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#w-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#w-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#w-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#w-fsss", "#w-frq", "#w-a", "#w-ht", "#w-rco"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#w-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.met);
+    tl.to("#w-c1", { opacity: 0, duration: 0.25 }, T.man - 0.3);
+    tl.fromTo("#w-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.man);
+    tl.to("#w-c2", { opacity: 0, duration: 0.25 }, T.hoy - 0.3);
+    tl.fromTo("#w-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.hoy);
+    tl.to("#w-c3", { opacity: 0, duration: 0.25 }, T.lin - 0.3);
+    tl.fromTo("#w-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lin);
+    tl.to("#w-c4", { opacity: 0, duration: 0.25 }, T.alg - 0.3);
+    tl.fromTo("#w-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.alg);
+    tl.to("#w-c5", { opacity: 0, duration: 0.25 }, T.man2 - 0.3);
+    tl.fromTo("#w-c6", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.man2);
+    tl.to("#w-fsss", { opacity: 1, duration: 0.35 }, T.man+0.6);
+    tl.to("#w-frq", { opacity: 1, duration: 0.35 }, T.man+1.2);
+    tl.to("#w-fsss", { opacity: 0.3, duration: 0.3 }, T.hoy+0.6);
+    tl.to("#w-rco", { opacity: 1, duration: 0.35 }, T.lin);
+    tl.to("#w-a", { opacity: 1, duration: 0.35 }, T.a);
+    tl.fromTo("#w-a", { scale: 1 }, { scale: 1.12, svgOrigin: "370 70", duration: 0.25, yoyo: true, repeat: 1 }, T.a+0.4);
+    tl.to("#w-ht", { opacity: 1, duration: 0.35 }, T.man2+0.4);
+    tl.to("#w-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["meteo"] = tl;
+  </script>
+</template>

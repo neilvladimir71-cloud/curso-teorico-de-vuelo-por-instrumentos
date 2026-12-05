@@ -1,0 +1,39 @@
+# Guion EP15 · Carta de aproximación: identificación del margen + briefing del piloto
+# FAA-H-8083-15B, Cap. 1, Instrument Approach Procedure Charts / Margin Identification / The Pilot Briefing, págs. 1-12 a 1-16 (Fig. 1-10).
+# Márgenes contrastados con FAA Chart Users' Guide (2026-07-09), TPP Terms: AL-number, Date of Latest Revision (juliana, margen superior), amendment + effective date (margen inferior).
+# ACTUALIZACIÓN: la fecha juliana hoy va en el margen superior; abajo van el número de enmienda y su fecha efectiva. AeroNav Products -> FAA AIS.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Qué te dice una carta de aproximación antes incluso de mirar el dibujo? Episodio quince: el margen y el briefing del piloto.
+
+## iap
+La carta de procedimiento de aproximación por instrumentos te da el método para descender y aterrizar con seguridad cuando hay poca visibilidad.
+La efe a a la establece tras analizar a fondo los obstáculos, el terreno y las radioayudas, siguiendo los criterios terps.
+La carta se divide en seis secciones: el margen, el briefing del piloto con sus notas, la vista en planta, la vista de perfil, los mínimos de aterrizaje y el diagrama del aeropuerto.
+
+## margen
+El margen superior e inferior identifica el aeropuerto y el procedimiento.
+Las cartas civiles se ordenan por ciudad, luego por nombre del aeropuerto y estado: Orlando Executive aparece bajo la o de Orlando.
+En el centro del margen superior está el número de referencia de la efe a a con la autoridad que aprueba el procedimiento.
+El manual dice que la fecha juliana va abajo, pero hoy va arriba: cero cinco tres cero cero se lee día trescientos de dos mil cinco.
+Abajo quedan el número de enmienda con su fecha efectiva y, en el centro, las coordenadas del aeropuerto.
+
+## titulo
+El título viene del tipo de radioayuda que da la guía en la aproximación final.
+Si el curso final está alineado a treinta grados o menos con la pista, el título lleva el número de pista y permite un aterrizaje directo.
+Si en vez de pista lleva una letra, como vor a, la aproximación termina en circulación, porque el curso supera los treinta grados o el descenso pasa de cuatrocientos pies por milla náutica.
+Una barra, como en vor barra de eme e, exige los dos equipos, y la palabra o, como en vor o ge pe ese, acepta cualquiera de los dos.
+Las aproximaciones repetidas a la misma pista llevan una letra del final del alfabeto, como i ele ese zeta, y las de helicóptero llevan la palabra copter.
+
+## briefing
+Arriba de la carta está el briefing del piloto: la radioayuda de la aproximación, su frecuencia, el curso final y los datos de la pista, más una sección de notas.
+Un triángulo con te indica mínimos de despegue no estándar, uno con a indica mínimos de alternativa no estándar, y a ene a significa que no se autoriza como alternativa.
+Y las frecuencias de comunicación van en el orden en que las usarás durante la aproximación.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la vista en planta.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

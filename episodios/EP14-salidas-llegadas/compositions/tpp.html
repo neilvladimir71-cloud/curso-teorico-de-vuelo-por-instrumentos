@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-p1 { top: 568px; height: 340px; }
+    #t-c1 { top: 928px; border-color: var(--cyan); } #t-c1 .k-k { color: var(--cyan); }
+    #t-c2 { top: 928px; border-color: var(--red); } #t-c2 .k-k { color: var(--red); }
+    #t-c3 { top: 928px; border-color: var(--amber); } #t-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="tpp" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">TERMINAL PROCEDURES</div>
+      <div id="t-tit" class="k-tit">El cuadernillo TPP</div>
+      <div id="t-p1" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="44" y="24" width="250" height="296" fill="#1d4e6b" stroke="var(--chart-ink)" stroke-width="3" />
+          <text x="169" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">U.S. TERMINAL</text>
+          <text x="169" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">PROCEDURES</text>
+          <rect x="84" y="140" width="170" height="60" fill="#ffffff" />
+          <text x="169" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--chart-ink)">SC-3</text>
+          <text x="169" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#ffffff">Volumen</text>
+          <text x="169" y="284" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#ffffff">regional</text>
+          <g id="t-a"><rect x="330" y="24" width="290" height="50" rx="8" fill="var(--green)" /><text x="346" y="58" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">IAP · aproxim.</text></g>
+          <g id="t-s"><rect x="330" y="86" width="290" height="50" rx="8" fill="var(--magenta)" /><text x="346" y="120" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">STAR · llegadas</text></g>
+          <g id="t-d"><rect x="330" y="148" width="290" height="50" rx="8" fill="var(--cyan)" /><text x="346" y="182" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">DP · salidas</text></g>
+          <g id="t-g"><rect x="330" y="210" width="290" height="50" rx="8" fill="var(--amber)" /><text x="346" y="244" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">APD · diagramas</text></g>
+          <text x="626" y="312" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#c2410c">ACTUALIZ.: FAA AIS</text>
+        </svg>
+      </div>
+      <div id="t-c1" class="k-card"><span class="k-k">EN RUTA → TERMINAL</span>Cerca del aeropuerto te guía el <b>TPP</b>.</div>
+      <div id="t-c2" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>Lo edita hoy la <b>FAA AIS</b> (antes AeroNav Products).</div>
+      <div id="t-c3" class="k-card"><span class="k-k">TPP · CUADERNILLOS</span>Uno por región, con <b>todos los procedimientos</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ruta": "ruta-0.2", "pub": "publicación-0.1", "cuad": "cuadernillos-0.1", "apr": "aproximaciones-0.1", "lleg": "llegadas-0.1", "sal": "salida-0.1", "diag": "diagramas-0.1"};
+    const T = {"ruta": 0.654, "pub": 5.927, "cuad": 10.893, "apr": 13.112, "lleg": 14.518, "sal": 17.137, "diag": 17.885, "dur": 20.24, "fin": 19.91};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#t-a", "#t-s", "#t-d", "#t-g"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#t-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ruta);
+    tl.to("#t-c1", { opacity: 0, duration: 0.25 }, T.pub - 0.3);
+    tl.fromTo("#t-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.pub);
+    tl.to("#t-c2", { opacity: 0, duration: 0.25 }, T.cuad - 0.3);
+    tl.fromTo("#t-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cuad);
+    tl.to("#t-a", { opacity: 1, duration: 0.35 }, T.apr);
+    tl.to("#t-s", { opacity: 1, duration: 0.35 }, T.lleg);
+    tl.to("#t-d", { opacity: 1, duration: 0.35 }, T.sal);
+    tl.to("#t-g", { opacity: 1, duration: 0.35 }, T.diag);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["tpp"] = tl;
+  </script>
+</template>

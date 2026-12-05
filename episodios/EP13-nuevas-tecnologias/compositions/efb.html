@@ -1,0 +1,66 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #f-wrap { position: absolute; inset: 0; }
+    #f-p1 { top: 568px; height: 340px; }
+    #f-c1 { top: 928px; border-color: var(--green); } #f-c1 .k-k { color: var(--green); }
+    #f-c2 { top: 928px; border-color: var(--cyan); } #f-c2 .k-k { color: var(--cyan); }
+    #f-c3 { top: 928px; border-color: var(--cyan); } #f-c3 .k-k { color: var(--cyan); }
+    #f-c4 { top: 928px; border-color: var(--magenta); } #f-c4 .k-k { color: var(--magenta); }
+  </style>
+
+  <div id="root" data-composition-id="efb" data-width="1080" data-height="1920">
+    <div id="f-wrap">
+      <div id="f-chip" class="k-chip">EFB · MALETÍN ELECTRÓNICO</div>
+      <div id="f-tit" class="k-tit">Todo en la tableta</div>
+      <div id="f-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1218" />
+          <rect x="30" y="20" width="240" height="300" rx="22" fill="#05080b" stroke="var(--green)" stroke-width="5" />
+          <circle cx="150" cy="300" r="8" fill="var(--green)" />
+          <g id="f-chart"><rect x="56" y="48" width="188" height="230" rx="6" fill="var(--chart-paper)" />
+            <circle cx="150" cy="140" r="58" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+            <path d="M150 100 V230" stroke="var(--chart-ink)" stroke-width="4" /><polygon points="150,92 160,112 140,112" fill="var(--chart-ink)" />
+            <text x="150" y="266" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ILS 28</text></g>
+          <g id="f-d1"><rect x="300" y="24" width="300" height="42" rx="8" fill="var(--cyan)" /><text x="316" y="54" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">TPP</text></g>
+          <g id="f-d2"><rect x="300" y="74" width="300" height="42" rx="8" fill="var(--cyan)" /><text x="316" y="104" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">EN RUTA</text></g>
+          <g id="f-d3"><rect x="300" y="124" width="300" height="42" rx="8" fill="var(--amber)" /><text x="316" y="154" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">CHART SUPP.</text></g>
+          <g id="f-d4"><rect x="300" y="174" width="300" height="42" rx="8" fill="var(--cyan)" /><text x="316" y="204" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">14 CFR</text></g>
+          <g id="f-d5"><rect x="300" y="224" width="300" height="42" rx="8" fill="var(--cyan)" /><text x="316" y="254" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">AIM</text></g>
+          <text id="f-afd" x="300" y="300" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ff8a8a">ACTUALIZ.: antes A/FD</text>
+        </svg>
+      </div>
+      <div id="f-c1" class="k-card"><span class="k-k">EFB</span>Maletín de vuelo electrónico: <b>documentos electrónicos</b> en la cabina.</div>
+      <div id="f-c2" class="k-card"><span class="k-k">BIBLIOTECA</span>Con <b>alimentación propia</b>: guarda y muestra cartas y documentos.</div>
+      <div id="f-c3" class="k-card"><span class="k-k">QUÉ GUARDA</span>TPP, cartas en ruta, Chart Supplement, <b>14 CFR</b> y <b>AIM</b>.</div>
+      <div id="f-c4" class="k-card"><span class="k-k">PANTALLA TÁCTIL</span>Ves cartas de <b>aproximación y de área</b> mientras vuelas.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"otro": "otro-0.1", "bib": "biblioteca-0.3", "pue": "puede-0.1", "tpp": "procedimientos-0.1", "ruta": "cartas@3-0.1", "dir": "directorio-0.1", "hoy": "hoy-0.1", "cfr": "catorce-0.1", "aim": "eme-0.2", "tac": "táctil-0.6"};
+    const T = {"otro": 0.0, "bib": 10.654, "pue": 19.342, "tpp": 20.335, "ruta": 24.128, "dir": 25.276, "hoy": 27.624, "cfr": 29.985, "aim": 32.207, "tac": 34.064, "dur": 39.53, "fin": 39.2};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#f-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#f-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#f-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#f-chart", "#f-d1", "#f-d2", "#f-d3", "#f-d4", "#f-d5", "#f-afd"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#f-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.otro);
+    tl.to("#f-c1", { opacity: 0, duration: 0.25 }, T.bib - 0.3);
+    tl.fromTo("#f-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.bib);
+    tl.to("#f-c2", { opacity: 0, duration: 0.25 }, T.pue - 0.3);
+    tl.fromTo("#f-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.pue);
+    tl.to("#f-c3", { opacity: 0, duration: 0.25 }, T.tac - 0.3);
+    tl.fromTo("#f-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tac);
+    tl.to("#f-d1", { opacity: 1, duration: 0.35 }, T.tpp);
+    tl.to("#f-d2", { opacity: 1, duration: 0.35 }, T.ruta);
+    tl.to("#f-d3", { opacity: 1, duration: 0.35 }, T.dir);
+    tl.to("#f-afd", { opacity: 1, duration: 0.35 }, T.hoy);
+    tl.fromTo("#f-d3", { scale: 1 }, { scale: 1.12, svgOrigin: "450 145", duration: 0.25, yoyo: true, repeat: 1 }, T.hoy+0.3);
+    tl.to("#f-d4", { opacity: 1, duration: 0.35 }, T.cfr);
+    tl.to("#f-d5", { opacity: 1, duration: 0.35 }, T.aim);
+    tl.to("#f-chart", { opacity: 1, duration: 0.35 }, T.tac);
+    tl.to("#f-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["efb"] = tl;
+  </script>
+</template>

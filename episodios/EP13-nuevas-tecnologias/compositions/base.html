@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-p1 { top: 568px; height: 340px; }
+    #b-c1 { top: 928px; border-color: var(--red); } #b-c1 .k-k { color: var(--red); }
+    #b-c2 { top: 928px; border-color: var(--green); } #b-c2 .k-k { color: var(--green); }
+    #b-c3 { top: 928px; border-color: var(--amber); } #b-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="base" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">BASE DE DATOS</div>
+      <div id="b-tit" class="k-tit">Siempre vigente</div>
+      <div id="b-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1218" />
+          <circle cx="170" cy="170" r="120" fill="none" stroke="var(--panel-edge)" stroke-width="18" />
+          <circle id="b-ring" cx="170" cy="170" r="120" fill="none" stroke="var(--green)" stroke-width="18" stroke-dasharray="754" stroke-dashoffset="754" transform="rotate(-90 170 170)" />
+          <text x="170" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="64" fill="#ffffff">28</text>
+          <text x="170" y="216" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">DÍAS</text>
+          <g id="b-vig"><rect x="330" y="30" width="280" height="56" rx="10" fill="var(--green)" /><text x="470" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#05080b">BASE VIGENTE</text></g>
+          <g id="b-k1"><text x="340" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">✓ MANEJO</text></g>
+          <g id="b-k2"><text x="340" y="210" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">✓ CAPACIDADES</text></g>
+          <g id="b-k3"><text x="340" y="270" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">✓ LIMITACIONES</text></g>
+        </svg>
+      </div>
+      <div id="b-c1" class="k-card"><span class="k-k">OJO</span>Debe estar <b>vigente</b>: radioayudas, puntos y procedimientos.</div>
+      <div id="b-c2" class="k-card"><span class="k-k">CADA 28 DÍAS</span>Se actualiza cada <b>28 días</b>; la ofrecen proveedores comerciales.</div>
+      <div id="b-c3" class="k-card"><span class="k-k">ANTES DE USARLO</span>Conoce su <b>manejo</b>, sus <b>capacidades</b> y sus <b>limitaciones</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ojo": "ojo-0.2", "vig": "vigente-0.1", "bas": "bases-0.2", "v28": "veintiocho-0.1", "ant": "antes-0.2", "man": "manejo-0.1", "cap": "capacidades-0.1", "lim": "limitaciones-0.1"};
+    const T = {"ojo": 0.075, "vig": 5.683, "bas": 12.446, "v28": 14.261, "ant": 18.883, "man": 21.679, "cap": 22.659, "lim": 23.782, "dur": 25.7, "fin": 25.37};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#b-vig", "#b-k1", "#b-k2", "#b-k3"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#b-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ojo);
+    tl.to("#b-c1", { opacity: 0, duration: 0.25 }, T.bas - 0.3);
+    tl.fromTo("#b-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.bas);
+    tl.to("#b-c2", { opacity: 0, duration: 0.25 }, T.ant - 0.3);
+    tl.fromTo("#b-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ant);
+    tl.to("#b-vig", { opacity: 1, duration: 0.35 }, T.vig);
+    tl.to("#b-ring", { strokeDashoffset: 0, duration: 1.6, ease: "power1.inOut" }, T.v28 - 0.6);
+    tl.to("#b-k1", { opacity: 1, duration: 0.35 }, T.man);
+    tl.to("#b-k2", { opacity: 1, duration: 0.35 }, T.cap);
+    tl.to("#b-k3", { opacity: 1, duration: 0.35 }, T.lim);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["base"] = tl;
+  </script>
+</template>

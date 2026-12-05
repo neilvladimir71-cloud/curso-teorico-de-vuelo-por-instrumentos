@@ -1,0 +1,35 @@
+# Guion EP13 · Nuevas tecnologías
+# FAA-H-8083-15B, Cap. 1, New Technologies, págs. 1-10 a 1-11 (Fig. 1-6 y 1-7).
+# ACTUALIZACIÓN: A/FD -> Chart Supplement.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Y si en lugar de desplegar cartas de papel tuvieras toda la ruta en una sola pantalla? Episodio trece: nuevas tecnologías en cabina.
+
+## mfd
+Los avances tecnológicos han hecho que las pantallas multifunción y los mapas móviles sean cada vez más comunes en las aeronaves nuevas.
+Incluso las más antiguas se están modernizando para incluir cabina de cristal.
+Un mapa móvil mejora tu conciencia situacional, porque te muestra dónde está la aeronave con respecto a las radioayudas, los puntos de ruta, el espacio aéreo, el terreno y la meteorología peligrosa.
+Además, los sistemas ge pe ese pueden certificarse para el área terminal, para la navegación en ruta y también como guía de aproximación.
+
+## efb
+Otro avance son las cartas electrónicas, o maletines de vuelo electrónicos, los e efe be, que facilitan usar documentos electrónicos en la cabina.
+Un e efe be es una biblioteca electrónica con su propia alimentación, que guarda y muestra en pantalla las cartas en ruta y otros documentos esenciales.
+Puede almacenar los procedimientos terminales digitalizados de Estados Unidos, las cartas en ruta y el directorio de aeropuertos completo, que hoy se llama Chart Supplement, además del catorce ce efe erre y el a i eme.
+Y con una pantalla táctil puedes ver las cartas de aproximación y de área mientras vuelas.
+
+## papel
+Con la aprobación de la efe a a, un operador puede reemplazar las cartas de papel y otros materiales impresos:
+las listas de equipo mínimo, los procedimientos operativos estándar, las salidas y llegadas normalizadas, las listas de chequeo y los manuales de cabina.
+
+## base
+Pero ojo: igual que con las publicaciones en papel, la base de datos electrónica tiene que estar vigente para dar información exacta de radioayudas, puntos de ruta y procedimientos terminales.
+Las bases de datos se actualizan cada veintiocho días y las ofrecen varios proveedores comerciales.
+Y antes de usar cualquier equipo, conoce bien su manejo, sus capacidades y sus limitaciones.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: procedimientos de salida y llegadas normalizadas.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

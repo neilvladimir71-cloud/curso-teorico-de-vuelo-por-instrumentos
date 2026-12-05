@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 12</div>
+      <div id="g-tit">Información de ruta</div>
+      <div id="g-sub">COP · ARTCC · FSS · ASOS</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="40" y1="170" x2="600" y2="170" stroke="var(--chart-ink)" stroke-width="4" />
+          <polygon points="60,150 78,160 78,180 60,190 42,180 42,160" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" /><circle cx="60" cy="170" r="4" fill="var(--chart-ink)" />
+          <polygon points="580,150 598,160 598,180 580,190 562,180 562,160" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" /><circle cx="580" cy="170" r="4" fill="var(--chart-ink)" />
+          <g id="g-cop"><path d="M260 148 V192 M260 148 H248 M260 192 H272" stroke="var(--chart-ink)" stroke-width="4" fill="none" /><text x="250" y="140" text-anchor="end" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">22</text><text x="270" y="140" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">20</text></g>
+          <g id="g-art"><path d="M450 40 V300 M450 50 H466 M450 76 H466 M450 102 H466 M450 128 H466 M450 154 H466 M450 180 H466 M450 206 H466 M450 232 H466 M450 258 H466 M450 284 H466" stroke="var(--chart-blue)" stroke-width="4" fill="none" />
+            <text x="436" y="70" text-anchor="end" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-blue)">MEMPHIS</text>
+            <text x="476" y="70" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-blue)">ATLANTA</text></g>
+          <text x="626" y="326" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">Esquema</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 1 · Route Info · pág. 1-9 a 1-10</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"frq": "frecuencia-0.1", "centro": "centro-0.1", "ep": "episodio-0.05", "sub": "información-0.1"};
+    const T = {"frq": 1.24, "centro": 3.755, "ep": 6.671, "sub": 7.872, "dur": 12.38, "fin": 12.05};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-cop", { scale: 1 }, { scale: 1.15, svgOrigin: "260 170", duration: 0.25, yoyo: true, repeat: 1 }, T.frq);
+    tl.fromTo("#g-art", { scale: 1 }, { scale: 1.15, svgOrigin: "450 170", duration: 0.25, yoyo: true, repeat: 1 }, T.centro);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

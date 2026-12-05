@@ -1,0 +1,66 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #o-wrap { position: absolute; inset: 0; }
+    #o-p1 { top: 568px; height: 340px; }
+    #o-c1 { top: 928px; border-color: var(--cyan); } #o-c1 .k-k { color: var(--cyan); }
+    #o-c2 { top: 928px; border-color: var(--amber); } #o-c2 .k-k { color: var(--amber); }
+    #o-c3 { top: 928px; border-color: var(--magenta); } #o-c3 .k-k { color: var(--magenta); }
+    #o-c4 { top: 928px; border-color: var(--green); } #o-c4 .k-k { color: var(--green); }
+    #o-c5 { top: 928px; border-color: var(--coral); } #o-c5 .k-k { color: var(--coral); }
+  </style>
+
+  <div id="root" data-composition-id="cop" data-width="1080" data-height="1920">
+    <div id="o-wrap">
+      <div id="o-chip" class="k-chip">COP · PUNTO DE CAMBIO</div>
+      <div id="o-tit" class="k-tit">Cambia de VOR</div>
+      <div id="o-p1" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="40" y1="170" x2="600" y2="170" stroke="var(--chart-ink)" stroke-width="4" />
+          <polygon points="60,150 78,160 78,180 60,190 42,180 42,160" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" /><circle cx="60" cy="170" r="4" fill="var(--chart-ink)" />
+          <polygon points="580,150 598,160 598,180 580,190 562,180 562,160" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="4" /><circle cx="580" cy="170" r="4" fill="var(--chart-ink)" />
+          <text x="60" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">AEX</text>
+          <text x="580" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">LCH</text>
+          <g id="o-cop"><path d="M400 148 V192 M400 148 H388 M400 192 H412" stroke="var(--chart-ink)" stroke-width="4" fill="none" /><text x="390" y="140" text-anchor="end" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">26</text><text x="410" y="140" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">16</text></g>
+          <g id="o-mid"><line x1="320" y1="90" x2="320" y2="250" stroke="var(--magenta)" stroke-width="3" stroke-dasharray="8 6" />
+            <text x="320" y="282" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">MITAD</text></g>
+          <g id="o-x"><path d="M178 154 L206 186 M206 154 L178 186" stroke="var(--chart-ink)" stroke-width="4" />
+            <circle cx="192" cy="170" r="30" fill="none" stroke="var(--coral)" stroke-width="4" /></g>
+          <text x="626" y="326" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">Guía de cartas FAA</text>
+        </svg>
+      </div>
+      <div id="o-c1" class="k-card"><span class="k-k">COP</span>Sus números: a qué distancia <b>cambiar la frecuencia</b> del VOR.</div>
+      <div id="o-c2" class="k-card"><span class="k-k">POR QUÉ</span>Por la <b>recepción de la señal</b> o por <b>interferencias</b>.</div>
+      <div id="o-c3" class="k-card"><span class="k-k">SIN COP</span>Cambias la frecuencia <b>a mitad de camino</b> entre las estaciones.</div>
+      <div id="o-c4" class="k-card"><span class="k-k">COP EN UNA INTERSECCIÓN</span>Puede indicar un <b>cambio de curso</b>.</div>
+      <div id="o-c5" class="k-card"><span class="k-k">LA EQUIS (x)</span>Desglose de distancia o <b>fijo de navegación por computadora</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"sim": "símbolo-0.1", "num": "números-0.1", "rec": "puede@1-0.1", "si": "si-0.1", "mitad": "mitad-0.1", "inter": "punto@3-0.2", "equis": "veces-0.3", "x": "equis-0.1"};
+    const T = {"sim": 1.096, "num": 4.94, "rec": 9.119, "si": 13.583, "mitad": 17.994, "inter": 21.468, "equis": 25.973, "x": 27.527, "dur": 37.67, "fin": 37.34};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#o-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#o-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#o-mid", "#o-x"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#o-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sim);
+    tl.to("#o-c1", { opacity: 0, duration: 0.25 }, T.rec - 0.3);
+    tl.fromTo("#o-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.rec);
+    tl.to("#o-c2", { opacity: 0, duration: 0.25 }, T.si - 0.3);
+    tl.fromTo("#o-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.si);
+    tl.to("#o-c3", { opacity: 0, duration: 0.25 }, T.inter - 0.3);
+    tl.fromTo("#o-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.inter);
+    tl.to("#o-c4", { opacity: 0, duration: 0.25 }, T.equis - 0.3);
+    tl.fromTo("#o-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.equis);
+    tl.fromTo("#o-cop", { scale: 1 }, { scale: 1.12, svgOrigin: "400 170", duration: 0.25, yoyo: true, repeat: 1 }, T.num);
+    tl.to("#o-cop", { opacity: 0.25, duration: 0.3 }, T.si);
+    tl.to("#o-mid", { opacity: 1, duration: 0.35 }, T.mitad);
+    tl.to("#o-mid", { opacity: 0, duration: 0.3 }, T.inter);
+    tl.to("#o-cop", { opacity: 1, duration: 0.3 }, T.inter);
+    tl.to("#o-x", { opacity: 1, duration: 0.35 }, T.x);
+    tl.to("#o-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["cop"] = tl;
+  </script>
+</template>

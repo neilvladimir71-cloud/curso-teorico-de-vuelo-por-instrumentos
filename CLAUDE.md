@@ -219,7 +219,7 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
 - **Anclas**: `"palabra@n±desfase"`, donde `@n` es la n-ésima aparición (base 1) **dentro de la escena**.
 - **Maqueta común de escenas** (EP06–EP10): clases `.k-chip`, `.k-tit` (título a top 440, 72 px Oswald,
   ≈ 18 caracteres antes de partir línea: acortar títulos), `.k-panel` / `.k-paper` (top 568, alto 340,
-  SVG 640×340; `.k-paper` = fondo papel de carta), `.k-card` (top 928). Reutilizar EP10 como plantilla.
+  SVG 640×340; `.k-paper` = fondo papel de carta), `.k-card` (top 928). Reutilizar EP10 como plantilla. Desde EP12 las escenas se generan con `tools/escena.py` (ver `episodios/EP14-salidas-llegadas/build.py`).
 - **Referencias** en `referencias/` (copia única; `renders/` es solo MP4 + post.txt):
   `FAA-Chart-Users-Guide-2026-07-09.pdf` (simbología real de cartas, regla 4A) y el
   *Instrument Procedures Handbook* FAA-H-8083-16B. Manual base: `../curso-vuelo-instrumentos.pdf`;
@@ -228,4 +228,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP11 renderizados y entregados. Siguiente: EP12 según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP15 renderizados y entregados. Siguiente: EP16 (la vista en planta) según [EPISODIOS.md](EPISODIOS.md).
