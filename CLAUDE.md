@@ -53,7 +53,8 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   cabina (`media/intro/nube.mp4`: salida de la nube sobre la costa → `media/intro/cabina.mp4`: cabina
   del helicóptero sobre la capa), el emblema FlyWithMe se acerca hasta verse en grande, queda ≈ 2 s,
   se disuelve "atravesándolo" y aparecen letra a letra `SERIE` / `VUELO POR INSTRUMENTOS`. Sonido:
-  rotor real de los clips + SFX Pixabay (`media/intro/`), **sin música**. No se rediseña ni se
+  rotor real de los clips + música `media/intro/musica.m4a` (catálogo HeyGen, opción C "inspiradora
+  aérea", elegida por el usuario) + SFX Pixabay (`media/intro/`). No se rediseña ni se
   sustituye por dibujos sin pedirlo. `escena.montar()` la instala (`intro=True`) y
   `sincronizar.py` retrasa voz, escenas, marco y subtítulos 10 s. El tope de 180 s **incluye** la
   portada: el guion dispone de ≈ 168 s (≈ 355 palabras). EP01–EP15 se entregaron sin portada.

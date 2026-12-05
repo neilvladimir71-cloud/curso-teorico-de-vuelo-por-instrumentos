@@ -21,8 +21,10 @@ MEDIA = Path(__file__).resolve().parent.parent / "media" / "intro"
 NUBE = ("nube.mp4", 0.0, 5.4, 0.0)
 CABINA = ("cabina.mp4", 4.8, INTRO - 4.8, 0.3)
 # Sonido: (id, archivo, inicio, volumen). rotor.m4a = sonido real de los dos clips, encadenado y con
-# fundido de salida antes de la voz; SFX de la librería Pixabay del skill media-use (sin atribución).
+# fundido de salida antes de la voz; música del catálogo HeyGen elegida por el usuario (opción C);
+# SFX de la librería Pixabay del skill media-use (sin atribución).
 SONIDOS = [("i-a-rotor", "rotor.m4a", 0.0, 0.26),
+           ("i-a-musica", "musica.m4a", 0.0, 0.35),        # catálogo HeyGen, opción C "inspiradora aérea" (desde 33,6 s de la pista, con fundidos)
            ("i-a-swell", "whoosh-cinematic.mp3", 2.5, 0.3),   # pico (2,5 s) = llegada del emblema, 5,0 s
            ("i-a-golpe", "impact-bass-1.mp3", 4.98, 0.35),     # el emblema "aterriza"
            ("i-a-paso", "whoosh.mp3", 7.25, 0.32),              # la aeronave lo atraviesa
