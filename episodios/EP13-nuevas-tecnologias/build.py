@@ -128,5 +128,5 @@ escenas.append(cierre("14", "Salidas (DP) y llegadas (STAR)",
         <path d="M480 20 L620 100" stroke="var(--magenta)" stroke-width="5" stroke-dasharray="12 8" fill="none" />
         <text x="560" y="130" {M} font-size="30" fill="var(--magenta)">STAR</text>""", "procedimientos-0.1"))
 
-montar(EP, "13", "TECNOLOGÍA", escenas)
+montar(EP, "13", "TECNOLOGÍA", escenas, intro=False)  # entregado antes de la portada
 print("EP13 escenas:", [e[0] for e in escenas])

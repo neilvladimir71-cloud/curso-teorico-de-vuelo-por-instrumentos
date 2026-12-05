@@ -49,6 +49,9 @@ def main() -> None:
     # --- index.html ---
     idx = ep / "index.html"
     html = idx.read_text(encoding="utf-8")
+    # Portada de la serie (tools/intro.py): todo lo narrado se retrasa INTRO segundos
+    mi = re.search(r'<div id="intro"[^>]*?data-duration="([\d.]+)"', html, re.S)
+    intro = float(mi.group(1)) if mi else 0.0
 
     def fijar(html: str, id_: str, start: float, dur: float) -> str:
         pat = re.compile(r'(<(?:div|audio)\s[^>]*?id="' + re.escape(id_) + r'"[^>]*>)', re.S)
@@ -64,11 +67,11 @@ def main() -> None:
         ini = 0.0 if i == 0 else e["inicio"]
         fin = escenas[i + 1]["inicio"] if i + 1 < len(escenas) else total
         e["slot"] = (round(ini, 2), round(fin - ini, 2))
-        html = fijar(html, e["id"], *e["slot"])
-    html = fijar(html, "root", 0, total)
-    html = fijar(html, "marco", 0, total)
-    html = fijar(html, "subtitulos", 0, total)
-    html = fijar(html, "narracion", 0, round(datos["duracion"], 2))
+        html = fijar(html, e["id"], round(e["slot"][0] + intro, 2), e["slot"][1])
+    html = fijar(html, "root", 0, round(total + intro, 2))
+    html = fijar(html, "marco", intro, total)
+    html = fijar(html, "subtitulos", intro, total)
+    html = fijar(html, "narracion", intro, round(datos["duracion"], 2))
     idx.write_text(html, encoding="utf-8")
 
     # --- escenas ---
@@ -95,9 +98,10 @@ def main() -> None:
         s = marco.read_text(encoding="utf-8")
         s = re.sub(r"const TOTAL = [\d.]+;", f"const TOTAL = {total};", s)
         marco.write_text(s, encoding="utf-8")
-    print(f"OK duración total {total} s (voz {datos['duracion']} s + cola {a.cola} s)")
-    if total > 180:
-        print(f"AVISO: {total} s supera el tope de 180 s (CLAUDE.md §2)")
+    final = round(total + intro, 2)
+    print(f"OK duración total {final} s (portada {intro} s + voz {datos['duracion']} s + cola {a.cola} s)")
+    if final > 180:
+        print(f"AVISO: {final} s supera el tope de 180 s (CLAUDE.md §2)")
 
 
 if __name__ == "__main__":

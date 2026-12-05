@@ -199,8 +199,9 @@ def cierre(ep_next, titulo_next, svg, anclas_tit):
 """
 
 
-def montar(ep_dir, ep_num, serie, escenas, plantilla="episodios/EP11-radioayudas-intersecciones"):
-    """Prepara index.html (hosts de escena), marco y cta a partir del episodio plantilla, y escribe las escenas."""
+def montar(ep_dir, ep_num, serie, escenas, plantilla="episodios/EP11-radioayudas-intersecciones", intro=True):
+    """Prepara index.html (hosts de escena), marco y cta a partir del episodio plantilla, y escribe las escenas.
+    intro=True (regla desde EP16) añade la portada de la serie con tools/intro.py."""
     ep, base = Path(ep_dir), Path(plantilla)
     comp = ep / "compositions"
     comp.mkdir(exist_ok=True)
@@ -226,3 +227,6 @@ def montar(ep_dir, ep_num, serie, escenas, plantilla="episodios/EP11-radioayudas
     for f in ("portada.html",):
         if (comp / f).exists():
             (comp / f).unlink()
+    if intro:
+        import intro as _intro
+        _intro.instalar(ep)

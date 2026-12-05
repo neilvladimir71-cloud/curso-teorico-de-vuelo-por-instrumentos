@@ -26,7 +26,7 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   Facebook Reels **sin recortes**.
 - **Duración natural, sin mínimo (desde EP06)**: no hay duración mínima ni franja de 60–90 s.
   Cada episodio dura lo que el tema necesita para explicarse con calma, claridad y profundidad
-  técnica real, con un **único tope de 3 minutos (180 s)** contando el cierre, para mantener la
+  técnica real, con un **único tope de 3 minutos (180 s)** contando la portada y el cierre, para mantener la
   compatibilidad con TikTok, YouTube Shorts, Instagram Reels y Facebook Reels. Con Alonso a
   ritmo natural (≈ 2,1–2,3 palabras/s) el tope equivale a ≈ 380 palabras de guion. La duración
   se regula con el texto, **nunca acelerando la voz** (`--velocidad` entre +0 % y +5 % como
@@ -48,8 +48,18 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
 - **Zona segura**: todo texto e información clave dentro de y 288–1248 px, x 120–888 px
   (x ≤ 780 px por debajo de y 840 por el riel de botones de TikTok). Fuera de ella solo
   textura/decoración. `npx hyperframes check` lo valida (`outside_safe_zone`).
-- Fotograma 0 = miniatura y gancho: título del episodio o el diagrama clave ya visible.
-  Nunca negro, nunca solo un logo.
+- **Portada de la serie (obligatoria desde EP16)**: cada episodio abre con la portada de 10 s de
+  `tools/intro.py`, aprobada por el usuario el 2026-12-05: **video real grabado por flyhnd** desde la
+  cabina (`media/intro/nube.mp4`: salida de la nube sobre la costa → `media/intro/cabina.mp4`: cabina
+  del helicóptero sobre la capa), el emblema FlyWithMe se acerca hasta verse en grande, queda ≈ 2 s,
+  se disuelve "atravesándolo" y aparecen letra a letra `SERIE` / `VUELO POR INSTRUMENTOS`. Sonido:
+  rotor real de los clips + SFX Pixabay (`media/intro/`), **sin música**. No se rediseña ni se
+  sustituye por dibujos sin pedirlo. `escena.montar()` la instala (`intro=True`) y
+  `sincronizar.py` retrasa voz, escenas, marco y subtítulos 10 s. El tope de 180 s **incluye** la
+  portada: el guion dispone de ≈ 168 s (≈ 355 palabras). EP01–EP15 se entregaron sin portada.
+- Fotograma 0: con la portada, es su primer fotograma (la nube real). La **miniatura** se elige al
+  publicar con un fotograma del gancho (título del episodio o diagrama clave visible). Nunca negro,
+  nunca solo un logo.
 - Texto mínimo 28 px; títulos ≥ 72 px; máx. ~6 palabras por línea en afirmaciones.
 - **Identidad de marca flyhnd / FlyWithMe (obligatoria)**: el emblema oficial es
   `../logo.jpg` (parche circular "FLY WITH ME" con helicóptero y alas), copiado en
@@ -213,7 +223,7 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
 - **CLI HyperFrames**: `node C:/Users/USUARIO/.claude/skills/hyperframes/scripts/plugin-cli.mjs <check|snapshot|render>`
   dentro de `episodios/EPNN-slug` (equivale a `npx hyperframes …`). Render final: `render -q delivery`.
 - **Pipeline completo** de un episodio:
-  `python tools/narracion.py guion/EPNN_narracion.txt episodios/EPNN-slug/assets/audio/narracion.mp3` → `python tools/sincronizar.py episodios/EPNN-slug --cola 1.5` →
+  `python tools/narracion.py guion/EPNN_narracion.txt episodios/EPNN-slug/assets/audio/narracion.mp3` → `python episodios/EPNN-slug/build.py` (incluye la portada) → `python tools/sincronizar.py episodios/EPNN-slug --cola 1.5` →
   `python tools/subtitulos.py episodios/EPNN-slug --sin cta` → `check --json` → `snapshot` → (aprobación) → render
   → `ffprobe` para confirmar ≤ 180 s, 1080×1920, 30 fps, h264/aac → `renders/EPNN-post.txt` → `REVIEW.md`.
 - **Anclas**: `"palabra@n±desfase"`, donde `@n` es la n-ésima aparición (base 1) **dentro de la escena**.

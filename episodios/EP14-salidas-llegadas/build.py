@@ -165,5 +165,5 @@ escenas.append(cierre("15", "La carta de aproximación",
         <rect x="300" y="10" width="260" height="120" rx="14" fill="#0b1218" stroke="var(--amber)" stroke-width="4" />
         <text x="430" y="82" text-anchor="middle" {M} font-size="34" fill="var(--amber)">IAP</text>""", "carta-0.1"))
 
-montar(EP, "14", "DP Y STAR", escenas)
+montar(EP, "14", "DP Y STAR", escenas, intro=False)  # entregado antes de la portada
 print("EP14 escenas:", [e[0] for e in escenas])
