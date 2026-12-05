@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #c-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="categorias" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip" class="k-chip">CATEGORÍAS DE APROXIMACIÓN</div>
+      <div id="c-tit" class="k-tit">Categorías</div>
+      <div id="c-visor">
+      <div id="c-pg-minima" class="cz-pg"><div id="c-cam-minima" class="cz-cam"><img src="assets/cartas/minima.png" width="2324" height="3564" alt="Carta FAA minima" /><div id="c-mk1" class="cz-mk" style="left: 1009.4px; top: 2798.7px; width: 122.5px; height: 56.7px; border: 7.03px solid var(--amber); border-radius: 10.55px; box-shadow: 0 0 28.1px var(--amber);"></div><div id="c-mk2" class="cz-mk" style="left: 131.6px; top: 2798.7px; width: 160.7px; height: 56.7px; border: 7.03px solid var(--cyan); border-radius: 10.55px; box-shadow: 0 0 28.1px var(--cyan);"></div><div id="c-mk3" class="cz-mk" style="left: 737.1px; top: 3187.5px; width: 104.5px; height: 56.7px; border: 11.72px solid var(--green); border-radius: 17.58px; box-shadow: 0 0 46.9px var(--green);"></div><div id="c-mk4" class="cz-mk" style="left: 991.5px; top: 3187.5px; width: 148.7px; height: 56.7px; border: 11.72px solid var(--cyan); border-radius: 17.58px; box-shadow: 0 0 46.9px var(--cyan);"></div><div id="c-mk5" class="cz-mk" style="left: 1500.6px; top: 2926.6px; width: 304.5px; height: 56.7px; border: 7.89px solid var(--red); border-radius: 11.84px; box-shadow: 0 0 31.6px var(--red);"></div></div></div>
+
+        <div id="c-fuente">Leyenda TPP · 2612</div>
+      </div>
+      <div id="c-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">ACTUALIZACIÓN</span>Se basa en <b>VREF</b>, o en <b>1,3 VSO</b> si no hay VREF.</div>
+      <div id="c-n2" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">CAT A · MENOS DE 91 KT</span>B 91–120 · C 121–140 · D 141–165 · E +165.</div>
+      <div id="c-n3" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">MÁS RÁPIDO</span>Ej.: circular a <b>más de 91 kt</b> en Cat A → mínimos de <b>Cat B</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "categoría-0.1", "ref": "referencia-0.1", "uno": "uno-0.1", "a": "menos-0.3", "rap": "rápido-0.1", "sig": "siguiente-0.1"};
+    const T = {"ini": 0.08, "ref": 2.028, "uno": 3.975, "a": 10.109, "rap": 13.07, "sig": 17.843, "dur": 20.1, "fin": 19.77};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#c-cam-minima", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#c-pg-minima", { opacity: 1 }, 0);
+    tl.to("#c-cam-minima", { ...{"x": -55.47, "y": -1380.61, "rotation": 0, "scale": 0.56889}, duration: 1.0, ease: "power2.inOut" }, T.ref-0.6-0.2);
+    tl.fromTo("#c-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ref);
+    tl.to("#c-mk1", { opacity: 0, duration: 0.25 }, T.a-0.2-1.2);
+    tl.fromTo("#c-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.uno);
+    tl.to("#c-mk2", { opacity: 0, duration: 0.25 }, T.a-0.2-1.2);
+    tl.to("#c-cam-minima", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.a-0.2-1.15);
+    tl.to("#c-cam-minima", { ...{"x": -69.12, "y": -865.2, "rotation": 0, "scale": 0.34133}, duration: 0.95, ease: "power2.inOut" }, T.a-0.2-0.25);
+    tl.fromTo("#c-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.a+0.6);
+    tl.to("#c-mk3", { opacity: 0, duration: 0.25 }, T.sig-0.8-1.2);
+    tl.fromTo("#c-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.a+1.2);
+    tl.to("#c-mk4", { opacity: 0, duration: 0.25 }, T.sig-0.8-1.2);
+    tl.to("#c-cam-minima", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.sig-0.8-1.15);
+    tl.to("#c-cam-minima", { ...{"x": -504.27, "y": -1277.33, "rotation": 0, "scale": 0.50693}, duration: 0.95, ease: "power2.inOut" }, T.sig-0.8-0.25);
+    tl.fromTo("#c-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sig);
+    tl.to("#c-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#c-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#c-n1", { opacity: 0, duration: 0.2 }, T.a-0.25);
+    tl.fromTo("#c-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.a);
+    tl.to("#c-n2", { opacity: 0, duration: 0.2 }, T.rap-0.25);
+    tl.fromTo("#c-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rap);
+    tl.to("#c-fuente", { opacity: 0, duration: 0.3 }, T.ref-0.6-0.2);
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["categorias"] = tl;
+  </script>
+</template>

@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #h-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="helicoptero" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">HELICÓPTEROS</div>
+      <div id="h-tit" class="k-tit">Helicópteros</div>
+      <div id="h-visor">
+      <div id="h-pg-minima" class="cz-pg"><div id="h-cam-minima" class="cz-cam"><img src="assets/cartas/minima.png" width="2324" height="3564" alt="Carta FAA minima" /><div id="h-mk1" class="cz-mk" style="left: 126.0px; top: 417.8px; width: 1074.0px; height: 56.6px; border: 7.03px solid var(--amber); border-radius: 10.55px; box-shadow: 0 0 28.1px var(--amber);"></div><div id="h-mk2" class="cz-mk" style="left: 468.0px; top: 1176.0px; width: 1464.0px; height: 156.0px; border: 10.16px solid var(--cyan); border-radius: 15.23px; box-shadow: 0 0 40.6px var(--cyan);"></div></div></div>
+
+        <div id="h-fuente">Leyenda TPP · 2612</div>
+      </div>
+      <div id="h-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">SIN COPTER MINIMA</span>Pueden usar los mínimos de <b>Cat A</b>.</div>
+      <div id="h-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">VISIBILIDAD A LA MITAD</span>En aprox. Cat I que no son solo COPTER (14 CFR 97.3).</div>
+      <div id="h-n3" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">NUNCA MENOS DE</span><b>¼ SM</b> o <b>RVR 1200</b>.</div>
+      <div id="h-n4" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">ALTERNO HELICÓPTERO</span>Techo <b>+200 ft</b> sobre el mínimo y <b>1 SM</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "helicópteros-0.1", "cat": "categoría@1-0.1", "mit": "mitad-0.1", "nun": "nunca-0.1", "alt": "alterno-0.1"};
+    const T = {"ini": 0.142, "cat": 2.206, "mit": 8.191, "nun": 9.726, "alt": 15.57, "dur": 21.87, "fin": 21.54};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#h-cam-minima", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#h-pg-minima", { opacity: 1 }, 0);
+    tl.to("#h-cam-minima", { ...{"x": -55.47, "y": -42.59, "rotation": 0, "scale": 0.56889}, duration: 1.0, ease: "power2.inOut" }, T.cat-0.7-0.2);
+    tl.fromTo("#h-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cat);
+    tl.to("#h-mk1", { opacity: 0, duration: 0.25 }, T.alt-0.6-1.2);
+    tl.to("#h-cam-minima", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.alt-0.6-1.15);
+    tl.to("#h-cam-minima", { ...{"x": -152.62, "y": -295.7, "rotation": 0, "scale": 0.39385}, duration: 0.95, ease: "power2.inOut" }, T.alt-0.6-0.25);
+    tl.fromTo("#h-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.alt);
+    tl.to("#h-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#h-n1", { opacity: 0, duration: 0.2 }, T.mit-0.25);
+    tl.fromTo("#h-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.mit);
+    tl.to("#h-n2", { opacity: 0, duration: 0.2 }, T.nun-0.25);
+    tl.fromTo("#h-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.nun);
+    tl.to("#h-n3", { opacity: 0, duration: 0.2 }, T.alt-0.25);
+    tl.fromTo("#h-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.alt);
+    tl.to("#h-fuente", { opacity: 0, duration: 0.3 }, T.cat-0.7-0.2);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["helicoptero"] = tl;
+  </script>
+</template>

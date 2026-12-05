@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #m-wrap { position: absolute; inset: 0; }
+    #m-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #m-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="frustrada" data-width="1080" data-height="1920">
+    <div id="m-wrap">
+      <div id="m-chip" class="k-chip">APROXIMACIÓN FRUSTRADA</div>
+      <div id="m-tit" class="k-tit">La frustrada</div>
+      <div id="m-visor">
+      <div id="m-pg-il35" class="cz-pg"><div id="m-cam-il35" class="cz-cam"><img src="assets/cartas/il35.png" width="2324" height="3564" alt="Carta FAA il35" /><div id="m-mk1" class="cz-mk" style="left: 787.4px; top: 2409.6px; width: 111.0px; height: 56.7px; border: 3.75px solid var(--amber); border-radius: 5.62px; box-shadow: 0 0 15.0px var(--amber);"></div><div id="m-mk2" class="cz-mk" style="left: 948.6px; top: 2505.4px; width: 91.7px; height: 100.2px; border: 3.75px solid var(--cyan); border-radius: 5.62px; box-shadow: 0 0 15.0px var(--cyan);"></div><div id="m-mk3" class="cz-mk" style="left: 919.3px; top: 2409.6px; width: 111.0px; height: 56.7px; border: 3.75px solid var(--amber); border-radius: 5.62px; box-shadow: 0 0 15.0px var(--amber);"></div><div id="m-mk4" class="cz-mk" style="left: 1053.5px; top: 2410.9px; width: 266.9px; height: 143.7px; border: 3.75px solid var(--magenta); border-radius: 5.62px; box-shadow: 0 0 15.0px var(--magenta);"></div></div></div>
+
+        <div id="m-fuente">KAVL · d-TPP 2612</div>
+      </div>
+      <div id="m-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">ICONOS EN EL PERFIL</span>Qué hacer en el <b>MAP</b>.</div>
+      <div id="m-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">KAVL ILS 35</span>Sube a <b>2700</b>, viraje ascendente a la derecha a <b>6800</b>, rumbo 020°.</div>
+      <div id="m-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">HACIA LA ESPERA</span>SUG <b>R-313</b> hasta <b>JUNOE</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "iconos-0.1", "ash": "asheville-0.1", "dos": "dos-0.1", "vir": "viras-0.1", "seis": "seis-0.1", "esp": "espera-0.1"};
+    const T = {"ini": 1.026, "ash": 5.348, "dos": 6.302, "vir": 7.915, "seis": 9.605, "esp": 11.191, "dur": 12.66, "fin": 12.33};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#m-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#m-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#m-cam-il35", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#m-pg-il35", { opacity: 1 }, 0);
+    tl.to("#m-cam-il35", { ...{"x": -806.4, "y": -2458.8, "rotation": 0, "scale": 1.06667}, duration: 1.0, ease: "power2.inOut" }, T.ini+0.5-0.2);
+    tl.fromTo("#m-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.dos);
+    tl.to("#m-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#m-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vir);
+    tl.to("#m-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#m-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.seis);
+    tl.to("#m-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#m-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.esp);
+    tl.to("#m-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#m-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#m-n1", { opacity: 0, duration: 0.2 }, T.dos-0.25);
+    tl.fromTo("#m-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dos);
+    tl.to("#m-n2", { opacity: 0, duration: 0.2 }, T.esp-0.25);
+    tl.fromTo("#m-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.esp);
+    tl.to("#m-fuente", { opacity: 0, duration: 0.3 }, T.ini+0.5-0.2);
+    tl.to("#m-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["frustrada"] = tl;
+  </script>
+</template>

@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #v-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="visibilidad" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">VISIBILIDAD Y RVR</div>
+      <div id="v-tit" class="k-tit">La visibilidad</div>
+      <div id="v-visor">
+      <div id="v-pg-il35" class="cz-pg"><div id="v-cam-il35" class="cz-cam"><img src="assets/cartas/il35.png" width="2324" height="3564" alt="Carta FAA il35" /><div id="v-mk1" class="cz-mk" style="left: 1402.9px; top: 2976.9px; width: 209.4px; height: 65.3px; border: 9.53px solid var(--amber); border-radius: 14.30px; box-shadow: 0 0 38.1px var(--amber);"></div><div id="v-mk2" class="cz-mk" style="left: 1524.0px; top: 2982.0px; width: 84.0px; height: 54.0px; border: 9.53px solid var(--cyan); border-radius: 14.30px; box-shadow: 0 0 38.1px var(--cyan);"></div><div id="v-mk3" class="cz-mk" style="left: 1091.2px; top: 3232.4px; width: 173.3px; height: 65.3px; border: 9.53px solid var(--green); border-radius: 14.30px; box-shadow: 0 0 38.1px var(--green);"></div></div></div>
+
+        <div id="v-fuente">KAVL · d-TPP 2612</div>
+      </div>
+      <div id="v-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">DESPUÉS DE LA ALTITUD</span>Millas terrestres o <b>RVR</b> en cientos de pies.</div>
+      <div id="v-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">S-ILS 35 · 2360/24</span><b>2360 ft</b> MSL con RVR <b>2400 ft</b>.</div>
+      <div id="v-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">RVR</span>Alcance visual <b>horizontal</b>, no oblicuo.</div>
+      <div id="v-n4" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">CIRCLING CAT A · 3200-1¼</span><b>3200 ft</b> y <b>1¼</b> millas terrestres.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "visibilidad-0.1", "ash": "asheville-0.1", "bar": "barra-0.6", "rvr": "alcance-0.1", "hor": "horizontal-0.1", "cir": "circulación-0.1"};
+    const T = {"ini": 0.058, "ash": 4.109, "bar": 5.505, "rvr": 9.294, "hor": 13.203, "cir": 16.222, "dur": 24.32, "fin": 23.99};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#v-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#v-cam-il35", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#v-pg-il35", { opacity: 1 }, 0);
+    tl.to("#v-cam-il35", { ...{"x": -314.54, "y": -1104.41, "rotation": 0, "scale": 0.41967}, duration: 1.0, ease: "power2.inOut" }, T.ash-0.2);
+    tl.fromTo("#v-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.bar);
+    tl.to("#v-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rvr);
+    tl.to("#v-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cir);
+    tl.to("#v-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#v-n1", { opacity: 0, duration: 0.2 }, T.bar-0.25);
+    tl.fromTo("#v-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.bar);
+    tl.to("#v-n2", { opacity: 0, duration: 0.2 }, T.hor-0.25);
+    tl.fromTo("#v-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.hor);
+    tl.to("#v-n3", { opacity: 0, duration: 0.2 }, T.cir-0.25);
+    tl.fromTo("#v-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cir);
+    tl.to("#v-fuente", { opacity: 0, duration: 0.3 }, T.ash-0.2);
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["visibilidad"] = tl;
+  </script>
+</template>

@@ -1,0 +1,31 @@
+# Guion EP21 · Croquis/diagrama del aeropuerto y componentes inoperativos
+# FAA-H-8083-15B, Cap. 1, Airport Sketch/Airport Diagram e Inoperative Components, págs. 1-27 a 1-30 (Fig. 1-21 a 1-23).
+# Cartas reales d-TPP 2612: KAVL ILS or LOC RWY 35 (croquis), leyenda TPP "Airport Diagram/Airport Sketch"
+# y "Inoperative Components or Visual Aids Table" (25051), dominio público FAA.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Sabías que no conocer el aeropuerto es una de las grandes causas de las incursiones en pista? Episodio veintiuno: el croquis del aeropuerto.
+
+## estudio
+Antes de cada vuelo, estudia la disposición de todos los aeropuertos donde piensas aterrizar, incluidos los alternos. Revisa tu ruta de rodaje en el diagrama y marca los puntos críticos: intersecciones complejas, cruces de pista y la entrada a la pista. Así no estarás aprendiendo el aeropuerto mientras recibes instrucciones del control.
+
+## croquis
+El croquis va en la parte de abajo de la carta. En esta de Asheville, arriba a la izquierda está la elevación del aeropuerto, dos mil ciento sesenta y cuatro pies, y en el extremo de la pista la elevación de la zona de toma de contacto, la más alta de los primeros tres mil pies: dos mil ciento cuarenta y uno.
+Debajo, la tabla de tiempo y velocidad te da cuánto tardas del fijo final al punto de frustrada: cinco coma siete millas náuticas, a noventa nudos son tres minutos y cuarenta y ocho segundos.
+
+## luces
+Las luces de aproximación aparecen como iconos, y un círculo negro con una ele blanca indica luces controladas por el piloto. También se anotan las de pista, como las de borde de alta intensidad y las de eje.
+
+## diagrama
+En el diagrama, las pistas pavimentadas van en negro y las calles de rodaje y plataformas en gris, con el número, las dimensiones, el rumbo magnético y la pendiente de cada pista.
+
+## inop
+Por último, algunos procedimientos se pueden volar con componentes inoperativos. Según la tabla de componentes inoperativos, si las luces de aproximación de un i ele ese fallan, debes aumentar la visibilidad mínima un cuarto de milla. Una nota de la carta puede limitar la tabla, y nunca se aplica a los mínimos de circulación.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las cartas de aproximación erre nav.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

@@ -1,0 +1,34 @@
+# Guion EP19 · Vista de perfil (Profile View)
+# FAA-H-8083-15B, Cap. 1, The Profile View, págs. 1-21 a 1-23 (Fig. 1-16 a 1-18).
+# Cartas reales d-TPP 2612: KAVL ILS or LOC RWY 35 y leyenda TPP "Profile View" (pág. de leyenda 26246), dominio público FAA.
+# ACTUALIZACIÓN: el VDP hoy se dibuja con un triángulo negro (el manual 2012 dice una "V" en negrita).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Cómo sabes a qué altitud cruzar cada fijo mientras bajas hacia la pista? Episodio diecinueve: la vista de perfil.
+
+## perfil
+La vista de perfil dibuja el procedimiento visto de lado: altitudes, rumbos, distancias y fijos, la altitud mínima y la distancia máxima del viraje de procedimiento, y la aproximación frustrada. Ojo, no está dibujada a escala.
+
+## senda
+En una aproximación de precisión, la altitud de interceptación de la senda de planeo aparece con un número y una línea en zigzag. Es la mínima para interceptar la senda después del viraje y, salvo otra indicación, también la mínima para cruzar el fijo final si la senda no funciona o no la usas. En Asheville son cuatro mil pies, con senda de tres grados y una altura de cruce del umbral de cincuenta y seis pies.
+
+## faf
+En las de no precisión, el segmento final empieza en el fijo de aproximación final, marcado con una cruz de malta. Después pueden venir fijos de escalón, con una línea discontinua, que te autorizan a bajar más tras pasar un obstáculo; si no puedes identificarlo, su altitud se convierte en tu altitud mínima de descenso.
+El punto de descenso visual, o uve de pe, es desde donde puedes iniciar un descenso normal a la pista si tienes referencias visuales; hoy se dibuja con un triángulo negro.
+
+## alturas
+Fíjate en las rayas de cada altitud: subrayada es mínima, con raya arriba es máxima y con las dos es obligatoria. Si las rayas abarcan dos números es un bloque obligatorio, y sin rayas es solo recomendada.
+
+## vda
+En las de no precisión, el ángulo vertical de descenso, o uve de a, te ayuda a llevar un descenso estabilizado desde el fijo final hasta el umbral.
+
+## frustrada
+Por último, los iconos del perfil te dicen qué hacer en el punto de aproximación frustrada: en Asheville subes a dos mil setecientos y luego viras a la derecha ascendiendo a seis mil ochocientos hacia la espera.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: los mínimos de aterrizaje.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

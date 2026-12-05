@@ -262,4 +262,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP18 renderizados y entregados, todos con portada. Siguiente: EP19 (la vista de perfil) según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP21 renderizados y entregados, todos con portada. Siguiente: EP22 (cartas de aproximación RNAV) según [EPISODIOS.md](EPISODIOS.md).

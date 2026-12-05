@@ -1,0 +1,35 @@
+# Guion EP20 · Mínimos de aterrizaje (Landing Minimums)
+# FAA-H-8083-15B, Cap. 1, Landing Minimums, págs. 1-23 a 1-27 (Fig. 1-19 y 1-20).
+# Cartas reales d-TPP 2612: KAVL ILS or LOC RWY 35 y leyenda TPP "Terms/Landing Minima Data" (dominio público FAA).
+# Cifras verificadas en eCFR (2026-12-05): 14 CFR 97.3 (categorías por VREF o 1,3 VSO; A < 91 kt, B 91–120,
+# C 121–140, D 141–165, E ≥ 166; reducción de visibilidad para helicópteros) y 14 CFR 91.169(c) (alternativos).
+# ACTUALIZACIÓN: la categoría se basa en VREF, o en 1,3 VSO si no hay VREF (el manual 2012 cita solo 1,3 VSO).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Hasta dónde puedes bajar sin ver la pista, y cuánta visibilidad necesitas? Episodio veinte: los mínimos de aterrizaje.
+
+## seccion
+La sección de mínimos fija la altitud y la visibilidad más bajas de la aproximación, ya sea directa o en circulación, y van debajo de cada categoría de aeronave. Si no hay una línea que separe dos categorías, el mínimo vale para ambas.
+
+## categorias
+La categoría depende de la velocidad de referencia de aterrizaje, o de uno coma tres veces la de pérdida en configuración de aterrizaje con el peso máximo. La A es de menos de noventa y un nudos; si maniobras más rápido, por ejemplo circulando a más de noventa y un nudos, usas los mínimos de la siguiente categoría.
+
+## terminos
+Las de precisión usan la altitud de decisión, referida a la altura sobre la zona de toma de contacto. Las de no precisión usan la altitud mínima de descenso, en pies sobre el nivel del mar, referida a esa misma altura en las directas, o a la altura sobre el aeropuerto en circulación. Las cifras entre paréntesis son militares.
+
+## visibilidad
+La visibilidad va después de la altitud. En esta carta de Asheville, dos tres seis cero barra veinticuatro son dos mil trescientos sesenta pies con un alcance visual en pista de dos mil cuatrocientos pies, que se mide en horizontal, no en oblicuo. Y en circulación, tres dos cero cero guion uno y un cuarto son tres mil doscientos pies y una milla terrestre y un cuarto.
+
+## alterno
+Para un aeropuerto alterno, los mínimos estándar son seiscientos pies de techo y dos millas para una de precisión, y ochocientos y dos para una de no precisión. El triángulo con una a indica mínimos no estándar, y con ene a, que no está autorizado.
+
+## helicoptero
+Los helicópteros pueden usar los mínimos de categoría a, y en aproximaciones de categoría uno que no son solo para helicóptero, reducir a la mitad esa visibilidad, nunca por debajo de un cuarto de milla o mil doscientos pies de alcance visual en pista. Como alterno, necesitan un techo doscientos pies por encima del mínimo y al menos una milla.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el croquis del aeropuerto.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
