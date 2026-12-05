@@ -1,0 +1,34 @@
+# Guion EP17 · Área de llegada terminal (TAA)
+# FAA-H-8083-15B, Cap. 1, Terminal Arrival Area (TAA), pág. 1-18 (Fig. 1-12).
+# Carta real: KAVL RNAV (GPS) RWY 17, Asheville Regional, d-TPP ciclo 2612 (dominio público FAA).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Y si pudieras ir directo desde la ruta hasta la aproximación, sin virajes de procedimiento? Episodio diecisiete: el área de llegada terminal.
+
+## taa
+El área de llegada terminal, o te a a, es una transición pensada para aeronaves con equipo ge pe ese o erre nav.
+Elimina o reduce las rutas de alimentación, las extensiones de salida y los virajes de procedimiento, y es espacio aéreo controlado asociado a las aproximaciones erre nav.
+
+## areas
+La te a a estándar tiene tres áreas: la de entrada directa, la de base izquierda y la de base derecha.
+Sus límites en arco son parte publicada de la aproximación y te permiten pasar de la estructura en ruta directo al i a efe más cercano.
+Al cruzar el límite de un área, o cuando el control te libera dentro de ella, vas directo al waypoint i a efe de esa área, y en todas puedes ir directo a la espera.
+
+## te
+Su diseño en forma de te normalmente no requiere viraje de procedimiento, por eso verás no pe te.
+La te básica alinea el procedimiento con el eje de pista: el punto de aproximación frustrada en el umbral, el fijo de aproximación final a cinco millas náuticas del umbral y el fijo intermedio a cinco millas náuticas del fijo final.
+
+## espera
+Para bajar desde una altitud en ruta alta, una espera en lugar del viraje de procedimiento te da la distancia extra para descender, y siempre se construye sobre el i a efe central.
+
+## iconos
+En la carta, cada área aparece como un icono en la vista en planta, colocado según desde dónde llegas.
+Y cuando la aproximación usa te a a, no verás el círculo eme ese a.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la inversión de rumbo.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

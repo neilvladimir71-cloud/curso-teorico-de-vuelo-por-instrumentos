@@ -67,7 +67,7 @@ escenas.append(carta(
 escenas.append(carta(
     "margen", "m", "IDENTIFICACIÓN DEL MARGEN", "El margen",
     {"ini": "margen@1-0.1", "las": "las@1-0.1", "orl": "orlando@1-0.1", "en": "en@1-0.1", "num": "número@1-0.1",
-     "man": "manual-0.2", "hoy": "hoy-0.1", "cero": "cero@1-0.1", "abajo": "abajo@2-0.1", "coord": "coordenadas-0.1"},
+     "man": "manual-0.2", "hoy": "hoy-0.1", "cero": "seis@1-0.3", "abajo": "abajo@2-0.1", "coord": "coordenadas-0.1"},
     [Toma("0", IL7, marcas=[("T.ini+0.3", (14, 27, 375, 66), "cyan"), ("T.ini+0.6", (14, 554, 375, 588), "cyan")]),
      Toma("T.las", IL7, (12, 26, 150, 66), marcas=[("T.orl", c("ORLANDO, FLORIDA"))]),
      Toma("T.en", IL7, (130, 26, 260, 50), marcas=[("T.num", IL7.une(c("AL-305"), c("(FAA)")))]),

@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #h-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="hold" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">ESPERA EN LUGAR DE PT</div>
+      <div id="h-tit" class="k-tit">La espera</div>
+      <div id="h-visor">
+      <div id="h-pg-il7" class="cz-pg"><div id="h-cam-il7" class="cz-cam"><img src="assets/cartas/il7.png" width="2324" height="3564" alt="Carta FAA il7" /><div id="h-mk1" class="cz-mk" style="left: 228.0px; top: 1800.0px; width: 324.0px; height: 228.0px; border: 4.30px solid var(--amber); border-radius: 6.45px; box-shadow: 0 0 17.2px var(--amber);"></div><div id="h-mk2" class="cz-mk" style="left: 600.9px; top: 1898.0px; width: 165.0px; height: 98.8px; border: 4.30px solid var(--green); border-radius: 6.45px; box-shadow: 0 0 17.2px var(--green);"></div><div id="h-mk3" class="cz-mk" style="left: 147.8px; top: 2454.0px; width: 239.8px; height: 94.4px; border: 4.29px solid var(--cyan); border-radius: 6.43px; box-shadow: 0 0 17.1px var(--cyan);"></div><div id="h-mk4" class="cz-mk" style="left: 117.0px; top: 2688.1px; width: 146.3px; height: 71.1px; border: 4.29px solid var(--amber); border-radius: 6.43px; box-shadow: 0 0 17.1px var(--amber);"></div></div></div>
+
+        <div id="h-fuente">KORL · d-TPP 2612</div>
+      </div>
+      <div id="h-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">SOBRE UN FIJO</span>Se establece sobre un fijo <b>intermedio o final</b>.</div>
+      <div id="h-n2" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">KORL · ESRAQ (IF/IAF)</span>Espera de <b>1 minuto</b> en el fijo intermedio.</div>
+      <div id="h-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">RESPETA EL PERFIL</span><b>One Minute Holding Pattern</b> · 2000 ft.</div>
+      <div id="h-n4" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">YA AUTORIZADO Y EN ALTITUD</span>No hacen falta <b>más vueltas</b>; si las quieres, <b>avisa al ATC</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "espera-0.1", "fij": "intermedio-0.1", "orl": "orlando-0.1", "dis": "distancia-0.1", "tie": "tiempo-0.1", "aut": "autorizado-0.1", "avi": "avisa-0.1"};
+    const T = {"ini": 0.083, "fij": 2.895, "orl": 4.598, "dis": 7.294, "tie": 8.197, "aut": 10.39, "avi": 15.008, "dur": 17.05, "fin": 16.72};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#h-cam-il7", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#h-pg-il7", { opacity: 1 }, 0);
+    tl.to("#h-cam-il7", { ...{"x": -126.84, "y": -1563.38, "rotation": 0, "scale": 0.93091}, duration: 1.0, ease: "power2.inOut" }, T.fij-0.3-0.2);
+    tl.fromTo("#h-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.orl);
+    tl.to("#h-mk1", { opacity: 0, duration: 0.25 }, T.dis-1.2);
+    tl.fromTo("#h-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.orl+1.0);
+    tl.to("#h-mk2", { opacity: 0, duration: 0.25 }, T.dis-1.2);
+    tl.to("#h-cam-il7", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.dis-1.15);
+    tl.to("#h-cam-il7", { ...{"x": -38.4, "y": -2231.6, "rotation": 0, "scale": 0.93333}, duration: 0.95, ease: "power2.inOut" }, T.dis-0.25);
+    tl.fromTo("#h-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tie);
+    tl.to("#h-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.aut);
+    tl.to("#h-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#h-n1", { opacity: 0, duration: 0.2 }, T.orl-0.25);
+    tl.fromTo("#h-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.orl);
+    tl.to("#h-n2", { opacity: 0, duration: 0.2 }, T.dis-0.25);
+    tl.fromTo("#h-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dis);
+    tl.to("#h-n3", { opacity: 0, duration: 0.2 }, T.aut-0.25);
+    tl.fromTo("#h-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.aut);
+    tl.to("#h-fuente", { opacity: 0, duration: 0.3 }, T.fij-0.3-0.2);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["hold"] = tl;
+  </script>
+</template>

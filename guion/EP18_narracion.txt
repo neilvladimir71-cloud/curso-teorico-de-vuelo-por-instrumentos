@@ -1,0 +1,31 @@
+# Guion EP18 · Inversión de rumbo: viraje de procedimiento, espera en lugar de PT y lágrima
+# FAA-H-8083-15B, Cap. 1, Course Reversal Elements in Plan View and Profile View, págs. 1-20 a 1-21 (Fig. 1-13 a 1-15).
+# Cifras contrastadas con AIM 5-4-9 (200 KIAS máx., 10 NM normal, 5 NM Cat A/helicóptero, 15 NM).
+# Cartas reales d-TPP 2612: KMRN LOC RWY 3 (viraje 45°), KORL ILS or LOC RWY 7 (espera), KMLS VOR RWY 4 (lágrima).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Qué haces si llegas a la radioayuda volando en sentido contrario a la aproximación? Episodio dieciocho: la inversión de rumbo.
+
+## tres
+Una carta publica la inversión de rumbo de tres formas: el viraje de procedimiento de cuarenta y cinco y ciento ochenta grados, la espera en lugar de viraje de procedimiento y la lágrima.
+Las tres te ponen establecido en el curso de entrada, y debes completarlas dentro de la distancia y a la altitud mínima de la vista de perfil.
+
+## pt
+En esta carta de Morganton, la flecha con púas indica de qué lado del curso de salida se hace el viraje.
+Dónde empiezas y qué tipo de viraje haces queda a tu criterio, y si no hay flecha, el viraje no está autorizado.
+No superes doscientos nudos de velocidad indicada y quédate dentro de diez millas náuticas, o cinco donde solo operan categoría a o helicópteros, y hasta quince para alto rendimiento.
+Bajas de esa altitud solo al estar establecido de entrada, y no lo haces si ves no pe te, si te dan vectores radar o en una aproximación cronometrada.
+
+## hold
+La espera en lugar de viraje se establece sobre un fijo intermedio o final, como en Orlando Executive. Respeta la distancia o el tiempo del perfil, y si ya estás autorizado y en altitud no hacen falta más vueltas; si quieres darlas, avisa al control.
+
+## gota
+Y si la carta muestra una lágrima, como en Miles City, y necesitas invertir el rumbo, debes volarla: sales del i a efe por el curso publicado y viras para interceptar el de entrada, perdiendo bastante altitud en poco espacio.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la vista de perfil.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

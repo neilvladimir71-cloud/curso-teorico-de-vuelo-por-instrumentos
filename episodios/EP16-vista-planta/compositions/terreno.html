@@ -1,0 +1,84 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #t-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="terreno" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">TERRENO Y OBSTÁCULOS</div>
+      <div id="t-tit" class="k-tit">El terreno</div>
+      <div id="t-visor">
+      <div id="t-pg-il35" class="cz-pg"><div id="t-cam-il35" class="cz-cam"><img src="assets/cartas/il35.png" width="2324" height="3564" alt="Carta FAA il35" /><div id="t-mk1" class="cz-mk" style="left: 108.0px; top: 1170.0px; width: 852.0px; height: 978.0px; border: 35.36px solid var(--amber); border-radius: 53.04px; box-shadow: 0 0 141.4px var(--amber);"></div><div id="t-mk2" class="cz-mk" style="left: 97.8px; top: 1478.2px; width: 65.7px; height: 65.3px; border: 10.54px solid var(--amber); border-radius: 15.80px; box-shadow: 0 0 42.1px var(--amber);"></div><div id="t-mk3" class="cz-mk" style="left: 238.4px; top: 330.3px; width: 530.8px; height: 1886.2px; border: 10.54px solid var(--cyan); border-radius: 15.80px; box-shadow: 0 0 42.1px var(--cyan);"></div><div id="t-mk4" class="cz-mk" style="left: 155.6px; top: 1588.4px; width: 65.1px; height: 60.7px; border: 10.54px solid var(--amber); border-radius: 15.80px; box-shadow: 0 0 42.1px var(--amber);"></div></div></div>
+        <div id="t-simb" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#f4efe1" />
+          <text x="320" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">SIMBOLOGÍA FAA · EJEMPLO</text>
+          <g id="t-s1"><circle cx="110" cy="190" r="8" fill="var(--chart-ink)" />
+            <text x="110" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="var(--chart-ink)">2864</text>
+            <text x="110" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">elevación</text></g>
+          <g id="t-s2"><path d="M300 210 L320 160 L340 210" fill="none" stroke="var(--chart-ink)" stroke-width="4" />
+            <circle cx="320" cy="200" r="5" fill="var(--chart-ink)" />
+            <text x="320" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="var(--chart-ink)">2549</text>
+            <text x="320" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">obstáculo</text></g>
+          <g id="t-s3"><path d="M505 220 L535 140 L565 220" fill="none" stroke="var(--chart-ink)" stroke-width="9" />
+            <circle cx="535" cy="206" r="8" fill="var(--chart-ink)" />
+            <text x="535" y="262" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="40" fill="var(--chart-ink)">3108</text>
+            <text x="535" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">el más alto</text></g>
+        </svg></div>
+        <div id="t-fuente">KAVL · d-TPP 2612</div>
+      </div>
+      <div id="t-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SOMBREADO DE TERRENO</span>Se dibuja si supera <b>4000 ft</b> sobre la elevación del aeropuerto…</div>
+      <div id="t-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">O EN 6 NM</span>…o si dentro de <b>6 NM</b> sube <b>2000 ft</b> o más.</div>
+      <div id="t-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">ELEVACIONES Y OBSTÁCULOS</span>Punto = elevación MSL · Λ con punto = <b>obstáculo</b>.</div>
+      <div id="t-n4" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">EL MÁS ALTO</span>Símbolo <b>más grande y más grueso</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "sombreado-0.1", "cua": "cuatro-0.1", "elev": "elevación@1-0.1", "seis": "seis-0.1", "dos": "dos-0.1", "con": "elevaciones-0.1", "obs": "obstáculo-0.1", "alto": "alto-0.1"};
+    const T = {"ini": 0.31, "cua": 4.464, "elev": 5.728, "seis": 8.269, "dos": 10.385, "con": 12.436, "obs": 17.209, "alto": 20.537, "dur": 23.48, "fin": 23.15};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#t-cam-il35", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#t-pg-il35", { opacity: 1 }, 0);
+    tl.fromTo("#t-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini+0.2);
+    tl.to("#t-mk1", { opacity: 0, duration: 0.25 }, T.ini+0.8-0.3);
+    tl.to("#t-cam-il35", { ...{"x": 117.26, "y": -435.8, "rotation": 0, "scale": 0.37966}, duration: 1.0, ease: "power2.inOut" }, T.ini+0.8-0.2);
+    tl.fromTo("#t-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cua);
+    tl.to("#t-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.elev);
+    tl.to("#t-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.dos);
+    tl.to("#t-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#t-n1", { opacity: 0, duration: 0.2 }, T.seis-0.25);
+    tl.fromTo("#t-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.seis);
+    tl.to("#t-n2", { opacity: 0, duration: 0.2 }, T.con-0.25);
+    tl.fromTo("#t-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.con);
+    tl.to("#t-n3", { opacity: 0, duration: 0.2 }, T.alto-0.25);
+    tl.fromTo("#t-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.alto);
+    tl.fromTo("#t-simb", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.con-0.2);
+    tl.to("#t-fuente", { opacity: 0, duration: 0.3 }, T.ini+0.8-0.2);
+    tl.fromTo(["#t-s2", "#t-s3"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.to("#t-s2", { opacity: 1, duration: 0.35 }, T.obs);
+    tl.to("#t-s3", { opacity: 1, duration: 0.35 }, T.alto);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["terreno"] = tl;
+  </script>
+</template>

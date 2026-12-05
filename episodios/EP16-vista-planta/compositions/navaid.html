@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #n-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="navaid" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-chip" class="k-chip">RADIOAYUDAS</div>
+      <div id="n-tit" class="k-tit">Radioayudas</div>
+      <div id="n-visor">
+      <div id="n-pg-il35" class="cz-pg"><div id="n-cam-il35" class="cz-cam"><img src="assets/cartas/il35.png" width="2324" height="3564" alt="Carta FAA il35" /><div id="n-mk1" class="cz-mk" style="left: 1751.3px; top: 1400.3px; width: 430.7px; height: 56.7px; border: 3.16px solid var(--amber); border-radius: 4.75px; box-shadow: 0 0 12.7px var(--amber);"></div><div id="n-mk2" class="cz-mk" style="left: 1914.8px; top: 1451.5px; width: 98.9px; height: 56.7px; border: 3.16px solid var(--cyan); border-radius: 4.75px; box-shadow: 0 0 12.7px var(--cyan);"></div><div id="n-mk3" class="cz-mk" style="left: 2010.0px; top: 1440.0px; width: 114.0px; height: 66.0px; border: 3.16px solid var(--cyan); border-radius: 4.75px; box-shadow: 0 0 12.7px var(--cyan);"></div><div id="n-mk4" class="cz-mk" style="left: 1805.3px; top: 1451.5px; width: 108.8px; height: 56.7px; border: 3.16px solid var(--green); border-radius: 4.75px; box-shadow: 0 0 12.7px var(--green);"></div><div id="n-mk5" class="cz-mk" style="left: 1886.9px; top: 1502.7px; width: 109.1px; height: 56.7px; border: 3.16px solid var(--green); border-radius: 4.75px; box-shadow: 0 0 12.7px var(--green);"></div><div id="n-mk6" class="cz-mk" style="left: 324.0px; top: 1236.0px; width: 396.0px; height: 168.0px; border: 2.73px solid var(--magenta); border-radius: 4.10px; box-shadow: 0 0 10.9px var(--magenta);"></div><div id="n-mk7" class="cz-mk" style="left: 411.6px; top: 1300.4px; width: 126.0px; height: 56.7px; border: 2.73px solid var(--amber); border-radius: 4.10px; box-shadow: 0 0 10.9px var(--amber);"></div><div id="n-mk8" class="cz-mk" style="left: 347.2px; top: 1245.6px; width: 241.8px; height: 56.7px; border: 2.73px solid var(--green); border-radius: 4.10px; box-shadow: 0 0 10.9px var(--green);"></div></div></div>
+
+        <div id="n-fuente">KAVL · d-TPP 2612</div>
+      </div>
+      <div id="n-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">SUGARLOAF MOUNTAIN</span>Nombre, <b>SUG</b>, morse, <b>112.2</b> y Chan 59.</div>
+      <div id="n-n2" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">RECUADRO DE LÍNEA GRUESA</span>La radioayuda <b>principal</b> de la aproximación.</div>
+      <div id="n-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">I-AVL</span>La <b>I</b> delante del identificador = <b>localizador</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "radioayudas@1-0.1", "nom": "nombre-0.1", "ide": "identificador@1-0.1", "mor": "morse-0.1", "frq": "frecuencia-0.1", "can": "canal-0.1", "gru": "recuadro-0.1", "pri": "principal-0.1", "i": "guion-0.6", "loc": "localizador-0.1"};
+    const T = {"ini": 0.17, "nom": 1.305, "ide": 1.976, "mor": 3.318, "frq": 4.621, "can": 5.266, "gru": 6.814, "pri": 9.071, "i": 13.009, "loc": 15.495, "dur": 17.31, "fin": 16.98};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#n-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#n-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#n-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#n-cam-il35", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#n-pg-il35", { opacity: 1 }, 0);
+    tl.to("#n-cam-il35", { ...{"x": -2171.73, "y": -1655.96, "rotation": 0, "scale": 1.2642}, duration: 1.0, ease: "power2.inOut" }, T.ini+0.6-0.2);
+    tl.fromTo("#n-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.nom);
+    tl.to("#n-mk1", { opacity: 0, duration: 0.25 }, T.gru-1.2);
+    tl.fromTo("#n-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ide);
+    tl.to("#n-mk2", { opacity: 0, duration: 0.25 }, T.gru-1.2);
+    tl.fromTo("#n-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.mor);
+    tl.to("#n-mk3", { opacity: 0, duration: 0.25 }, T.gru-1.2);
+    tl.fromTo("#n-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.frq);
+    tl.to("#n-mk4", { opacity: 0, duration: 0.25 }, T.gru-1.2);
+    tl.fromTo("#n-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.can);
+    tl.to("#n-mk5", { opacity: 0, duration: 0.25 }, T.gru-1.2);
+    tl.to("#n-cam-il35", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.gru-1.15);
+    tl.to("#n-cam-il35", { ...{"x": -443.61, "y": -1720.97, "rotation": 0, "scale": 1.46286}, duration: 0.95, ease: "power2.inOut" }, T.gru-0.25);
+    tl.fromTo("#n-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.pri);
+    tl.to("#n-mk6", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-mk7", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.i);
+    tl.to("#n-mk7", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-mk8", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.loc);
+    tl.to("#n-mk8", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#n-n1", { opacity: 0, duration: 0.2 }, T.gru-0.25);
+    tl.fromTo("#n-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.gru);
+    tl.to("#n-n2", { opacity: 0, duration: 0.2 }, T.i-0.25);
+    tl.fromTo("#n-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.i);
+    tl.to("#n-fuente", { opacity: 0, duration: 0.3 }, T.ini+0.6-0.2);
+    tl.to("#n-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["navaid"] = tl;
+  </script>
+</template>

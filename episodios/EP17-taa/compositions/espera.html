@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #h-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="espera" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">ESPERA EN LUGAR DE PT</div>
+      <div id="h-tit" class="k-tit">La espera</div>
+      <div id="h-visor">
+      <div id="h-pg-r17" class="cz-pg"><div id="h-cam-r17" class="cz-cam"><img src="assets/cartas/r17.png" width="2324" height="3564" alt="Carta FAA r17" /><div id="h-mk1" class="cz-mk" style="left: 687.5px; top: 746.3px; width: 232.1px; height: 98.8px; border: 4.29px solid var(--amber); border-radius: 6.43px; box-shadow: 0 0 17.1px var(--amber);"></div><div id="h-mk2" class="cz-mk" style="left: 1087.5px; top: 789.9px; width: 111.9px; height: 56.7px; border: 4.29px solid var(--cyan); border-radius: 6.43px; box-shadow: 0 0 17.1px var(--cyan);"></div><div id="h-mk3" class="cz-mk" style="left: 101.5px; top: 2500.0px; width: 175.7px; height: 129.4px; border: 3.67px solid var(--amber); border-radius: 5.51px; box-shadow: 0 0 14.7px var(--amber);"></div><div id="h-mk4" class="cz-mk" style="left: 120.3px; top: 2353.5px; width: 170.3px; height: 99.8px; border: 3.67px solid var(--cyan); border-radius: 5.51px; box-shadow: 0 0 14.7px var(--cyan);"></div><div id="h-mk5" class="cz-mk" style="left: 866.5px; top: 990.5px; width: 165.0px; height: 100.2px; border: 4.29px solid var(--green); border-radius: 6.43px; box-shadow: 0 0 17.1px var(--green);"></div></div></div>
+
+        <div id="h-fuente">KAVL · d-TPP 2612</div>
+      </div>
+      <div id="h-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">DESDE UNA ALTITUD ALTA</span>Espera en lugar de PT: <b>14000 → 6400</b>.</div>
+      <div id="h-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">DISTANCIA PARA DESCENDER</span>Perfil: espera de <b>7 NM</b>.</div>
+      <div id="h-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">SIEMPRE EN EL IAF CENTRAL</span>Aquí: <b>ONZIQ</b> (IF/IAF).</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "bajar-0.1", "alta": "alta-0.1", "esp": "espera-0.1", "dis": "distancia-0.1", "cen": "central-0.3"};
+    const T = {"ini": 0.134, "alta": 1.952, "esp": 2.778, "dis": 5.384, "cen": 9.596, "dur": 11.36, "fin": 11.03};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#h-cam-r17", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#h-pg-r17", { opacity: 1 }, 0);
+    tl.to("#h-cam-r17", { ...{"x": -553.6, "y": -663.6, "rotation": 0, "scale": 0.93333}, duration: 1.0, ease: "power2.inOut" }, T.alta-0.3-0.2);
+    tl.fromTo("#h-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.esp);
+    tl.to("#h-mk1", { opacity: 0, duration: 0.25 }, T.dis-1.2);
+    tl.fromTo("#h-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.esp+0.5);
+    tl.to("#h-mk2", { opacity: 0, duration: 0.25 }, T.dis-1.2);
+    tl.to("#h-cam-r17", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.dis-1.15);
+    tl.to("#h-cam-r17", { ...{"x": -91.78, "y": -2502.51, "rotation": 0, "scale": 1.08936}, duration: 0.95, ease: "power2.inOut" }, T.dis-0.25);
+    tl.fromTo("#h-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.dis+0.4);
+    tl.to("#h-mk3", { opacity: 0, duration: 0.25 }, T.cen-0.6-1.2);
+    tl.fromTo("#h-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.dis+0.8);
+    tl.to("#h-mk4", { opacity: 0, duration: 0.25 }, T.cen-0.6-1.2);
+    tl.to("#h-cam-r17", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.cen-0.6-1.15);
+    tl.to("#h-cam-r17", { ...{"x": -553.6, "y": -663.6, "rotation": 0, "scale": 0.93333}, duration: 0.95, ease: "power2.inOut" }, T.cen-0.6-0.25);
+    tl.fromTo("#h-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cen+0.4);
+    tl.to("#h-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#h-n1", { opacity: 0, duration: 0.2 }, T.dis-0.25);
+    tl.fromTo("#h-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dis);
+    tl.to("#h-n2", { opacity: 0, duration: 0.2 }, T.cen-0.25);
+    tl.fromTo("#h-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cen);
+    tl.to("#h-fuente", { opacity: 0, duration: 0.3 }, T.alta-0.3-0.2);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["espera"] = tl;
+  </script>
+</template>

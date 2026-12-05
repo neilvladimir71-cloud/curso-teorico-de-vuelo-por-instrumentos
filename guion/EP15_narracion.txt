@@ -16,7 +16,7 @@ La carta se divide en seis secciones: el margen, el briefing del piloto con sus 
 El margen superior e inferior identifica el aeropuerto y el procedimiento.
 Las cartas civiles se ordenan por ciudad, luego por nombre del aeropuerto y estado: Orlando Executive aparece bajo la o de Orlando.
 En el centro del margen superior está el número de referencia de la efe a a con la autoridad que aprueba el procedimiento.
-El manual dice que la fecha juliana va abajo, pero hoy va arriba: cero cinco tres cero cero se lee día trescientos de dos mil cinco.
+El manual dice que la fecha juliana va abajo, pero hoy va arriba: en esta carta, dos seis uno nueve cero se lee día ciento noventa de dos mil veintiséis.
 Abajo quedan el número de enmienda con su fecha efectiva y, en el centro, las coordenadas del aeropuerto.
 
 ## titulo

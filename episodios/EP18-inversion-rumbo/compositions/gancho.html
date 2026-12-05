@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 18</div>
+      <div id="g-tit">Inversión de rumbo</div>
+      <div id="g-sub">PT · Espera · Lágrima</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1218" />
+          <path d="M60 170 L600 170" stroke="var(--magenta)" stroke-width="6" />
+          <path d="M520 170 L260 170 L180 110 A35 35 0 0 0 150 170 L240 170" stroke="var(--amber)" stroke-width="6" fill="none" />
+          <polygon points="600,170 570,155 570,185" fill="var(--magenta)" />
+          <text x="320" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">45° / 180°</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 1 · Course Reversal Elements · pág. 1-20 a 1-21</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"carta": "radioayuda-0.1", "ep": "episodio-0.05", "sub": "inversión-0.1"};
+    const T = {"carta": 1.163, "ep": 5.329, "sub": 6.905, "dur": 8.98, "fin": 8.65};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

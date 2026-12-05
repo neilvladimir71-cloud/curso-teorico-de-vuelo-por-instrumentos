@@ -1,0 +1,74 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #p-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="planta" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">VISTA EN PLANTA</div>
+      <div id="p-tit" class="k-tit">La planta</div>
+      <div id="p-visor">
+      <div id="p-pg-il35" class="cz-pg"><div id="p-cam-il35" class="cz-cam"><img src="assets/cartas/il35.png" width="2324" height="3564" alt="Carta FAA il35" /><div id="p-mk1" class="cz-mk" style="left: 108.0px; top: 750.0px; width: 2112.0px; height: 1650.0px; border: 35.36px solid var(--green); border-radius: 53.04px; box-shadow: 0 0 141.4px var(--green);"></div><div id="p-mk2" class="cz-mk" style="left: 1502.4px; top: 1370.9px; width: 116.5px; height: 138.4px; border: 13.21px solid var(--amber); border-radius: 19.82px; box-shadow: 0 0 52.9px var(--amber);"></div><div id="p-mk3" class="cz-mk" style="left: 762.9px; top: 1700.4px; width: 219.1px; height: 151.7px; border: 13.21px solid var(--amber); border-radius: 19.82px; box-shadow: 0 0 52.9px var(--amber);"></div><div id="p-mk4" class="cz-mk" style="left: 1070.5px; top: 2220.8px; width: 183.6px; height: 151.7px; border: 13.21px solid var(--amber); border-radius: 19.82px; box-shadow: 0 0 52.9px var(--amber);"></div><div id="p-mk5" class="cz-mk" style="left: 1116.0px; top: 1740.0px; width: 276.0px; height: 612.0px; border: 13.21px solid var(--magenta); border-radius: 19.82px; box-shadow: 0 0 52.9px var(--magenta);"></div><div id="p-mk6" class="cz-mk" style="left: 1255.8px; top: 1632.8px; width: 66.6px; height: 67.5px; border: 13.21px solid var(--cyan); border-radius: 19.82px; box-shadow: 0 0 52.9px var(--cyan);"></div><div id="p-mk7" class="cz-mk" style="left: 950.1px; top: 1890.7px; width: 96.3px; height: 97.8px; border: 13.21px solid var(--cyan); border-radius: 19.82px; box-shadow: 0 0 52.9px var(--cyan);"></div><div id="p-mk8" class="cz-mk" style="left: 726.6px; top: 1383.9px; width: 185.8px; height: 140.9px; border: 13.21px solid var(--cyan); border-radius: 19.82px; box-shadow: 0 0 52.9px var(--cyan);"></div></div></div>
+
+        <div id="p-fuente">KAVL · d-TPP 2612</div>
+      </div>
+      <div id="p-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">PLAN VIEW · KAVL ILS 35</span>El procedimiento <b>visto desde arriba</b>.</div>
+      <div id="p-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">RUTAS DE ALIMENTACIÓN</span>De la estructura en ruta al <b>IAF</b>: NURUE y TUXDO.</div>
+      <div id="p-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">APROXIMACIÓN INICIAL</span>Hacia el segmento <b>intermedio o final</b>.</div>
+      <div id="p-n4" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">CÓMO SE VUELA</span>Arco, radial, curso, rumbo, <b>vectores radar</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "vista@1-0.1", "cen": "central-0.2", "rut": "rutas-0.1", "iaf": "inicial@1-0.1", "efe": "efe@1-0.2", "seg": "segmento-0.1", "rad": "radial-0.1", "cur": "curso@1-0.1", "rdr": "radar-0.1"};
+    const T = {"ini": 0.071, "cen": 1.493, "rut": 5.928, "iaf": 9.759, "efe": 10.975, "seg": 16.325, "rad": 19.705, "cur": 20.531, "rdr": 22.724, "dur": 25.68, "fin": 25.35};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#p-cam-il35", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#p-pg-il35", { opacity: 1 }, 0);
+    tl.fromTo("#p-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cen);
+    tl.to("#p-mk1", { opacity: 0, duration: 0.25 }, T.rut-0.3);
+    tl.to("#p-cam-il35", { ...{"x": -115.89, "y": -314.89, "rotation": 0, "scale": 0.3027}, duration: 1.0, ease: "power2.inOut" }, T.rut-0.2);
+    tl.fromTo("#p-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rut+0.5);
+    tl.to("#p-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.efe);
+    tl.to("#p-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.efe+0.6);
+    tl.to("#p-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.seg);
+    tl.to("#p-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rad);
+    tl.to("#p-mk6", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk7", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cur);
+    tl.to("#p-mk7", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk8", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rdr);
+    tl.to("#p-mk8", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#p-n1", { opacity: 0, duration: 0.2 }, T.rut-0.25);
+    tl.fromTo("#p-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rut);
+    tl.to("#p-n2", { opacity: 0, duration: 0.2 }, T.seg-0.25);
+    tl.fromTo("#p-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.seg);
+    tl.to("#p-n3", { opacity: 0, duration: 0.2 }, T.rad-0.25);
+    tl.fromTo("#p-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rad);
+    tl.to("#p-fuente", { opacity: 0, duration: 0.3 }, T.rut-0.2);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["planta"] = tl;
+  </script>
+</template>

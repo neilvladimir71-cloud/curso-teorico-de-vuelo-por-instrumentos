@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 17</div>
+      <div id="g-tit">Llegada terminal</div>
+      <div id="g-sub">TAA · RNAV · Sin viraje</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1218" />
+          <path id="g-si" d="M320 175 L426.1 281.1 A150 150 0 0 1 213.9 281.1 Z" fill="var(--green)" fill-opacity="0.35" stroke="var(--green)" stroke-width="4" />
+          <path id="g-li" d="M320 175 L213.9 281.1 A150 150 0 0 1 320.0 25.0 Z" fill="var(--cyan)" fill-opacity="0.35" stroke="var(--cyan)" stroke-width="4" />
+          <path id="g-ld" d="M320 175 L320.0 25.0 A150 150 0 0 1 426.1 281.1 Z" fill="var(--magenta)" fill-opacity="0.35" stroke="var(--magenta)" stroke-width="4" />
+          <path d="M320 30 L320 175 M200 175 L440 175" stroke="#e9eef2" stroke-width="6" />
+          <text x="560" y="320" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">TAA</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 1 · Terminal Arrival Area · pág. 1-18</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"carta": "ruta-0.1", "ep": "episodio-0.05", "sub": "área-0.1"};
+    const T = {"carta": 1.808, "ep": 6.219, "sub": 8.027, "dur": 10.5, "fin": 10.17};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

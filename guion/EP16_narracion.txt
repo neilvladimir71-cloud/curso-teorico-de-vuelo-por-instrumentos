@@ -1,0 +1,33 @@
+# Guion EP16 · Vista en planta (Plan View)
+# FAA-H-8083-15B, Cap. 1, The Plan View, págs. 1-16 a 1-18 (Fig. 1-10 y 1-11).
+# Carta real: KAVL ILS or LOC RWY 35, Asheville Regional, d-TPP ciclo 2612 (dominio público FAA).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Cómo llegas desde la aerovía hasta el inicio de una aproximación sin perderte entre montañas? Episodio dieciséis: la vista en planta.
+
+## planta
+La vista en planta es el dibujo central de la carta: muestra el procedimiento visto desde arriba, con las rutas que te llevan desde la estructura en ruta hasta el fijo de aproximación inicial, el i a efe.
+En la aproximación inicial ya dejaste la ruta y maniobras para entrar al segmento intermedio o final, siguiendo un arco, un radial, un curso, un rumbo, vectores radar o una combinación de ellos.
+
+## terreno
+Mira el sombreado de esta carta de Asheville: el terreno se dibuja cuando supera cuatro mil pies sobre la elevación del aeropuerto, o cuando dentro de seis millas náuticas sube al menos dos mil pies.
+Las elevaciones conocidas se marcan con un punto y su altitud sobre el nivel del mar, y un obstáculo es una uve invertida con un punto; el más alto va más grande y más grueso.
+
+## msa
+El círculo de altitud mínima de seguridad, la eme ese a, es solo para emergencias: te garantiza mil pies de franqueamiento de obstáculos en su sector, normalmente en un radio de veinticinco millas náuticas.
+Su encabezado indica la radioayuda o el waypoint del centro, y las altitudes van en recuadros.
+
+## navaid
+Las radioayudas muestran nombre, identificador y código morse, y a veces frecuencia y canal.
+El recuadro de línea gruesa es la radioayuda principal de la aproximación, y la i delante del identificador, como en i guion a uve ele, indica un localizador.
+
+## lineas
+Las líneas también hablan: el curso principal y la aproximación final van en línea gruesa y continua; una ruta de alimentación va en línea media y debe darte rumbo, altitud y distancia; los radiales van en línea fina, y la aproximación frustrada en línea fina con rayas y una flecha.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el área de llegada terminal.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 16</div>
+      <div id="g-tit">Vista en planta</div>
+      <div id="g-sub">Rutas · Terreno · MSA · Líneas</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#f4efe1" />
+          <path d="M40 300 Q120 230 70 160 Q40 100 120 60 L200 40 L150 140 Q190 220 120 300 Z" fill="#e6d3ad" />
+          <circle cx="520" cy="90" r="70" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+          <text x="520" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">MSA</text>
+          <path d="M250 20 L400 320" stroke="var(--chart-ink)" stroke-width="7" />
+          <path d="M520 160 L330 180" stroke="var(--magenta)" stroke-width="5" />
+          <path d="M210 250 L320 200" stroke="var(--magenta)" stroke-width="5" />
+          <path d="M255 30 Q220 60 230 110" stroke="var(--chart-ink)" stroke-width="3" stroke-dasharray="6 8" fill="none" />
+          <polygon points="322,170 338,196 306,196" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+          <text x="626" y="330" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">Esquema</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 1 · The Plan View · pág. 1-16 a 1-18</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"carta": "aerovía-0.1", "ep": "episodio-0.05", "sub": "vista-0.1"};
+    const T = {"carta": 1.059, "ep": 6.129, "sub": 7.782, "dur": 9.71, "fin": 9.38};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

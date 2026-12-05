@@ -20,3 +20,7 @@ La portada muestra "EP 15" grande desde el primer fotograma (≈2,2 s) para que 
 ## Carta original con zoom (2026-12-05)
 
 Escenas centrales rehechas con `tools/carta.py` sobre las páginas oficiales del d-TPP ciclo 2612 de Orlando Executive (KORL), dominio público FAA (17 U.S.C. §105), en `referencias/cartas-2612/`: ILS or LOC RWY 7, NYTES TWO (RNAV) DP, MINEE SIX ARRIVAL (+ continuación) y TAKEOFF MINIMUMS SE-3 pág. L28. Carta completa → acercamiento a la sección → alejamiento → nueva sección; recuadros ámbar sincronizados con la voz. Voz sin cambios. `check --json` sin errores; snapshots revisados.
+
+## Corrección de la fecha juliana (2026-12-05)
+
+A pedido del usuario (≈1:12): la voz decía otra fecha distinta de la impresa. Ahora narra la fecha de la carta real, 26190 = día 190 de 2026, y resalta 26190 en el margen al nombrarla. Voz regenerada en una sola toma, re-sincronizada y re-renderizada: 177,00 s · 1080×1920 · 30 fps · h264/aac.
