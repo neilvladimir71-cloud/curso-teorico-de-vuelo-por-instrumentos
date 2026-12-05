@@ -1,0 +1,97 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap10 { position: absolute; inset: 0; }
+    #q-vis { top: 568px; height: 340px; }
+    #q-paper { top: 568px; height: 340px; }
+    .q-card { top: 928px; }
+    #q-c1 { border-color: var(--red); }
+    #q-c1 .k-k { color: var(--red); }
+    #q-c2 { border-color: var(--magenta); }
+    #q-c2 .k-k { color: var(--magenta); }
+    #q-c3 { border-color: var(--green); }
+    #q-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="maa" data-width="1080" data-height="1920">
+    <div id="a-wrap10">
+      <div id="q-chip" class="k-chip">MAA · ALTITUD MÁXIMA AUTORIZADA</div>
+      <div id="q-tit" class="k-tit">Techo de la ruta</div>
+
+      <!-- Perfil (no a escala): banda utilizable entre MEA y MAA -->
+      <div id="q-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="q-sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#070f2b" />
+              <stop offset="1" stop-color="#2f86d4" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#q-sky)" />
+          <rect id="q-band" x="0" y="80" width="640" height="170" fill="var(--green)" fill-opacity="0.2" />
+          <line id="q-maa" x1="0" y1="80" x2="640" y2="80" stroke="#ff5b5b" stroke-width="5" />
+          <text x="16" y="62" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ff8a8a">MAA-15000</text>
+          <line x1="0" y1="250" x2="640" y2="250" stroke="var(--cyan)" stroke-width="5" />
+          <text x="16" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">MEA</text>
+          <text x="320" y="176" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="#ffffff">SEÑAL ASEGURADA</text>
+          <g id="q-av"><polygon points="0,-7 34,0 0,7 8,0" fill="#ffffff" transform="translate(40 120)" /></g>
+        </svg>
+      </div>
+
+      <!-- Carta: MAA y la "T" lateral de cambio de altitud (simbología de la guía de cartas FAA) -->
+      <div id="q-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="20" y1="130" x2="620" y2="130" stroke="var(--chart-ink)" stroke-width="4" />
+          <text x="170" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">MAA-15000</text>
+          <text x="170" y="170" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">8000</text>
+          <text x="470" y="170" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">9000</text>
+          <g id="q-t">
+            <path d="M330 104 V156 M330 130 H346" stroke="var(--chart-ink)" stroke-width="4" fill="none" />
+          </g>
+          <circle id="q-tr" cx="336" cy="130" r="38" fill="none" stroke="var(--magenta)" stroke-width="4" />
+          <!-- Aerovía cortada sin símbolo -->
+          <g id="q-sin">
+            <line x1="20" y1="260" x2="300" y2="260" stroke="var(--chart-ink)" stroke-width="4" />
+            <polygon points="320,244 338,272 302,272" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+            <line x1="340" y1="260" x2="620" y2="260" stroke="var(--chart-ink)" stroke-width="4" />
+            <text x="170" y="300" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">8000</text>
+            <text x="470" y="300" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">8000</text>
+          </g>
+          <text x="20" y="40" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Cifras ilustrativas</text>
+        </svg>
+      </div>
+
+      <div id="q-c1" class="k-card q-card"><span class="k-k">LA MÁS ALTA</span>Para volar la aerovía con <b>señal de navegación asegurada</b>.</div>
+      <div id="q-c2" class="k-card q-card"><span class="k-k">"T" DE LADO</span>MEA, MOCA o MAA <b>cambian</b> en un punto que <b>no es una radioayuda</b>.</div>
+      <div id="q-c3" class="k-card q-card"><span class="k-k">SIN SÍMBOLO</span>Si la aerovía se corta sin "T", las altitudes <b>no cambian</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"maa":"máxima-0.1","alta":"alta-0.1","senal":"señal-0.1","ej":"quince-0.1","cambian":"cambian@1-0.1","punto":"punto-0.1","lado":"lado-0.1","corta":"corta-0.1","no":"cambian@2-0.1"};
+    const T = {"maa": 1.581, "alta": 3.632, "senal": 5.812, "ej": 8.509, "cambian": 12.895, "punto": 13.617, "lado": 16.468, "corta": 18.803, "no": 21.486, "dur": 23.01, "fin": 22.68};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#q-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#q-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#q-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#q-maa", { strokeDasharray: 640, strokeDashoffset: 640 }, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, T.maa);
+    tl.fromTo("#q-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.maa + 0.3);
+    tl.fromTo("#q-av", { x: 0, y: 0 }, { x: 520, y: -14, duration: 8, ease: "none" }, T.maa);
+    tl.fromTo("#q-band", { fillOpacity: 0.2 }, { fillOpacity: 0.42, duration: 0.3, yoyo: true, repeat: 1 }, T.senal);
+    // Carta: MAA y la T lateral
+    tl.to(["#q-vis", "#q-c1"], { opacity: 0, duration: 0.3 }, T.ej - 0.3);
+    tl.fromTo("#q-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.ej - 0.1);
+    tl.fromTo(["#q-t", "#q-tr", "#q-sin"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#q-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cambian);
+    tl.to("#q-t", { opacity: 1, duration: 0.3 }, T.punto);
+    tl.to("#q-tr", { opacity: 1, duration: 0.3 }, T.lado);
+    tl.fromTo("#q-tr", { scale: 1 }, { scale: 1.15, svgOrigin: "336 130", duration: 0.25, yoyo: true, repeat: 1 }, T.lado + 0.3);
+    // Sin símbolo
+    tl.to("#q-c2", { opacity: 0, duration: 0.25 }, T.corta - 0.3);
+    tl.fromTo("#q-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.corta);
+    tl.to("#q-sin", { opacity: 1, duration: 0.35 }, T.corta);
+    tl.fromTo("#q-c3", { scale: 1 }, { scale: 1.03, duration: 0.25, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.no);
+    tl.to("#a-wrap10", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["maa"] = tl;
+  </script>
+</template>

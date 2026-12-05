@@ -1,0 +1,88 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #d-wrap { position: absolute; inset: 0; }
+    #d-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 80px; line-height: 1; text-transform: uppercase; color: var(--class-d);
+    }
+    #d-sub { position: absolute; left: 140px; top: 482px; width: 640px; font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    #d-svg { position: absolute; left: 140px; top: 536px; width: 640px; height: 440px; }
+    #d-radio {
+      position: absolute; left: 140px; top: 990px; width: 640px; height: 80px; padding: 0 20px 0 96px; border-radius: 10px;
+      border: 3px solid var(--amber); background: var(--panel); display: flex; flex-direction: column; justify-content: center;
+    }
+    #d-radio svg { position: absolute; left: 18px; top: 10px; width: 60px; height: 56px; }
+    #d-r1 { font-family: var(--font-display); font-weight: 700; font-size: 36px; line-height: 1; color: var(--amber); text-transform: uppercase; }
+    #d-r2 { margin-top: 4px; font-family: var(--font-mono); font-size: 28px; line-height: 1; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="clased" data-width="1080" data-height="1920">
+    <div id="d-wrap">
+      <div id="d-tit">Clase D</div>
+      <div id="d-sub">aeropuerto con torre operativa</div>
+      <svg id="d-svg" viewBox="0 0 640 440">
+        <line x1="160" y1="60" x2="160" y2="380" stroke="var(--ink-dim)" stroke-width="3" />
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" text-anchor="end">
+          <text id="d-l25a" x="150" y="166" fill="var(--ink-dim)">2500</text>
+          <text id="d-l25b" x="150" y="198" fill="var(--ink-dim)">ft AGL</text>
+          <text x="150" y="384" fill="var(--ink-dim)">SFC</text>
+        </g>
+        <!-- Cilindro de clase D (a medida) -->
+        <rect id="d-cil" x="300" y="158" width="210" height="218" rx="4" fill="#60a5fa" fill-opacity="0.22" stroke="var(--class-d)" stroke-width="4" stroke-dasharray="14 8" />
+        <line id="d-top" x1="164" y1="158" x2="640" y2="158" stroke="var(--amber)" stroke-width="3" stroke-dasharray="10 8" />
+        <text id="d-med" x="405" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">A MEDIDA</text>
+        <!-- Procedimiento por instrumentos contenido -->
+        <path id="d-apr" d="M630,70 L520,150 L405,262" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="12 8" />
+        <text id="d-aprt" x="636" y="58" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">IAP</text>
+        <!-- Terreno, pista y torre -->
+        <line x1="164" y1="378" x2="640" y2="378" stroke="var(--earth)" stroke-width="6" />
+        <rect x="370" y="370" width="70" height="10" fill="var(--ink)" />
+        <g id="d-torre" fill="var(--ink)">
+          <rect x="456" y="326" width="10" height="48" /><rect x="448" y="310" width="26" height="18" rx="3" />
+        </g>
+        <g id="d-luz"><circle cx="461" cy="304" r="6" fill="var(--green)" /></g>
+        <text x="405" y="418" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--ink-dim)">torre de control</text>
+      </svg>
+      <div id="d-radio">
+        <svg viewBox="0 0 60 56">
+          <rect x="20" y="18" width="20" height="34" rx="4" fill="none" stroke="var(--amber)" stroke-width="3" />
+          <line x1="30" y1="18" x2="30" y2="4" stroke="var(--amber)" stroke-width="3" />
+          <path id="d-on1" d="M12,22 Q4,34 12,46" fill="none" stroke="var(--amber)" stroke-width="3" />
+          <path id="d-on2" d="M48,22 Q56,34 48,46" fill="none" stroke="var(--amber)" stroke-width="3" />
+        </svg>
+        <div id="d-r1">Radio bidireccional</div>
+        <div id="d-r2">antes de entrar · y mantenerla</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"torre":"torre-0.1","sup":"superficie-0.1","dos":"quinientos-0.4","medida":"medida-0.1","proc":"procedimientos-0.1","contiene":"contiene-0.1","com":"comunicación-0.1","mant":"mantenla-0.1"};
+    const T = {"torre": 1.941, "sup": 4.082, "dos": 5.111, "medida": 9.178, "proc": 10.39, "contiene": 13.267, "com": 16.84, "mant": 19.007, "dur": 20.64, "fin": 20.31};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#d-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    // "aeropuertos con torre de control operativa"
+    tl.fromTo("#d-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.torre);
+    tl.fromTo("#d-torre", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.torre);
+    tl.fromTo("#d-luz", { opacity: 0 }, { opacity: 1, duration: 0.2, yoyo: true, repeat: 5 }, T.torre + 0.3);
+    // "desde la superficie hasta 2500 pies sobre el aeropuerto"
+    tl.fromTo("#d-cil", { opacity: 0, scaleY: 0, svgOrigin: "405 376" }, { opacity: 1, scaleY: 1, svgOrigin: "405 376", duration: 0.6, ease: "power3.out" }, T.sup);
+    tl.fromTo("#d-top", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.dos);
+    tl.fromTo(["#d-l25a", "#d-l25b"], { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.dos);
+    // "Se diseña a medida"
+    tl.fromTo("#d-med", { opacity: 0, y: -8 }, { opacity: 1, y: 0, duration: 0.3 }, T.medida);
+    tl.fromTo("#d-cil", { scaleX: 1 }, { scaleX: 1.06, svgOrigin: "405 376", duration: 0.25, yoyo: true, repeat: 1, ease: "power2.inOut" }, T.medida + 0.1);
+    // "si hay procedimientos por instrumentos, normalmente los contiene"
+    tl.fromTo("#d-apr", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.proc);
+    tl.fromTo("#d-aprt", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.proc);
+    tl.fromTo("#d-cil", { strokeWidth: 4 }, { strokeWidth: 8, duration: 0.2, yoyo: true, repeat: 1 }, T.contiene);
+    // "establece comunicación por radio en ambos sentidos y mantenla"
+    tl.fromTo("#d-radio", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.com);
+    tl.fromTo(["#d-on1", "#d-on2"], { opacity: 0.2 }, { opacity: 1, duration: 0.25, yoyo: true, repeat: 5 }, T.com + 0.3);
+    tl.to("#d-radio", { borderColor: "#3ddc84", duration: 0.3 }, T.mant);
+    tl.to("#d-r1", { color: "#3ddc84", duration: 0.3 }, T.mant);
+    tl.to("#d-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["clased"] = tl;
+  </script>
+</template>

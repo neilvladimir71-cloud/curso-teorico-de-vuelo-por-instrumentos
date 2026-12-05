@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-chip {
+      position: absolute; left: 140px; top: 392px; padding: 2px 12px; background: var(--amber);
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ground);
+    }
+    #c-nota {
+      position: absolute; left: 140px; top: 446px; width: 640px; padding: 16px 20px;
+      border: 3px solid var(--amber); border-radius: 10px; background: rgba(255, 176, 32, 0.08);
+      font-family: var(--font-body); font-size: 32px; line-height: 1.3; color: var(--ink);
+    }
+    #c-nota b { font-weight: 700; color: var(--amber); }
+    #c-prox {
+      position: absolute; left: 140px; top: 676px; padding: 2px 12px; border: 3px solid var(--cyan);
+      font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--cyan);
+    }
+    #c-tit {
+      position: absolute; left: 140px; top: 734px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 52px; line-height: 1.05; text-transform: uppercase; color: var(--ink);
+    }
+    #c-perfil { position: absolute; left: 140px; top: 856px; width: 640px; height: 160px; }
+  </style>
+
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip">FUENTE</div>
+      <div id="c-nota">Información basada en el manual <b id="c-faa">Instrument Flying Handbook <span style="white-space: nowrap">(FAA-H-8083-15B)</span></b> de la FAA USA.</div>
+      <div id="c-prox">PRÓXIMO · EP 02</div>
+      <div id="c-tit">El Sistema Nacional del Espacio Aéreo</div>
+      <!-- Avance: perfil de clases de espacio aéreo (esquemático) -->
+      <svg id="c-perfil" viewBox="0 0 640 160">
+        <line id="c-suelo" x1="0" y1="156" x2="640" y2="156" stroke="var(--earth)" stroke-width="6" />
+        <rect id="c-g" x="0" y="128" width="640" height="26" fill="var(--class-g)" fill-opacity="0.5" />
+        <rect id="c-e" x="0" y="62" width="640" height="64" fill="var(--class-e)" fill-opacity="0.22" stroke="var(--class-e)" stroke-width="2" />
+        <rect id="c-b" x="230" y="62" width="180" height="94" fill="var(--class-b)" fill-opacity="0.3" stroke="var(--class-b)" stroke-width="3" />
+        <rect id="c-a" x="0" y="4" width="640" height="54" fill="var(--class-a)" fill-opacity="0.22" stroke="var(--class-a)" stroke-width="2" />
+        <g font-family="Oswald, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">
+          <text id="c-ta" x="14" y="42">A</text>
+          <text id="c-tb" x="306" y="120">B</text>
+          <text id="c-te" x="14" y="104">E</text>
+          <text id="c-tg" x="590" y="152" font-size="28">G</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"nota": "información-0.15", "faa": "handbook-0.4", "prox": "próximo-0.1", "tit": "sistema-0.15", "perfil": "nacional"};
+    const T = {"nota": 0.0, "faa": 2.163, "prox": 5.843, "tit": 6.799, "perfil": 7.388, "dur": 9.93, "fin": 9.6};
+    const tl = gsap.timeline({ paused: true });
+    // Cita de fuente única (CLAUDE.md §2)
+    tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#c-nota", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.nota);
+    tl.fromTo("#c-faa", { color: "#e9f1f5" }, { color: "#ffb020", duration: 0.25 }, T.faa);
+    // Próximo episodio
+    tl.fromTo("#c-prox", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, T.prox);
+    tl.fromTo("#c-tit", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.tit);
+    tl.fromTo("#c-suelo", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.perfil - 0.1);
+    // Las capas del espacio aéreo se apilan de abajo arriba
+    [["#c-g", "#c-tg", 0], ["#c-e", "#c-te", 0.3], ["#c-b", "#c-tb", 0.6], ["#c-a", "#c-ta", 0.9]].forEach(([r, t, d]) => {
+      tl.fromTo(r, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.perfil + d);
+      tl.fromTo(t, { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.perfil + d + 0.12);
+    });
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

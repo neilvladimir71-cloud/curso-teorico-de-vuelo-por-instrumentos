@@ -1,0 +1,130 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-paper { top: 568px; height: 340px; }
+    #e-vis { top: 568px; height: 340px; }
+    .e-card { top: 928px; }
+    #e-c1 { border-color: var(--cyan); }
+    #e-c1 .k-k { color: var(--cyan); }
+    #e-c2 { border-color: var(--magenta); }
+    #e-c2 .k-k { color: var(--magenta); }
+    #e-c3 { border-color: var(--green); }
+    #e-c3 .k-k { color: var(--green); }
+    #e-c4 { border-color: var(--red); }
+    #e-c4 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="eje" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">AEROVÍA FEDERAL · PLANTA</div>
+      <div id="e-tit" class="k-tit">Eje y anchura</div>
+
+      <!-- Planta con simbología de carta en ruta baja (esquema) -->
+      <div id="e-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g stroke="var(--chart-grat)" stroke-width="2">
+            <line x1="0" y1="60" x2="640" y2="60" />
+            <line x1="330" y1="0" x2="330" y2="340" />
+          </g>
+          <!-- Corredor de 4 NM a cada lado (realce didáctico) -->
+          <rect id="e-corr" x="96" y="122" width="460" height="96" fill="var(--cyan)" fill-opacity="0.18" />
+          <line id="e-l1" x1="96" y1="122" x2="556" y2="122" stroke="#0e7490" stroke-width="3" stroke-dasharray="10 8" />
+          <line id="e-l2" x1="96" y1="218" x2="556" y2="218" stroke="#0e7490" stroke-width="3" stroke-dasharray="10 8" />
+          <g id="e-4nm" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#0e7490">
+            <text x="440" y="150">4 NM</text>
+            <text x="440" y="208">4 NM</text>
+          </g>
+          <!-- Eje: VOR -> intersección -->
+          <line id="e-eje" x1="96" y1="170" x2="556" y2="170" stroke="var(--chart-ink)" stroke-width="5" />
+          <g id="e-vor">
+            <circle cx="96" cy="170" r="58" fill="none" stroke="var(--chart-blue)" stroke-width="2" />
+            <polygon points="88,156 104,156 112,170 104,184 88,184 80,170" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+            <circle cx="96" cy="170" r="3" fill="var(--chart-ink)" />
+          </g>
+          <g id="e-int"><polygon points="556,152 572,180 540,180" fill="none" stroke="var(--chart-ink)" stroke-width="3" /></g>
+          <g id="e-lab">
+            <rect x="240" y="152" width="96" height="36" fill="var(--chart-ink)" />
+            <text x="288" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">V520</text>
+          </g>
+          <g id="e-rad" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">
+            <text x="168" y="158">090</text>
+            <path d="M216 150 L234 150" stroke="var(--chart-ink)" stroke-width="3" />
+            <path d="M230 144 L240 150 L230 156 Z" fill="var(--chart-ink)" />
+          </g>
+          <text id="e-mi" x="400" y="198" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">28</text>
+          <g font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">
+            <text x="60" y="262">VOR</text>
+            <text x="500" y="262">INT</text>
+          </g>
+          <!-- Área prohibida: excluida de la aerovía -->
+          <g id="e-p">
+            <rect x="388" y="250" width="150" height="70" fill="none" stroke="var(--chart-sua)" stroke-width="14" stroke-dasharray="2.5 4.5" />
+            <text x="463" y="296" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-sua)">P-123</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Perfil: piso de 1,200 ft AGL -->
+      <div id="e-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="e-cielo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--sky-top)" />
+              <stop offset="1" stop-color="var(--sky-low)" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#e-cielo)" />
+          <path d="M0 290 L90 270 L180 282 L270 250 L360 262 L450 238 L540 256 L640 244 L640 340 L0 340 Z" fill="#4c7a34" />
+          <path id="e-piso" d="M0 200 L90 180 L180 192 L270 160 L360 172 L450 148 L540 166 L640 154 L640 40 L0 40 Z" fill="var(--cyan)" fill-opacity="0.22" />
+          <path d="M0 200 L90 180 L180 192 L270 160 L360 172 L450 148 L540 166 L640 154" fill="none" stroke="var(--cyan)" stroke-width="5" />
+          <text x="16" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">Piso 1,200 ft AGL</text>
+          <text x="16" y="86" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">AEROVÍA</text>
+        </svg>
+      </div>
+
+      <div id="e-c1" class="k-card e-card"><span class="k-k">EJE</span>De una <b>radioayuda</b>, punto de recorrido, fijo o <b>intersección</b> a otro.</div>
+      <div id="e-c2" class="k-card e-card"><span class="k-k">ANCHURA</span><b>4 NM</b> a cada lado del eje.</div>
+      <div id="e-c3" class="k-card e-card"><span class="k-k">COMO EN TODO VUELO IFR</span>Rumbos <b>magnéticos</b> · distancias en <b>NM</b>.</div>
+      <div id="e-c4" class="k-card e-card"><span class="k-k">PISO Y EXCLUSIÓN</span>Piso <b>1,200 ft AGL</b> (salvo indicación) · nunca incluye un <b>área prohibida</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"sis":"sistema-0.1","eje":"eje@1-0.1","radio":"radioayuda-0.1","inter":"intersección-0.1","par":"paralelas-0.1","cuatro":"cuatro-0.1","mag":"magnéticos-0.2","mi":"distancias-0.1","piso":"piso-0.2","proh":"prohibida-0.5"};
+    const T = {"sis": 0.097, "eje": 7.811, "radio": 8.727, "inter": 11.591, "par": 15.022, "cuatro": 15.758, "mag": 22.004, "mi": 23.175, "piso": 26.365, "proh": 32.927, "dur": 34.91, "fin": 34.58};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#e-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#e-corr", "#e-l1", "#e-l2", "#e-4nm", "#e-vor", "#e-int", "#e-lab", "#e-rad", "#e-mi", "#e-p"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // Eje
+    tl.fromTo("#e-eje", { strokeDasharray: 460, strokeDashoffset: 460 }, { strokeDashoffset: 0, duration: 1.2, ease: "power1.inOut" }, T.eje);
+    tl.fromTo("#e-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.eje);
+    tl.to("#e-vor", { opacity: 1, duration: 0.3 }, T.radio);
+    tl.to("#e-int", { opacity: 1, duration: 0.3 }, T.inter);
+    tl.to("#e-lab", { opacity: 1, duration: 0.3 }, T.inter + 0.5);
+    // Anchura
+    tl.to("#e-c1", { opacity: 0, duration: 0.25 }, T.par - 0.3);
+    tl.fromTo("#e-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.par);
+    tl.to(["#e-l1", "#e-l2"], { opacity: 1, duration: 0.3 }, T.par);
+    tl.fromTo("#e-corr", { opacity: 0, scaleY: 0, svgOrigin: "326 170" }, { opacity: 1, scaleY: 1, svgOrigin: "326 170", duration: 0.5, ease: "power3.out" }, T.cuatro);
+    tl.to("#e-4nm", { opacity: 1, duration: 0.3 }, T.cuatro + 0.3);
+    // Rumbos y distancias
+    tl.to("#e-c2", { opacity: 0, duration: 0.25 }, T.mag - 0.5);
+    tl.fromTo("#e-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.mag - 0.3);
+    tl.to("#e-rad", { opacity: 1, duration: 0.3 }, T.mag);
+    tl.to("#e-mi", { opacity: 1, duration: 0.3 }, T.mi);
+    // Piso y área prohibida
+    tl.to(["#e-paper", "#e-c3"], { opacity: 0, duration: 0.3 }, T.piso - 0.2);
+    tl.fromTo("#e-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.piso);
+    tl.fromTo("#e-piso", { scaleY: 0, svgOrigin: "320 200" }, { scaleY: 1, svgOrigin: "320 200", duration: 0.6, ease: "power3.out" }, T.piso + 0.2);
+    tl.fromTo("#e-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.piso);
+    tl.to("#e-vis", { opacity: 0, duration: 0.3 }, T.proh - 0.3);
+    tl.to("#e-paper", { opacity: 1, duration: 0.3 }, T.proh - 0.2);
+    tl.to("#e-p", { opacity: 1, duration: 0.3 }, T.proh);
+    tl.fromTo("#e-p", { scale: 1 }, { scale: 1.06, svgOrigin: "463 285", duration: 0.25, yoyo: true, repeat: 1 }, T.proh + 0.3);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["eje"] = tl;
+  </script>
+</template>

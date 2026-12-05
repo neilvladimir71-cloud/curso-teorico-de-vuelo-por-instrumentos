@@ -1,0 +1,99 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 62px; line-height: 1.05;
+      text-transform: uppercase; color: var(--ink);
+    }
+    #r-tit b { color: var(--amber); }
+    /* Panel 1: plan IFR bajo mínimos VFR */
+    #r-p1 {
+      position: absolute; left: 140px; top: 540px; width: 640px; height: 230px;
+      background: var(--panel); border: 3px solid var(--panel-edge); border-radius: 14px;
+    }
+    #r-p1 svg { position: absolute; left: 14px; top: 14px; width: 260px; height: 196px; }
+    #r-p1-num { position: absolute; left: 290px; top: 22px; font-family: var(--font-mono); font-size: 28px; color: var(--cyan); }
+    #r-p1-a {
+      position: absolute; left: 290px; top: 60px; width: 330px;
+      font-family: var(--font-display); font-weight: 700; font-size: 50px; color: var(--amber);
+    }
+    #r-p1-b {
+      position: absolute; left: 290px; top: 124px; width: 330px;
+      font-family: var(--font-body); font-size: 30px; line-height: 1.25; color: var(--ink);
+    }
+    /* Panel 2: perfil Clase A */
+    #r-p2 { position: absolute; left: 140px; top: 800px; width: 640px; height: 280px; }
+    #r-p2 svg { position: absolute; left: 0; top: 0; width: 640px; height: 280px; }
+    #r-p2-num { position: absolute; left: 0; top: 0; font-family: var(--font-mono); font-size: 28px; color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="requisitos" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-tit">¿Cuándo es <b>obligatoria</b>?</div>
+
+      <div id="r-p1">
+        <svg viewBox="0 0 260 196">
+          <defs><filter id="r-blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9" /></filter></defs>
+          <g id="r-avion" fill="var(--ink)">
+            <path d="M20,104 L92,98 L104,84 L112,84 L108,98 L132,98 Q142,100 132,104 L108,106 L112,120 L104,120 L92,106 Z" />
+          </g>
+          <g id="r-nube" filter="url(#r-blur)" fill="#c9d4da">
+            <ellipse cx="190" cy="100" rx="70" ry="52" />
+            <ellipse cx="150" cy="120" rx="60" ry="40" />
+            <ellipse cx="215" cy="70" rx="45" ry="34" />
+          </g>
+          <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28">
+            <text id="r-imc" x="168" y="186" fill="var(--amber)">IMC</text>
+          </g>
+        </svg>
+        <div id="r-p1-num">CASO 1</div>
+        <div id="r-p1-a">PLAN IFR</div>
+        <div id="r-p1-b">en condiciones inferiores a los mínimos VFR</div>
+      </div>
+
+      <div id="r-p2">
+        <svg viewBox="0 0 640 280">
+          <!-- eje vertical de altitud (esquemático, sin escala) -->
+          <line x1="190" y1="30" x2="190" y2="262" stroke="var(--ink-dim)" stroke-width="3" />
+          <line x1="190" y1="262" x2="636" y2="262" stroke="var(--earth)" stroke-width="6" />
+          <g font-family="JetBrains Mono, monospace" font-size="28" fill="var(--ink-dim)" text-anchor="end">
+            <text x="176" y="76">FL 600</text>
+            <text x="176" y="214">18 000 ft</text>
+            <text x="176" y="270">SFC</text>
+          </g>
+          <g stroke="var(--ink-dim)" stroke-width="3">
+            <line x1="182" y1="66" x2="198" y2="66" />
+            <line x1="182" y1="204" x2="198" y2="204" />
+          </g>
+          <rect id="r-banda" x="200" y="66" width="436" height="138" fill="var(--class-a)" fill-opacity="0.22" stroke="var(--class-a)" stroke-width="3" />
+          <g id="r-banda-txt">
+            <text x="226" y="128" font-family="Oswald, sans-serif" font-weight="700" font-size="54" fill="var(--ink)">CLASE A</text>
+            <text x="226" y="174" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">SOLO IFR</text>
+          </g>
+        </svg>
+        <div id="r-p2-num">CASO 2</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"p1":"plan-0.25","nube":"bajo-0.05","imc":"visuales+0.3","p2":"todo-0.2","banda":"clase-0.3","bandatxt":"clase+0.05"};
+    const T = {"p1": 0.81, "nube": 1.926, "imc": 3.037, "p2": 3.453, "banda": 4.102, "bandatxt": 4.452, "dur": 6.0, "fin": 5.67};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    // plan IFR
+    tl.fromTo("#r-p1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.p1);
+    tl.fromTo("#r-avion", { x: -40 }, { x: 40, duration: T.p2 - T.p1, ease: "none" }, T.p1);
+    // bajo los mínimos visuales: la nube se cierra
+    tl.fromTo("#r-nube", { opacity: 0.25, scale: 0.85, svgOrigin: "190 100" }, { opacity: 0.95, scale: 1.15, svgOrigin: "190 100", duration: 1.2, ease: "power2.inOut" }, T.nube);
+    tl.fromTo("#r-imc", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.imc);
+    // en todo vuelo en espacio aéreo clase A
+    tl.fromTo("#r-p2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.p2);
+    tl.fromTo("#r-banda", { scaleY: 0, svgOrigin: "418 204" }, { scaleY: 1, svgOrigin: "418 204", duration: 0.5, ease: "power3.out" }, T.banda);
+    tl.fromTo("#r-banda-txt", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.bandatxt);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["requisitos"] = tl;
+  </script>
+</template>

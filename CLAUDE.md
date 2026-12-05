@@ -1,0 +1,209 @@
+# Serie educativa: Vuelo por Instrumentos (FAA-H-8083-15B) — reglas permanentes
+
+Proyecto HyperFrames para producir una serie secuencial en **español** basada en el
+*Instrument Flying Handbook* de la FAA (`../curso-vuelo-instrumentos.pdf`, 371 págs.).
+Índice de episodios aprobado/propuesto: [EPISODIOS.md](EPISODIOS.md).
+
+> Reglas técnicas de HyperFrames (contrato de render, CLI, lint): ver [AGENTS.md](AGENTS.md)
+> y cargar siempre el skill `/hyperframes` antes de crear o editar composiciones.
+
+## 1. Orden y fidelidad al manual
+
+- Seguir **el orden exacto** de capítulos y subtemas del índice del manual. Un episodio = un
+  subtema (o un grupo pequeño de subtemas contiguos). Nunca saltar ni reordenar.
+- Cada episodio cita su origen en pantalla: `Cap. N · Sección · pág. N-NN`.
+- El manual es la edición 2012. Cuando un dato esté desactualizado, usar el término vigente
+  y marcarlo en pantalla con la etiqueta **ACTUALIZACIÓN** (ej.: A/FD → *Chart Supplement*;
+  PTS → *ACS*; AeroNav Products → *FAA AIS*; NOTAM = *Notice to Air Missions*; LORAN y TWEB
+  ya no existen). Verificar en internet (FAA/eCFR/AIM) cualquier cifra regulatoria antes de
+  guionizarla.
+- Cifras, altitudes y siglas: exactas como en el manual/regulación. Siglas en inglés con su
+  traducción la primera vez: "MEA (altitud mínima en ruta)".
+
+## 2. Formato universal 9:16
+
+- **1080×1920, 30 fps**, MP4 H.264 + AAC, listo para YouTube Shorts, TikTok, Instagram Reels y
+  Facebook Reels **sin recortes**.
+- **Duración natural, sin mínimo (desde EP06)**: no hay duración mínima ni franja de 60–90 s.
+  Cada episodio dura lo que el tema necesita para explicarse con calma, claridad y profundidad
+  técnica real, con un **único tope de 3 minutos (180 s)** contando el cierre, para mantener la
+  compatibilidad con TikTok, YouTube Shorts, Instagram Reels y Facebook Reels. Con Alonso a
+  ritmo natural (≈ 2,1–2,3 palabras/s) el tope equivale a ≈ 380 palabras de guion. La duración
+  se regula con el texto, **nunca acelerando la voz** (`--velocidad` entre +0 % y +5 % como
+  máximo) y **nunca cortando explicaciones**: si un subtema no cabe en 180 s, se divide en dos
+  episodios. Verificar la duración con ffprobe antes de entregar.
+- **Cita de fuente única (obligatoria)**: en el cierre (en pantalla, ≥ 28 px, visible al menos 4 s,
+  dentro de la zona segura) y en el `.txt` de publicación va siempre, textualmente, esta cita:
+  `Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.`
+  **No se añaden notas sobre diferencias entre países**, autoridades locales ni marco OACI
+  como aclaración normativa (ni en narración, ni en pantalla, ni en el `.txt`). Mencionar la OACI
+  sí está permitido cuando es contenido del propio manual (p. ej., la clasificación A–G).
+- **Cierre (obligatorio)**: el último bloque de cada episodio (en pantalla **y** narrado con voz
+  natural) y el `.txt` de publicación incluyen siempre, textualmente:
+  `Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.`
+  **No se menciona Hotmart** ni ninguna otra plataforma de venta, ni en el video ni en el `.txt`.
+  Durante ese bloque no se muestran subtítulos (el texto ya está en pantalla).
+  En el **episodio inicial de cada capítulo nuevo**, antes del llamado, se enumeran brevemente
+  **3 temas avanzados** de ese capítulo que formarán parte del programa completo.
+- **Zona segura**: todo texto e información clave dentro de y 288–1248 px, x 120–888 px
+  (x ≤ 780 px por debajo de y 840 por el riel de botones de TikTok). Fuera de ella solo
+  textura/decoración. `npx hyperframes check` lo valida (`outside_safe_zone`).
+- Fotograma 0 = miniatura y gancho: título del episodio o el diagrama clave ya visible.
+  Nunca negro, nunca solo un logo.
+- Texto mínimo 28 px; títulos ≥ 72 px; máx. ~6 palabras por línea en afirmaciones.
+- **Identidad de marca flyhnd / FlyWithMe (obligatoria)**: el emblema oficial es
+  `../logo.jpg` (parche circular "FLY WITH ME" con helicóptero y alas), copiado en
+  `assets/brand/logo.jpg` de la base y de cada episodio (HyperFrames solo resuelve rutas locales
+  `assets/...`). Se recorta al círculo con `clip-path: circle()` (el JPG trae fondo blanco) y
+  nunca se deforma, recolorea ni se le añaden filtros.
+  - **Marca de agua** en todo el video: emblema de 48 px en la esquina superior izquierda del
+    marco HUD, delante de la etiqueta de serie, sin tapar textos ni instrumentos.
+  - **Cierre**: emblema nítido (≥ 96 px) junto al texto `flyhnd / FlyWithMe · @flyhnd`
+    (≥ 28 px), visible al menos 4 s, dentro de la zona segura.
+
+## 3. Estética: cabina técnica oscura
+
+- Tokens definidos **una sola vez** en `:root` de `index.html` (fondo `--ground #05080b`,
+  paneles, tinta, y colores de aviónica). No inventar colores fuera de los tokens; si hace falta
+  un color nuevo (p. ej. los de una carta real), se añade primero como token.
+- **Paleta más colorida (desde EP06)**: sobre la base oscura, usar una paleta más viva y
+  contrastada (rellenos saturados, degradados de cielo/terreno, acentos de color por capa),
+  sin romper la convención de color de aviónica de abajo.
+- Convención de color glass cockpit: **cian** = valores seleccionados/referencias,
+  **magenta** = curso/navegación activa, **verde** = activo/correcto, **ámbar** = precaución
+  y cifras clave, **rojo** = prohibido/advertencia.
+- Clases de espacio aéreo con colores fijos en toda la serie: `--class-a` … `--class-g`.
+- Tipografías incluidas: **Oswald** (títulos, mayúsculas), **Inter** (texto),
+  **JetBrains Mono** (lecturas, cifras, frecuencias, altitudes).
+- Elementos recurrentes: retícula técnica tenue, marco HUD con esquinas cian sobre la zona
+  segura, chip ámbar `EP NN`, etiqueta de sección del manual en mono gris.
+
+## 4. Gráficos según el tipo de tema
+
+**A) Episodios normativos, de espacio aéreo, cartas y procedimientos** (Introducción,
+Cap. 1, Cap. 2, partes regulatorias):
+- Diagramas aeronáuticos animados en **SVG inline** construidos a mano (no imágenes rasterizadas).
+- **Perfiles verticales** de clases de espacio aéreo (corte lateral con escala de altitud en
+  pies MSL/AGL y FL), plantas cenitales de rutas/aerovías, esquemas de cartas (plan view,
+  profile view, mínimos) redibujados de forma limpia.
+- Construir el diagrama por capas en sincronía con la narración (aparece cada capa cuando la
+  voz la nombra) y resaltar en ámbar la cifra que se está diciendo.
+- **Recursos reales de cartas OACI/FAA (desde EP06)**: siempre que el tema lo amerite, incluir
+  ejemplos prácticos sobre segmentos visuales **fieles a cartas reales** (en ruta, aproximación,
+  descenso, STAR/SID, Chart Supplement u otras publicaciones oficiales FAA/OACI), respetando sus
+  símbolos, tipografía, códigos y colores reales, para que el espectador se familiarice con las
+  publicaciones auténticas. Se redibujan en SVG (no capturas rasterizadas) e indican la carta o
+  publicación de referencia; si el dato no es vigente o es un ejemplo, se rotula como tal.
+
+**B) Episodios de maniobras o instrumentos de vuelo** (Cap. 4 en adelante: instrumentos,
+actitud, virajes, ascensos, aproximaciones, recuperaciones):
+- **Pantalla dividida vertical**: arriba la **aeronave animada** desde el ángulo más exacto
+  para la maniobra; abajo los **instrumentos reaccionando en sincronía** (mismo valor de
+  cabeceo/alabeo/rumbo/altitud/velocidad en el mismo fotograma, derivados de una sola
+  función de estado del vuelo).
+  - Lateral: cabeceo, ascensos, descensos, cambios de velocidad, planeo.
+  - Frontal o trasero: alabeo, virajes, coordinación (bola), virajes estándar.
+  - Superior (cenital): trayectorias, rumbos, esperas (holding), interceptaciones, arcos DME.
+- Instrumentos estilo "six-pack" o PFD según el contexto del capítulo; solo los relevantes
+  a la maniobra, el resto atenuado.
+- Se mantienen los dibujos vectoriales de aeronave e instrumentos en los temas de actitud o
+  maniobras; cuando ayude, se combinan con segmentos de cartas reales (regla A) y con la paleta
+  más colorida de la sección 3.
+
+**C) Ala rotativa y ala fija**: en los capítulos de instrumentos y maniobras, integrar
+ejemplos y perspectivas de **helicóptero y de avión** según el manual de la FAA (diferencias
+de instrumentos, actitud, potencia, velocidades y técnicas que el manual señale para cada
+tipo). Cuando el manual no distinga, decirlo y no inventar diferencias.
+
+## 5. Narración y audio
+
+- Voz en off generada con **Python + edge-tts** usando `tools/narracion.py`
+  (voz por defecto `es-US-AlonsoNeural`, elegida por su tono cálido y natural; alternativa `es-CO-GonzaloNeural`; cambiar solo con `--voz`).
+- **Voz continua, fluida y natural (cero cortes)**: toda la narración del episodio se sintetiza
+  en **una sola llamada de edge-tts, un único bloque de audio continuo**. Las pausas salen de la
+  puntuación natural del texto (comas, puntos, dos puntos); **nunca** se sintetizan frases o
+  escenas por separado ni se concatenan fragmentos. Los `## escena` del guion solo marcan dónde
+  empieza cada escena en las marcas de tiempo; no generan silencios ni cortes.
+- **Parámetros de voz natural**: por defecto `rate="+2%"` (`--velocidad +2%`) y un tono
+  ligeramente más grave y cálido `pitch="-2Hz"` (`--tono -2Hz`), siempre en un único bloque
+  continuo de audio. El rango permitido de velocidad sigue siendo **+0 % a +5 %** como máximo,
+  con locución pausada y clara. Si el episodio supera 180 s, se ajusta el texto (o se divide el
+  episodio), nunca la velocidad.
+
+### Redacción fonética del guion (para que edge-tts suene natural, sin pausas mecánicas)
+
+1. **Estilo conversacional**: la narración se redacta en **párrafos fluidos**, como hablaría
+   un instructor de vuelo real explicándole algo a su alumno. Nada de frases telegráficas
+   ni de listas recitadas, y sin comas innecesarias (cada coma es una micropausa de la voz).
+   Cada episodio **empieza con una pregunta o gancho natural** escrito con signos `¿…?` para
+   que la voz tome entonación expresiva (ej.: "¿Qué pasa cuando entras en una nube y
+   desaparece el horizonte?").
+2. **Guion fonético separado del texto visual**: hay dos versiones del mismo contenido.
+   - **Texto en pantalla** (escenas, subtítulos, `.txt` de publicación): limpio y técnico,
+     con las siglas y cifras reales: "FAA", "IFR", "OACI", "18,000 ft", "6-6-HIT".
+   - **Guion para edge-tts** (`guion/EPNN_narracion.txt`): adaptado fonéticamente para una
+     lectura fluida en español: "la efe a a", "vuelo i efe erre", "la oaci",
+     "dieciocho mil pies", "regla seis seis hit".
+   Nunca se manda a edge-tts una sigla o cifra que pueda leer mal, y nunca se muestra en
+   pantalla la forma fonética. `tools/subtitulos.py` convierte la forma fonética a la escrita
+   (tabla `SUSTITUCIONES`): cada sigla o cifra nueva que se pronuncie en un guion se añade ahí.
+- El guion vive en `guion/EPNN_narracion.txt`; líneas con `#` = notas de dirección (no se leen).
+- El script produce `assets/audio/narracion.mp3` y `narracion.tiempos.json` (marcas por
+  palabra): **animar en base a esas marcas**, no a tiempos inventados.
+- La narración se monta como `<audio id="narracion">` en `index.html` y queda **mezclada en el
+  MP4 final** al renderizar. La duración del video = duración de la voz + ~1,5 s de cierre.
+- Subtítulos quemados opcionales en la franja inferior de la zona segura (muchos ven sin sonido).
+- Música ambiental muy suave bajo la voz (≈ -22 dB) y SFX sutiles de interfaz solo si no
+  compiten con la narración.
+- Números en el guion escritos como se pronuncian si edge-tts los lee mal
+  ("dieciocho mil pies", "FL seiscientos" → "nivel de vuelo seiscientos").
+
+## 6. Estructura y flujo de trabajo
+
+```
+index.html                 base: tokens + escena de portada (plantilla de la serie)
+compositions/              escenas reutilizables (portada, …)
+episodios/EPNN-slug/       un proyecto HyperFrames por episodio (copia de la base)
+guion/                     guiones de narración
+tools/narracion.py         TTS con edge-tts
+tools/nuevo_episodio.py    crea episodios/EPNN-slug a partir de la base
+renders/                   MP4 finales: EPNN-slug.mp4
+```
+
+1. Crear episodio: `python tools/nuevo_episodio.py 01 introduccion`.
+2. Guion (fiel al manual, extensión natural, máx. 180 s incluido el cierre) → aprobación del usuario.
+3. Narración con `tools/narracion.py` → animación sincronizada con los tiempos.
+4. `npx hyperframes check --json` sin errores + snapshots revisados.
+5. Previsualizar y **renderizar solo cuando el usuario lo apruebe**.
+6. **Archivo listo para publicar (obligatorio en cada render)**: junto a `renders/EPNN-slug.mp4`
+   guardar `renders/EPNN-post.txt`.
+   - **Solo texto final limpio, listo para copiar y pegar** tal cual en TikTok / Reels / Shorts:
+     **sin encabezados** (nada de "TÍTULO SUGERIDO", "DESCRIPCIÓN", "HASHTAGS", "FUENTE"…),
+     **sin títulos alternativos**, **sin líneas separadoras** (`────`, `---`, `===`), sin datos
+     técnicos del archivo (resolución, fps, duración, voz) y sin notas internas. Los párrafos se
+     separan solo con una línea en blanco. Los datos técnicos y de revisión van en
+     `episodios/EPNN-slug/REVIEW.md`, nunca en el `.txt`.
+   - Contenido, en este orden y como párrafos de texto corrido:
+     1. **título** en una sola línea (≤ 70 caracteres, válido para Shorts/TikTok/Reels),
+     2. **descripción** breve (2–3 frases); si hay una **ACTUALIZACIÓN**, va aquí en una frase,
+     3. la **cita de fuente única** textual (regla de la sección 2):
+        `Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.`
+        (sin notas sobre diferencias entre países),
+     4. la **nota educativa breve**, textual:
+        `Material de apoyo teórico con fines educativos. No sustituye la instrucción de un instructor de vuelo certificado.`,
+     5. el **llamado a la acción** textual, sin mencionar Hotmart (regla de la sección 2):
+        `Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.`,
+     6. la **firma** `flyhnd / FlyWithMe · @flyhnd`,
+     7. al final, el **bloque de hashtags (12–15 en total)** que combina vuelo instrumental,
+        aviación y helicópteros en español e inglés. Base fija: #VueloPorInstrumentos #IFR
+        #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining
+        #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica,
+        más 1–2 hashtags específicos del tema del episodio (máx. 15).
+
+## 7. Sincronización por anclas
+
+Las animaciones no usan segundos escritos a mano: cada escena declara
+`const ANCLAS = {...}` (nombre → palabra del guion, p. ej. `"vor"`, `"seis@2"`, `"clase+0.2"`)
+y `tools/sincronizar.py episodios/EPNN-slug` calcula `const T = {...}`, los `data-start` /
+`data-duration` de cada escena, la duración total y el audio en `index.html`. Tras regenerar la
+voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.

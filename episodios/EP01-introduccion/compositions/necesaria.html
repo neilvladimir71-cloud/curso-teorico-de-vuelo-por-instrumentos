@@ -1,0 +1,146 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-pregunta {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 62px; line-height: 1.05;
+      text-transform: uppercase; color: var(--ink);
+    }
+    #n-pregunta b { color: var(--amber); font-weight: 700; }
+    #n-eje { position: absolute; left: 194px; top: 600px; width: 3px; height: 340px; background: var(--panel-edge); transform-origin: 50% 0; }
+    .n-fila { position: absolute; left: 150px; width: 630px; height: 100px; }
+    #n-f1 { top: 556px; } #n-f2 { top: 666px; } #n-f3 { top: 776px; } #n-f4 { top: 886px; }
+    .n-ico {
+      position: absolute; left: 0; top: 5px; width: 90px; height: 90px;
+      background: var(--panel); border: 3px solid var(--panel-edge); border-radius: 12px;
+    }
+    .n-ico svg { position: absolute; left: 0; top: 0; width: 84px; height: 84px; }
+    .n-tit {
+      position: absolute; left: 112px; top: 6px; width: 518px;
+      font-family: var(--font-display); font-weight: 700; font-size: 40px; line-height: 1.1; color: var(--ink);
+    }
+    .n-sub {
+      position: absolute; left: 112px; top: 58px; width: 518px;
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim);
+    }
+    .n-hl { color: var(--ink); }
+    /* Cadena de navegación */
+    #n-nav-tit {
+      position: absolute; left: 150px; top: 990px; width: 630px;
+      font-family: var(--font-mono); font-size: 28px; color: var(--magenta); letter-spacing: 0.04em;
+    }
+    .n-chip {
+      position: absolute; top: 1034px; width: 116px; height: 52px;
+      border: 3px solid var(--panel-edge); background: var(--panel); border-radius: 8px;
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ink-dim);
+      text-align: center; line-height: 46px;
+    }
+    #n-c1 { left: 150px; } #n-c2 { left: 276px; } #n-c3 { left: 402px; } #n-c4 { left: 528px; } #n-c5 { left: 654px; }
+  </style>
+
+  <div id="root" data-composition-id="necesaria" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-pregunta">¿Es <b>necesaria</b> la habilitación?</div>
+      <div id="n-eje" data-layout-ignore></div>
+
+      <!-- 1 · Referencias naturales -->
+      <div id="n-f1" class="n-fila">
+        <div class="n-ico">
+          <svg viewBox="0 0 84 84">
+            <path d="M14,52 L70,52" stroke="var(--ink)" stroke-width="4" />
+            <path d="M28,52 A14,14 0 0 1 56,52" fill="var(--amber)" />
+            <path d="M42,24 L42,30 M24,32 L28,36 M60,32 L56,36" stroke="var(--amber)" stroke-width="3" />
+          </svg>
+        </div>
+        <div class="n-tit"><span id="n-w1">VISTA</span> · <span id="n-w2">SONIDO</span> · <span id="n-w3">TACTO</span></div>
+        <div class="n-sub">horizonte natural</div>
+      </div>
+
+      <!-- 2 · Hilo en el montante -->
+      <div id="n-f2" class="n-fila">
+        <div class="n-ico">
+          <svg viewBox="0 0 84 84">
+            <path d="M10,20 L74,20" stroke="var(--ink-dim)" stroke-width="6" />
+            <path d="M18,74 L58,20" stroke="var(--ink)" stroke-width="5" />
+            <path id="n-hilo" d="M38,47 Q48,50 54,47 T70,47" stroke="var(--red)" stroke-width="3" fill="none" />
+          </svg>
+        </div>
+        <div class="n-tit">HILO EN EL MONTANTE</div>
+        <div class="n-sub">primer indicador de derrape</div>
+      </div>
+
+      <!-- 3 · Aguja, bola y velocidad -->
+      <div id="n-f3" class="n-fila">
+        <div class="n-ico">
+          <svg viewBox="0 0 84 84">
+            <circle cx="42" cy="38" r="26" fill="none" stroke="var(--ink-dim)" stroke-width="3" />
+            <path id="n-aguja" d="M42,38 L42,16" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" />
+            <rect x="20" y="68" width="44" height="12" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="2" />
+            <circle id="n-bola" cx="42" cy="74" r="5" fill="var(--ink)" />
+          </svg>
+        </div>
+        <div class="n-tit"><span id="n-w4">AGUJA</span> · <span id="n-w5">BOLA</span> · <span id="n-w6">VELOCIDAD</span></div>
+        <div class="n-sub">instrumentos básicos</div>
+      </div>
+
+      <!-- 4 · Pantallas electrónicas -->
+      <div id="n-f4" class="n-fila">
+        <div class="n-ico">
+          <svg viewBox="0 0 84 84">
+            <rect x="8" y="14" width="68" height="56" rx="4" fill="#000" stroke="var(--ink-dim)" stroke-width="2" />
+            <rect x="22" y="18" width="40" height="24" fill="var(--sky)" />
+            <rect x="22" y="42" width="40" height="24" fill="var(--earth)" />
+            <rect x="11" y="20" width="9" height="44" fill="#111a22" stroke="var(--cyan)" stroke-width="1" />
+            <rect x="64" y="20" width="9" height="44" fill="#111a22" stroke="var(--cyan)" stroke-width="1" />
+            <path d="M30,42 L38,42 M46,42 L54,42" stroke="var(--amber)" stroke-width="3" />
+          </svg>
+        </div>
+        <div class="n-tit">PANTALLAS EFIS</div>
+        <div class="n-sub">sistemas electrónicos · FMS</div>
+      </div>
+
+      <!-- Navegación -->
+      <div id="n-nav-tit">NAVEGACIÓN ──────────────▶</div>
+      <div id="n-c1" class="n-chip">ESTIMA</div>
+      <div id="n-c2" class="n-chip">VOR</div>
+      <div id="n-c3" class="n-chip">DME</div>
+      <div id="n-c4" class="n-chip">ILS</div>
+      <div id="n-c5" class="n-chip">GPS</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"f1":"se-0.1","vista":"vista","sonido":"sonido","tacto":"tacto","f2":"luego-0.1","f3":"aguja-0.25","aguja":"aguja","bola":"bola","velocidad":"velocidad","f4":"hoy-0.1","nav":"pantallas-0.1","estima":"pantallas+0.2","vor":"pantallas+0.4","dme":"pantallas+0.6","ils":"ge-0.2","gps":"ge"};
+    const T = {"f1": 0.258, "vista": 1.042, "sonido": 1.687, "tacto": 2.164, "f2": 2.8, "f3": 3.114, "aguja": 3.364, "bola": 4.086, "velocidad": 4.422, "f4": 5.289, "nav": 5.663, "estima": 5.963, "vor": 6.163, "dme": 6.363, "ils": 6.299, "gps": 6.499, "dur": 8.17, "fin": 7.84};
+    const tl = gsap.timeline({ paused: true });
+    const fila = (sel, t) =>
+      tl.fromTo(sel, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, t);
+    const resalta = (sel, t) => tl.fromTo(sel, { color: "#8a9ea9" }, { color: "#ffb020", duration: 0.15 }, t);
+
+    tl.fromTo("#n-pregunta", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#n-eje", { scaleY: 0 }, { scaleY: 1, duration: T.f4 - T.f1 + 0.4, ease: "none" }, T.f1);
+    // vista, sonido y tacto
+    fila("#n-f1", T.f1);
+    resalta("#n-w1", T.vista); resalta("#n-w2", T.sonido); resalta("#n-w3", T.tacto);
+    // el hilo en el montante
+    fila("#n-f2", T.f2);
+    tl.fromTo("#n-hilo", { rotation: -14, svgOrigin: "38 47" }, { rotation: 10, svgOrigin: "38 47", duration: 0.45, ease: "sine.inOut", repeat: 7, yoyo: true }, T.f2 + 0.2);
+    // aguja, bola y velocidad
+    fila("#n-f3", T.f3);
+    resalta("#n-w4", T.aguja); resalta("#n-w5", T.bola); resalta("#n-w6", T.velocidad);
+    tl.fromTo("#n-aguja", { rotation: 0, svgOrigin: "42 38" }, { rotation: 28, svgOrigin: "42 38", duration: 0.7, ease: "power2.inOut" }, T.aguja);
+    tl.fromTo("#n-bola", { x: 0 }, { x: 6, duration: 0.7, ease: "power2.inOut" }, T.bola);
+    // las pantallas electrónicas
+    fila("#n-f4", T.f4);
+    // navegación: estima → VOR → DME → ILS → GPS
+    tl.to(["#n-f1", "#n-f2", "#n-f3"], { opacity: 0.35, duration: 0.35 }, T.nav);
+    tl.fromTo("#n-nav-tit", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, T.nav);
+    [["#n-c1", T.estima], ["#n-c2", T.vor], ["#n-c3", T.dme], ["#n-c4", T.ils], ["#n-c5", T.gps]].forEach(([c, t]) => {
+      tl.fromTo(c, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.22, ease: "back.out(2)" }, t - 0.1);
+      tl.to(c, { color: "#e9f1f5", borderColor: "#ff3df0", duration: 0.15 }, t);
+    });
+    tl.to("#n-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["necesaria"] = tl;
+  </script>
+</template>

@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-chip {
+      position: absolute; left: 140px; top: 392px; padding: 2px 12px; background: var(--amber);
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ground);
+    }
+    #a-tit {
+      position: absolute; left: 140px; top: 446px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 60px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    .a-card {
+      position: absolute; left: 140px; width: 640px; height: 160px; padding: 20px 20px 0 128px;
+      border: 3px solid var(--panel-edge); border-left: 8px solid var(--amber); border-radius: 12px; background: var(--panel);
+    }
+    #a-c1 { top: 540px; } #a-c2 { top: 716px; } #a-c3 { top: 892px; }
+    .a-num { position: absolute; left: 20px; top: 26px; font-family: var(--font-display); font-weight: 700; font-size: 80px; line-height: 1; color: var(--amber); }
+    .a-t { font-family: var(--font-display); font-weight: 700; font-size: 40px; line-height: 1.05; color: var(--ink); text-transform: uppercase; }
+    .a-s { margin-top: 10px; font-family: var(--font-mono); font-size: 28px; color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="avanzado" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip">PROGRAMA COMPLETO · PRÓXIMAMENTE</div>
+      <div id="a-tit">3 temas avanzados</div>
+      <div id="a-c1" class="a-card"><div class="a-num">01</div><div class="a-t">Cartas RNAV y mínimos LPV</div><div class="a-s">LNAV · LNAV/VNAV · LPV</div></div>
+      <div id="a-c2" class="a-card"><div class="a-num">02</div><div class="a-t">Salidas y llegadas normalizadas</div><div class="a-s">ODP · SID · STAR · TAA</div></div>
+      <div id="a-c3" class="a-card"><div class="a-num">03</div><div class="a-t">Planificación de altitudes en ruta</div><div class="a-s">MEA · MOCA · MRA · MCA · MAA</div></div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"prog":"programa-0.15","tres":"tres-0.1","c1":"cartas-0.1","c2":"salidas-0.1","c3":"planificación-0.1"};
+    const T = {"prog": 0.277, "tres": 2.391, "c1": 4.016, "c2": 6.661, "c3": 8.944, "dur": 11.95, "fin": 11.62};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, T.prog);
+    tl.fromTo("#a-tit", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.tres);
+    [["#a-c1", T.c1], ["#a-c2", T.c2], ["#a-c3", T.c3]].forEach(([c, t]) => {
+      tl.fromTo(c, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, t);
+      tl.fromTo(c + " .a-num", { scale: 1.4 }, { scale: 1, duration: 0.3, ease: "power2.out" }, t);
+    });
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["avanzado"] = tl;
+  </script>
+</template>

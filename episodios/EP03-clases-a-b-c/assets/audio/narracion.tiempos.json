@@ -1,0 +1,1227 @@
+{
+ "duracion": 80.424,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 8.656,
+   "texto": "¿Sabías que seis letras ordenan el cielo? Episodio tres: clases de espacio aéreo, primera parte: A, B y C."
+  },
+  {
+   "id": "clasea",
+   "inicio": 9.559,
+   "fin": 23.62,
+   "texto": "La clase A va, en general, desde dieciocho mil pies sobre el nivel del mar hasta el nivel de vuelo seiscientos, incluso sobre el agua hasta doce millas de la costa. Salvo autorización, todos vuelan bajo reglas i efe erre."
+  },
+  {
+   "id": "claseb",
+   "inicio": 24.51,
+   "fin": 43.756,
+   "texto": "La clase B rodea los aeropuertos más transitados, desde la superficie hasta diez mil pies. Se diseña a medida, con una zona de superficie y dos o más capas, como un pastel de bodas invertido. Para entrar se requiere autorización del control de tránsito aéreo, y todos reciben separación."
+  },
+  {
+   "id": "clasec",
+   "inicio": 44.647,
+   "fin": 64.783,
+   "texto": "La clase C rodea aeropuertos con torre y radar de aproximación, desde la superficie hasta cuatro mil pies sobre el aeropuerto. Suele tener un círculo interior de cinco millas, otro exterior de diez entre mil doscientos y cuatro mil pies, y un área exterior. Antes de entrar establece comunicación por radio y mantenla."
+  },
+  {
+   "id": "cierre",
+   "inicio": 65.673,
+   "fin": 74.213,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: clases D, E y G."
+  },
+  {
+   "id": "cta",
+   "inicio": 74.226,
+   "fin": 79.528,
+   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Sabías",
+   "inicio": 0.102,
+   "fin": 0.643,
+   "escena": "gancho"
+  },
+  {
+   "texto": "que",
+   "inicio": 0.656,
+   "fin": 0.772,
+   "escena": "gancho"
+  },
+  {
+   "texto": "seis",
+   "inicio": 0.785,
+   "fin": 1.134,
+   "escena": "gancho"
+  },
+  {
+   "texto": "letras",
+   "inicio": 1.147,
+   "fin": 1.546,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ordenan",
+   "inicio": 1.559,
+   "fin": 2.024,
+   "escena": "gancho"
+  },
+  {
+   "texto": "el",
+   "inicio": 2.037,
+   "fin": 2.153,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cielo",
+   "inicio": 2.166,
+   "fin": 2.591,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 3.483,
+   "fin": 4.102,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tres",
+   "inicio": 4.115,
+   "fin": 4.515,
+   "escena": "gancho"
+  },
+  {
+   "texto": "clases",
+   "inicio": 4.812,
+   "fin": 5.212,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 5.224,
+   "fin": 5.302,
+   "escena": "gancho"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 5.315,
+   "fin": 5.779,
+   "escena": "gancho"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 5.792,
+   "fin": 6.205,
+   "escena": "gancho"
+  },
+  {
+   "texto": "primera",
+   "inicio": 6.476,
+   "fin": 6.876,
+   "escena": "gancho"
+  },
+  {
+   "texto": "parte",
+   "inicio": 6.889,
+   "fin": 7.327,
+   "escena": "gancho"
+  },
+  {
+   "texto": "A",
+   "inicio": 7.559,
+   "fin": 7.714,
+   "escena": "gancho"
+  },
+  {
+   "texto": "B",
+   "inicio": 7.985,
+   "fin": 8.166,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 8.179,
+   "fin": 8.295,
+   "escena": "gancho"
+  },
+  {
+   "texto": "C.",
+   "inicio": 8.308,
+   "fin": 8.656,
+   "escena": "gancho"
+  },
+  {
+   "texto": "La",
+   "inicio": 9.559,
+   "fin": 9.739,
+   "escena": "clasea"
+  },
+  {
+   "texto": "clase",
+   "inicio": 9.752,
+   "fin": 10.101,
+   "escena": "clasea"
+  },
+  {
+   "texto": "A",
+   "inicio": 10.114,
+   "fin": 10.139,
+   "escena": "clasea"
+  },
+  {
+   "texto": "va",
+   "inicio": 10.152,
+   "fin": 10.397,
+   "escena": "clasea"
+  },
+  {
+   "texto": "en",
+   "inicio": 10.604,
+   "fin": 10.758,
+   "escena": "clasea"
+  },
+  {
+   "texto": "general",
+   "inicio": 10.771,
+   "fin": 11.287,
+   "escena": "clasea"
+  },
+  {
+   "texto": "desde",
+   "inicio": 11.597,
+   "fin": 11.842,
+   "escena": "clasea"
+  },
+  {
+   "texto": "dieciocho",
+   "inicio": 11.855,
+   "fin": 12.371,
+   "escena": "clasea"
+  },
+  {
+   "texto": "mil",
+   "inicio": 12.384,
+   "fin": 12.603,
+   "escena": "clasea"
+  },
+  {
+   "texto": "pies",
+   "inicio": 12.616,
+   "fin": 12.861,
+   "escena": "clasea"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 12.874,
+   "fin": 13.145,
+   "escena": "clasea"
+  },
+  {
+   "texto": "el",
+   "inicio": 13.158,
+   "fin": 13.261,
+   "escena": "clasea"
+  },
+  {
+   "texto": "nivel",
+   "inicio": 13.274,
+   "fin": 13.584,
+   "escena": "clasea"
+  },
+  {
+   "texto": "del",
+   "inicio": 13.597,
+   "fin": 13.764,
+   "escena": "clasea"
+  },
+  {
+   "texto": "mar",
+   "inicio": 13.777,
+   "fin": 13.996,
+   "escena": "clasea"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 14.009,
+   "fin": 14.216,
+   "escena": "clasea"
+  },
+  {
+   "texto": "el",
+   "inicio": 14.229,
+   "fin": 14.306,
+   "escena": "clasea"
+  },
+  {
+   "texto": "nivel",
+   "inicio": 14.319,
+   "fin": 14.616,
+   "escena": "clasea"
+  },
+  {
+   "texto": "de",
+   "inicio": 14.629,
+   "fin": 14.719,
+   "escena": "clasea"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 14.732,
+   "fin": 14.99,
+   "escena": "clasea"
+  },
+  {
+   "texto": "seiscientos",
+   "inicio": 15.003,
+   "fin": 15.764,
+   "escena": "clasea"
+  },
+  {
+   "texto": "incluso",
+   "inicio": 16.022,
+   "fin": 16.499,
+   "escena": "clasea"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 16.512,
+   "fin": 16.834,
+   "escena": "clasea"
+  },
+  {
+   "texto": "el",
+   "inicio": 16.847,
+   "fin": 16.989,
+   "escena": "clasea"
+  },
+  {
+   "texto": "agua",
+   "inicio": 17.002,
+   "fin": 17.26,
+   "escena": "clasea"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 17.273,
+   "fin": 17.518,
+   "escena": "clasea"
+  },
+  {
+   "texto": "doce",
+   "inicio": 17.531,
+   "fin": 17.853,
+   "escena": "clasea"
+  },
+  {
+   "texto": "millas",
+   "inicio": 17.866,
+   "fin": 18.24,
+   "escena": "clasea"
+  },
+  {
+   "texto": "de",
+   "inicio": 18.253,
+   "fin": 18.331,
+   "escena": "clasea"
+  },
+  {
+   "texto": "la",
+   "inicio": 18.344,
+   "fin": 18.447,
+   "escena": "clasea"
+  },
+  {
+   "texto": "costa",
+   "inicio": 18.46,
+   "fin": 18.924,
+   "escena": "clasea"
+  },
+  {
+   "texto": "Salvo",
+   "inicio": 19.814,
+   "fin": 20.227,
+   "escena": "clasea"
+  },
+  {
+   "texto": "autorización",
+   "inicio": 20.24,
+   "fin": 21.014,
+   "escena": "clasea"
+  },
+  {
+   "texto": "todos",
+   "inicio": 21.298,
+   "fin": 21.646,
+   "escena": "clasea"
+  },
+  {
+   "texto": "vuelan",
+   "inicio": 21.659,
+   "fin": 21.956,
+   "escena": "clasea"
+  },
+  {
+   "texto": "bajo",
+   "inicio": 21.969,
+   "fin": 22.227,
+   "escena": "clasea"
+  },
+  {
+   "texto": "reglas",
+   "inicio": 22.239,
+   "fin": 22.768,
+   "escena": "clasea"
+  },
+  {
+   "texto": "i",
+   "inicio": 22.781,
+   "fin": 22.962,
+   "escena": "clasea"
+  },
+  {
+   "texto": "efe",
+   "inicio": 22.975,
+   "fin": 23.246,
+   "escena": "clasea"
+  },
+  {
+   "texto": "erre",
+   "inicio": 23.259,
+   "fin": 23.62,
+   "escena": "clasea"
+  },
+  {
+   "texto": "La",
+   "inicio": 24.51,
+   "fin": 24.69,
+   "escena": "claseb"
+  },
+  {
+   "texto": "clase",
+   "inicio": 24.703,
+   "fin": 25.026,
+   "escena": "claseb"
+  },
+  {
+   "texto": "B",
+   "inicio": 25.039,
+   "fin": 25.181,
+   "escena": "claseb"
+  },
+  {
+   "texto": "rodea",
+   "inicio": 25.194,
+   "fin": 25.555,
+   "escena": "claseb"
+  },
+  {
+   "texto": "los",
+   "inicio": 25.568,
+   "fin": 25.761,
+   "escena": "claseb"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 25.774,
+   "fin": 26.471,
+   "escena": "claseb"
+  },
+  {
+   "texto": "más",
+   "inicio": 26.483,
+   "fin": 26.69,
+   "escena": "claseb"
+  },
+  {
+   "texto": "transitados",
+   "inicio": 26.703,
+   "fin": 27.438,
+   "escena": "claseb"
+  },
+  {
+   "texto": "desde",
+   "inicio": 27.722,
+   "fin": 27.993,
+   "escena": "claseb"
+  },
+  {
+   "texto": "la",
+   "inicio": 28.006,
+   "fin": 28.096,
+   "escena": "claseb"
+  },
+  {
+   "texto": "superficie",
+   "inicio": 28.109,
+   "fin": 28.831,
+   "escena": "claseb"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 28.844,
+   "fin": 29.063,
+   "escena": "claseb"
+  },
+  {
+   "texto": "diez",
+   "inicio": 29.076,
+   "fin": 29.36,
+   "escena": "claseb"
+  },
+  {
+   "texto": "mil",
+   "inicio": 29.373,
+   "fin": 29.567,
+   "escena": "claseb"
+  },
+  {
+   "texto": "pies",
+   "inicio": 29.579,
+   "fin": 30.057,
+   "escena": "claseb"
+  },
+  {
+   "texto": "Se",
+   "inicio": 30.947,
+   "fin": 31.179,
+   "escena": "claseb"
+  },
+  {
+   "texto": "diseña",
+   "inicio": 31.192,
+   "fin": 31.656,
+   "escena": "claseb"
+  },
+  {
+   "texto": "a",
+   "inicio": 31.669,
+   "fin": 31.708,
+   "escena": "claseb"
+  },
+  {
+   "texto": "medida",
+   "inicio": 31.721,
+   "fin": 32.172,
+   "escena": "claseb"
+  },
+  {
+   "texto": "con",
+   "inicio": 32.43,
+   "fin": 32.611,
+   "escena": "claseb"
+  },
+  {
+   "texto": "una",
+   "inicio": 32.624,
+   "fin": 32.792,
+   "escena": "claseb"
+  },
+  {
+   "texto": "zona",
+   "inicio": 32.804,
+   "fin": 33.088,
+   "escena": "claseb"
+  },
+  {
+   "texto": "de",
+   "inicio": 33.101,
+   "fin": 33.217,
+   "escena": "claseb"
+  },
+  {
+   "texto": "superficie",
+   "inicio": 33.23,
+   "fin": 33.94,
+   "escena": "claseb"
+  },
+  {
+   "texto": "y",
+   "inicio": 33.953,
+   "fin": 34.03,
+   "escena": "claseb"
+  },
+  {
+   "texto": "dos",
+   "inicio": 34.043,
+   "fin": 34.327,
+   "escena": "claseb"
+  },
+  {
+   "texto": "o",
+   "inicio": 34.34,
+   "fin": 34.391,
+   "escena": "claseb"
+  },
+  {
+   "texto": "más",
+   "inicio": 34.404,
+   "fin": 34.649,
+   "escena": "claseb"
+  },
+  {
+   "texto": "capas",
+   "inicio": 34.662,
+   "fin": 35.139,
+   "escena": "claseb"
+  },
+  {
+   "texto": "como",
+   "inicio": 35.359,
+   "fin": 35.604,
+   "escena": "claseb"
+  },
+  {
+   "texto": "un",
+   "inicio": 35.617,
+   "fin": 35.771,
+   "escena": "claseb"
+  },
+  {
+   "texto": "pastel",
+   "inicio": 35.784,
+   "fin": 36.197,
+   "escena": "claseb"
+  },
+  {
+   "texto": "de",
+   "inicio": 36.21,
+   "fin": 36.287,
+   "escena": "claseb"
+  },
+  {
+   "texto": "bodas",
+   "inicio": 36.3,
+   "fin": 36.687,
+   "escena": "claseb"
+  },
+  {
+   "texto": "invertido",
+   "inicio": 36.7,
+   "fin": 37.332,
+   "escena": "claseb"
+  },
+  {
+   "texto": "Para",
+   "inicio": 38.222,
+   "fin": 38.455,
+   "escena": "claseb"
+  },
+  {
+   "texto": "entrar",
+   "inicio": 38.468,
+   "fin": 38.829,
+   "escena": "claseb"
+  },
+  {
+   "texto": "se",
+   "inicio": 38.842,
+   "fin": 38.983,
+   "escena": "claseb"
+  },
+  {
+   "texto": "requiere",
+   "inicio": 38.996,
+   "fin": 39.383,
+   "escena": "claseb"
+  },
+  {
+   "texto": "autorización",
+   "inicio": 39.396,
+   "fin": 40.093,
+   "escena": "claseb"
+  },
+  {
+   "texto": "del",
+   "inicio": 40.106,
+   "fin": 40.235,
+   "escena": "claseb"
+  },
+  {
+   "texto": "control",
+   "inicio": 40.248,
+   "fin": 40.648,
+   "escena": "claseb"
+  },
+  {
+   "texto": "de",
+   "inicio": 40.66,
+   "fin": 40.764,
+   "escena": "claseb"
+  },
+  {
+   "texto": "tránsito",
+   "inicio": 40.777,
+   "fin": 41.293,
+   "escena": "claseb"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 41.305,
+   "fin": 41.744,
+   "escena": "claseb"
+  },
+  {
+   "texto": "y",
+   "inicio": 42.028,
+   "fin": 42.144,
+   "escena": "claseb"
+  },
+  {
+   "texto": "todos",
+   "inicio": 42.157,
+   "fin": 42.544,
+   "escena": "claseb"
+  },
+  {
+   "texto": "reciben",
+   "inicio": 42.557,
+   "fin": 43.021,
+   "escena": "claseb"
+  },
+  {
+   "texto": "separación",
+   "inicio": 43.034,
+   "fin": 43.756,
+   "escena": "claseb"
+  },
+  {
+   "texto": "La",
+   "inicio": 44.647,
+   "fin": 44.814,
+   "escena": "clasec"
+  },
+  {
+   "texto": "clase",
+   "inicio": 44.827,
+   "fin": 45.163,
+   "escena": "clasec"
+  },
+  {
+   "texto": "C",
+   "inicio": 45.175,
+   "fin": 45.317,
+   "escena": "clasec"
+  },
+  {
+   "texto": "rodea",
+   "inicio": 45.33,
+   "fin": 45.717,
+   "escena": "clasec"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 45.73,
+   "fin": 46.44,
+   "escena": "clasec"
+  },
+  {
+   "texto": "con",
+   "inicio": 46.453,
+   "fin": 46.672,
+   "escena": "clasec"
+  },
+  {
+   "texto": "torre",
+   "inicio": 46.685,
+   "fin": 47.02,
+   "escena": "clasec"
+  },
+  {
+   "texto": "y",
+   "inicio": 47.033,
+   "fin": 47.123,
+   "escena": "clasec"
+  },
+  {
+   "texto": "radar",
+   "inicio": 47.136,
+   "fin": 47.484,
+   "escena": "clasec"
+  },
+  {
+   "texto": "de",
+   "inicio": 47.497,
+   "fin": 47.562,
+   "escena": "clasec"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 47.575,
+   "fin": 48.336,
+   "escena": "clasec"
+  },
+  {
+   "texto": "desde",
+   "inicio": 48.607,
+   "fin": 48.865,
+   "escena": "clasec"
+  },
+  {
+   "texto": "la",
+   "inicio": 48.878,
+   "fin": 48.968,
+   "escena": "clasec"
+  },
+  {
+   "texto": "superficie",
+   "inicio": 48.981,
+   "fin": 49.665,
+   "escena": "clasec"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 49.678,
+   "fin": 49.884,
+   "escena": "clasec"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 49.897,
+   "fin": 50.193,
+   "escena": "clasec"
+  },
+  {
+   "texto": "mil",
+   "inicio": 50.206,
+   "fin": 50.439,
+   "escena": "clasec"
+  },
+  {
+   "texto": "pies",
+   "inicio": 50.452,
+   "fin": 50.722,
+   "escena": "clasec"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 50.735,
+   "fin": 51.019,
+   "escena": "clasec"
+  },
+  {
+   "texto": "el",
+   "inicio": 51.032,
+   "fin": 51.148,
+   "escena": "clasec"
+  },
+  {
+   "texto": "aeropuerto",
+   "inicio": 51.161,
+   "fin": 51.896,
+   "escena": "clasec"
+  },
+  {
+   "texto": "Suele",
+   "inicio": 52.786,
+   "fin": 53.186,
+   "escena": "clasec"
+  },
+  {
+   "texto": "tener",
+   "inicio": 53.199,
+   "fin": 53.496,
+   "escena": "clasec"
+  },
+  {
+   "texto": "un",
+   "inicio": 53.509,
+   "fin": 53.612,
+   "escena": "clasec"
+  },
+  {
+   "texto": "círculo",
+   "inicio": 53.625,
+   "fin": 54.063,
+   "escena": "clasec"
+  },
+  {
+   "texto": "interior",
+   "inicio": 54.076,
+   "fin": 54.528,
+   "escena": "clasec"
+  },
+  {
+   "texto": "de",
+   "inicio": 54.541,
+   "fin": 54.644,
+   "escena": "clasec"
+  },
+  {
+   "texto": "cinco",
+   "inicio": 54.657,
+   "fin": 55.018,
+   "escena": "clasec"
+  },
+  {
+   "texto": "millas",
+   "inicio": 55.031,
+   "fin": 55.47,
+   "escena": "clasec"
+  },
+  {
+   "texto": "otro",
+   "inicio": 55.74,
+   "fin": 55.947,
+   "escena": "clasec"
+  },
+  {
+   "texto": "exterior",
+   "inicio": 55.96,
+   "fin": 56.45,
+   "escena": "clasec"
+  },
+  {
+   "texto": "de",
+   "inicio": 56.463,
+   "fin": 56.553,
+   "escena": "clasec"
+  },
+  {
+   "texto": "diez",
+   "inicio": 56.566,
+   "fin": 56.863,
+   "escena": "clasec"
+  },
+  {
+   "texto": "entre",
+   "inicio": 56.876,
+   "fin": 57.147,
+   "escena": "clasec"
+  },
+  {
+   "texto": "mil",
+   "inicio": 57.159,
+   "fin": 57.353,
+   "escena": "clasec"
+  },
+  {
+   "texto": "doscientos",
+   "inicio": 57.366,
+   "fin": 58.011,
+   "escena": "clasec"
+  },
+  {
+   "texto": "y",
+   "inicio": 58.024,
+   "fin": 58.101,
+   "escena": "clasec"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 58.114,
+   "fin": 58.424,
+   "escena": "clasec"
+  },
+  {
+   "texto": "mil",
+   "inicio": 58.437,
+   "fin": 58.656,
+   "escena": "clasec"
+  },
+  {
+   "texto": "pies",
+   "inicio": 58.669,
+   "fin": 59.043,
+   "escena": "clasec"
+  },
+  {
+   "texto": "y",
+   "inicio": 59.275,
+   "fin": 59.391,
+   "escena": "clasec"
+  },
+  {
+   "texto": "un",
+   "inicio": 59.404,
+   "fin": 59.585,
+   "escena": "clasec"
+  },
+  {
+   "texto": "área",
+   "inicio": 59.598,
+   "fin": 59.868,
+   "escena": "clasec"
+  },
+  {
+   "texto": "exterior",
+   "inicio": 59.881,
+   "fin": 60.539,
+   "escena": "clasec"
+  },
+  {
+   "texto": "Antes",
+   "inicio": 61.429,
+   "fin": 61.816,
+   "escena": "clasec"
+  },
+  {
+   "texto": "de",
+   "inicio": 61.829,
+   "fin": 61.907,
+   "escena": "clasec"
+  },
+  {
+   "texto": "entrar",
+   "inicio": 61.919,
+   "fin": 62.255,
+   "escena": "clasec"
+  },
+  {
+   "texto": "establece",
+   "inicio": 62.268,
+   "fin": 62.797,
+   "escena": "clasec"
+  },
+  {
+   "texto": "comunicación",
+   "inicio": 62.81,
+   "fin": 63.545,
+   "escena": "clasec"
+  },
+  {
+   "texto": "por",
+   "inicio": 63.558,
+   "fin": 63.738,
+   "escena": "clasec"
+  },
+  {
+   "texto": "radio",
+   "inicio": 63.751,
+   "fin": 64.061,
+   "escena": "clasec"
+  },
+  {
+   "texto": "y",
+   "inicio": 64.074,
+   "fin": 64.125,
+   "escena": "clasec"
+  },
+  {
+   "texto": "mantenla",
+   "inicio": 64.138,
+   "fin": 64.783,
+   "escena": "clasec"
+  },
+  {
+   "texto": "Información",
+   "inicio": 65.673,
+   "fin": 66.409,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 66.422,
+   "fin": 66.821,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 66.834,
+   "fin": 66.925,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 66.938,
+   "fin": 67.054,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 67.067,
+   "fin": 67.402,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 67.415,
+   "fin": 67.892,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 67.905,
+   "fin": 68.228,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 68.24,
+   "fin": 68.692,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 68.705,
+   "fin": 68.821,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 68.834,
+   "fin": 69.027,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 69.04,
+   "fin": 69.337,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 69.35,
+   "fin": 69.479,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 69.492,
+   "fin": 69.53,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 69.543,
+   "fin": 69.659,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 69.672,
+   "fin": 70.163,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 70.175,
+   "fin": 70.73,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 71.62,
+   "fin": 72.059,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 72.072,
+   "fin": 72.665,
+   "escena": "cierre"
+  },
+  {
+   "texto": "clases",
+   "inicio": 72.962,
+   "fin": 73.4,
+   "escena": "cierre"
+  },
+  {
+   "texto": "D",
+   "inicio": 73.413,
+   "fin": 73.594,
+   "escena": "cierre"
+  },
+  {
+   "texto": "E",
+   "inicio": 73.852,
+   "fin": 73.942,
+   "escena": "cierre"
+  },
+  {
+   "texto": "y",
+   "inicio": 73.955,
+   "fin": 74.045,
+   "escena": "cierre"
+  },
+  {
+   "texto": "G.",
+   "inicio": 74.058,
+   "fin": 74.213,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 74.226,
+   "fin": 74.755,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 74.768,
+   "fin": 74.974,
+   "escena": "cta"
+  },
+  {
+   "texto": "más",
+   "inicio": 74.987,
+   "fin": 75.335,
+   "escena": "cta"
+  },
+  {
+   "texto": "muy",
+   "inicio": 75.619,
+   "fin": 75.826,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto",
+   "inicio": 75.838,
+   "fin": 76.213,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 76.225,
+   "fin": 76.561,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 76.574,
+   "fin": 76.922,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 76.935,
+   "fin": 77.399,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 77.412,
+   "fin": 77.528,
+   "escena": "cta"
+  },
+  {
+   "texto": "Vuelo",
+   "inicio": 77.541,
+   "fin": 77.851,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 77.864,
+   "fin": 78.044,
+   "escena": "cta"
+  },
+  {
+   "texto": "Instrumentos",
+   "inicio": 78.057,
+   "fin": 78.754,
+   "escena": "cta"
+  },
+  {
+   "texto": "Avanzados",
+   "inicio": 78.767,
+   "fin": 79.528,
+   "escena": "cta"
+  }
+ ]
+}

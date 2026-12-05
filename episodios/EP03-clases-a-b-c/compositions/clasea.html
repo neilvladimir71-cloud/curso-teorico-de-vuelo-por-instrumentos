@@ -1,0 +1,78 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 80px; line-height: 1; text-transform: uppercase; color: var(--class-a);
+    }
+    #a-sub { position: absolute; left: 140px; top: 482px; width: 640px; font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    #a-svg { position: absolute; left: 140px; top: 540px; width: 640px; height: 520px; }
+  </style>
+
+  <div id="root" data-composition-id="clasea" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-tit">Clase A</div>
+      <div id="a-sub">corte lateral · altitudes MSL</div>
+      <svg id="a-svg" viewBox="0 0 640 520">
+        <!-- Escala de altitud -->
+        <line x1="160" y1="20" x2="160" y2="470" stroke="var(--ink-dim)" stroke-width="3" />
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" text-anchor="end">
+          <text id="a-lfl" x="150" y="70" fill="var(--ink-dim)">FL 600</text>
+          <text id="a-l18a" x="150" y="290" fill="var(--ink-dim)">18 000</text>
+          <text id="a-l18b" x="150" y="322" fill="var(--ink-dim)">ft MSL</text>
+          <text x="150" y="478" fill="var(--ink-dim)">SFC</text>
+        </g>
+        <!-- Banda de clase A -->
+        <rect id="a-band" x="164" y="60" width="476" height="236" fill="#9aa7b0" fill-opacity="0.2" />
+        <line id="a-top" x1="164" y1="60" x2="640" y2="60" stroke="var(--class-a)" stroke-width="4" />
+        <line id="a-bot" x1="164" y1="296" x2="640" y2="296" stroke="var(--class-a)" stroke-width="4" />
+        <text id="a-letra" x="300" y="210" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="120" fill="var(--class-a)" fill-opacity="0.85">A</text>
+        <!-- Tierra y agua -->
+        <rect x="164" y="466" width="300" height="10" fill="var(--earth)" />
+        <rect id="a-agua" x="464" y="462" width="176" height="14" fill="#1e6fd9" fill-opacity="0.75" />
+        <text id="a-costa" x="454" y="452" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--ink-dim)">costa</text>
+        <!-- 12 NM sobre el agua -->
+        <g id="a-12">
+          <line x1="464" y1="340" x2="640" y2="340" stroke="var(--amber)" stroke-width="3" />
+          <line x1="464" y1="326" x2="464" y2="354" stroke="var(--amber)" stroke-width="3" />
+          <line x1="638" y1="326" x2="638" y2="354" stroke="var(--amber)" stroke-width="3" />
+          <line x1="464" y1="296" x2="464" y2="460" stroke="var(--amber)" stroke-width="2" stroke-dasharray="6 6" />
+          <text x="552" y="390" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">12 NM</text>
+        </g>
+        <!-- Solo IFR -->
+        <g id="a-ifr">
+          <rect x="430" y="150" width="180" height="64" rx="8" fill="var(--panel)" stroke="var(--green)" stroke-width="3" />
+          <text x="520" y="194" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="var(--green)">SOLO IFR</text>
+        </g>
+        <!-- Avión en crucero -->
+        <path id="a-avion" d="M-34,0 L22,-4 Q36,0 22,4 Z M-2,-3 L-14,-24 L-6,-24 L12,-3 Z M-2,3 L-14,24 L-6,24 L12,3 Z M-30,-2 L-38,-14 L-32,-14 L-22,-2 Z" fill="var(--ink)" />
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"d18":"dieciocho-0.1","fl":"seiscientos-0.2","agua":"agua-0.1","doce":"doce-0.1","ifr":"reglas-0.1","salvo":"salvo-0.1"};
+    const T = {"d18": 2.195, "fl": 5.243, "agua": 7.342, "doce": 7.871, "ifr": 12.579, "salvo": 10.154, "dur": 14.95, "fin": 14.62};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#a-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.2);
+    // "desde dieciocho mil pies MSL"
+    tl.fromTo("#a-bot", { opacity: 0, scaleX: 0, svgOrigin: "164 296" }, { opacity: 1, scaleX: 1, svgOrigin: "164 296", duration: 0.45, ease: "power3.out" }, T.d18);
+    tl.fromTo(["#a-l18a", "#a-l18b"], { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.d18);
+    tl.to(["#a-l18a", "#a-l18b"], { fill: "#e9f1f5", duration: 0.3 }, T.fl);
+    // "hasta el nivel de vuelo 600": se cierra la banda
+    tl.fromTo("#a-top", { opacity: 0, scaleX: 0, svgOrigin: "164 60" }, { opacity: 1, scaleX: 1, svgOrigin: "164 60", duration: 0.45, ease: "power3.out" }, T.fl);
+    tl.fromTo("#a-lfl", { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.fl);
+    tl.fromTo("#a-band", { opacity: 0, scaleY: 0, svgOrigin: "400 296" }, { opacity: 1, scaleY: 1, svgOrigin: "400 296", duration: 0.5, ease: "power2.out" }, T.fl + 0.2);
+    tl.fromTo("#a-letra", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.fl + 0.4);
+    // "sobre el agua hasta 12 NM de la costa"
+    tl.fromTo(["#a-agua", "#a-costa"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.agua);
+    tl.fromTo("#a-12", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, T.doce);
+    // "Salvo autorización, todos bajo reglas IFR"
+    tl.fromTo("#a-avion", { x: 120, y: 250, opacity: 0 }, { x: 640, y: 250, opacity: 1, duration: 4.2, ease: "none" }, T.salvo - 0.4);
+    tl.fromTo("#a-ifr", { opacity: 0, scale: 0.7, svgOrigin: "520 182" }, { opacity: 1, scale: 1, svgOrigin: "520 182", duration: 0.35, ease: "back.out(2)" }, T.ifr);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["clasea"] = tl;
+  </script>
+</template>

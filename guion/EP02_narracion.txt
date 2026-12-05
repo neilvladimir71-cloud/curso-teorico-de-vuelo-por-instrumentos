@@ -1,0 +1,31 @@
+# Guion EP02 · Cap. 1 · Introducción al Sistema Nacional del Espacio Aéreo (FAA-H-8083-15B, pág. 1-1)
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# Episodio inicial del Capítulo 1: incluye 3 temas avanzados + cierre del curso (CLAUDE.md §2).
+# v4: estilo conversacional con gancho ¿?, guion fonético (pantalla = siglas reales), voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+# v5 (2026-12-04): cita de fuente única FAA (sin nota de países) y cierre nuevo «Síguenos para más…».
+
+## gancho
+¿Sabías que cada vuelo por instrumentos depende de una red invisible?
+Capítulo uno, episodio dos: el Sistema Nacional del Espacio Aéreo.
+
+## red
+El ene a ese es esa red en Estados Unidos. Reúne aeropuertos, radioayudas, equipos, cartas, reglas,
+procedimientos, información técnica y al personal que lo opera, y algunos componentes se comparten con los militares.
+
+## evolucion
+Su diseño actual responde a la velocidad y la altitud de los reactores y a la navegación por microchips y satélites.
+
+## oaci
+Para cumplir los estándares internacionales, Estados Unidos adoptó la clasificación del espacio aéreo de la oaci.
+
+## capitulo
+En este capítulo veremos la clasificación del espacio aéreo y los procedimientos en ruta, terminales y de aproximación,
+que el manual a i eme detalla a fondo.
+
+## avanzado
+Y en el programa completo profundizaremos en tres temas avanzados: cartas erre nav con mínimos ele pe uve,
+salidas y llegadas normalizadas, y planificación de altitudes en ruta.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

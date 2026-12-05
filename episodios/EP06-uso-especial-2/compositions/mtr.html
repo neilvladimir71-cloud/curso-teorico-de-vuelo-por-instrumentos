@@ -1,0 +1,145 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-vis { top: 568px; height: 340px; }
+    #t-paper { top: 568px; height: 340px; }
+    .t-card { top: 928px; }
+    #t-c1 .k-k { color: var(--cyan); }
+    #t-c1 { border-color: var(--cyan); }
+    #t-c2 .k-k { color: var(--green); }
+    #t-c2 { border-color: var(--green); }
+    #t-c3 .k-k { color: var(--magenta); }
+    #t-c3 { border-color: var(--magenta); }
+    #t-c4 .k-k { color: var(--chart-tan); }
+    #t-c4 { border-color: var(--chart-tan); }
+    #t-c5 .k-k { color: var(--amber); }
+    #t-c5 { border-color: var(--amber); }
+    .t-tag { display: inline-block; padding: 0 10px; margin-right: 8px; border-radius: 4px; font-family: var(--font-mono); font-weight: 700; font-size: 30px; color: var(--ground); }
+    #t-ir { background: var(--cyan); }
+    #t-vr { background: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="mtr" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">MTR · RUTAS MILITARES</div>
+      <div id="t-tit" class="k-tit">Rutas militares</div>
+
+      <!-- Perfil lateral (esquema): bajo nivel, alta velocidad -->
+      <div id="t-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="t-cielo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--sky-top)" />
+              <stop offset="1" stop-color="var(--sky-low)" />
+            </linearGradient>
+            <linearGradient id="t-suelo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4c8a3a" />
+              <stop offset="1" stop-color="#6b4a26" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#t-cielo)" />
+          <!-- 10,000 ft MSL -->
+          <g id="t-diez">
+            <line x1="0" y1="70" x2="640" y2="70" stroke="var(--amber)" stroke-width="4" stroke-dasharray="14 10" />
+            <text x="12" y="58" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">10,000 ft MSL</text>
+          </g>
+          <path d="M0 300 L60 280 L120 290 L180 250 L240 265 L300 230 L360 245 L420 215 L480 240 L540 225 L600 250 L640 240 L640 340 L0 340 Z" fill="url(#t-suelo)" />
+          <!-- 1,500 ft AGL (sigue el terreno) -->
+          <g id="t-agl">
+            <path d="M0 240 L60 220 L120 230 L180 190 L240 205 L300 170 L360 185 L420 155 L480 180 L540 165 L600 190 L640 180" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 8" />
+            <text x="12" y="206" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">1,500 ft AGL</text>
+          </g>
+          <!-- Ruta inicial (bajo nivel) -->
+          <path id="t-ruta" d="M0 270 L60 250 L120 260 L180 220 L240 235 L300 200 L360 215 L420 185 L480 210 L540 195 L600 220 L640 210" fill="none" stroke="var(--cyan)" stroke-width="6" stroke-linejoin="round" />
+          <g id="t-jet"><polygon points="0,-6 26,0 0,6 6,0" fill="#ffffff" transform="translate(40 256)" /></g>
+          <g id="t-vel">
+            <rect x="420" y="88" width="200" height="44" rx="6" fill="var(--coral)" />
+            <text x="520" y="120" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#05080b">&gt; 250 KT</text>
+          </g>
+          <!-- 4 dígitos: nunca sobre 1,500 AGL -->
+          <path id="t-r4" d="M0 270 L60 250 L120 260 L180 220 L240 235 L300 200 L360 215 L420 185 L480 210 L540 195 L600 220 L640 210" fill="none" stroke="var(--green)" stroke-width="7" stroke-linejoin="round" />
+          <text id="t-l4" x="14" y="320" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">IR1206</text>
+          <!-- 3 dígitos: un tramo sobre 1,500 AGL -->
+          <path id="t-r3" d="M0 270 L60 250 L120 260 L180 220 L240 235 L300 120 L360 110 L420 105 L480 210 L540 195 L600 220 L640 210" fill="none" stroke="var(--magenta)" stroke-width="7" stroke-linejoin="round" />
+          <text id="t-l3" x="296" y="96" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">IR206</text>
+        </svg>
+      </div>
+
+      <!-- Carta en ruta baja: MTR en marrón con flecha de sentido -->
+      <div id="t-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g stroke="var(--chart-grat)" stroke-width="2">
+            <line x1="0" y1="80" x2="640" y2="80" />
+            <line x1="200" y1="0" x2="200" y2="340" />
+          </g>
+          <!-- Aerovía Victor (negro) de referencia -->
+          <line x1="40" y1="300" x2="600" y2="40" stroke="var(--chart-ink)" stroke-width="4" />
+          <g id="t-ir499">
+            <line x1="20" y1="150" x2="620" y2="150" stroke="var(--chart-brown)" stroke-width="3" />
+            <rect x="244" y="132" width="130" height="36" fill="var(--chart-paper)" />
+            <text x="309" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-brown)">IR-499</text>
+            <path d="M420 140 L446 150 L420 160 Z" fill="var(--chart-brown)" />
+          </g>
+          <g id="t-vr207">
+            <path d="M60 250 L300 230 L580 270" fill="none" stroke="var(--chart-brown)" stroke-width="5" />
+            <rect x="378" y="226" width="124" height="36" fill="var(--chart-paper)" />
+            <text x="440" y="254" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-brown)">VR-207</text>
+            <path d="M150 232 L124 247 L152 256 Z" fill="var(--chart-brown)" />
+          </g>
+          <text x="626" y="324" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--chart-ink)">LOW</text>
+          <text id="t-fuente" x="14" y="40" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">IR-499 guía FAA · VR-207 manual</text>
+        </svg>
+      </div>
+
+      <div id="t-c1" class="k-card t-card"><span class="k-k">IDENTIFICACIÓN</span><span id="t-ir" class="t-tag">IR</span>instrumental · <span id="t-vr" class="t-tag">VR</span>visual + número</div>
+      <div id="t-c2" class="k-card t-card"><span class="k-k">4 DÍGITOS · IR1206</span>Ningún tramo supera <b>1,500 ft AGL</b>.</div>
+      <div id="t-c3" class="k-card t-card"><span class="k-k">3 DÍGITOS · IR206</span>Al menos un tramo pasa de <b>1,500 ft AGL</b>.</div>
+      <div id="t-c4" class="k-card t-card"><span class="k-k">CARTA EN RUTA BAJA</span>Todas las <b>IR</b> y las <b>VR</b> sobre 1,500 ft AGL, en marrón.</div>
+      <div id="t-c5" class="k-card t-card"><span class="k-k">RUTAS IR</span>Siempre bajo <b>reglas IFR</b>, haga el tiempo que haga.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"rutas":"rutas-0.1","per":"pericia-0.1","diez":"diez-0.1","vel":"doscientos-0.1","ident":"identifican-0.1","ins":"instrumentales-0.1","vis":"visuales-0.1","cuatro":"cuatro-0.2","tres":"tres-0.2","tramo2":"tramo@2-0.1","carta":"carta-0.2","operan":"operan-0.1","siempre":"siempre-0.2"};
+    const T = {"rutas": 0.186, "per": 5.953, "diez": 10.119, "vel": 12.661, "ident": 15.37, "ins": 17.176, "vis": 19.356, "cuatro": 23.784, "tres": 30.504, "tramo2": 34.191, "carta": 36.774, "operan": 41.247, "siempre": 44.939, "dur": 49.47, "fin": 49.14};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#t-diez", "#t-vel", "#t-agl", "#t-r4", "#t-l4", "#t-r3", "#t-l3"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // Bajo nivel, alta velocidad
+    tl.fromTo("#t-ruta", { strokeDasharray: 760, strokeDashoffset: 760 }, { strokeDashoffset: 0, duration: 3, ease: "none" }, T.rutas);
+    tl.fromTo("#t-jet", { x: 0, y: 0 }, { x: 560, y: -40, duration: 9, ease: "none" }, T.per);
+    tl.to("#t-diez", { opacity: 1, duration: 0.35 }, T.diez);
+    tl.fromTo("#t-vel", { opacity: 0, scale: 0.8, svgOrigin: "520 110" }, { opacity: 1, scale: 1, svgOrigin: "520 110", duration: 0.35, ease: "back.out(2)" }, T.vel);
+    // IR / VR
+    tl.fromTo("#t-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ident);
+    tl.fromTo("#t-ir", { scale: 1 }, { scale: 1.15, duration: 0.2, yoyo: true, repeat: 1 }, T.ins);
+    tl.fromTo("#t-vr", { scale: 1 }, { scale: 1.15, duration: 0.2, yoyo: true, repeat: 1 }, T.vis);
+    // 4 dígitos vs 3 dígitos
+    tl.to(["#t-ruta", "#t-jet", "#t-vel"], { opacity: 0, duration: 0.3 }, T.cuatro - 0.4);
+    tl.to("#t-c1", { opacity: 0, duration: 0.25 }, T.cuatro - 0.3);
+    tl.to("#t-agl", { opacity: 1, duration: 0.3 }, T.cuatro - 0.2);
+    tl.to(["#t-r4", "#t-l4"], { opacity: 1, duration: 0.2 }, T.cuatro);
+    tl.fromTo("#t-r4", { strokeDasharray: 760, strokeDashoffset: 760 }, { strokeDashoffset: 0, duration: 1.6, ease: "none" }, T.cuatro);
+    tl.fromTo("#t-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cuatro);
+    tl.to(["#t-r4", "#t-l4"], { opacity: 0.25, duration: 0.3 }, T.tres - 0.2);
+    tl.to("#t-c2", { opacity: 0, duration: 0.25 }, T.tres - 0.3);
+    tl.to(["#t-r3", "#t-l3"], { opacity: 1, duration: 0.2 }, T.tres);
+    tl.fromTo("#t-r3", { strokeDasharray: 860, strokeDashoffset: 860 }, { strokeDashoffset: 0, duration: 1.6, ease: "none" }, T.tres);
+    tl.fromTo("#t-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tres);
+    tl.fromTo("#t-l3", { scale: 1 }, { scale: 1.12, svgOrigin: "340 86", duration: 0.25, yoyo: true, repeat: 1 }, T.tramo2);
+    // La carta real
+    tl.to(["#t-vis", "#t-c3"], { opacity: 0, duration: 0.35 }, T.carta - 0.1);
+    tl.fromTo("#t-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.carta);
+    tl.fromTo("#t-ir499", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.carta + 0.4);
+    tl.fromTo("#t-vr207", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.operan);
+    tl.fromTo("#t-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.carta + 0.3);
+    tl.to("#t-c4", { opacity: 0, duration: 0.25 }, T.siempre - 0.3);
+    tl.fromTo("#t-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.siempre);
+    tl.fromTo("#t-fuente", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.carta + 0.6);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["mtr"] = tl;
+  </script>
+</template>

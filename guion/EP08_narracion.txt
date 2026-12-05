@@ -1,0 +1,37 @@
+# Guion EP08 · Otras rutas IFR: rutas preferentes, TEC y NRP
+# FAA-H-8083-15B, Cap. 1, Other Routing, págs. 1-5 a 1-6.
+# ACTUALIZACIÓN: A/FD -> Chart Supplement. NRP vigente según AC 90-91 (FL 290, 200 NM).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# v5 (2026-12-04): reglas definitivas (duración natural ≤ 180 s, cartas reales, cita única FAA, cierre nuevo).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Sabías que entre muchos aeropuertos grandes ya existe una ruta i efe erre pensada para ti?
+Episodio ocho: otras rutas i efe erre.
+
+## preferentes
+Las rutas i efe erre preferentes se establecieron entre las grandes terminales para guiarte al planear tu ruta,
+reducir los cambios de ruta y ayudar a ordenar el tráfico en las aerovías federales. Las hay de altitud baja y de altitud alta.
+El manual dice que se publican en el directorio de aeropuertos e instalaciones, que hoy se llama Chart Supplement.
+Para usarlas, buscas tu aeropuerto de salida y el de llegada; si existe una ruta para tu vuelo,
+encontrarás las aerovías que debes seguir. Usarlas reduce las sorpresas en tu autorización.
+
+## tec
+Otra opción es el control en ruta por torres, o te e ce. Es un programa del control que usa los servicios radar de aproximación,
+superpuestos unos con otros, para darte autorizaciones i efe erre. Con te e ce te van encaminando las torres de control de los aeropuertos.
+Sus ventajas son procedimientos abreviados para presentar el plan de vuelo y menores requisitos de separación.
+Pero depende de la carga de trabajo del control, y el procedimiento cambia de una zona a otra.
+
+## nrp
+Y en altitud alta está el programa de rutas de Norteamérica, o ene erre pe, cuya guía es la circular de asesoramiento noventa, noventa y uno.
+Pueden participar todos los vuelos a nivel de vuelo doscientos noventa o más, dentro de los Estados Unidos continentales y Canadá.
+Su objetivo es que los operadores planeen rutas de menor tiempo o costo, aunque queden fuera de la estructura de rutas publicada.
+Los vuelos ene erre pe no están sujetos a restricciones de ruta, como las rutas preferentes publicadas,
+más allá de un radio de doscientas millas náuticas desde su salida o su destino.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las cartas i efe erre en ruta.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

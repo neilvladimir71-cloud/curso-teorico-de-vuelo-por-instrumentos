@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip {
+      position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber);
+      font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber);
+    }
+    #g-tit {
+      position: absolute; left: 140px; top: 452px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 78px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    #g-sub {
+      position: absolute; left: 140px; top: 626px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 40px; line-height: 1; text-transform: uppercase; color: var(--cyan);
+    }
+    #g-mapa { position: absolute; left: 140px; top: 690px; width: 640px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1044px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 06</div>
+      <div id="g-tit">Espacio aéreo de uso especial</div>
+      <div id="g-sub">Parte 2 · MOA · A · MTR · TFR · NSA</div>
+      <!-- Vista cenital esquemática con las cinco designaciones -->
+      <svg id="g-mapa" viewBox="0 0 640 340">
+        <rect x="0" y="0" width="640" height="340" fill="#0b1218" stroke="var(--panel-edge)" stroke-width="2" />
+        <g id="g-moa">
+          <rect x="24" y="24" width="250" height="150" rx="10" fill="#ffb020" fill-opacity="0.12" stroke="var(--amber)" stroke-width="4" />
+          <text x="149" y="112" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="var(--amber)">MOA</text>
+        </g>
+        <g id="g-al">
+          <rect x="300" y="24" width="150" height="110" rx="10" fill="#22d3ee" fill-opacity="0.1" stroke="var(--cyan)" stroke-width="4" stroke-dasharray="10 8" />
+          <text x="375" y="92" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="var(--cyan)">A</text>
+        </g>
+        <g id="g-tfr">
+          <circle cx="540" cy="90" r="64" fill="#ff4d4d" fill-opacity="0.15" stroke="var(--red)" stroke-width="4" stroke-dasharray="4 6" />
+          <text x="540" y="104" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="36" fill="var(--red)">TFR</text>
+        </g>
+        <g id="g-nsa">
+          <rect x="470" y="200" width="150" height="110" rx="10" fill="#9aa7b0" fill-opacity="0.15" stroke="var(--class-a)" stroke-width="4" />
+          <text x="545" y="268" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="36" fill="var(--ink)">NSA</text>
+        </g>
+        <!-- Ruta militar de entrenamiento (MTR) con un reactor -->
+        <path id="g-mtr" d="M20 300 C 120 220, 220 320, 320 240 S 420 200, 450 300" fill="none" stroke="var(--amber)" stroke-width="5" stroke-dasharray="14 8" />
+        <text x="200" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">MTR</text>
+        <g id="g-jet"><polygon points="0,-16 6,4 18,10 6,10 4,18 -4,18 -6,10 -18,10 -6,4" fill="var(--ink)" transform="translate(95 247) rotate(60)" /></g>
+      </svg>
+      <div id="g-fuente">Cap. 1 · Special Use Airspace · págs. 1-3 a 1-4</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"mil":"militares-0.1","vel":"entrenan-0.1","ep":"episodio-0.05","parte":"terminamos-0.1"};
+    const T = {"mil": 4.065, "vel": 2.943, "ep": 6.593, "parte": 7.769, "dur": 11.47, "fin": 11.14};
+    const tl = gsap.timeline({ paused: true });
+    // Fotograma 0 = miniatura: título y mapa ya visibles. Solo se animan acentos.
+    tl.fromTo("#g-mtr", { strokeDashoffset: 0 }, { strokeDashoffset: -220, duration: 6, ease: "none" }, 0);
+    tl.fromTo("#g-jet", { x: 0, y: 0 }, { x: 120, y: 10, duration: 1.2, ease: "power2.in" }, T.mil);
+    tl.fromTo("#g-moa", { opacity: 0.6 }, { opacity: 1, duration: 0.3 }, T.mil);
+    tl.fromTo("#g-jet", { scale: 1 }, { scale: 1.2, duration: 0.2, yoyo: true, repeat: 1 }, T.vel);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.parte);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

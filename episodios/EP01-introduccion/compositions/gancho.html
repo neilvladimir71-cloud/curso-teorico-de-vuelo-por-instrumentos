@@ -1,0 +1,135 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-nubes { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #g-horizonte {
+      position: absolute; left: 0; top: 1150px; width: 1080px; height: 4px;
+      background: linear-gradient(90deg, transparent, rgba(233, 241, 245, 0.55) 20%, rgba(233, 241, 245, 0.55) 80%, transparent);
+    }
+    #g-adi { position: absolute; left: 304px; top: 390px; width: 400px; height: 400px; }
+    .g-linea {
+      position: absolute; left: 140px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 84px; line-height: 1; text-transform: uppercase;
+    }
+    #g-l1 { top: 850px; color: var(--ink); }
+    #g-l2 { top: 945px; color: var(--ink); }
+    #g-l3 { top: 1040px; color: var(--amber); font-size: 60px; }
+    #g-curso {
+      position: absolute; left: 140px; top: 860px; width: 640px;
+      font-family: var(--font-mono); font-size: 32px; letter-spacing: 0.04em; color: var(--cyan);
+    }
+    #g-ep {
+      position: absolute; left: 140px; top: 920px; padding: 4px 16px;
+      border: 3px solid var(--amber); color: var(--amber);
+      font-family: var(--font-mono); font-size: 36px; font-weight: 700;
+    }
+    #g-titulo {
+      position: absolute; left: 140px; top: 990px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 96px; line-height: 1; color: var(--ink);
+    }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <!-- Nubes (decorativas) -->
+      <svg id="g-nubes" viewBox="0 0 1080 1920" data-layout-ignore>
+        <defs>
+          <filter id="g-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38" /></filter>
+        </defs>
+        <g filter="url(#g-blur)" fill="#b9c7cf">
+          <g id="g-capa1" opacity="0.16">
+            <ellipse cx="160" cy="520" rx="330" ry="120" />
+            <ellipse cx="900" cy="760" rx="380" ry="140" />
+            <ellipse cx="300" cy="1350" rx="420" ry="150" />
+          </g>
+          <g id="g-capa2" opacity="0.11">
+            <ellipse cx="760" cy="420" rx="360" ry="110" />
+            <ellipse cx="120" cy="980" rx="300" ry="130" />
+            <ellipse cx="920" cy="1480" rx="400" ry="160" />
+          </g>
+        </g>
+      </svg>
+      <div id="g-horizonte" data-layout-ignore></div>
+
+      <!-- Indicador de actitud (horizonte artificial) -->
+      <svg id="g-adi" viewBox="-200 -200 400 400">
+        <defs><clipPath id="g-adi-clip"><circle r="160" /></clipPath></defs>
+        <circle r="192" fill="var(--panel)" stroke="var(--panel-edge)" stroke-width="6" />
+        <g clip-path="url(#g-adi-clip)">
+          <g id="g-adi-hz">
+            <rect x="-400" y="-400" width="800" height="400" fill="var(--sky)" />
+            <rect x="-400" y="0" width="800" height="400" fill="var(--earth)" />
+            <line x1="-400" y1="0" x2="400" y2="0" stroke="#ffffff" stroke-width="4" />
+            <g stroke="#ffffff" stroke-width="3">
+              <line x1="-30" y1="-40" x2="30" y2="-40" />
+              <line x1="-55" y1="-80" x2="55" y2="-80" />
+              <line x1="-30" y1="40" x2="30" y2="40" />
+              <line x1="-55" y1="80" x2="55" y2="80" />
+            </g>
+            <g fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700">
+              <text x="64" y="-73">10</text>
+              <text x="64" y="87">10</text>
+            </g>
+          </g>
+        </g>
+        <!-- Escala de alabeo fija -->
+        <g stroke="var(--ink)" stroke-width="4">
+          <line x1="0" y1="-160" x2="0" y2="-185" />
+          <line x1="0" y1="-160" x2="0" y2="-178" transform="rotate(30)" />
+          <line x1="0" y1="-160" x2="0" y2="-178" transform="rotate(-30)" />
+          <line x1="0" y1="-160" x2="0" y2="-172" transform="rotate(10)" />
+          <line x1="0" y1="-160" x2="0" y2="-172" transform="rotate(-10)" />
+          <line x1="0" y1="-160" x2="0" y2="-172" transform="rotate(20)" />
+          <line x1="0" y1="-160" x2="0" y2="-172" transform="rotate(-20)" />
+          <line x1="0" y1="-160" x2="0" y2="-178" transform="rotate(60)" />
+          <line x1="0" y1="-160" x2="0" y2="-178" transform="rotate(-60)" />
+        </g>
+        <!-- Avión miniatura -->
+        <g stroke="var(--amber)" stroke-width="9" stroke-linecap="round" fill="none">
+          <path d="M-115,0 L-45,0 L-28,16" />
+          <path d="M115,0 L45,0 L28,16" />
+        </g>
+        <circle r="7" fill="var(--amber)" />
+      </svg>
+
+      <!-- Gancho -->
+      <div id="g-l1" class="g-linea">Nubes.</div>
+      <div id="g-l2" class="g-linea">Sin horizonte.</div>
+      <div id="g-l3" class="g-linea">Solo tus instrumentos</div>
+
+      <!-- Título del episodio -->
+      <div id="g-curso">CURSO DE VUELO POR INSTRUMENTOS</div>
+      <div id="g-ep">EPISODIO 01</div>
+      <div id="g-titulo">INTRODUCCIÓN</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"sin":"sin-0.05","solo":"solo-0.05","curso":"episodio-0.3","ep":"episodio-0.05","titulo":"introducción-0.1"};
+    const T = {"sin": 1.135, "solo": 2.206, "curso": 4.396, "ep": 4.646, "titulo": 5.898, "dur": 7.73, "fin": 7.4};
+    const tl = gsap.timeline({ paused: true });
+    const q = T.dur / 4;
+    // Nubes a la deriva durante toda la escena
+    tl.fromTo("#g-capa1", { x: -60 }, { x: 90, duration: T.dur, ease: "none" }, 0);
+    tl.fromTo("#g-capa2", { x: 70 }, { x: -80, duration: T.dur, ease: "none" }, 0);
+    // Horizonte artificial: alabeo y cabeceo suaves (turbulencia ligera)
+    tl.fromTo("#g-adi-hz", { rotation: -8, y: 6, svgOrigin: "0 0" }, { rotation: 12, y: -10, svgOrigin: "0 0", duration: q, ease: "sine.inOut" }, 0);
+    tl.to("#g-adi-hz", { rotation: -10, y: 8, svgOrigin: "0 0", duration: q, ease: "sine.inOut" }, q);
+    tl.to("#g-adi-hz", { rotation: 6, y: -4, svgOrigin: "0 0", duration: q, ease: "sine.inOut" }, 2 * q);
+    tl.to("#g-adi-hz", { rotation: 0, y: 0, svgOrigin: "0 0", duration: q, ease: "sine.inOut" }, 3 * q);
+    // "sin horizonte": el horizonte exterior desaparece en la nube
+    tl.fromTo("#g-horizonte", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.in" }, T.sin);
+    // "solo tus instrumentos"
+    tl.fromTo("#g-l3", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, T.solo);
+    tl.fromTo("#g-adi", { scale: 1 }, { scale: 1.1, duration: 0.5, ease: "power2.out" }, T.solo);
+    // Salida del gancho, entrada del título
+    tl.to(["#g-l1", "#g-l2", "#g-l3"], { opacity: 0, y: -20, duration: 0.25, ease: "power2.in", stagger: 0.04 }, T.curso - 0.3);
+    tl.fromTo("#g-curso", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, T.curso);
+    tl.fromTo("#g-ep", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, T.ep);
+    tl.fromTo("#g-titulo", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.titulo);
+    tl.to("#g-adi", { scale: 1, duration: 0.5, ease: "power2.inOut" }, T.titulo - 0.2);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

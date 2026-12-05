@@ -1,0 +1,106 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap8 { position: absolute; inset: 0; }
+    #nr-perf { top: 568px; height: 340px; }
+    #nr-map { top: 568px; height: 340px; }
+    .nr-card { top: 928px; }
+    #nr-c0 { border-color: var(--cyan); }
+    #nr-c0 .k-k { color: var(--cyan); }
+    #nr-c1 { border-color: var(--violet); }
+    #nr-c1 .k-k { color: #c4b5fd; }
+    #nr-c2 { border-color: var(--green); }
+    #nr-c2 .k-k { color: var(--green); }
+    #nr-c3 { border-color: var(--amber); }
+    #nr-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="nrp" data-width="1080" data-height="1920">
+    <div id="n-wrap8">
+      <div id="nr-chip" class="k-chip">NRP · AC 90-91</div>
+      <div id="nr-tit" class="k-tit">Ruta libre arriba</div>
+
+      <!-- Perfil: FL 290 o más -->
+      <div id="nr-perf" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="nr-cielo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#070f2b" />
+              <stop offset="1" stop-color="#2f86d4" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#nr-cielo)" />
+          <rect id="nr-banda" x="0" y="0" width="640" height="150" fill="var(--violet)" fill-opacity="0.35" />
+          <line x1="0" y1="150" x2="640" y2="150" stroke="#c4b5fd" stroke-width="5" />
+          <text x="16" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">FL 290</text>
+          <text id="nr-t1" x="320" y="88" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="#ffffff">EE. UU. CONTINENTAL + CANADÁ</text>
+          <g id="nr-av"><polygon points="0,-7 34,0 0,7 8,0" fill="#ffffff" transform="translate(40 120)" /></g>
+        </svg>
+      </div>
+
+      <!-- Planta: radio de 200 NM en salida y destino -->
+      <div id="nr-map" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="nr-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0d3b5e" />
+              <stop offset="1" stop-color="#16243f" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#nr-bg)" />
+          <!-- Estructura publicada -->
+          <path id="nr-pub" d="M110 230 L200 120 L330 160 L440 90 L530 110" fill="none" stroke="#7a8ea3" stroke-width="5" stroke-dasharray="14 8" />
+          <circle id="nr-c200a" cx="110" cy="230" r="90" fill="var(--amber)" fill-opacity="0.12" stroke="var(--amber)" stroke-width="4" />
+          <circle id="nr-c200b" cx="530" cy="110" r="90" fill="var(--amber)" fill-opacity="0.12" stroke="var(--amber)" stroke-width="4" />
+          <text id="nr-l200" x="110" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">200 NM</text>
+          <!-- Ruta óptima (tiempo / costo) -->
+          <path id="nr-opt" d="M110 230 C 260 250, 400 200, 530 110" fill="none" stroke="var(--green)" stroke-width="7" />
+          <circle cx="110" cy="230" r="12" fill="#ffffff" />
+          <circle cx="530" cy="110" r="12" fill="#ffffff" />
+          <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">
+            <text x="20" y="40">SALIDA</text>
+            <text x="620" y="320" text-anchor="end">DESTINO</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="nr-c0" class="k-card nr-card"><span class="k-k">PROGRAMA DE RUTAS DE NORTEAMÉRICA</span>Guía vigente: circular de asesoramiento <b>AC 90-91</b>.</div>
+      <div id="nr-c1" class="k-card nr-card"><span class="k-k">QUIÉN PARTICIPA</span>Vuelos a <b>FL 290 o más</b> en EE. UU. continental y Canadá.</div>
+      <div id="nr-c2" class="k-card nr-card"><span class="k-k">OBJETIVO</span>Rutas de menor <b>tiempo o costo</b>, aunque queden fuera de la estructura publicada.</div>
+      <div id="nr-c3" class="k-card nr-card"><span class="k-k">MÁS ALLÁ DE 200 NM</span>Sin restricciones de ruta (como las preferentes) lejos de <b>salida</b> o <b>destino</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"nor":"norteamérica-0.1","circ":"circular-0.1","part":"participar-0.1","fl":"doscientos-0.1","can":"canadá-0.1","obj":"objetivo-0.1","costo":"costo-0.1","fuera":"fuera-0.1","rest":"restricciones-0.1","r200":"doscientas-0.1","sal":"salida-0.1","dest":"destino-0.1"};
+    const T = {"nor": 2.393, "circ": 5.398, "part": 9.552, "fl": 11.861, "can": 16.028, "obj": 17.718, "costo": 21.085, "fuera": 22.491, "rest": 27.96, "r200": 33.107, "sal": 35.12, "dest": 35.829, "dur": 37.37, "fin": 37.04};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#nr-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#nr-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#nr-chip", { scale: 1 }, { scale: 1.08, duration: 0.25, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.circ);
+    tl.fromTo("#nr-perf", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.nor);
+    tl.fromTo("#nr-t1", { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#nr-av", { x: 0 }, { x: 540, duration: 12, ease: "none" }, T.nor);
+    tl.fromTo("#nr-c0", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.nor + 0.3);
+    tl.to("#nr-c0", { opacity: 0, duration: 0.25 }, T.part - 0.3);
+    tl.fromTo("#nr-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.part);
+    tl.fromTo("#nr-banda", { fillOpacity: 0.35 }, { fillOpacity: 0.6, duration: 0.3, yoyo: true, repeat: 1 }, T.fl);
+    tl.to("#nr-t1", { opacity: 1, duration: 0.3 }, T.can - 0.8);
+    // Rutas óptimas
+    tl.to(["#nr-perf", "#nr-c1"], { opacity: 0, duration: 0.3 }, T.obj - 0.2);
+    tl.fromTo("#nr-map", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.obj);
+    tl.fromTo(["#nr-opt", "#nr-c200a", "#nr-c200b", "#nr-l200"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#nr-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.obj);
+    tl.to("#nr-opt", { opacity: 1, duration: 0.2 }, T.costo);
+    tl.fromTo("#nr-opt", { strokeDasharray: 520, strokeDashoffset: 520 }, { strokeDashoffset: 0, duration: 1.4, ease: "power1.inOut" }, T.costo);
+    tl.fromTo("#nr-pub", { opacity: 1 }, { opacity: 0.35, duration: 0.4 }, T.fuera);
+    // 200 NM
+    tl.to("#nr-c2", { opacity: 0, duration: 0.25 }, T.rest - 0.3);
+    tl.fromTo("#nr-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.rest);
+    tl.to(["#nr-c200a", "#nr-c200b", "#nr-l200"], { opacity: 1, duration: 0.4 }, T.r200);
+    tl.fromTo("#nr-c200a", { scale: 1 }, { scale: 1.08, svgOrigin: "110 230", duration: 0.25, yoyo: true, repeat: 1 }, T.sal);
+    tl.fromTo("#nr-c200b", { scale: 1 }, { scale: 1.08, svgOrigin: "530 110", duration: 0.25, yoyo: true, repeat: 1 }, T.dest);
+    tl.to("#n-wrap8", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["nrp"] = tl;
+  </script>
+</template>

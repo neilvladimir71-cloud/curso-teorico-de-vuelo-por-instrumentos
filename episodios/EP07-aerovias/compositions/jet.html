@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #j-wrap { position: absolute; inset: 0; }
+    #j-vis { top: 568px; height: 340px; }
+    #j-paper { top: 568px; height: 340px; }
+    .j-card { top: 928px; }
+    #j-c1 { border-color: var(--class-a); }
+    #j-c1 .k-k { color: var(--class-a); }
+    #j-c2 { border-color: var(--amber); }
+    #j-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="jet" data-width="1080" data-height="1920">
+    <div id="j-wrap">
+      <div id="j-chip" class="k-chip">JET · CARTA ALTA</div>
+      <div id="j-tit" class="k-tit">Rutas jet</div>
+
+      <!-- Perfil: clase A, de 18,000 ft MSL a FL 450 -->
+      <div id="j-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="j-cielo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#070f2b" />
+              <stop offset="1" stop-color="#1d5aa8" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#j-cielo)" />
+          <rect id="j-banda" x="0" y="70" width="640" height="190" fill="var(--violet)" fill-opacity="0.3" />
+          <g id="j-fl450">
+            <line x1="0" y1="70" x2="640" y2="70" stroke="#c4b5fd" stroke-width="5" />
+            <text x="16" y="56" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#c4b5fd">FL 450</text>
+          </g>
+          <g id="j-18">
+            <line x1="0" y1="260" x2="640" y2="260" stroke="var(--amber)" stroke-width="5" />
+            <text x="16" y="294" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">18,000 ft MSL</text>
+          </g>
+          <text id="j-cla" x="440" y="176" font-family="Oswald, sans-serif" font-weight="700" font-size="44" fill="#ffffff">CLASE A</text>
+          <g id="j-av"><polygon points="0,-7 34,0 0,7 8,0" fill="#ffffff" transform="translate(40 165)" /></g>
+          <path id="j-estela" d="M40 165 L380 165" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 8" opacity="0.6" />
+        </svg>
+      </div>
+
+      <!-- Carta en ruta alta: ruta jet en negro con «J» + número -->
+      <div id="j-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="0" y1="250" x2="640" y2="250" stroke="var(--chart-grat)" stroke-width="2" />
+          <line x1="40" y1="290" x2="600" y2="60" stroke="var(--chart-ink)" stroke-width="5" />
+          <rect x="270" y="157" width="96" height="38" fill="var(--chart-ink)" />
+          <text x="318" y="186" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="#ffffff">J12</text>
+          <g>
+            <circle cx="40" cy="290" r="10" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+            <circle cx="600" cy="60" r="10" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+          </g>
+          <text x="626" y="324" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--chart-ink)">HIGH</text>
+        </svg>
+      </div>
+
+      <div id="j-c1" class="k-card j-card"><span class="k-k">SOLO EN CLASE A</span>De <b>18,000 ft MSL</b> a <b>FL 450</b>.</div>
+      <div id="j-c2" class="k-card j-card"><span class="k-k">CARTA EN RUTA ALTA</span>Letra <b>J</b> + número, como <b>J12</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"enc":"encima-0.1","cla":"clase-0.1","d18":"dieciocho-0.1","fl":"cuatrocientos-0.2","alta":"alta-0.3","j12":"doce-0.4"};
+    const T = {"enc": 0.059, "cla": 3.374, "d18": 4.561, "fl": 6.654, "alta": 10.772, "j12": 13.471, "dur": 15.16, "fin": 14.83};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#j-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#j-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#j-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#j-banda", "#j-fl450", "#j-18", "#j-cla"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#j-av", { x: 0 }, { x: 360, duration: 8, ease: "none" }, T.enc);
+    tl.fromTo("#j-estela", { strokeDashoffset: 0 }, { strokeDashoffset: -140, duration: 8, ease: "none" }, T.enc);
+    tl.to(["#j-banda", "#j-cla"], { opacity: 1, duration: 0.4 }, T.cla);
+    tl.fromTo("#j-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cla);
+    tl.to("#j-18", { opacity: 1, duration: 0.3 }, T.d18);
+    tl.to("#j-fl450", { opacity: 1, duration: 0.3 }, T.fl);
+    tl.to(["#j-vis", "#j-c1"], { opacity: 0, duration: 0.3 }, T.alta - 0.2);
+    tl.fromTo("#j-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.alta);
+    tl.fromTo("#j-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.alta + 0.2);
+    tl.fromTo("#j-paper", { scale: 1 }, { scale: 1.04, duration: 0.3, yoyo: true, repeat: 1, transformOrigin: "50% 50%" }, T.j12);
+    tl.to("#j-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["jet"] = tl;
+  </script>
+</template>

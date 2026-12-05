@@ -1,0 +1,43 @@
+# Guion EP07 · Aerovías federales: Victor, Jet, RNAV (Q/T) y RNAV aleatoria
+# FAA-H-8083-15B, Cap. 1, Federal Airways, págs. 1-4 a 1-5 (Fig. 1-2).
+# Cifras contrastadas con AIM 5-3-4 y AIP ENR 3 (jet 18,000 MSL–FL 450; Q alta, T baja).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# v5 (2026-12-04): reglas definitivas (duración natural ≤ 180 s, cartas reales, cita única FAA, cierre nuevo).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Cómo viaja el tráfico i efe erre de una ciudad a otra? Por autopistas invisibles que tienes que aprender a leer en la carta.
+Episodio siete: las aerovías federales.
+
+## eje
+El sistema de aerovías federales es el medio principal para encaminar el tráfico i efe erre.
+Cada aerovía se apoya en un eje que va de una radioayuda, punto de recorrido, fijo o intersección a otro,
+y abarca el espacio entre dos líneas paralelas a cuatro millas náuticas a cada lado del eje.
+Como en todo vuelo por instrumentos, los rumbos son magnéticos y las distancias van en millas náuticas.
+Su piso es de mil doscientos pies sobre el terreno, salvo que se indique otra cosa, y una aerovía nunca incluye un área prohibida.
+
+## victor
+Las aerovías Victor van desde mil doscientos pies sobre el terreno hasta dieciocho mil pies sobre el nivel del mar, sin incluirlos.
+En las cartas seccionales y en las de altitud baja llevan la letra uve y un número, como uve veintitrés.
+Por lo general son impares si van de norte a sur y pares si van de este a oeste.
+Y cuando varias coinciden en un mismo tramo, sus números se escriben en serie, como uve doscientos ochenta y siete,
+cuatrocientos noventa y cinco, quinientos.
+
+## jet
+Por encima están las rutas jet, que existen solo en espacio clase A, desde dieciocho mil pies hasta el nivel de vuelo cuatrocientos cincuenta.
+Se dibujan en las cartas de altitud alta con la letra jota y un número, como jota doce.
+
+## rnav
+En los últimos años se crearon rutas erre nav en las dos estructuras.
+Las de altitud alta llevan el prefijo cu y las de altitud baja el prefijo te, y sus rutas y datos se dibujan en azul aeronáutico.
+Además, con aprobación del control puedes volar una ruta erre nav aleatoria:
+una ruta directa entre puntos definidos por latitud y longitud, por radial y distancia, o desplazados de una aerovía.
+Solo se aprueba en entorno radar, según el volumen y el flujo del tráfico.
+El control vigila tu vuelo por radar, pero la navegación sigue siendo tu responsabilidad.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: otras rutas i efe erre.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

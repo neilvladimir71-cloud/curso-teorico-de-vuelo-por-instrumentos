@@ -1,0 +1,181 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-vis { top: 568px; height: 340px; }
+    #b-paper { top: 568px; height: 340px; }
+    #b-oro { top: 568px; height: 340px; }
+    #b-leg { top: 568px; height: 340px; }
+    .b-card { top: 928px; }
+    #b-c1 { border-color: var(--cyan); }
+    #b-c1 .k-k { color: var(--cyan); }
+    #b-c2 { border-color: var(--magenta); }
+    #b-c2 .k-k { color: var(--magenta); }
+    #b-c3 { border-color: var(--amber); }
+    #b-c3 .k-k { color: var(--amber); }
+    #b-c4 { border-color: var(--green); }
+    #b-c4 .k-k { color: var(--green); }
+    #b-56 {
+      position: absolute; left: 140px; top: 928px; width: 640px; padding: 14px 0; border-radius: 10px; text-align: center;
+      background: var(--amber); font-family: var(--font-display); font-weight: 700; font-size: 56px; color: var(--ground);
+    }
+  </style>
+
+  <div id="root" data-composition-id="baja" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">CARTA EN RUTA BAJA · LOW</div>
+      <div id="b-tit" class="k-tit">Tu seccional IFR</div>
+
+      <!-- Equivalencia: seccional VFR = en ruta baja IFR -->
+      <div id="b-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="b-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0d3b5e" />
+              <stop offset="1" stop-color="#2a1d52" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#b-bg)" />
+          <g id="b-vfr">
+            <rect x="40" y="60" width="220" height="180" rx="8" fill="#e8dcb5" />
+            <path d="M40 200 C 100 150, 160 230, 260 170 L260 240 L40 240 Z" fill="#a7c78a" />
+            <circle cx="150" cy="130" r="40" fill="none" stroke="#3b6fd8" stroke-width="5" />
+            <text x="150" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">SECCIONAL VFR</text>
+          </g>
+          <text x="320" y="170" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="64" fill="var(--amber)">=</text>
+          <g id="b-ifr">
+            <rect x="380" y="60" width="220" height="180" rx="8" fill="var(--chart-paper)" />
+            <line x1="390" y1="200" x2="590" y2="90" stroke="var(--chart-ink)" stroke-width="4" />
+            <line x1="390" y1="110" x2="590" y2="190" stroke="var(--chart-blue)" stroke-width="4" />
+            <circle cx="490" cy="148" r="11" fill="none" stroke="var(--chart-green)" stroke-width="4" />
+            <text x="490" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">EN RUTA BAJA IFR</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Portada plegada (esquema): mapa índice, cobertura, ciudades en negro, recuadro de cartas de área -->
+      <div id="b-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect width="640" height="44" fill="var(--chart-ink)" />
+          <text x="320" y="32" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">IFR ENROUTE LOW ALTITUDE – U.S.</text>
+          <path id="b-us" d="M70 90 L250 70 L420 80 L560 70 L600 110 L580 170 L540 230 L470 250 L440 300 L400 250 L290 270 L180 250 L110 210 L70 150 Z" fill="#dfe8f1" stroke="var(--chart-blue)" stroke-width="3" />
+          <g id="b-cov" fill="var(--chart-blue)" fill-opacity="0.10" stroke="var(--chart-blue)" stroke-width="2">
+            <rect x="70" y="66" width="180" height="110" />
+            <rect x="240" y="66" width="180" height="110" />
+            <rect x="410" y="66" width="190" height="110" />
+            <rect x="150" y="170" width="190" height="104" />
+            <rect x="330" y="170" width="220" height="134" />
+          </g>
+          <g id="b-lbl" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-blue)">
+            <text x="200" y="100">L-1</text>
+            <text x="370" y="100">L-2</text>
+            <text x="550" y="100">L-3</text>
+            <text x="290" y="266">L-4</text>
+            <text x="500" y="296">L-5</text>
+          </g>
+          <g id="b-cit" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">
+            <circle cx="276" cy="146" r="7" fill="var(--chart-ink)" /><text x="200" y="140">DENVER</text>
+            <circle cx="478" cy="128" r="7" fill="var(--chart-ink)" /><text x="420" y="160">CHICAGO</text>
+          </g>
+          <g id="b-area">
+            <rect x="10" y="236" width="140" height="94" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
+            <text x="80" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">AREA</text>
+            <text x="80" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">CHARTS</text>
+          </g>
+          <text x="626" y="330" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">esquema</text>
+        </svg>
+      </div>
+
+      <!-- OROCA y rutas militares -->
+      <div id="b-oro" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="320" y1="0" x2="320" y2="340" stroke="var(--chart-grat)" stroke-width="2" />
+          <line x1="0" y1="170" x2="640" y2="170" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="b-125" x="40" y="250" font-family="Inter, sans-serif" font-size="130" fill="var(--chart-oroca)">12<tspan font-size="62" dy="-56">5</tspan></text>
+          <text x="40" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-brown)">OROCA = 12,500 ft</text>
+          <g id="b-mtr">
+            <path d="M360 300 L620 210" stroke="var(--chart-brown)" stroke-width="5" />
+            <polygon points="620,210 598,208 606,226" fill="var(--chart-brown)" />
+            <text x="420" y="240" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-brown)" transform="rotate(-19 450 240)">IR-499</text>
+            <text x="356" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-brown)">RUTA MILITAR</text>
+          </g>
+          <text x="20" y="326" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Guía de cartas FAA · ejemplo</text>
+        </svg>
+      </div>
+
+      <!-- Leyenda desplegada -->
+      <div id="b-leg" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="b-bg2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0b2f63" />
+              <stop offset="1" stop-color="#16243f" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#b-bg2)" />
+          <g id="b-eff">
+            <rect x="20" y="20" width="600" height="56" rx="6" fill="var(--chart-paper)" />
+            <text x="320" y="58" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">EFFECTIVE 0901Z · fecha de vigencia</text>
+          </g>
+          <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28">
+            <g id="b-l1"><rect x="20" y="96" width="290" height="50" rx="6" fill="var(--chart-green)" /><text x="165" y="130" text-anchor="middle" fill="#ffffff">AEROPUERTOS</text></g>
+            <g id="b-l2"><rect x="330" y="96" width="290" height="50" rx="6" fill="var(--chart-blue)" /><text x="475" y="130" text-anchor="middle" fill="#ffffff">RADIOAYUDAS</text></g>
+            <g id="b-l3"><rect x="20" y="166" width="290" height="50" rx="6" fill="var(--violet)" /><text x="165" y="200" text-anchor="middle" fill="#ffffff">COMUNICACIONES</text></g>
+            <g id="b-l4"><rect x="330" y="166" width="290" height="50" rx="6" fill="var(--coral)" /><text x="475" y="200" text-anchor="middle" fill="#05080b">SERVICIOS ATS</text></g>
+            <g id="b-l5"><rect x="20" y="236" width="600" height="50" rx="6" fill="var(--magenta)" /><text x="320" y="270" text-anchor="middle" fill="#ffffff">ESPACIO AÉREO</text></g>
+          </g>
+          <text x="320" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" fill="#c9d6e2">LEYENDA</text>
+        </svg>
+      </div>
+
+      <div id="b-c1" class="k-card b-card"><span class="k-k">PARA SALIR Y NAVEGAR EN IMC</span>El <b>equivalente instrumental</b> de la carta seccional.</div>
+      <div id="b-c2" class="k-card b-card"><span class="k-k">PORTADA PLEGADA</span>Mapa índice con <b>zonas de cobertura</b>; ciudades congestionadas en <b>negro</b>.</div>
+      <div id="b-c3" class="k-card b-card"><span class="k-k">OROCA · FUERA DE RUTA</span>Obstáculo más alto <b>+1,000 ft</b> (<b>+2,000 ft</b> en zona montañosa).</div>
+      <div id="b-56">REVISIÓN CADA 56 DÍAS</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"salir":"salir-0.1","baja":"baja-0.1","secc":"seccional-0.1","pleg":"plegada-0.1","ind":"índice-0.1","cob":"cobertura-0.1","cong":"congestionado-0.1","negro":"negro-0.1","rec":"recuadro-0.1","oroca":"oroca-0.1","franq":"franqueamiento-0.1","mil":"militares-0.1","vig":"vigencia-0.1","desp":"desplegarla-0.1","aer":"aeropuertos-0.1","radio":"radioayudas-0.1","com":"comunicaciones-0.1","ats":"tránsito-0.1","esp":"espacio@2-0.1","series":"ambas-0.1","d56":"cincuenta-0.1"};
+    const T = {"salir": 0.141, "baja": 6.101, "secc": 8.9, "pleg": 10.474, "ind": 12.77, "cob": 15.143, "cong": 18.407, "negro": 19.8, "rec": 22.354, "oroca": 26.405, "franq": 27.747, "mil": 32.158, "vig": 34.429, "desp": 36.389, "aer": 38.608, "radio": 39.666, "com": 40.672, "ats": 42.633, "esp": 43.82, "series": 45.716, "d56": 47.354, "dur": 49.69, "fin": 49.36};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    // Equivalencia
+    tl.fromTo("#b-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#b-ifr", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, T.baja);
+    tl.fromTo("#b-vfr", { opacity: 0.25 }, { opacity: 1, duration: 0.4 }, T.secc);
+    tl.fromTo("#b-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.salir + 0.3);
+    // Portada
+    tl.to(["#b-vis", "#b-c1"], { opacity: 0, duration: 0.3 }, T.pleg - 0.2);
+    tl.fromTo("#b-paper", { opacity: 0, rotationY: -70, transformPerspective: 900, transformOrigin: "0% 50%" }, { opacity: 1, rotationY: 0, duration: 0.6, ease: "power3.out" }, T.pleg);
+    tl.fromTo(["#b-cov", "#b-lbl", "#b-cit", "#b-area"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#b-us", { fillOpacity: 0.4 }, { fillOpacity: 1, duration: 0.4 }, T.ind);
+    tl.to(["#b-cov", "#b-lbl"], { opacity: 1, duration: 0.4 }, T.cob);
+    tl.fromTo("#b-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ind);
+    tl.to("#b-cit", { opacity: 1, duration: 0.35 }, T.cong);
+    tl.fromTo("#b-cit", { scale: 1 }, { scale: 1.06, svgOrigin: "380 140", duration: 0.25, yoyo: true, repeat: 1 }, T.negro);
+    tl.to("#b-area", { opacity: 1, duration: 0.35 }, T.rec);
+    // OROCA y MTR
+    tl.to(["#b-paper", "#b-c2"], { opacity: 0, duration: 0.3 }, T.oroca - 0.2);
+    tl.fromTo("#b-oro", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.oroca);
+    tl.fromTo("#b-mtr", { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#b-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.franq);
+    tl.fromTo("#b-125", { scale: 0.9 }, { scale: 1, svgOrigin: "100 200", duration: 0.4, ease: "back.out(2)" }, T.oroca);
+    tl.to("#b-mtr", { opacity: 1, duration: 0.35 }, T.mil);
+    // Vigencia y leyenda
+    tl.to(["#b-oro", "#b-c3"], { opacity: 0, duration: 0.3 }, T.vig - 0.3);
+    tl.fromTo("#b-leg", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.vig - 0.1);
+    tl.fromTo("#b-eff", { opacity: 0, scaleY: 0, svgOrigin: "320 48" }, { opacity: 1, scaleY: 1, duration: 0.4, ease: "power2.out" }, T.vig);
+    tl.fromTo(["#b-l1", "#b-l2", "#b-l3", "#b-l4", "#b-l5"], { opacity: 0.15 }, { opacity: 0.15, duration: 0.01 }, 0);
+    tl.to("#b-l1", { opacity: 1, duration: 0.3 }, T.aer);
+    tl.to("#b-l2", { opacity: 1, duration: 0.3 }, T.radio);
+    tl.to("#b-l3", { opacity: 1, duration: 0.3 }, T.com);
+    tl.to("#b-l4", { opacity: 1, duration: 0.3 }, T.ats);
+    tl.to("#b-l5", { opacity: 1, duration: 0.3 }, T.esp);
+    tl.fromTo("#b-56", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, T.series);
+    tl.to("#b-56", { scale: 1.05, duration: 0.25, yoyo: true, repeat: 1 }, T.d56);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["baja"] = tl;
+  </script>
+</template>

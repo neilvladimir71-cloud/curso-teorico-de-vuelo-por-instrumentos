@@ -1,0 +1,1005 @@
+{
+ "duracion": 70.344,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 9.443,
+   "texto": "¿Sabías que cada vuelo por instrumentos depende de una red invisible? Capítulo uno, episodio dos: el Sistema Nacional del Espacio Aéreo."
+  },
+  {
+   "id": "red",
+   "inicio": 10.333,
+   "fin": 25.864,
+   "texto": "El ene a ese es esa red en Estados Unidos. Reúne aeropuertos, radioayudas, equipos, cartas, reglas, procedimientos, información técnica y al personal que lo opera, y algunos componentes se comparten con los militares."
+  },
+  {
+   "id": "evolucion",
+   "inicio": 26.754,
+   "fin": 33.14,
+   "texto": "Su diseño actual responde a la velocidad y la altitud de los reactores y a la navegación por microchips y satélites."
+  },
+  {
+   "id": "oaci",
+   "inicio": 34.03,
+   "fin": 40.828,
+   "texto": "Para cumplir los estándares internacionales, Estados Unidos adoptó la clasificación del espacio aéreo de la oaci."
+  },
+  {
+   "id": "capitulo",
+   "inicio": 41.718,
+   "fin": 51.251,
+   "texto": "En este capítulo veremos la clasificación del espacio aéreo y los procedimientos en ruta, terminales y de aproximación, que el manual a i eme detalla a fondo."
+  },
+  {
+   "id": "avanzado",
+   "inicio": 52.141,
+   "fin": 63.197,
+   "texto": "Y en el programa completo profundizaremos en tres temas avanzados: cartas erre nav con mínimos ele pe uve, salidas y llegadas normalizadas, y planificación de altitudes en ruta."
+  },
+  {
+   "id": "cta",
+   "inicio": 64.087,
+   "fin": 69.453,
+   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Sabías",
+   "inicio": 0.102,
+   "fin": 0.643,
+   "escena": "gancho"
+  },
+  {
+   "texto": "que",
+   "inicio": 0.656,
+   "fin": 0.785,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cada",
+   "inicio": 0.798,
+   "fin": 1.056,
+   "escena": "gancho"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 1.069,
+   "fin": 1.379,
+   "escena": "gancho"
+  },
+  {
+   "texto": "por",
+   "inicio": 1.392,
+   "fin": 1.546,
+   "escena": "gancho"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 1.559,
+   "fin": 2.23,
+   "escena": "gancho"
+  },
+  {
+   "texto": "depende",
+   "inicio": 2.243,
+   "fin": 2.669,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 2.682,
+   "fin": 2.811,
+   "escena": "gancho"
+  },
+  {
+   "texto": "una",
+   "inicio": 2.823,
+   "fin": 3.043,
+   "escena": "gancho"
+  },
+  {
+   "texto": "red",
+   "inicio": 3.056,
+   "fin": 3.262,
+   "escena": "gancho"
+  },
+  {
+   "texto": "invisible",
+   "inicio": 3.275,
+   "fin": 3.894,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Capítulo",
+   "inicio": 4.786,
+   "fin": 5.341,
+   "escena": "gancho"
+  },
+  {
+   "texto": "uno",
+   "inicio": 5.353,
+   "fin": 5.74,
+   "escena": "gancho"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 5.986,
+   "fin": 6.566,
+   "escena": "gancho"
+  },
+  {
+   "texto": "dos",
+   "inicio": 6.579,
+   "fin": 6.914,
+   "escena": "gancho"
+  },
+  {
+   "texto": "el",
+   "inicio": 7.185,
+   "fin": 7.34,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Sistema",
+   "inicio": 7.353,
+   "fin": 7.792,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Nacional",
+   "inicio": 7.804,
+   "fin": 8.308,
+   "escena": "gancho"
+  },
+  {
+   "texto": "del",
+   "inicio": 8.32,
+   "fin": 8.462,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Espacio",
+   "inicio": 8.475,
+   "fin": 8.965,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Aéreo",
+   "inicio": 8.978,
+   "fin": 9.443,
+   "escena": "gancho"
+  },
+  {
+   "texto": "El",
+   "inicio": 10.333,
+   "fin": 10.552,
+   "escena": "red"
+  },
+  {
+   "texto": "ene",
+   "inicio": 10.565,
+   "fin": 10.784,
+   "escena": "red"
+  },
+  {
+   "texto": "a",
+   "inicio": 10.797,
+   "fin": 10.887,
+   "escena": "red"
+  },
+  {
+   "texto": "ese",
+   "inicio": 10.9,
+   "fin": 11.197,
+   "escena": "red"
+  },
+  {
+   "texto": "es",
+   "inicio": 11.21,
+   "fin": 11.378,
+   "escena": "red"
+  },
+  {
+   "texto": "esa",
+   "inicio": 11.391,
+   "fin": 11.623,
+   "escena": "red"
+  },
+  {
+   "texto": "red",
+   "inicio": 11.636,
+   "fin": 11.868,
+   "escena": "red"
+  },
+  {
+   "texto": "en",
+   "inicio": 11.881,
+   "fin": 11.971,
+   "escena": "red"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 11.984,
+   "fin": 12.461,
+   "escena": "red"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 12.474,
+   "fin": 13.029,
+   "escena": "red"
+  },
+  {
+   "texto": "Reúne",
+   "inicio": 13.919,
+   "fin": 14.319,
+   "escena": "red"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 14.332,
+   "fin": 15.093,
+   "escena": "red"
+  },
+  {
+   "texto": "radioayudas",
+   "inicio": 15.351,
+   "fin": 16.112,
+   "escena": "red"
+  },
+  {
+   "texto": "equipos",
+   "inicio": 16.331,
+   "fin": 16.938,
+   "escena": "red"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 17.208,
+   "fin": 17.724,
+   "escena": "red"
+  },
+  {
+   "texto": "reglas",
+   "inicio": 17.995,
+   "fin": 18.537,
+   "escena": "red"
+  },
+  {
+   "texto": "procedimientos",
+   "inicio": 18.756,
+   "fin": 19.659,
+   "escena": "red"
+  },
+  {
+   "texto": "información",
+   "inicio": 19.905,
+   "fin": 20.588,
+   "escena": "red"
+  },
+  {
+   "texto": "técnica",
+   "inicio": 20.601,
+   "fin": 21.091,
+   "escena": "red"
+  },
+  {
+   "texto": "y",
+   "inicio": 21.104,
+   "fin": 21.207,
+   "escena": "red"
+  },
+  {
+   "texto": "al",
+   "inicio": 21.22,
+   "fin": 21.324,
+   "escena": "red"
+  },
+  {
+   "texto": "personal",
+   "inicio": 21.336,
+   "fin": 21.865,
+   "escena": "red"
+  },
+  {
+   "texto": "que",
+   "inicio": 21.878,
+   "fin": 22.007,
+   "escena": "red"
+  },
+  {
+   "texto": "lo",
+   "inicio": 22.02,
+   "fin": 22.11,
+   "escena": "red"
+  },
+  {
+   "texto": "opera",
+   "inicio": 22.123,
+   "fin": 22.549,
+   "escena": "red"
+  },
+  {
+   "texto": "y",
+   "inicio": 22.833,
+   "fin": 22.923,
+   "escena": "red"
+  },
+  {
+   "texto": "algunos",
+   "inicio": 22.936,
+   "fin": 23.349,
+   "escena": "red"
+  },
+  {
+   "texto": "componentes",
+   "inicio": 23.362,
+   "fin": 24.032,
+   "escena": "red"
+  },
+  {
+   "texto": "se",
+   "inicio": 24.045,
+   "fin": 24.149,
+   "escena": "red"
+  },
+  {
+   "texto": "comparten",
+   "inicio": 24.162,
+   "fin": 24.755,
+   "escena": "red"
+  },
+  {
+   "texto": "con",
+   "inicio": 24.768,
+   "fin": 24.923,
+   "escena": "red"
+  },
+  {
+   "texto": "los",
+   "inicio": 24.936,
+   "fin": 25.103,
+   "escena": "red"
+  },
+  {
+   "texto": "militares",
+   "inicio": 25.116,
+   "fin": 25.864,
+   "escena": "red"
+  },
+  {
+   "texto": "Su",
+   "inicio": 26.754,
+   "fin": 26.987,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "diseño",
+   "inicio": 27.0,
+   "fin": 27.387,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "actual",
+   "inicio": 27.399,
+   "fin": 27.709,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "responde",
+   "inicio": 27.722,
+   "fin": 28.199,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "a",
+   "inicio": 28.212,
+   "fin": 28.238,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "la",
+   "inicio": 28.251,
+   "fin": 28.341,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 28.354,
+   "fin": 28.947,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "y",
+   "inicio": 28.96,
+   "fin": 29.012,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "la",
+   "inicio": 29.025,
+   "fin": 29.115,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 29.128,
+   "fin": 29.567,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "de",
+   "inicio": 29.579,
+   "fin": 29.67,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "los",
+   "inicio": 29.683,
+   "fin": 29.85,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "reactores",
+   "inicio": 29.863,
+   "fin": 30.47,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "y",
+   "inicio": 30.482,
+   "fin": 30.547,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "a",
+   "inicio": 30.56,
+   "fin": 30.611,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "la",
+   "inicio": 30.624,
+   "fin": 30.728,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "navegación",
+   "inicio": 30.74,
+   "fin": 31.385,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "por",
+   "inicio": 31.398,
+   "fin": 31.566,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "microchips",
+   "inicio": 31.579,
+   "fin": 32.224,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "y",
+   "inicio": 32.237,
+   "fin": 32.301,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "satélites",
+   "inicio": 32.314,
+   "fin": 33.14,
+   "escena": "evolucion"
+  },
+  {
+   "texto": "Para",
+   "inicio": 34.03,
+   "fin": 34.249,
+   "escena": "oaci"
+  },
+  {
+   "texto": "cumplir",
+   "inicio": 34.262,
+   "fin": 34.727,
+   "escena": "oaci"
+  },
+  {
+   "texto": "los",
+   "inicio": 34.739,
+   "fin": 34.92,
+   "escena": "oaci"
+  },
+  {
+   "texto": "estándares",
+   "inicio": 34.933,
+   "fin": 35.526,
+   "escena": "oaci"
+  },
+  {
+   "texto": "internacionales",
+   "inicio": 35.539,
+   "fin": 36.481,
+   "escena": "oaci"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 36.778,
+   "fin": 37.268,
+   "escena": "oaci"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 37.281,
+   "fin": 37.706,
+   "escena": "oaci"
+  },
+  {
+   "texto": "adoptó",
+   "inicio": 37.719,
+   "fin": 38.106,
+   "escena": "oaci"
+  },
+  {
+   "texto": "la",
+   "inicio": 38.119,
+   "fin": 38.235,
+   "escena": "oaci"
+  },
+  {
+   "texto": "clasificación",
+   "inicio": 38.248,
+   "fin": 39.048,
+   "escena": "oaci"
+  },
+  {
+   "texto": "del",
+   "inicio": 39.061,
+   "fin": 39.203,
+   "escena": "oaci"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 39.216,
+   "fin": 39.719,
+   "escena": "oaci"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 39.732,
+   "fin": 40.119,
+   "escena": "oaci"
+  },
+  {
+   "texto": "de",
+   "inicio": 40.132,
+   "fin": 40.248,
+   "escena": "oaci"
+  },
+  {
+   "texto": "la",
+   "inicio": 40.261,
+   "fin": 40.39,
+   "escena": "oaci"
+  },
+  {
+   "texto": "oaci",
+   "inicio": 40.402,
+   "fin": 40.828,
+   "escena": "oaci"
+  },
+  {
+   "texto": "En",
+   "inicio": 41.718,
+   "fin": 41.912,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "este",
+   "inicio": 41.925,
+   "fin": 42.183,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 42.196,
+   "fin": 42.75,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "veremos",
+   "inicio": 42.763,
+   "fin": 43.202,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "la",
+   "inicio": 43.215,
+   "fin": 43.292,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "clasificación",
+   "inicio": 43.305,
+   "fin": 44.079,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "del",
+   "inicio": 44.092,
+   "fin": 44.234,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 44.247,
+   "fin": 44.698,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 44.711,
+   "fin": 45.188,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "y",
+   "inicio": 45.201,
+   "fin": 45.266,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "los",
+   "inicio": 45.279,
+   "fin": 45.472,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "procedimientos",
+   "inicio": 45.485,
+   "fin": 46.272,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "en",
+   "inicio": 46.285,
+   "fin": 46.414,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 46.427,
+   "fin": 46.788,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "terminales",
+   "inicio": 47.085,
+   "fin": 47.768,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "y",
+   "inicio": 47.781,
+   "fin": 47.833,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "de",
+   "inicio": 47.846,
+   "fin": 47.936,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 47.949,
+   "fin": 48.749,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "que",
+   "inicio": 49.02,
+   "fin": 49.149,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "el",
+   "inicio": 49.161,
+   "fin": 49.278,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "manual",
+   "inicio": 49.291,
+   "fin": 49.678,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "a",
+   "inicio": 49.69,
+   "fin": 49.794,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "i",
+   "inicio": 49.806,
+   "fin": 50.0,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "eme",
+   "inicio": 50.013,
+   "fin": 50.206,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "detalla",
+   "inicio": 50.219,
+   "fin": 50.709,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "a",
+   "inicio": 50.722,
+   "fin": 50.774,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "fondo",
+   "inicio": 50.787,
+   "fin": 51.251,
+   "escena": "capitulo"
+  },
+  {
+   "texto": "Y",
+   "inicio": 52.141,
+   "fin": 52.309,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "en",
+   "inicio": 52.322,
+   "fin": 52.425,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "el",
+   "inicio": 52.438,
+   "fin": 52.554,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "programa",
+   "inicio": 52.567,
+   "fin": 53.006,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "completo",
+   "inicio": 53.019,
+   "fin": 53.535,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "profundizaremos",
+   "inicio": 53.547,
+   "fin": 54.45,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "en",
+   "inicio": 54.463,
+   "fin": 54.618,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "tres",
+   "inicio": 54.631,
+   "fin": 54.928,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "temas",
+   "inicio": 54.941,
+   "fin": 55.276,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "avanzados",
+   "inicio": 55.289,
+   "fin": 55.96,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 56.256,
+   "fin": 56.708,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "erre",
+   "inicio": 56.721,
+   "fin": 56.914,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "nav",
+   "inicio": 56.927,
+   "fin": 57.198,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "con",
+   "inicio": 57.211,
+   "fin": 57.405,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "mínimos",
+   "inicio": 57.417,
+   "fin": 57.908,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "ele",
+   "inicio": 57.921,
+   "fin": 58.127,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "pe",
+   "inicio": 58.14,
+   "fin": 58.295,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "uve",
+   "inicio": 58.308,
+   "fin": 58.617,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "salidas",
+   "inicio": 58.901,
+   "fin": 59.443,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "y",
+   "inicio": 59.456,
+   "fin": 59.52,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "llegadas",
+   "inicio": 59.533,
+   "fin": 60.023,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "normalizadas",
+   "inicio": 60.036,
+   "fin": 60.849,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "y",
+   "inicio": 61.094,
+   "fin": 61.171,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "planificación",
+   "inicio": 61.184,
+   "fin": 61.958,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "de",
+   "inicio": 61.971,
+   "fin": 62.036,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "altitudes",
+   "inicio": 62.048,
+   "fin": 62.668,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "en",
+   "inicio": 62.681,
+   "fin": 62.797,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 62.81,
+   "fin": 63.197,
+   "escena": "avanzado"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 64.087,
+   "fin": 64.693,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 64.706,
+   "fin": 64.899,
+   "escena": "cta"
+  },
+  {
+   "texto": "más",
+   "inicio": 64.912,
+   "fin": 65.261,
+   "escena": "cta"
+  },
+  {
+   "texto": "muy",
+   "inicio": 65.544,
+   "fin": 65.751,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto",
+   "inicio": 65.764,
+   "fin": 66.138,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 66.151,
+   "fin": 66.486,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 66.499,
+   "fin": 66.847,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 66.86,
+   "fin": 67.325,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 67.337,
+   "fin": 67.454,
+   "escena": "cta"
+  },
+  {
+   "texto": "Vuelo",
+   "inicio": 67.466,
+   "fin": 67.789,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 67.802,
+   "fin": 67.982,
+   "escena": "cta"
+  },
+  {
+   "texto": "Instrumentos",
+   "inicio": 67.995,
+   "fin": 68.692,
+   "escena": "cta"
+  },
+  {
+   "texto": "Avanzados",
+   "inicio": 68.705,
+   "fin": 69.453,
+   "escena": "cta"
+  }
+ ]
+}

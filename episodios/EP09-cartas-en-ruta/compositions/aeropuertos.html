@@ -1,0 +1,152 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-paper { top: 568px; height: 340px; }
+    #a-ej { top: 568px; height: 340px; }
+    .a-card { top: 928px; }
+    #a-c1 { border-color: var(--cyan); }
+    #a-c1 .k-k { color: var(--cyan); }
+    #a-c2 { border-color: var(--violet); }
+    #a-c2 .k-k { color: #c4b5fd; }
+    #a-c3 { border-color: var(--green); }
+    #a-c3 .k-k { color: var(--green); }
+    #a-c4 { border-color: var(--amber); }
+    #a-c4 .k-k { color: var(--amber); }
+    #a-c5 { border-color: var(--class-d); }
+    #a-c5 .k-k { color: var(--class-d); }
+  </style>
+
+  <div id="root" data-composition-id="aeropuertos" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip" class="k-chip">AEROPUERTOS · LEYENDA</div>
+      <div id="a-tit" class="k-tit">Leer el aeropuerto</div>
+
+      <!-- Bloque de datos de aeropuerto (leyenda de la guía de cartas FAA) -->
+      <div id="a-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect id="a-h1" x="20" y="18" width="350" height="44" rx="6" fill="var(--amber)" fill-opacity="0.35" />
+          <rect id="a-h2" x="20" y="68" width="350" height="44" rx="6" fill="var(--amber)" fill-opacity="0.35" />
+          <rect id="a-h3" x="20" y="118" width="350" height="44" rx="6" fill="var(--amber)" fill-opacity="0.35" />
+          <rect id="a-h4" x="20" y="168" width="350" height="44" rx="6" fill="var(--amber)" fill-opacity="0.35" />
+          <g font-family="Inter, sans-serif" font-size="30" fill="var(--chart-blue)">
+            <text x="195" y="50" text-anchor="middle">CITY</text>
+            <text x="195" y="100" text-anchor="middle">Airport Name</text>
+            <text x="40" y="150">(APT) (ICAO)</text>
+            <rect id="a-dbox" x="242" y="124" width="30" height="34" fill="none" stroke="var(--chart-blue)" stroke-width="2.5" />
+            <text x="257" y="151" text-anchor="middle">D</text>
+            <text x="82" y="200">280</text>
+            <circle cx="152" cy="190" r="12" fill="none" stroke="var(--chart-blue)" stroke-width="2" />
+            <path d="M148 183 V196 H158" stroke="var(--chart-blue)" stroke-width="2.5" fill="none" />
+            <text x="196" y="200">43s</text>
+            <text x="195" y="250" text-anchor="middle">AWOS-3PT 128.326</text>
+            <text x="96" y="300">(A)</text><text x="170" y="300">109.8</text>
+          </g>
+          <g id="a-stars" fill="var(--chart-blue)">
+            <polygon id="a-s1" points="0,-11 3,-3.5 11,-3.5 4.5,1.5 7,10 0,5 -7,10 -4.5,1.5 -11,-3.5 -3,-3.5" transform="translate(292 140)" />
+            <polygon id="a-s2" points="0,-11 3,-3.5 11,-3.5 4.5,1.5 7,10 0,5 -7,10 -4.5,1.5 -11,-3.5 -3,-3.5" transform="translate(176 190)" />
+            <polygon id="a-s3" points="0,-11 3,-3.5 11,-3.5 4.5,1.5 7,10 0,5 -7,10 -4.5,1.5 -11,-3.5 -3,-3.5" transform="translate(152 290)" />
+          </g>
+          <!-- Rótulos de lectura -->
+          <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">
+            <text id="a-l1" x="390" y="50">CIUDAD</text>
+            <text id="a-l2" x="390" y="100">NOMBRE</text>
+            <text id="a-l3" x="390" y="150">ID FAA · OACI</text>
+            <text id="a-l4" x="390" y="200">ELEV · PISTA</text>
+          </g>
+          <text x="626" y="326" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Guía de cartas FAA</text>
+        </svg>
+      </div>
+
+      <!-- Color del símbolo + ejemplos reales de la guía -->
+      <div id="a-ej" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g id="a-sym-bv">
+            <g stroke="var(--chart-blue)" stroke-width="4" fill="none">
+              <circle cx="60" cy="56" r="15" /><path d="M60 33 V41 M60 71 V79 M37 56 H45 M75 56 H83" />
+            </g>
+            <g stroke="var(--chart-green)" stroke-width="4" fill="none">
+              <circle cx="130" cy="56" r="15" /><path d="M130 33 V41 M130 71 V79 M107 56 H115 M145 56 H153" />
+            </g>
+            <text x="176" y="66" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-green)">CON IAP</text>
+          </g>
+          <g id="a-sym-m">
+            <g stroke="var(--chart-brown)" stroke-width="4" fill="none">
+              <circle cx="420" cy="56" r="15" /><path d="M420 33 V41 M420 71 V79 M397 56 H405 M435 56 H443" />
+            </g>
+            <text x="456" y="66" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-brown)">SIN IAP</text>
+          </g>
+          <line x1="320" y1="100" x2="320" y2="300" stroke="var(--chart-frame)" stroke-width="2" />
+          <g id="a-jac" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-green)" text-anchor="middle">
+            <text x="160" y="150">JACKSON</text>
+            <text x="160" y="190">Jackson Hole</text>
+            <text x="160" y="230">(JAC)</text>
+            <text x="160" y="270">6451</text>
+          </g>
+          <g id="a-alp" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-brown)" text-anchor="middle">
+            <text x="480" y="150">ALPINE</text>
+            <text x="480" y="190">Alpine</text>
+            <text x="480" y="230">(46U)</text>
+            <text x="452" y="270">5637</text>
+            <circle cx="510" cy="260" r="12" fill="none" stroke="var(--chart-brown)" stroke-width="2" />
+            <path d="M506 253 V266 H516" stroke="var(--chart-brown)" stroke-width="2.5" fill="none" />
+            <text x="548" y="270">58</text>
+          </g>
+          <text x="20" y="326" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Guía de cartas FAA · ejemplos</text>
+        </svg>
+      </div>
+
+      <div id="a-c1" class="k-card a-card"><span class="k-k">COMO EN LA SECCIONAL</span><b>Nombre</b>, <b>elevación</b> y <b>longitud de pista</b>.</div>
+      <div id="a-c2" class="k-card a-card"><span class="k-k">IDENTIFICACIÓN</span>Ciudad solo en <b>públicos</b> · ID FAA en <b>todos</b> · OACI fuera de EE. UU. contiguos.</div>
+      <div id="a-c3" class="k-card a-card"><span class="k-k">COLOR DEL SÍMBOLO</span><b>Azul o verde</b>: hay aproximación por instrumentos. <b>Marrón</b>: no la hay.</div>
+      <div id="a-c4" class="k-card a-card"><span class="k-k">ESTRELLA · HORARIO PARCIAL</span>Torre · frecuencia <b>ATIS</b> · iluminación · clase de espacio aéreo.</div>
+      <div id="a-c5" class="k-card a-card"><span class="k-k">C o D EN CAJITA</span>Espacio aéreo <b>Clase C</b> o <b>Clase D</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ley":"leyenda-0.1","nom":"nombre@1-0.1","elev":"elevación-0.1","long":"longitud-0.1","ciu":"ciudad-0.1","pub":"públicos-0.1","idf":"identificador-0.1","todos":"todos-0.1","oaci":"oaci-0.1","color":"color-0.1","azul":"azul-0.1","marr":"marrón-0.1","est":"estrellas-0.1","torre":"torre-0.1","atis":"atis-0.1","ilum":"iluminación-0.1","clase":"clase@1-0.1","caj":"cajita-0.1","clase2":"clase@2-0.1"};
+    const T = {"ley": 1.663, "nom": 3.379, "elev": 4.179, "long": 4.875, "ciu": 10.422, "pub": 12.525, "idf": 13.518, "todos": 15.402, "oaci": 16.679, "color": 21.942, "azul": 23.155, "marr": 26.921, "est": 29.205, "torre": 31.643, "atis": 33.139, "ilum": 34.068, "clase": 35.087, "caj": 37.809, "clase2": 40.905, "dur": 43.06, "fin": 42.73};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#a-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#a-h1", "#a-h2", "#a-h3", "#a-h4", "#a-l1", "#a-l2", "#a-l3", "#a-l4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // Nombre, elevación, pista
+    tl.fromTo("#a-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.nom);
+    tl.to(["#a-h2", "#a-l2"], { opacity: 1, duration: 0.3 }, T.nom);
+    tl.to("#a-h2", { opacity: 0, duration: 0.25 }, T.elev - 0.2);
+    tl.to(["#a-h4", "#a-l4"], { opacity: 1, duration: 0.3 }, T.elev);
+    tl.to("#a-h4", { opacity: 0, duration: 0.25 }, T.ciu - 0.2);
+    // Identificación
+    tl.to("#a-c1", { opacity: 0, duration: 0.25 }, T.ciu - 0.3);
+    tl.fromTo("#a-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ciu);
+    tl.to(["#a-h1", "#a-l1"], { opacity: 1, duration: 0.3 }, T.ciu);
+    tl.to("#a-h1", { opacity: 0, duration: 0.25 }, T.idf - 0.2);
+    tl.to(["#a-h3", "#a-l3"], { opacity: 1, duration: 0.3 }, T.idf);
+    // Color del símbolo
+    tl.to(["#a-paper", "#a-c2"], { opacity: 0, duration: 0.3 }, T.color - 0.2);
+    tl.set("#a-h3", { opacity: 0 }, T.color);
+    tl.fromTo("#a-ej", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.color);
+    tl.fromTo(["#a-sym-bv", "#a-sym-m", "#a-jac", "#a-alp"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#a-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.color);
+    tl.to(["#a-sym-bv", "#a-jac"], { opacity: 1, duration: 0.35 }, T.azul);
+    tl.to(["#a-sym-m", "#a-alp"], { opacity: 1, duration: 0.35 }, T.marr);
+    // Estrellas: horario parcial
+    tl.to(["#a-ej", "#a-c3"], { opacity: 0, duration: 0.3 }, T.est - 0.2);
+    tl.to("#a-paper", { opacity: 1, duration: 0.4 }, T.est);
+    tl.fromTo("#a-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.est);
+    tl.fromTo("#a-stars", { fill: "#1f5fae" }, { fill: "#ff9f1a", duration: 0.3 }, T.est + 0.2);
+    tl.fromTo("#a-s1", { scale: 1 }, { scale: 1.8, svgOrigin: "292 140", duration: 0.25, yoyo: true, repeat: 1 }, T.torre);
+    tl.fromTo("#a-s3", { scale: 1 }, { scale: 1.8, svgOrigin: "152 290", duration: 0.25, yoyo: true, repeat: 1 }, T.atis);
+    tl.fromTo("#a-s2", { scale: 1 }, { scale: 1.8, svgOrigin: "176 190", duration: 0.25, yoyo: true, repeat: 1 }, T.ilum);
+    tl.to("#a-s1", { scale: 1.8, svgOrigin: "292 140", duration: 0.25, yoyo: true, repeat: 1 }, T.clase);
+    // Cajita C o D
+    tl.to("#a-c4", { opacity: 0, duration: 0.25 }, T.caj - 0.3);
+    tl.fromTo("#a-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.caj);
+    tl.fromTo("#a-dbox", { stroke: "#1f5fae", strokeWidth: 2.5 }, { stroke: "#60a5fa", strokeWidth: 6, duration: 0.3 }, T.caj);
+    tl.fromTo("#a-dbox", { scale: 1 }, { scale: 1.35, svgOrigin: "257 141", duration: 0.3, yoyo: true, repeat: 1 }, T.clase2);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["aeropuertos"] = tl;
+  </script>
+</template>

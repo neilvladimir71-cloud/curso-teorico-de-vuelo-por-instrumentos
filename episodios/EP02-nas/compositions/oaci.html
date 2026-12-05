@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #o-wrap { position: absolute; inset: 0; }
+    #o-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 56px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    .o-cl {
+      position: absolute; top: 476px; width: 80px; height: 80px; border-radius: 8px; border: 3px solid;
+      font-family: var(--font-display); font-weight: 700; font-size: 48px; text-align: center; line-height: 72px; color: var(--ink);
+    }
+    #o-ca { left: 140px; border-color: var(--class-a); background: rgba(154, 167, 176, 0.2); }
+    #o-cb { left: 233px; border-color: var(--class-b); background: rgba(59, 130, 246, 0.25); }
+    #o-cc { left: 326px; border-color: var(--class-c); background: rgba(217, 70, 239, 0.22); }
+    #o-cd { left: 419px; border-color: var(--class-d); background: rgba(96, 165, 250, 0.2); }
+    #o-ce { left: 512px; border-color: var(--class-e); background: rgba(192, 132, 252, 0.2); }
+    #o-cf { left: 605px; border-color: var(--panel-edge); color: var(--ink-dim); }
+    #o-cg { left: 698px; border-color: var(--class-g); background: rgba(75, 85, 99, 0.35); }
+    #o-ftacha { position: absolute; left: 600px; top: 512px; width: 90px; height: 6px; background: var(--red); }
+    #o-fnota { position: absolute; left: 140px; top: 570px; width: 640px; font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    #o-marco { position: absolute; left: 140px; top: 626px; width: 640px; height: 280px; }
+  </style>
+
+  <div id="root" data-composition-id="oaci" data-width="1080" data-height="1920">
+    <div id="o-wrap">
+      <div id="o-tit">Estándar internacional</div>
+
+      <div id="o-ca" class="o-cl">A</div>
+      <div id="o-cb" class="o-cl">B</div>
+      <div id="o-cc" class="o-cl">C</div>
+      <div id="o-cd" class="o-cl">D</div>
+      <div id="o-ce" class="o-cl">E</div>
+      <div id="o-cf" class="o-cl">F</div>
+      <div id="o-cg" class="o-cl">G</div>
+      <div id="o-ftacha"></div>
+      <div id="o-fnota">Clase F (OACI): no se usa en EE. UU.</div>
+
+      <svg id="o-marco" viewBox="0 0 640 280">
+        <ellipse id="o-elipse" cx="320" cy="150" rx="312" ry="120" fill="rgba(34,211,238,0.06)" stroke="var(--cyan)" stroke-width="4" />
+        <text id="o-elab" x="320" y="62" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">MARCO OACI</text>
+        <g id="o-faa">
+          <circle cx="320" cy="160" r="72" fill="rgba(255,176,32,0.18)" stroke="var(--amber)" stroke-width="4" />
+          <text x="320" y="160" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="42" fill="var(--amber)">FAA</text>
+          <text x="320" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--ink)">EE. UU.</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"est":"estándares","faa":"unidos-0.1","clas":"clasificación-0.1","oaci":"clasificación+0.5","marco":"oaci"};
+    const T = {"est": 0.903, "faa": 3.151, "clas": 4.118, "oaci": 4.718, "marco": 6.372, "dur": 7.69, "fin": 7.36};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    // "estándares internacionales": aparece el marco OACI
+    tl.fromTo("#o-elipse", { opacity: 0, scale: 0.85, svgOrigin: "320 150" }, { opacity: 1, scale: 1, svgOrigin: "320 150", duration: 0.45, ease: "power3.out" }, T.est);
+    tl.fromTo("#o-elab", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.est + 0.2);
+    // "adoptó la clasificación del espacio aéreo de la OACI": clases A–G
+    tl.fromTo(".o-cl", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, ease: "back.out(2)", stagger: 0.09 }, T.clas);
+    tl.fromTo("#o-ftacha", { opacity: 0, scaleX: 0, rotation: -35 }, { opacity: 1, scaleX: 1, rotation: -35, duration: 0.25, ease: "power3.in" }, T.oaci);
+    tl.fromTo("#o-fnota", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.oaci + 0.1);
+    // "Estados Unidos adoptó…": la FAA dentro del marco OACI
+    tl.fromTo("#o-faa", { opacity: 0, scale: 0.6, svgOrigin: "320 160" }, { opacity: 1, scale: 1, svgOrigin: "320 160", duration: 0.35, ease: "back.out(2)" }, T.faa);
+    tl.fromTo("#o-elipse", { strokeWidth: 4 }, { strokeWidth: 7, duration: 0.25, yoyo: true, repeat: 1 }, T.marco);
+    tl.to("#o-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["oaci"] = tl;
+  </script>
+</template>

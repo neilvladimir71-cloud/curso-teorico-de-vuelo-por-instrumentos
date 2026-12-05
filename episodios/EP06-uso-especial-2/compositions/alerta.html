@@ -1,0 +1,103 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-paper { top: 568px; height: 340px; }
+    #a-vis { top: 568px; height: 340px; }
+    .a-card { top: 928px; }
+    #a-c1 { border-color: var(--chart-tan); }
+    #a-c1 .k-k { color: var(--chart-tan); }
+    #a-c2 { border-color: var(--cyan); }
+    #a-c2 .k-k { color: var(--cyan); }
+    #a-c3 { border-color: var(--amber); }
+    #a-c3 .k-k { color: var(--amber); }
+    #a-prec {
+      position: absolute; left: 164px; top: 836px; padding: 6px 16px; border-radius: 8px; background: var(--amber);
+      font-family: var(--font-display); font-weight: 700; font-size: 40px; line-height: 1.1; text-transform: uppercase; color: var(--ground);
+    }
+  </style>
+
+  <div id="root" data-composition-id="alerta" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip" class="k-chip">A · ÁREA DE ALERTA</div>
+      <div id="a-tit" class="k-tit">Áreas de alerta</div>
+
+      <!-- Carta en ruta baja: área de alerta (borde rayado marrón, «A» + número) -->
+      <div id="a-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g stroke="var(--chart-grat)" stroke-width="2">
+            <line x1="0" y1="250" x2="640" y2="250" />
+            <line x1="520" y1="0" x2="520" y2="340" />
+          </g>
+          <rect id="a-hatch" x="110" y="50" width="330" height="240" fill="none" stroke="var(--chart-tan)" stroke-width="16" stroke-dasharray="2.5 4.5" />
+          <text id="a-id" x="275" y="182" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="40" fill="var(--chart-tan)">A-123</text>
+          <text x="560" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--chart-ink)">LOW</text>
+        </svg>
+      </div>
+
+      <!-- Esquema: mucha actividad de entrenamiento + tráfico que cruza -->
+      <div id="a-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="a-cielo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--sky-top)" />
+              <stop offset="1" stop-color="var(--sky-low)" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#a-cielo)" />
+          <rect x="110" y="50" width="330" height="240" rx="12" fill="var(--chart-tan)" fill-opacity="0.22" stroke="#ffd7a8" stroke-width="4" stroke-dasharray="12 8" />
+          <g fill="none" stroke-width="3" stroke-dasharray="6 6">
+            <ellipse cx="200" cy="120" rx="60" ry="36" stroke="#ffd7a8" />
+            <ellipse cx="350" cy="130" rx="56" ry="40" stroke="#ffe08a" />
+            <ellipse cx="270" cy="225" rx="80" ry="38" stroke="#ffc4e6" />
+          </g>
+          <g id="a-p1"><polygon points="0,-11 8,9 0,5 -8,9" fill="#ffd7a8" transform="translate(260 120)" /></g>
+          <g id="a-p2"><polygon points="0,-11 8,9 0,5 -8,9" fill="#ffe08a" transform="translate(406 130)" /></g>
+          <g id="a-p3"><polygon points="0,-11 8,9 0,5 -8,9" fill="#ffc4e6" transform="translate(350 225)" /></g>
+          <!-- Tráfico que solo cruza -->
+          <line id="a-ruta" x1="0" y1="300" x2="640" y2="20" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="14 10" />
+          <g id="a-tr"><polygon points="0,-14 10,12 0,6 -10,12" fill="var(--cyan)" transform="translate(40 282) rotate(66)" /></g>
+          <!-- Responsabilidad compartida: los dos «ven y evitan» -->
+          <g id="a-ojo1" transform="translate(406 92)"><circle r="20" fill="var(--amber)" /><circle r="8" fill="var(--ground)" /></g>
+          <g id="a-ojo2" transform="translate(90 248)"><circle r="20" fill="var(--cyan)" /><circle r="8" fill="var(--ground)" /></g>
+        </svg>
+      </div>
+
+      <div id="a-c1" class="k-card a-card"><span class="k-k">«A» + NÚMERO</span>En la carta: <b>A-123</b>, con borde rayado marrón.</div>
+      <div id="a-c2" class="k-card a-card"><span class="k-k">AVISO</span>Mucho <b>entrenamiento de pilotos</b> o actividad aérea <b>inusual</b>.</div>
+      <div id="a-c3" class="k-card a-card"><span class="k-k">LA CLAVE</span>Participantes y quienes cruzan: <b>igual de responsables</b> de evitar colisiones.</div>
+      <div id="a-prec">Vuela con precaución</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"letra":"letra-0.1","num":"ciento-0.1","avis":"avisan-0.1","ent":"entrenamiento-0.1","inus":"inusual-0.1","clave":"clave-0.2","part":"participan-0.1","cruz":"cruzan-0.1","resp":"responsables-0.1","prec":"precaución-0.3"};
+    const T = {"letra": 1.849, "num": 3.655, "avis": 5.732, "ent": 7.576, "inus": 10.195, "clave": 12.417, "part": 13.562, "cruz": 15.058, "resp": 16.077, "prec": 19.773, "dur": 21.67, "fin": 21.34};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#a-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#a-hatch", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.letra);
+    tl.fromTo("#a-id", { opacity: 0, scale: 0.8, svgOrigin: "275 170" }, { opacity: 1, scale: 1, svgOrigin: "275 170", duration: 0.35, ease: "back.out(2)" }, T.num);
+    tl.fromTo("#a-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.letra);
+    // Actividad
+    tl.to(["#a-paper", "#a-c1"], { opacity: 0, duration: 0.3 }, T.avis - 0.1);
+    tl.fromTo("#a-vis", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.avis);
+    tl.fromTo(["#a-ruta", "#a-tr", "#a-ojo1", "#a-ojo2"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#a-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ent);
+    tl.fromTo("#a-p1", { rotation: 0 }, { rotation: -360, svgOrigin: "200 120", duration: 6, ease: "none", repeat: 2 }, T.avis);
+    tl.fromTo("#a-p2", { rotation: 0 }, { rotation: 360, svgOrigin: "350 130", duration: 5, ease: "none", repeat: 3 }, T.avis);
+    tl.fromTo("#a-p3", { rotation: 0 }, { rotation: -360, svgOrigin: "270 225", duration: 7, ease: "none", repeat: 2 }, T.avis);
+    tl.fromTo("#a-vis", { scale: 1 }, { scale: 1.03, duration: 0.3, yoyo: true, repeat: 1 }, T.inus);
+    // Responsabilidad compartida
+    tl.to("#a-c2", { opacity: 0, duration: 0.25 }, T.clave - 0.3);
+    tl.fromTo("#a-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.clave);
+    tl.to("#a-ojo1", { opacity: 1, duration: 0.3 }, T.part);
+    tl.to(["#a-ruta", "#a-tr"], { opacity: 1, duration: 0.3 }, T.cruz);
+    tl.fromTo("#a-tr", { x: 0, y: 0 }, { x: 520, y: -228, duration: 6, ease: "none" }, T.cruz);
+    tl.to("#a-ojo2", { opacity: 1, duration: 0.3 }, T.resp);
+    tl.fromTo("#a-prec", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", transformOrigin: "0% 50%" }, T.prec);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["alerta"] = tl;
+  </script>
+</template>

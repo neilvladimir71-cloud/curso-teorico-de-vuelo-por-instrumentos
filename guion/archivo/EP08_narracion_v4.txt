@@ -1,0 +1,30 @@
+# Guion EP08 · Otras rutas IFR: rutas preferentes, TEC y NRP
+# FAA-H-8083-15B, Cap. 1, Other Routing, págs. 1-5 a 1-6.
+# ACTUALIZACIÓN: A/FD -> Chart Supplement. NRP vigente según AC 90-91K (FL 290, 200 NM).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Sabías que hay más formas de planear tu ruta i efe erre que las aerovías? Episodio ocho: otras rutas.
+
+## preferentes
+Las rutas preferentes se establecen entre las grandes terminales para guiar tu planificación, reducir cambios de ruta
+y ordenar el tráfico. Las hay bajas y altas y hoy se publican en el Chart Supplement.
+Buscas tu salida y tu llegada y, si hay ruta, verás qué aerovías seguir.
+
+## tec
+También existe el te e ce, el control en ruta por torres: el control usa radares de aproximación que se superponen
+para darte autorizaciones i efe erre de torre en torre. Sus ventajas son un plan de vuelo abreviado y menos separación,
+aunque depende de la carga del control y de la zona.
+
+## nrp
+Y arriba está el ene erre pe, el programa de rutas de Norteamérica: a nivel de vuelo doscientos noventa o más,
+sobre Estados Unidos y Canadá, puedes planear la ruta de menor tiempo o costo fuera de la estructura publicada,
+sin restricciones de ruta más allá de doscientas millas náuticas de la salida o el destino.
+
+## cierre
+Son normas efe a a en el marco oaci y pueden variar en tu país. Próximo: cartas i efe erre en ruta.
+
+## cta
+Prepárate para dar el gran salto: muy pronto lanzaremos nuestro curso teórico completo
+de Vuelo por Instrumentos Avanzados y Procedimientos i efe erre a profundidad. Síguenos para no perderte el estreno.

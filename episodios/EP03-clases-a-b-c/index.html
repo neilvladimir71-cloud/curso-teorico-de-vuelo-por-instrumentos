@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* ===== Tokens de cabina oscura (copiados de la base de la serie) ===== */
+      :root {
+        --ground: #05080b;
+        --panel: #0b1218;
+        --panel-edge: #1b2731;
+        --grid: rgba(120, 180, 200, 0.07);
+        --ink: #e9f1f5;
+        --ink-dim: #8a9ea9;
+        --cyan: #22d3ee;
+        --magenta: #ff3df0;
+        --green: #3ddc84;
+        --amber: #ffb020;
+        --red: #ff4d4d;
+        --sky: #1e6fd9;
+        --earth: #8a5a2b;
+        --class-a: #9aa7b0;
+        --class-b: #3b82f6;
+        --class-c: #d946ef;
+        --class-d: #60a5fa;
+        --class-e: #c084fc;
+        --class-g: #4b5563;
+        --font-display: "Oswald", sans-serif;
+        --font-body: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--ground);
+      }
+      #root { width: 100%; height: 100%; font-family: var(--font-body); color: var(--ink); }
+      #fondo {
+        position: absolute; inset: 0; z-index: 0;
+        background-image:
+          radial-gradient(ellipse at 50% 42%, transparent 30%, rgba(0, 0, 0, 0.8) 100%),
+          linear-gradient(var(--grid) 1px, transparent 1px),
+          linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+        background-size: 100% 100%, 60px 60px, 60px 60px;
+      }
+      .escena { z-index: 2; }
+      #marco { z-index: 5; }
+      #subtitulos { z-index: 6; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="81.92" data-width="1080" data-height="1920">
+      <div id="fondo" data-layout-ignore></div>
+
+      <!-- Escenas: una por bloque del guion; tiempos = tools/sincronizar.py -->
+      <div id="gancho" class="escena" data-composition-id="gancho" data-composition-src="compositions/gancho.html"
+        data-start="0" data-duration="9.56" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="clasea" class="escena" data-composition-id="clasea" data-composition-src="compositions/clasea.html"
+        data-start="9.56" data-duration="14.95" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="claseb" class="escena" data-composition-id="claseb" data-composition-src="compositions/claseb.html"
+        data-start="24.51" data-duration="20.14" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="clasec" class="escena" data-composition-id="clasec" data-composition-src="compositions/clasec.html"
+        data-start="44.65" data-duration="21.03" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="cierre" class="escena" data-composition-id="cierre" data-composition-src="compositions/cierre.html"
+        data-start="65.67" data-duration="8.55" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="cta" class="escena" data-composition-id="cta" data-composition-src="compositions/cta.html"
+        data-start="74.23" data-duration="7.69" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Marco HUD persistente -->
+      <div id="marco" data-composition-id="marco" data-composition-src="compositions/marco.html"
+        data-start="0" data-duration="81.92" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Subtítulos quemados (tools/subtitulos.py) -->
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html"
+        data-start="0" data-duration="81.92" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+
+      <!-- Voz en off (tools/narracion.py, edge-tts es-MX-JorgeNeural +15%) -->
+      <audio id="narracion" class="clip" src="assets/audio/narracion.mp3"
+        data-start="0" data-duration="80.42" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

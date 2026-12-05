@@ -1,0 +1,101 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 58px; line-height: 1.05; text-transform: uppercase;
+    }
+    /* Lista de 6 meses */
+    .v-item { position: absolute; left: 140px; width: 640px; height: 56px; }
+    #v-i1 { top: 476px; } #v-i2 { top: 540px; } #v-i3 { top: 604px; }
+    .v-box { position: absolute; left: 0; top: 6px; width: 44px; height: 44px; border: 3px solid var(--ink-dim); border-radius: 6px; }
+    .v-check { position: absolute; left: 4px; top: -2px; font-family: var(--font-body); font-weight: 900; font-size: 36px; color: var(--green); }
+    .v-txt { position: absolute; left: 64px; top: 2px; font-family: var(--font-display); font-weight: 700; font-size: 42px; color: var(--ink); }
+    #v-nota { position: absolute; left: 140px; top: 668px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+    /* Línea de tiempo */
+    #v-tl { position: absolute; left: 140px; top: 740px; width: 640px; height: 170px; }
+    #v-tl svg { position: absolute; left: 0; top: 0; width: 640px; height: 170px; }
+    /* Tarjeta IPC */
+    #v-ipc {
+      position: absolute; left: 140px; top: 925px; width: 640px; height: 160px; padding: 14px 20px;
+      border: 3px solid var(--red); border-radius: 12px; background: rgba(255, 77, 77, 0.08);
+    }
+    #v-ipc-a { font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1.1; color: var(--ink); }
+    #v-ipc-b { margin-top: 6px; font-family: var(--font-mono); font-size: 28px; color: var(--ink); }
+    #v-upd {
+      position: absolute; left: 20px; top: 112px; padding: 0 8px; background: var(--amber);
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ground);
+    }
+  </style>
+
+  <div id="root" data-composition-id="vigencia" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-tit">¿Cómo se mantiene?</div>
+
+      <div id="v-i1" class="v-item"><div class="v-box"><div id="v-k1" class="v-check">✓</div></div><div class="v-txt">6 APROXIMACIONES</div></div>
+      <div id="v-i2" class="v-item"><div class="v-box"><div id="v-k2" class="v-check">✓</div></div><div class="v-txt">PROCEDIMIENTOS DE ESPERA</div></div>
+      <div id="v-i3" class="v-item"><div class="v-box"><div id="v-k3" class="v-check">✓</div></div><div class="v-txt">INTERCEPTAR Y SEGUIR CURSOS</div></div>
+      <div id="v-nota">reales o simuladas: capota, simulador o IMC</div>
+
+      <div id="v-tl">
+        <svg viewBox="0 0 640 170">
+          <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28">
+            <text id="v-lv" x="8" y="40" fill="var(--green)">VIGENTE</text>
+            <text id="v-lr" x="272" y="40" fill="var(--amber)">RECUPERAR</text>
+            <text id="v-li" x="566" y="40" fill="var(--red)">IPC</text>
+          </g>
+          <rect x="0" y="62" width="640" height="34" rx="4" fill="var(--panel)" stroke="var(--panel-edge)" stroke-width="3" />
+          <rect id="v-sv" x="3" y="65" width="257" height="28" fill="var(--green)" />
+          <rect id="v-sr" x="264" y="65" width="257" height="28" fill="var(--amber)" />
+          <rect id="v-si" x="525" y="65" width="112" height="28" fill="var(--red)" />
+          <g stroke="var(--ink)" stroke-width="3">
+            <line x1="2" y1="56" x2="2" y2="104" />
+            <line x1="262" y1="56" x2="262" y2="104" />
+            <line x1="523" y1="56" x2="523" y2="104" />
+          </g>
+          <g font-family="JetBrains Mono, monospace" font-size="28" fill="var(--ink-dim)">
+            <text x="0" y="140">0</text>
+            <text x="250" y="140">6</text>
+            <text x="500" y="140">12 meses</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="v-ipc">
+        <div id="v-ipc-a">IPC · VERIFICACIÓN DE PERICIA</div>
+        <div id="v-ipc-b">con instructor calificado (CFII)</div>
+        <div id="v-upd">ACTUALIZACIÓN: PTS → ACS</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"tl":"últimos-0.2","sv":"seis","items":"registra-0.3","k1":"aproximaciones","k2":"esperas","k3":"interceptación","nota":"cursos+0.3","dim":"si-0.05","sr":"seis@3","si":"después","ipc":"verificación-0.1","ipcb":"instructor-0.1","upd":"instructor+0.6"};
+    const T = {"tl": 0.177, "sv": 0.803, "items": 1.199, "k1": 2.338, "k2": 3.538, "k3": 4.105, "nota": 6.043, "dim": 6.455, "sr": 7.627, "si": 8.672, "ipc": 9.217, "ipcb": 10.12, "upd": 10.82, "dur": 11.8, "fin": 11.47};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    // en los últimos seis meses: tramo verde
+    tl.fromTo("#v-tl", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.tl);
+    tl.fromTo("#v-sv", { scaleX: 0, svgOrigin: "3 79" }, { scaleX: 1, svgOrigin: "3 79", duration: 0.7, ease: "power2.out" }, T.sv);
+    tl.fromTo("#v-lv", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.sv + 0.2);
+    // lista de requisitos
+    tl.fromTo(".v-item", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out", stagger: 0.08 }, T.items);
+    [["#v-k1", T.k1], ["#v-k2", T.k2], ["#v-k3", T.k3]].forEach(([k, t]) => {
+      tl.fromTo(k, { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)" }, t);
+    });
+    tl.fromTo("#v-nota", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.nota);
+    // si no cumples: otros seis meses para recuperarla
+    tl.to(".v-check", { opacity: 0.15, duration: 0.3 }, T.dim);
+    tl.fromTo("#v-sr", { scaleX: 0, svgOrigin: "264 79" }, { scaleX: 1, svgOrigin: "264 79", duration: 0.8, ease: "power2.out" }, T.sr);
+    tl.fromTo("#v-lr", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.sr + 0.2);
+    // después: verificación de pericia (IPC)
+    tl.fromTo("#v-si", { scaleX: 0, svgOrigin: "525 79" }, { scaleX: 1, svgOrigin: "525 79", duration: 0.45, ease: "power2.out" }, T.si);
+    tl.fromTo("#v-li", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.si + 0.25);
+    tl.fromTo("#v-ipc", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.ipc);
+    tl.fromTo("#v-ipc-b", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.ipcb);
+    tl.fromTo("#v-upd", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, Math.min(T.upd, T.fin - 1.2));
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["vigencia"] = tl;
+  </script>
+</template>

@@ -1,0 +1,101 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #m-wrap { position: absolute; inset: 0; }
+    #m-vis { top: 568px; height: 340px; }
+    #m-paper { top: 568px; height: 340px; }
+    .m-card { top: 928px; }
+    #m-c1 { border-color: var(--amber); }
+    #m-c1 .k-k { color: var(--amber); }
+    #m-c2 { border-color: var(--green); }
+    #m-c2 .k-k { color: var(--green); }
+    #m-c3 { border-color: var(--cyan); }
+    #m-c3 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="moca" data-width="1080" data-height="1920">
+    <div id="m-wrap">
+      <div id="m-chip" class="k-chip">MOCA · FRANQUEAMIENTO DE OBSTÁCULOS</div>
+      <div id="m-tit" class="k-tit">Bajo la MEA</div>
+
+      <!-- Perfil (no a escala): MEA, MOCA y señal solo a 22 NM de la radioayuda -->
+      <div id="m-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0b2f63" />
+              <stop offset="1" stop-color="#2f86d4" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#m-sky)" />
+          <path d="M0 340 L0 300 L140 280 L260 236 L330 222 L420 250 L640 296 L640 340 Z" fill="#7a5530" />
+          <line x1="0" y1="80" x2="640" y2="80" stroke="var(--cyan)" stroke-width="5" />
+          <text x="16" y="66" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">MEA</text>
+          <line id="m-moca" x1="0" y1="170" x2="640" y2="170" stroke="var(--amber)" stroke-width="5" />
+          <text x="16" y="158" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">MOCA</text>
+          <g id="m-22">
+            <rect x="40" y="176" width="190" height="20" fill="var(--green)" fill-opacity="0.6" />
+            <rect x="410" y="176" width="190" height="20" fill="var(--green)" fill-opacity="0.6" />
+            <line x1="230" y1="186" x2="410" y2="186" stroke="#ff5b5b" stroke-width="4" stroke-dasharray="10 8" />
+            <text x="135" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">22 NM</text>
+            <text x="505" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">22 NM</text>
+          </g>
+          <polygon points="28,290 52,290 56,300 24,300" fill="#ffffff" />
+          <polygon points="588,290 612,290 616,300 584,300" fill="#ffffff" />
+          <path id="m-marg" d="M330 82 V218 M318 82 H342 M318 218 H342" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 6" fill="none" />
+        </svg>
+      </div>
+
+      <!-- Carta baja: MEA sobre MOCA con asterisco (ejemplo de la guía de cartas FAA) -->
+      <div id="m-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="20" y1="180" x2="620" y2="180" stroke="var(--chart-ink)" stroke-width="4" />
+          <rect x="60" y="163" width="92" height="34" fill="var(--chart-ink)" />
+          <text x="106" y="190" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">V465</text>
+          <text x="330" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" fill="var(--chart-ink)">15000</text>
+          <text x="330" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" fill="var(--chart-blue)">13300G</text>
+          <text id="m-ast" x="330" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" fill="var(--chart-ink)">*13300</text>
+          <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28">
+            <text x="430" y="120" fill="#5b5b57">MEA</text>
+            <text x="450" y="160" fill="var(--chart-blue)">MEA GNSS</text>
+            <text id="m-lm" x="430" y="226" fill="#b45309">MOCA</text>
+          </g>
+          <g id="m-man">
+            <rect x="30" y="250" width="300" height="56" rx="8" fill="var(--amber)" />
+            <text x="180" y="288" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">Manual: *3400</text>
+          </g>
+          <text x="626" y="326" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Guía FAA</text>
+        </svg>
+      </div>
+
+      <div id="m-c1" class="k-card m-card"><span class="k-k">MISMO MARGEN QUE LA MEA</span>Mismo <b>franqueamiento de obstáculos</b>, a menor altitud.</div>
+      <div id="m-c2" class="k-card m-card"><span class="k-k">SEÑAL ASEGURADA SOLO</span>Dentro de <b>22 NM</b> de la radioayuda más cercana que define la ruta.</div>
+      <div id="m-c3" class="k-card m-card"><span class="k-k">EN LA CARTA</span>Debajo de la MEA, con <b>asterisco</b> delante.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"moca":"moca@1-0.1","mismo":"mismo-0.1","senal":"señal-0.1","nm":"veintidós-0.1","cerca":"cercana-0.1","carta":"carta-0.1","deb":"debajo-0.1","ast":"asterisco@1-0.1","ej":"asterisco@2-0.1"};
+    const T = {"moca": 0.075, "mismo": 3.868, "senal": 6.383, "nm": 8.383, "cerca": 10.95, "carta": 13.788, "deb": 14.278, "ast": 16.381, "ej": 17.98, "dur": 20.99, "fin": 20.66};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#m-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#m-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#m-22", "#m-marg"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#m-moca", { strokeDasharray: 640, strokeDashoffset: 640 }, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, T.moca);
+    tl.fromTo("#m-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.moca + 0.3);
+    tl.to("#m-marg", { opacity: 1, duration: 0.3 }, T.mismo);
+    tl.to("#m-c1", { opacity: 0, duration: 0.25 }, T.senal - 0.3);
+    tl.fromTo("#m-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.senal);
+    tl.to("#m-22", { opacity: 1, duration: 0.4 }, T.nm);
+    // Carta
+    tl.to(["#m-vis", "#m-c2"], { opacity: 0, duration: 0.3 }, T.carta - 0.2);
+    tl.fromTo("#m-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.carta);
+    tl.fromTo("#m-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.deb);
+    tl.fromTo("#m-ast", { fill: "#1d1d1b" }, { fill: "#c2410c", duration: 0.25 }, T.ast);
+    tl.fromTo("#m-ast", { scale: 1 }, { scale: 1.15, svgOrigin: "330 214", duration: 0.25, yoyo: true, repeat: 1 }, T.ast);
+    tl.fromTo("#m-man", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, T.ej);
+    tl.to("#m-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["moca"] = tl;
+  </script>
+</template>

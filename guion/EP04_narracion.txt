@@ -1,0 +1,27 @@
+# Guion EP04 · Clasificación del espacio aéreo II: clases D, E y G (FAA-H-8083-15B, Cap. 1, pág. 1-2, Fig. 1-1)
+# Cifras verificadas con 14 CFR 71 / 91.129 y AIM 3-2-5, 3-2-6 y 3-3.
+# v4: estilo conversacional con gancho ¿?, guion fonético (pantalla = siglas reales), voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+# v5 (2026-12-04): cita de fuente única FAA (sin nota de países) y cierre nuevo «Síguenos para más…».
+
+## gancho
+¿Y qué pasa con el resto del cielo? Episodio cuatro: clases de espacio aéreo, segunda parte: D, E y G.
+
+## clased
+La clase D rodea aeropuertos con torre de control operativa, desde la superficie hasta dos mil quinientos pies sobre el aeropuerto.
+Se diseña a medida y, si hay procedimientos por instrumentos, normalmente los contiene.
+Salvo autorización, establece comunicación por radio antes de entrar y mantenla.
+
+## clasee
+Si es controlado y no es A, B, C ni D, es clase E. Incluye las aerovías y las áreas de transición
+que empiezan a setecientos o mil doscientos pies sobre el terreno. Si no se designa más bajo, empieza a
+catorce mil quinientos pies sobre el nivel del mar y llega a dieciocho mil, y también existe sobre el nivel de vuelo seiscientos.
+
+## claseg
+La clase G es todo lo que no es A, B, C, D ni E: espacio esencialmente no controlado, salvo cuando hay una torre temporal.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: el espacio aéreo de uso especial.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

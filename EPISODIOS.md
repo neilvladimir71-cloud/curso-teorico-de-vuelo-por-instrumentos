@@ -1,0 +1,36 @@
+# Índice de episodios (propuesto) — Introducción y Capítulo 1
+
+Fuente: FAA-H-8083-15B *Instrument Flying Handbook*. Orden idéntico al índice del manual.
+Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
+
+| EP | Sección del manual (pág.) | Contenido clave | Gráfico |
+|----|---------------------------|-----------------|---------|
+| 01 | Introducción (vii–viii): ¿Es necesaria la habilitación?, Requisitos, Entrenamiento, Mantenimiento | IFR obligatorio bajo mínimos VFR y en Clase A; examen teórico + práctico (14 CFR 61.65); simuladores/BATD/AATD; vigencia: 6 aproximaciones + esperas + interceptación/seguimiento en 6 meses, 6 meses de gracia, luego IPC | N: línea de tiempo de vigencia 6+6 meses, contador de requisitos |
+| 02 | 1 · Introducción al NAS (1-1) | Qué es el Sistema Nacional del Espacio Aéreo; adopción de la clasificación OACI | N: red de componentes (aeropuertos, NAVAIDs, ATC, cartas) |
+| 03 | Clasificación del espacio aéreo I (1-2) | Clase A (18 000 ft MSL–FL600, solo IFR), Clase B ("pastel invertido", sup.–10 000 ft, autorización ATC), Clase C (sup.–4 000 ft AGL, 5/10 NM, radio bidireccional) | N: perfil vertical animado A/B/C |
+| 04 | Clasificación del espacio aéreo II (1-2, Fig. 1-1) | Clase D (sup.–2 500 ft AGL, torre), Clase E (700/1 200 AGL, 14 500 MSL, aerovías, sobre FL600), Clase G (no controlado) | N: perfil vertical completo de la Fig. 1-1 |
+| 05 | Espacio aéreo de uso especial I (1-2 a 1-3) | Prohibidas (P), Restringidas (R) y cómo ATC gestiona IFR activo/inactivo, de Advertencia (W, >12 NM) | N: mapa cenital con zonas P/R/W y avión desviado |
+| 06 | Espacio aéreo de uso especial II (1-3 a 1-4) | MOA, Alerta (A), Rutas de entrenamiento militar (IR/VR, 4 vs 3 dígitos), TFR, NSA | N: mapa cenital + perfil de MTR |
+| 07 | Aerovías federales (1-4 a 1-5) | Victor (V, 4 NM a cada lado, 1 200 AGL–18 000 MSL, pares/impares), Jet (J, 18 000–FL450), RNAV Q/T, RNAV aleatoria | N: aerovía en planta + perfil de altitudes |
+| 08 | Otras rutas (1-5 a 1-6) | Rutas IFR preferentes, TEC, NRP (≥ FL290, 200 NM) | N: mapa de rutas entre terminales |
+| 09 | Cartas IFR en ruta + Información de aeropuertos (1-6) | Cartas de baja/alta altitud (cada 56 días), OROCA, símbolos azul/verde/marrón, estrellas, cajas C/D | N: leyenda animada de carta en ruta |
+| 10 | Altitudes IFR publicadas (1-6 a 1-7) | MEA, MOCA (22 NM), MRA, MCA, MAA, "T" lateral; 1 000/2 000 ft de franqueamiento | N: perfil de terreno con las 5 altitudes |
+| 11 | Navegación: tipos de NAVAIDs + identificación de intersecciones (1-7) | VOR, NDB, DME, TACAN; intersecciones por radiales, localizador, DME, GPS; triángulo lleno/vacío | N: cruce de radiales formando una intersección |
+| 12 | Otra información de ruta + Meteorología y comunicaciones (1-10) | Distancias, COP, "x", esperas publicadas, límites ARTCC; FSS, RCO, ASOS/AWOS/HIWAS | N: tramo de aerovía con COP y caja de NAVAID |
+| 13 | Nuevas tecnologías (1-10 a 1-11) | Pantallas multifunción, mapas móviles, EFB; base de datos cada 28 días | N: maqueta de MFD/EFB |
+| 14 | Publicaciones de procedimientos terminales: DP y STAR (1-12) | TPP; ODP vs SID; 35 ft AGL, 400 ft antes de virar, 200 ft/NM; STAR y "No STAR" | N: perfil de ascenso de salida + planta de STAR |
+| 15 | Carta de aproximación: identificación de márgenes + briefing del piloto (1-12 a 1-16) | Partes de la carta IAP; nombres (VOR-A, ILS Z, VOR/DME…); fecha juliana; notas, símbolos T/A | N: carta IAP esquemática por secciones |
+| 16 | Vista en planta (1-16 a 1-18) | IAF, rutas de alimentación, círculo de 10 NM, MSA (25 NM, 1 000 ft), elevaciones, NAVAID principal | N: plan view construida por capas |
+| 17 | Área de llegada terminal (TAA) (1-18 a 1-20) | Estructura en "T", tres áreas, IAF, NoPT, espera en lugar de viraje | N: "T" cenital con las tres áreas |
+| 18 | Inversión de rumbo: viraje de procedimiento, espera en lugar de PT, lágrima (1-20 a 1-21) | 45°/180°, 80°/260°, 200 KIAS, 10 NM (5–15) | N: trayectorias cenitales animadas |
+| 19 | Vista de perfil (1-21 a 1-23) | Interceptación de la senda, TCH, altitudes obligatorias/máximas/mínimas, VDA | N: perfil lateral de aproximación |
+| 20 | Mínimos de aterrizaje (1-23 a 1-27) | Categorías (1,3 Vso), DA/DH vs MDA, HAT/HAA, RVR, alternativos 600-2 / 800-2 | N: tabla de mínimos + perfil DA vs MDA |
+| 21 | Croquis/diagrama del aeropuerto + Componentes inoperativos (1-27 a 1-30) | TDZE, luces, incursiones en pista; tabla de componentes inoperativos | N: diagrama de aeropuerto animado |
+| 22 | Cartas de aproximación RNAV (1-30 a 1-32) | Líneas de mínimos GLS/LPV, LNAV/VNAV, LNAV, circulación | N: comparativa de mínimos con sendas |
+
+Notas:
+- Las Clases de espacio aéreo y el Espacio de uso especial se dividen en dos episodios cada
+  uno para mantenerse en 60–90 s; se pueden fusionar si se prefieren videos más largos.
+- Cap. 1 es 100 % normativo/cartográfico → todos los episodios usan diagramas SVG (regla 4A).
+  La pantalla dividida aeronave + instrumentos (regla 4B) empieza con los capítulos de
+  instrumentos y maniobras.

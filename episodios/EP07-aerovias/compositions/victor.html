@@ -1,0 +1,120 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-vis { top: 568px; height: 340px; }
+    #v-paper { top: 568px; height: 340px; }
+    .v-card { top: 928px; }
+    #v-c1 { border-color: var(--cyan); }
+    #v-c1 .k-k { color: var(--cyan); }
+    #v-c2 { border-color: var(--green); }
+    #v-c2 .k-k { color: var(--green); }
+    #v-c3 { border-color: var(--magenta); }
+    #v-c3 .k-k { color: var(--magenta); }
+    #v-src { top: 1060px; }
+  </style>
+
+  <div id="root" data-composition-id="victor" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">VICTOR · CARTA BAJA</div>
+      <div id="v-tit" class="k-tit">Aerovías Victor</div>
+
+      <!-- Perfil: 1,200 ft AGL hasta 18,000 ft MSL (sin incluirlos) -->
+      <div id="v-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="v-cielo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--sky-top)" />
+              <stop offset="1" stop-color="var(--sky-low)" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#v-cielo)" />
+          <path d="M0 300 L100 284 L200 294 L300 266 L400 278 L500 256 L640 270 L640 340 L0 340 Z" fill="#4c7a34" />
+          <path id="v-banda" d="M0 230 L100 214 L200 224 L300 196 L400 208 L500 186 L640 200 L640 70 L0 70 Z" fill="var(--green)" fill-opacity="0.28" />
+          <path id="v-piso" d="M0 230 L100 214 L200 224 L300 196 L400 208 L500 186 L640 200" fill="none" stroke="var(--green)" stroke-width="5" />
+          <text id="v-tp" x="16" y="264" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">1,200 ft AGL</text>
+          <g id="v-techo">
+            <line x1="0" y1="70" x2="640" y2="70" stroke="var(--amber)" stroke-width="5" stroke-dasharray="14 10" />
+            <text x="16" y="54" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">18,000 ft MSL (no incluido)</text>
+          </g>
+          <text id="v-tv" x="440" y="150" font-family="Oswald, sans-serif" font-weight="700" font-size="44" fill="#ffffff">VICTOR</text>
+        </svg>
+      </div>
+
+      <!-- Carta en ruta baja (Fig. 1-2 del manual, redibujada) -->
+      <div id="v-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="0" y1="64" x2="640" y2="64" stroke="var(--chart-grat)" stroke-width="2" />
+          <!-- Norte-sur (impar) -->
+          <g id="v-ns">
+            <line x1="200" y1="10" x2="200" y2="330" stroke="var(--chart-ink)" stroke-width="4" />
+            <rect x="152" y="236" width="96" height="36" fill="var(--chart-ink)" />
+            <text id="v-ns-t" x="200" y="264" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">V23</text>
+          </g>
+          <!-- Este-oeste (par) -->
+          <g id="v-eo">
+            <line x1="10" y1="170" x2="630" y2="170" stroke="var(--chart-ink)" stroke-width="4" />
+            <rect x="390" y="152" width="96" height="36" fill="var(--chart-ink)" />
+            <text x="438" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">V520</text>
+          </g>
+          <!-- Confluencia: números en serie -->
+          <g id="v-con">
+            <line x1="250" y1="330" x2="630" y2="20" stroke="var(--chart-ink)" stroke-width="4" />
+            <rect x="404" y="82" width="196" height="36" fill="var(--chart-ink)" />
+            <text x="502" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">V287-495-500</text>
+          </g>
+          <g id="v-vor">
+            <circle cx="200" cy="170" r="44" fill="none" stroke="var(--chart-blue)" stroke-width="2" />
+            <polygon points="193,158 207,158 214,170 207,182 193,182 186,170" fill="var(--chart-paper)" stroke="var(--chart-ink)" stroke-width="3" />
+          </g>
+          <text id="v-src" x="626" y="40" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Fig. 1-2 del manual</text>
+          <g id="v-b1">
+            <rect x="24" y="12" width="150" height="40" rx="6" fill="var(--green)" />
+            <text x="99" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">IMPAR N/S</text>
+          </g>
+          <g id="v-b2">
+            <rect x="24" y="270" width="140" height="40" rx="6" fill="var(--cyan)" />
+            <text x="94" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">PAR E/O</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="v-c1" class="k-card v-card"><span class="k-k">LÍMITES VERTICALES</span>Desde <b>1,200 ft AGL</b> hasta <b>18,000 ft MSL</b>, sin incluirlos.</div>
+      <div id="v-c2" class="k-card v-card"><span class="k-k">«V» + NÚMERO</span>Por lo general <b>impares</b> norte-sur y <b>pares</b> este-oeste.</div>
+      <div id="v-c3" class="k-card v-card"><span class="k-k">AEROVÍAS QUE COINCIDEN</span>Los números se escriben <b>en serie</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"vic":"victor-0.1","piso":"doscientos-0.1","techo":"dieciocho-0.1","incl":"incluirlos-0.2","secc":"seccionales-0.2","v23":"veintitrés-0.1","imp":"impares-0.1","par":"pares-0.1","serie":"serie-0.2","con":"ochenta-0.2"};
+    const T = {"vic": 0.752, "piso": 1.849, "techo": 3.706, "incl": 6.212, "secc": 8.689, "v23": 13.458, "imp": 16.103, "par": 17.69, "serie": 24.298, "con": 26.0, "dur": 30.75, "fin": 30.42};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#v-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#v-banda", "#v-piso", "#v-tp", "#v-techo", "#v-tv", "#v-ns", "#v-eo", "#v-con", "#v-b1", "#v-b2"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.to(["#v-piso", "#v-tp"], { opacity: 1, duration: 0.3 }, T.piso);
+    tl.fromTo("#v-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.piso);
+    tl.to("#v-techo", { opacity: 1, duration: 0.3 }, T.techo);
+    tl.to("#v-banda", { opacity: 1, duration: 0.4 }, T.techo + 0.4);
+    tl.to("#v-tv", { opacity: 1, duration: 0.3 }, T.techo + 0.6);
+    tl.fromTo("#v-techo", { opacity: 1 }, { opacity: 0.35, duration: 0.25, yoyo: true, repeat: 3 }, T.incl);
+    // Carta: V + número
+    tl.to(["#v-vis", "#v-c1"], { opacity: 0, duration: 0.3 }, T.secc - 0.2);
+    tl.fromTo("#v-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.secc);
+    tl.fromTo("#v-src", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.secc + 0.4);
+    tl.to("#v-ns", { opacity: 1, duration: 0.35 }, T.v23);
+    tl.fromTo("#v-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.secc + 0.3);
+    tl.to("#v-b1", { opacity: 1, duration: 0.3 }, T.imp);
+    tl.to("#v-eo", { opacity: 1, duration: 0.35 }, T.par);
+    tl.to("#v-b2", { opacity: 1, duration: 0.3 }, T.par + 0.2);
+    // Números en serie
+    tl.to("#v-c2", { opacity: 0, duration: 0.25 }, T.serie - 0.3);
+    tl.fromTo("#v-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.serie);
+    tl.to(["#v-b1", "#v-b2"], { opacity: 0, duration: 0.25 }, T.serie);
+    tl.to("#v-con", { opacity: 1, duration: 0.4 }, T.con);
+    tl.fromTo("#v-con", { scale: 1 }, { scale: 1.04, svgOrigin: "502 100", duration: 0.3, yoyo: true, repeat: 1 }, T.con + 0.5);
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["victor"] = tl;
+  </script>
+</template>

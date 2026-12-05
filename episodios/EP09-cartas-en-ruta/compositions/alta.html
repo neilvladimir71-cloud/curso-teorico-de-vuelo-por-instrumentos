@@ -1,0 +1,122 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-paper { top: 568px; height: 340px; }
+    #h-vis { top: 568px; height: 340px; }
+    #h-chips { position: absolute; left: 140px; top: 928px; width: 640px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .h-ch {
+      padding: 6px 12px; border-radius: 6px; border: 3px solid var(--panel-edge); background: rgba(11, 18, 24, 0.94);
+      font-family: var(--font-mono); font-weight: 700; font-size: 28px; color: var(--ink-dim);
+    }
+    #h-c2 { top: 928px; border-color: var(--amber); }
+    #h-c2 .k-k { color: var(--amber); }
+    #h-c0 { top: 928px; border-color: var(--violet); }
+    #h-c0 .k-k { color: #c4b5fd; }
+  </style>
+
+  <div id="root" data-composition-id="alta" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">CARTA EN RUTA ALTA · HIGH</div>
+      <div id="h-tit" class="k-tit">Desde 18,000 ft</div>
+
+      <!-- Carta en ruta alta: simbología de la guía de cartas FAA -->
+      <div id="h-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="0" y1="70" x2="640" y2="70" stroke="var(--chart-grat)" stroke-width="2" />
+          <!-- Ruta jet (negro) -->
+          <g id="h-jet">
+            <line x1="20" y1="300" x2="460" y2="150" stroke="var(--chart-ink)" stroke-width="5" />
+            <rect x="150" y="228" width="90" height="36" fill="var(--chart-ink)" transform="rotate(-19 195 246)" />
+            <text x="195" y="256" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff" transform="rotate(-19 195 246)">J12</text>
+          </g>
+          <!-- Ruta RNAV Q (azul) -->
+          <g id="h-q">
+            <line x1="20" y1="120" x2="620" y2="120" stroke="var(--chart-blue)" stroke-width="5" />
+            <rect x="80" y="102" width="80" height="36" fill="var(--chart-blue)" />
+            <text x="120" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff">Q00</text>
+          </g>
+          <!-- Caja de radioayuda (alta) -->
+          <g id="h-nav">
+            <rect x="300" y="236" width="330" height="92" rx="6" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="2" />
+            <text x="465" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">ALEXANDRIA</text>
+            <text x="465" y="308" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)"><tspan text-decoration="underline">116.1</tspan> AEX (H)(H) 108</text>
+          </g>
+          <!-- Aeropuerto seleccionado -->
+          <g id="h-apt">
+            <circle cx="560" cy="190" r="13" fill="none" stroke="var(--chart-green)" stroke-width="4" />
+            <path d="M560 170 V177 M560 203 V210 M540 190 H547 M573 190 H580" stroke="var(--chart-green)" stroke-width="4" />
+          </g>
+          <!-- Distancia -->
+          <g id="h-dist">
+            <rect x="270" y="148" width="58" height="34" fill="none" stroke="var(--chart-ink)" stroke-width="2" />
+            <text x="299" y="174" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">229</text>
+          </g>
+          <!-- Espacio de uso especial -->
+          <rect id="h-sua" x="30" y="16" width="200" height="74" fill="none" stroke="var(--chart-sua)" stroke-width="14" stroke-dasharray="2.5 4.5" />
+          <text x="626" y="44" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--chart-ink)">HIGH</text>
+        </svg>
+      </div>
+
+      <!-- Esquema: radioayudas a no más de 260 NM -->
+      <div id="h-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="h-bg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#070f2b" />
+              <stop offset="1" stop-color="#2a3f8f" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#h-bg)" />
+          <line x1="80" y1="190" x2="560" y2="190" stroke="#ffffff" stroke-width="5" />
+          <polygon points="70,178 90,178 100,190 90,202 70,202 60,190" fill="#0b1218" stroke="#ffffff" stroke-width="4" />
+          <polygon points="550,178 570,178 580,190 570,202 550,202 540,190" fill="#0b1218" stroke="#ffffff" stroke-width="4" />
+          <path id="h-flecha" d="M100 250 H540 M100 236 V264 M540 236 V264" stroke="var(--amber)" stroke-width="5" fill="none" />
+          <text x="320" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">≤ 260 NM</text>
+          <text x="320" y="120" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="#ffffff">18,000 ft MSL – FL 450</text>
+        </svg>
+      </div>
+
+      <div id="h-c0" class="k-card"><span class="k-k">CUÁNDO SE USA</span>A partir de <b>18,000 ft MSL</b>.</div>
+      <div id="h-chips">
+        <span id="h-k1" class="h-ch">JET + RNAV</span>
+        <span id="h-k2" class="h-ch">ID + FRECUENCIA</span>
+        <span id="h-k3" class="h-ch">AEROPUERTOS</span>
+        <span id="h-k4" class="h-ch">DISTANCIAS</span>
+        <span id="h-k5" class="h-ch">HUSOS HORARIOS</span>
+        <span id="h-k6" class="h-ch">USO ESPECIAL</span>
+      </div>
+      <div id="h-c2" class="k-card"><span class="k-k">RUTAS JET ESTABLECIDAS</span>Radioayudas separadas <b>260 NM como máximo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"alta":"alta-0.1","d18":"dieciocho@1-0.1","mues":"muestran-0.1","jet":"jet@1-0.1","id":"identificación-0.1","apt":"aeropuertos-0.1","dist":"distancias-0.1","husos":"husos-0.1","sua":"especial-0.2","est":"establecidas-0.2","nm":"sesenta-0.3"};
+    const T = {"alta": 1.613, "d18": 3.006, "mues": 6.193, "jet": 7.238, "id": 8.76, "apt": 11.662, "dist": 13.391, "husos": 14.384, "sua": 16.658, "est": 18.993, "nm": 25.949, "dur": 28.73, "fin": 28.4};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#h-jet", "#h-q", "#h-nav", "#h-apt", "#h-dist", "#h-sua"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#h-c0", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.d18);
+    tl.to("#h-c0", { opacity: 0, duration: 0.25 }, T.mues - 0.3);
+    tl.fromTo("#h-chips", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.mues);
+    const on = (k, el, t) => {
+      tl.fromTo(k, { color: "#8a9ea9", borderColor: "#1b2731" }, { color: "#ffb020", borderColor: "#ffb020", duration: 0.25 }, t);
+      tl.to(el, { opacity: 1, duration: 0.35 }, t);
+    };
+    on("#h-k1", ["#h-jet", "#h-q"], T.jet);
+    on("#h-k2", "#h-nav", T.id);
+    on("#h-k3", "#h-apt", T.apt);
+    on("#h-k4", "#h-dist", T.dist);
+    tl.fromTo("#h-k5", { color: "#8a9ea9", borderColor: "#1b2731" }, { color: "#ffb020", borderColor: "#ffb020", duration: 0.25 }, T.husos);
+    on("#h-k6", "#h-sua", T.sua);
+    // 260 NM
+    tl.to(["#h-paper", "#h-chips"], { opacity: 0, duration: 0.3 }, T.est - 0.2);
+    tl.fromTo("#h-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.est);
+    tl.fromTo("#h-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.est + 0.3);
+    tl.fromTo("#h-flecha", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 1, ease: "power2.out" }, T.nm);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["alta"] = tl;
+  </script>
+</template>

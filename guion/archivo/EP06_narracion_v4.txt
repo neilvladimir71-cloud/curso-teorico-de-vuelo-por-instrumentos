@@ -1,0 +1,34 @@
+# Guion EP06 · Espacio aéreo de uso especial II: MOA, áreas de alerta, MTR, TFR y NSA
+# FAA-H-8083-15B, Cap. 1, Special Use Airspace, pág. 1-4.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# ACTUALIZACIÓN: NOTAM = Notice to Air Missions (antes Notice to Airmen; cambio FAA de diciembre de 2021).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Y si en tu ruta aparecen aviones militares a gran velocidad? Episodio seis: uso especial, segunda parte.
+
+## moa
+Las áreas de operaciones militares, o eme o a, separan el entrenamiento militar del tráfico i efe erre:
+si están activas, te dejan cruzar solo con separación; si no, te desvían.
+
+## alerta
+Las áreas de alerta avisan de mucho entrenamiento o actividad inusual: vuela con precaución,
+y todos comparten la responsabilidad de evitar colisiones.
+
+## mtr
+Las rutas militares de entrenamiento van normalmente bajo diez mil pies a más de doscientos cincuenta nudos.
+Son i erre o uve erre: con cuatro dígitos si no superan mil quinientos pies sobre el terreno, y con tres si algún tramo los supera.
+
+## tfr
+Las restricciones temporales, o te efe erre, se activan por incendios, accidentes químicos, inundaciones o desastres,
+y se publican por notam.
+
+## nsa
+Las áreas de seguridad nacional, o ene ese a, protegen instalaciones en tierra; el vuelo puede prohibirse temporalmente.
+
+## cierre
+Son normas efe a a en el marco oaci y pueden variar en tu país. Próximo: las aerovías federales.
+
+## cta
+Prepárate para dar el gran salto: muy pronto lanzaremos nuestro curso teórico completo
+de Vuelo por Instrumentos Avanzados y Procedimientos i efe erre a profundidad. Síguenos para no perderte el estreno.

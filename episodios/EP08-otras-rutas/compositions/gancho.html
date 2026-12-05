@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip {
+      position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber);
+      font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber);
+    }
+    #g-tit {
+      position: absolute; left: 140px; top: 452px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 78px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    #g-sub {
+      position: absolute; left: 140px; top: 634px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan);
+    }
+    #g-mapa { position: absolute; left: 140px; top: 696px; width: 640px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1044px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 08</div>
+      <div id="g-tit">Otras rutas IFR</div>
+      <div id="g-sub">Preferentes · TEC · NRP</div>
+      <!-- Vista cenital esquemática: tres maneras de ir de una terminal a otra -->
+      <svg id="g-mapa" viewBox="0 0 640 340">
+        <rect x="0" y="0" width="640" height="340" fill="#0b1218" stroke="var(--panel-edge)" stroke-width="2" />
+        <g id="g-rutas" fill="none" stroke-linecap="round">
+          <path d="M90 260 C 220 40, 420 40, 550 260" stroke="var(--amber)" stroke-width="4" stroke-dasharray="14 8" />
+          <polyline points="90,260 220,190 400,210 550,260" stroke="var(--magenta)" stroke-width="5" />
+          <polyline points="90,260 250,300 400,300 550,260" stroke="var(--cyan)" stroke-width="4" />
+        </g>
+        <g fill="#05080b" stroke="var(--ink)" stroke-width="4">
+          <circle cx="90" cy="260" r="16" />
+          <circle cx="550" cy="260" r="16" />
+        </g>
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="30">
+          <text x="320" y="62" text-anchor="middle" fill="var(--amber)">NRP</text>
+          <text x="300" y="180" text-anchor="middle" fill="var(--magenta)">PREF</text>
+          <text x="325" y="290" text-anchor="middle" fill="var(--cyan)">TEC</text>
+          <text x="90" y="226" text-anchor="middle" fill="var(--ink)">DEP</text>
+          <text x="550" y="226" text-anchor="middle" fill="var(--ink)">ARR</text>
+        </g>
+        <g id="g-avion"><polygon points="0,-13 10,11 0,6 -10,11" fill="var(--ink)" transform="translate(150 228) rotate(62)" /></g>
+      </svg>
+      <div id="g-fuente">Cap. 1 · Other Routing · págs. 1-5 a 1-6</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"formas":"aeropuertos-0.1","aer":"pensada-0.1","ep":"Episodio-0.05","otras":"otras-0.2"};
+    const T = {"formas": 1.382, "aer": 4.349, "ep": 6.335, "otras": 7.553, "dur": 10.36, "fin": 10.03};
+    const tl = gsap.timeline({ paused: true });
+    // Fotograma 0 = miniatura: título y las tres rutas ya visibles. Solo acentos.
+    tl.fromTo("#g-avion", { x: 0, y: 0 }, { x: 120, y: -36, duration: 5, ease: "none" }, 0.2);
+    tl.fromTo("#g-rutas", { opacity: 0.55 }, { opacity: 1, duration: 0.4 }, T.formas);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.otras);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

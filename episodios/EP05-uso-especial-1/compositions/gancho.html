@@ -1,0 +1,70 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip {
+      position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber);
+      font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber);
+    }
+    #g-tit {
+      position: absolute; left: 140px; top: 452px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 78px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    #g-sub {
+      position: absolute; left: 140px; top: 626px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 48px; line-height: 1; text-transform: uppercase; color: var(--cyan);
+    }
+    #g-mapa { position: absolute; left: 140px; top: 700px; width: 640px; height: 330px; }
+    #g-fuente { position: absolute; left: 140px; top: 1044px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 05</div>
+      <div id="g-tit">Espacio aéreo de uso especial</div>
+      <div id="g-sub">Parte 1 · P · R · W</div>
+      <!-- Vista cenital esquemática: tierra, costa, mar y tres áreas de uso especial -->
+      <svg id="g-mapa" viewBox="0 0 640 330">
+        <rect x="0" y="0" width="640" height="330" fill="#0b1218" stroke="var(--panel-edge)" stroke-width="2" />
+        <path id="g-mar" d="M470 0 C 440 80, 500 150, 455 220 S 470 300, 450 330 L 640 330 L 640 0 Z" fill="#1e6fd9" fill-opacity="0.18" />
+        <path d="M470 0 C 440 80, 500 150, 455 220 S 470 300, 450 330" fill="none" stroke="var(--sky)" stroke-width="3" />
+        <g id="g-p">
+          <circle cx="170" cy="150" r="58" fill="#ff4d4d" fill-opacity="0.2" stroke="var(--red)" stroke-width="4" />
+          <text x="170" y="164" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="var(--red)">P</text>
+        </g>
+        <g id="g-r">
+          <polygon points="290,60 400,50 420,160 320,190" fill="#ffb020" fill-opacity="0.15" stroke="var(--amber)" stroke-width="4" stroke-dasharray="12 8" />
+          <text x="355" y="136" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="var(--amber)">R</text>
+        </g>
+        <g id="g-w">
+          <rect x="510" y="70" width="110" height="200" rx="8" fill="#22d3ee" fill-opacity="0.1" stroke="var(--cyan)" stroke-width="4" stroke-dasharray="4 8" />
+          <text x="565" y="184" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="var(--cyan)">W</text>
+        </g>
+        <!-- Ruta IFR (magenta = navegación activa) que cruza el área P -->
+        <polyline id="g-ruta" points="20,270 170,150 330,250 600,300" fill="none" stroke="var(--magenta)" stroke-width="5" stroke-linecap="round" />
+        <g id="g-avion"><polygon points="0,-12 9,10 0,5 -9,10" fill="var(--ink)" transform="translate(20 270) rotate(51)" /></g>
+        <g id="g-x">
+          <line x1="150" y1="130" x2="190" y2="170" stroke="var(--red)" stroke-width="7" stroke-linecap="round" />
+          <line x1="190" y1="130" x2="150" y2="170" stroke="var(--red)" stroke-width="7" stroke-linecap="round" />
+        </g>
+      </svg>
+      <div id="g-fuente">Cap. 1 · Special Use Airspace · págs. 1-2 a 1-4</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ruta":"ruta-0.1","zona":"zona-0.1","volar":"volar-0.1","ep":"episodio-0.05","esp":"especial-0.2"};
+    const T = {"ruta": 0.698, "zona": 1.575, "volar": 2.852, "ep": 4.259, "esp": 6.805, "dur": 8.5, "fin": 8.17};
+    const tl = gsap.timeline({ paused: true });
+    // Fotograma 0 = miniatura: título y mapa ya visibles. Solo se animan acentos.
+    tl.fromTo("#g-avion", { x: 0, y: 0 }, { x: 70, y: -56, duration: 1.4, ease: "none" }, 0.2);
+    tl.fromTo("#g-ruta", { opacity: 0.45 }, { opacity: 1, duration: 0.3 }, T.ruta);
+    tl.fromTo("#g-p", { scale: 1 }, { scale: 1.12, duration: 0.25, yoyo: true, repeat: 1, svgOrigin: "170 150", ease: "power2.out" }, T.zona);
+    tl.fromTo("#g-x", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, svgOrigin: "170 150", duration: 0.3, ease: "power3.out" }, T.volar);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.esp);
+    tl.fromTo(["#g-r", "#g-w"], { opacity: 0.6 }, { opacity: 1, duration: 0.3, stagger: 0.2 }, T.esp);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

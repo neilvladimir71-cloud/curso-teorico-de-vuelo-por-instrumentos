@@ -1,0 +1,33 @@
+# Guion EP01 · Introducción (FAA-H-8083-15B, págs. vii–viii)
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# Requisitos verificados en 14 CFR 61.65(d) y 61.57(c)/(d).
+# v4: estilo conversacional con gancho ¿?, guion fonético (pantalla = siglas reales), voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+# v5 (2026-12-04): cita de fuente única FAA (sin nota de países) y cierre nuevo «Síguenos para más…».
+
+## gancho
+¿Qué haces en una nube sin horizonte, solo con tus instrumentos? Episodio uno: introducción.
+
+## necesaria
+Antes se volaba por vista, sonido y tacto; luego con aguja, bola y velocidad, y hoy con pantallas y ge pe ese.
+
+## requisitos
+La necesitas con plan i efe erre bajo mínimos visuales y en todo espacio clase A.
+
+## experiencia
+Tras el teórico: cincuenta horas de travesía al mando, cuarenta de instrumentos, quince con instructor
+y una travesía i efe erre de doscientas cincuenta millas con tres tipos de aproximación. Luego, el práctico.
+
+## entrenamiento
+La norma fija mínimos; tu instructor decide cuándo estás listo, y los simuladores aceleran
+esperas, interceptaciones y aproximaciones. Recuerda: no te hace piloto todo tiempo.
+
+## vigencia
+En los últimos seis meses registra seis aproximaciones, esperas e interceptación y seguimiento de cursos;
+si no, tienes seis meses más y después una verificación con instructor.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo: el Sistema Nacional del Espacio Aéreo.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

@@ -1,0 +1,46 @@
+# Guion EP09 · Cartas IFR en ruta e información de aeropuertos
+# FAA-H-8083-15B, Cap. 1, IFR En Route Charts + Airport Information, págs. 1-5 a 1-6 (Fig. 1-3).
+# ACTUALIZACIÓN: AeroNav Products -> FAA AIS. Ciclo de 56 días verificado en faa.gov (IFR Enroute Low Altitude).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# v5 (2026-12-04): reglas definitivas (duración natural ≤ 180 s, cartas reales, cita única FAA, cierre nuevo).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Qué te dice en realidad una carta i efe erre en ruta cuando la despliegas por primera vez?
+Episodio nueve: cartas en ruta e información de aeropuertos.
+
+## objetivo
+En ruta, tu objetivo es navegar dentro de los límites laterales de la aerovía asignada,
+a una altitud de acuerdo con tu autorización del control.
+Y volarás con mucha más seguridad si entiendes la enorme cantidad de datos que traen las cartas.
+El manual dice que las produce AeroNav Products; hoy lo hacen los servicios de información aeronáutica de la efe a a.
+
+## alta
+Las cartas en ruta de altitud alta se usan a partir de dieciocho mil pies sobre el nivel del mar.
+Muestran las rutas jet y erre nav, la identificación y la frecuencia de las radioayudas, aeropuertos seleccionados,
+distancias, husos horarios y el espacio aéreo de uso especial.
+Las rutas jet establecidas entre dieciocho mil pies y el nivel de vuelo cuatrocientos cincuenta
+usan radioayudas separadas como máximo doscientas sesenta millas náuticas.
+
+## baja
+Para salir de un aeropuerto y navegar en ruta en condiciones instrumentales necesitas la carta en ruta de altitud baja,
+el equivalente instrumental de la carta seccional. Plegada, su portada muestra un mapa índice de los Estados Unidos con las zonas de cobertura.
+Las ciudades con espacio aéreo congestionado aparecen en negro, y su carta de área se indica en el recuadro inferior izquierdo.
+La portada también explica la oroca, la altitud de franqueamiento de obstáculos fuera de ruta, e incluye información de las rutas militares.
+La fecha de vigencia va al otro lado, y al desplegarla aparece la leyenda, con aeropuertos, radioayudas,
+comunicaciones, servicios de tránsito aéreo y espacio aéreo. Ambas series se revisan cada cincuenta y seis días.
+
+## aeropuertos
+Veamos los aeropuertos en esa leyenda. Su nombre, su elevación y la longitud de pista se muestran de forma parecida a la carta seccional.
+El nombre de la ciudad aparece solo en los aeropuertos públicos, el identificador de la efe a a en todos,
+y el de la oaci en los que están fuera de los Estados Unidos contiguos.
+Ahora fíjate en el color: un símbolo azul o verde indica que hay aproximación por instrumentos, y uno marrón que no la hay.
+Las estrellas indican horario parcial: de la torre, de la frecuencia atis, de la iluminación o de la clase de espacio aéreo.
+Y una cajita con ce o de después del nombre indica espacio clase ce o de.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las altitudes i efe erre publicadas.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

@@ -1,0 +1,28 @@
+# Guion EP03 · Clasificación del espacio aéreo I: clases A, B y C (FAA-H-8083-15B, Cap. 1, pág. 1-2)
+# Cifras verificadas con 14 CFR 71 / 91.130 / 91.131 y AIM 3-2-2 a 3-2-4.
+# v4: estilo conversacional con gancho ¿?, guion fonético (pantalla = siglas reales), voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+# v5 (2026-12-04): cita de fuente única FAA (sin nota de países) y cierre nuevo «Síguenos para más…».
+
+## gancho
+¿Sabías que seis letras ordenan el cielo? Episodio tres: clases de espacio aéreo, primera parte: A, B y C.
+
+## clasea
+La clase A va, en general, desde dieciocho mil pies sobre el nivel del mar hasta el nivel de vuelo seiscientos,
+incluso sobre el agua hasta doce millas de la costa. Salvo autorización, todos vuelan bajo reglas i efe erre.
+
+## claseb
+La clase B rodea los aeropuertos más transitados, desde la superficie hasta diez mil pies.
+Se diseña a medida, con una zona de superficie y dos o más capas, como un pastel de bodas invertido.
+Para entrar se requiere autorización del control de tránsito aéreo, y todos reciben separación.
+
+## clasec
+La clase C rodea aeropuertos con torre y radar de aproximación, desde la superficie hasta cuatro mil pies sobre el aeropuerto.
+Suele tener un círculo interior de cinco millas, otro exterior de diez entre mil doscientos y cuatro mil pies, y un área exterior.
+Antes de entrar establece comunicación por radio y mantenla.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: clases D, E y G.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

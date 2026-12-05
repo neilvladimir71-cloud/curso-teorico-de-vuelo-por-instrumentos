@@ -1,0 +1,33 @@
+# Guion EP10 · Altitudes IFR publicadas: MEA, MOCA, MRA, MCA, MAA y la "T" lateral
+# FAA-H-8083-15B, Cap. 1, Charted IFR Altitudes, págs. 1-6 a 1-7 (Fig. 1-2 y 1-4).
+# 1,000 / 2,000 ft y MOCA a 22 NM contrastados con 14 CFR 91.177 (eCFR vigente).
+# ACTUALIZACIÓN: AeroNav Products -> FAA AIS (cartas).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Por qué hay tantas altitudes junto a cada aerovía en la carta? Episodio diez: altitudes i efe erre publicadas.
+
+## mea
+La eme e a, altitud mínima en ruta, te asegura buena señal de navegación y franqueamiento de obstáculos:
+normalmente mil pies, o dos mil pies en zonas montañosas. Pero ojo, no garantiza la comunicación.
+
+## moca
+La moca da el mismo margen sobre obstáculos, pero la señal solo está asegurada a veintidós millas náuticas
+de la radioayuda, y en la carta la reconoces por un asterisco.
+
+## mra
+La eme erre a es la altitud más baja para identificar una intersección con una radioayuda fuera de tu ruta,
+aunque con de eme e podrías identificarla sin alcanzarla.
+
+## mca
+La eme ce a aparece antes de un tramo más alto: debes ascender para cruzar la intersección a esa altitud.
+
+## maa
+La eme a a es la más alta con señal asegurada. Y una te de lado marca un cambio de altitudes lejos de una radioayuda.
+
+## cierre
+Son normas efe a a en el marco oaci y pueden variar en tu país. Próximo: radioayudas e intersecciones.
+
+## cta
+Prepárate para dar el gran salto: muy pronto lanzaremos nuestro curso teórico completo
+de Vuelo por Instrumentos Avanzados y Procedimientos i efe erre a profundidad. Síguenos para no perderte el estreno.

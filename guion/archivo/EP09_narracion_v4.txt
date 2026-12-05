@@ -1,0 +1,33 @@
+# Guion EP09 · Cartas IFR en ruta e información de aeropuertos
+# FAA-H-8083-15B, Cap. 1, IFR En Route Charts + Airport Information, págs. 1-5 a 1-6 (Fig. 1-3).
+# ACTUALIZACIÓN: AeroNav Products -> FAA AIS. Ciclo de 56 días verificado en faa.gov (IFR Enroute Low Altitude).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Qué te dice en realidad una carta i efe erre en ruta? Episodio nueve: cartas en ruta y aeropuertos.
+
+## objetivo
+En ruta tu objetivo es volar dentro de los límites laterales de la aerovía y a la altitud que te autorizó el control.
+Para eso están las cartas de la efe a a.
+
+## alta
+Las cartas de altitud alta se usan desde dieciocho mil pies y muestran las rutas jet y erre nav,
+las radioayudas y sus frecuencias, las distancias y el espacio de uso especial.
+
+## baja
+Las de altitud baja son el equivalente instrumental de la carta seccional. En su portada verás el mapa índice,
+la oroca, que es la altitud de franqueamiento fuera de ruta, y la fecha de vigencia.
+Ambas se renuevan cada cincuenta y seis días.
+
+## aeropuertos
+En los aeropuertos fíjate en el color: azul o verde indica que tienen aproximación por instrumentos, y marrón que no la tienen.
+Una estrella marca un servicio de horario parcial, como la torre o el atis,
+y una cajita con ce o de tras el nombre indica espacio clase ce o de.
+
+## cierre
+Son normas efe a a en el marco oaci y pueden variar en tu país. Próximo: altitudes i efe erre publicadas.
+
+## cta
+Prepárate para dar el gran salto: muy pronto lanzaremos nuestro curso teórico completo
+de Vuelo por Instrumentos Avanzados y Procedimientos i efe erre a profundidad. Síguenos para no perderte el estreno.

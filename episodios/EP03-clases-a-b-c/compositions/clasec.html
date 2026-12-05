@@ -1,0 +1,106 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 80px; line-height: 1; text-transform: uppercase; color: var(--class-c);
+    }
+    #c-sub { position: absolute; left: 140px; top: 482px; width: 640px; font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    #c-svg { position: absolute; left: 140px; top: 530px; width: 640px; height: 450px; }
+    #c-radio {
+      position: absolute; left: 140px; top: 990px; width: 640px; height: 80px; padding: 0 20px 0 96px; border-radius: 10px;
+      border: 3px solid var(--amber); background: var(--panel); display: flex; flex-direction: column; justify-content: center;
+    }
+    #c-radio svg { position: absolute; left: 18px; top: 10px; width: 60px; height: 56px; }
+    #c-r1 { font-family: var(--font-display); font-weight: 700; font-size: 36px; line-height: 1; color: var(--amber); text-transform: uppercase; }
+    #c-r2 { margin-top: 4px; font-family: var(--font-mono); font-size: 28px; line-height: 1; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="clasec" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-tit">Clase C</div>
+      <div id="c-sub">torre + radar de aproximación</div>
+      <svg id="c-svg" viewBox="0 0 640 450">
+        <line x1="160" y1="40" x2="160" y2="370" stroke="var(--ink-dim)" stroke-width="3" />
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" text-anchor="end">
+          <text id="c-l4a" x="150" y="84" fill="var(--ink-dim)">4000</text>
+          <text id="c-l4b" x="150" y="114" fill="var(--ink-dim)">ft AGL</text>
+          <text id="c-l12" x="150" y="230" fill="var(--ink-dim)">1200</text>
+          <text x="150" y="376" fill="var(--ink-dim)">SFC</text>
+        </g>
+        <!-- Área exterior -->
+        <rect id="c-ext" x="176" y="28" width="458" height="342" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="3" stroke-dasharray="10 8" />
+        <text id="c-text" x="188" y="64" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">ÁREA EXTERIOR</text>
+        <!-- Círculo exterior (10 NM, 1200–4000 AGL) y círculo interior (5 NM, SFC–4000 AGL) -->
+        <rect id="c-shelf" x="265" y="76" width="280" height="146" fill="#d946ef" fill-opacity="0.16" stroke="var(--class-c)" stroke-width="3" />
+        <rect id="c-core" x="335" y="76" width="140" height="290" fill="#d946ef" fill-opacity="0.28" stroke="var(--class-c)" stroke-width="4" />
+        <line id="c-top" x1="164" y1="76" x2="634" y2="76" stroke="var(--amber)" stroke-width="3" stroke-dasharray="10 8" />
+        <line id="c-floor" x1="164" y1="222" x2="265" y2="222" stroke="var(--amber)" stroke-width="3" stroke-dasharray="10 8" />
+        <!-- Terreno, aeropuerto, torre y radar -->
+        <line x1="164" y1="370" x2="640" y2="370" stroke="var(--earth)" stroke-width="6" />
+        <rect x="380" y="362" width="50" height="10" fill="var(--ink)" />
+        <g id="c-torre" fill="var(--ink)">
+          <rect x="446" y="322" width="10" height="44" /><rect x="438" y="308" width="26" height="16" rx="3" />
+        </g>
+        <g id="c-radar" fill="none" stroke="var(--green)" stroke-width="3">
+          <path d="M470,310 Q482,300 494,310" /><path d="M462,298 Q482,280 502,298" /><path d="M454,286 Q482,260 510,286" />
+        </g>
+        <!-- Radios en NM -->
+        <g id="c-r5" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">
+          <line x1="405" y1="404" x2="475" y2="404" stroke="var(--amber)" stroke-width="3" />
+          <line x1="475" y1="392" x2="475" y2="416" stroke="var(--amber)" stroke-width="3" />
+          <text x="440" y="440" text-anchor="middle">5 NM</text>
+        </g>
+        <g id="c-r10" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">
+          <line x1="475" y1="404" x2="545" y2="404" stroke="var(--amber)" stroke-width="3" stroke-dasharray="6 5" />
+          <line x1="545" y1="392" x2="545" y2="416" stroke="var(--amber)" stroke-width="3" />
+          <text x="580" y="440" text-anchor="middle">10 NM</text>
+        </g>
+      </svg>
+      <div id="c-radio">
+        <svg viewBox="0 0 60 56">
+          <rect x="20" y="18" width="20" height="34" rx="4" fill="none" stroke="var(--amber)" stroke-width="3" />
+          <line x1="30" y1="18" x2="30" y2="4" stroke="var(--amber)" stroke-width="3" />
+          <path id="c-on1" d="M12,22 Q4,34 12,46" fill="none" stroke="var(--amber)" stroke-width="3" />
+          <path id="c-on2" d="M48,22 Q56,34 48,46" fill="none" stroke="var(--amber)" stroke-width="3" />
+        </svg>
+        <div id="c-r1">Radio bidireccional</div>
+        <div id="c-r2">antes de entrar · y mantenerla</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"torre":"torre-0.1","radar":"radar-0.1","sup":"superficie-0.1","cuatro":"cuatro-0.1","cinco":"cinco-0.1","diez":"diez-0.1","mil":"doscientos-0.3","area":"área-0.1","com":"comunicación-0.1","mant":"mantenla-0.1"};
+    const T = {"torre": 1.935, "radar": 2.386, "sup": 4.231, "cuatro": 5.147, "cinco": 9.907, "diez": 11.816, "mil": 12.416, "area": 14.848, "com": 18.06, "mant": 19.388, "dur": 21.03, "fin": 20.7};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.torre);
+    // "aeropuertos con torre y control radar de aproximación"
+    tl.fromTo("#c-torre", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.torre);
+    tl.fromTo("#c-radar path", { opacity: 0 }, { opacity: 1, duration: 0.15, stagger: 0.12 }, T.radar);
+    // "desde la superficie hasta 4000 pies sobre el aeropuerto"
+    tl.fromTo("#c-core", { opacity: 0, scaleY: 0, svgOrigin: "405 366" }, { opacity: 1, scaleY: 1, svgOrigin: "405 366", duration: 0.6, ease: "power3.out" }, T.sup);
+    tl.fromTo("#c-top", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.cuatro);
+    tl.fromTo(["#c-l4a", "#c-l4b"], { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.cuatro);
+    tl.to(["#c-l4a", "#c-l4b"], { fill: "#e9f1f5", duration: 0.3 }, T.cinco);
+    // "círculo interior de 5 millas"
+    tl.fromTo("#c-r5", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.cinco);
+    tl.fromTo("#c-core", { strokeWidth: 4 }, { strokeWidth: 8, duration: 0.2, yoyo: true, repeat: 1 }, T.cinco);
+    // "uno exterior de 10, entre 1200 y 4000 pies"
+    tl.fromTo("#c-shelf", { opacity: 0, scaleX: 0.5, svgOrigin: "405 76" }, { opacity: 1, scaleX: 1, svgOrigin: "405 76", duration: 0.45, ease: "power3.out" }, T.diez);
+    tl.fromTo("#c-r10", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.diez);
+    tl.fromTo("#c-floor", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.mil);
+    tl.fromTo("#c-l12", { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.mil);
+    // "y un área exterior"
+    tl.fromTo(["#c-ext", "#c-text"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.area);
+    // "establece comunicación por radio en ambos sentidos y mantenla"
+    tl.fromTo("#c-radio", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.com);
+    tl.fromTo(["#c-on1", "#c-on2"], { opacity: 0.2 }, { opacity: 1, duration: 0.25, yoyo: true, repeat: 5 }, T.com + 0.3);
+    tl.to("#c-radio", { borderColor: "#3ddc84", duration: 0.3 }, T.mant);
+    tl.to("#c-r1", { color: "#3ddc84", duration: 0.3 }, T.mant);
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["clasec"] = tl;
+  </script>
+</template>

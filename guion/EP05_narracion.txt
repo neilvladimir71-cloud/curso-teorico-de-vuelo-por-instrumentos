@@ -1,0 +1,32 @@
+# Guion EP05 · Espacio aéreo de uso especial I: definición, prohibidas, restringidas y de advertencia
+# FAA-H-8083-15B, Cap. 1, Special Use Airspace, págs. 1-2 a 1-4.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# ACTUALIZACIÓN: áreas de advertencia desde 3 NM de la costa (AIM 3-4-4 / FAA JO 7400.2 cap. 24; el manual 2012 dice 12 NM).
+# ACTUALIZACIÓN: AeroNav Products → FAA AIS (en pantalla).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+# v5 (2026-12-04): cita de fuente única FAA (sin nota de países) y cierre nuevo «Síguenos para más…».
+
+## gancho
+¿Qué haces si tu ruta cruza una zona donde no se puede volar? Episodio cinco: espacio aéreo de uso especial.
+
+## definicion
+Es espacio donde ciertas actividades quedan confinadas o se limita a quienes no participan.
+Las cartas muestran su número, altitudes, horario y agencia de control.
+
+## prohibida
+En un área prohibida no se vuela, por seguridad o bienestar nacional, y se marca con pe y un número, como pe ciento veintitrés.
+
+## restringida
+Un área restringida limita el vuelo por peligros a menudo invisibles. Si está inactiva y liberada a la efe a a,
+el control te deja cruzarla; si está activa, te da una ruta que la evita. Se marca con erre, como erre cinco siete cero uno.
+
+## advertencia
+Las de advertencia son parecidas, pero sobre aguas sin jurisdicción exclusiva de Estados Unidos.
+El manual dice que empiezan a doce millas de la costa; hoy la a i eme indica tres. Se marcan con doble u.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo: áreas militares, de alerta y temporales.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

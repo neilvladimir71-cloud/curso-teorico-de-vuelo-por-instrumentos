@@ -1,0 +1,44 @@
+# Guion EP10 · Altitudes IFR publicadas: MEA, MOCA, MRA, MCA, MAA y la "T" lateral
+# FAA-H-8083-15B, Cap. 1, Charted IFR Altitudes, págs. 1-6 a 1-7 (Fig. 1-2 y 1-4).
+# 1,000 / 2,000 ft y MOCA a 22 NM contrastados con 14 CFR 91.177 (eCFR vigente).
+# ACTUALIZACIÓN: AeroNav Products -> FAA AIS (cartas).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# v5 (2026-12-04): reglas definitivas (duración natural ≤ 180 s, cartas reales, cita única FAA, cierre nuevo).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Por qué junto a cada aerovía hay tantas cifras distintas en la carta? Episodio diez: altitudes i efe erre publicadas.
+
+## mea
+La eme e a, altitud mínima en ruta, asegura una señal de navegación suficiente para tu receptor y el franqueamiento de obstáculos a lo largo de la aerovía.
+Pero ojo: cumplirla no garantiza la comunicación. Dentro de la aerovía, el margen sobre obstáculos suele ser de mil pies,
+o de dos mil pies en zonas montañosas designadas. Si hay un hueco en la cobertura de la señal, la carta anota eme e a gap junto a la aerovía.
+Y aunque suelen valer en los dos sentidos, a veces aplican solo en uno, indicado con flechas.
+
+## moca
+La moca, altitud mínima de franqueamiento de obstáculos, da el mismo margen que la eme e a,
+pero la señal solo está asegurada dentro de veintidós millas náuticas de la radioayuda más cercana que define la ruta.
+En la carta va debajo de la eme e a, con un asterisco delante, como asterisco tres mil cuatrocientos.
+
+## mra
+La eme erre a, altitud mínima de recepción, es la más baja a la que puedes determinar una intersección con una radioayuda fuera de tu ruta.
+Si la recepción es por línea de vista, solo tendrás señal a esa altitud o más arriba.
+Pero si llevas de eme e y la carta indica que la intersección se identifica con de eme e, podrías definirla sin alcanzar la eme erre a.
+Se escribe con la sigla delante de la cifra, como eme erre a nueve mil trescientos.
+
+## mca
+La eme ce a, altitud mínima de cruce, se publica cuando te acercas a un tramo con una eme e a más alta, normalmente por terreno que sube bruscamente.
+Debes iniciar el ascenso para cruzar la intersección ya a esa altitud.
+En la carta lleva la aerovía, la altitud y el sentido en que aplica, como uve veinticuatro, ocho mil, sureste.
+
+## maa
+La eme a a, altitud máxima autorizada, es la más alta a la que puedes volar la aerovía con señal de navegación asegurada,
+como eme a a quince mil. Y cuando la eme e a, la moca o la eme a a cambian en un punto que no es una radioayuda, verás una te de lado.
+Si la aerovía se corta sin ese símbolo, las altitudes no cambian.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: radioayudas e intersecciones.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

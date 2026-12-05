@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-chip {
+      position: absolute; left: 140px; top: 392px; padding: 2px 12px; background: var(--amber);
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ground);
+    }
+    #r-tit {
+      position: absolute; left: 140px; top: 446px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 72px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    #r-pel {
+      position: absolute; left: 140px; top: 534px; width: 640px;
+      font-family: var(--font-body); font-size: 32px; line-height: 1.25; color: var(--ink-dim);
+    }
+    #r-pel b { color: var(--amber); font-weight: 700; }
+    #r-mapa { position: absolute; left: 140px; top: 626px; width: 640px; height: 340px; }
+    .r-estado {
+      position: absolute; left: 140px; top: 982px; width: 640px; padding: 10px 16px; border-radius: 8px;
+      font-family: var(--font-display); font-weight: 700; font-size: 40px; line-height: 1.1; text-transform: uppercase;
+    }
+    .r-estado small { display: block; margin-top: 4px; font-family: var(--font-body); font-weight: 400; font-size: 30px; text-transform: none; color: var(--ink); }
+    #r-e1 { border: 3px solid var(--green); color: var(--green); background: rgba(61, 220, 132, 0.08); }
+    #r-e2 { border: 3px solid var(--red); color: var(--red); background: rgba(255, 77, 77, 0.08); }
+  </style>
+
+  <div id="root" data-composition-id="restringida" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip">ÁREA RESTRINGIDA · R</div>
+      <div id="r-tit">Vuelo limitado</div>
+      <div id="r-pel">Peligros <b>invisibles</b>: artillería, misiles</div>
+      <!-- Vista cenital: área R de uso conjunto y dos trayectorias IFR -->
+      <svg id="r-mapa" viewBox="0 0 640 340">
+        <rect x="0" y="0" width="640" height="340" fill="#0b1218" stroke="var(--panel-edge)" stroke-width="2" />
+        <polygon id="r-zona" points="200,70 450,60 480,250 230,280" fill="#ffb020" fill-opacity="0.12" stroke="var(--amber)" stroke-width="5" stroke-dasharray="16 10" />
+        <rect x="262" y="146" width="160" height="50" rx="6" fill="#05080b" stroke="var(--amber)" stroke-width="3" />
+        <text id="r-num" x="342" y="183" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">R-5701</text>
+        <!-- Inactiva: ruta directa a través del área (verde = permitido) -->
+        <line id="r-directa" x1="30" y1="230" x2="610" y2="120" stroke="var(--green)" stroke-width="5" stroke-linecap="round" />
+        <!-- Activa: autorización que la evita (magenta = ruta activa) -->
+        <path id="r-evita" d="M30 230 C 110 285, 300 305, 510 285 S 600 160, 610 120" fill="none" stroke="var(--magenta)" stroke-width="5" stroke-linecap="round" />
+        <g><polygon points="0,-13 10,11 0,6 -10,11" fill="var(--ink)" transform="translate(30 230) rotate(79)" /></g>
+      </svg>
+      <div id="r-e1" class="r-estado">Inactiva y liberada a la FAA<small>ATC te deja cruzarla sin autorización específica</small></div>
+      <div id="r-e2" class="r-estado">Activa · no liberada<small>ATC emite una autorización que la evita</small></div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"lim":"limita-0.1","pel":"invisibles-0.3","inact":"inactiva-0.1","cruza":"cruzarla-0.2","act":"activa-0.1","evita":"evita-0.3","num":"cinco-0.2"};
+    const T = {"lim": 1.021, "pel": 2.885, "inact": 5.265, "cruza": 8.622, "act": 9.961, "evita": 11.67, "num": 14.982, "dur": 17.56, "fin": 17.23};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-zona", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.lim);
+    tl.fromTo("#r-pel", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.pel);
+    // Inactiva y liberada: se cruza en línea recta
+    tl.fromTo("#r-e1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, T.inact);
+    tl.fromTo("#r-zona", { fillOpacity: 0.12 }, { fillOpacity: 0.04, duration: 0.3 }, T.inact);
+    tl.fromTo("#r-directa", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 1.0, ease: "none" }, T.cruza);
+    // Activa: el área se enciende, la directa se apaga y aparece la ruta que la evita
+    tl.to("#r-e1", { opacity: 0, duration: 0.25 }, T.act - 0.1);
+    tl.fromTo("#r-e2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, T.act);
+    tl.to("#r-zona", { fillOpacity: 0.3, fill: "#ff4d4d", stroke: "#ff4d4d", duration: 0.35 }, T.act);
+    tl.to("#r-directa", { opacity: 0.15, duration: 0.3 }, T.act);
+    tl.fromTo("#r-evita", { strokeDasharray: 820, strokeDashoffset: 820 }, { strokeDashoffset: 0, duration: 1.2, ease: "power1.inOut" }, T.evita);
+    tl.fromTo("#r-num", { fill: "#ffb020" }, { fill: "#22d3ee", duration: 0.25 }, T.num);
+    tl.fromTo("#r-num", { scale: 1 }, { scale: 1.15, svgOrigin: "342 172", duration: 0.2, yoyo: true, repeat: 1 }, T.num);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["restringida"] = tl;
+  </script>
+</template>

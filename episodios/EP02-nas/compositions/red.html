@@ -1,0 +1,88 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 56px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    #r-tit b { color: var(--cyan); }
+    #r-sub { position: absolute; left: 140px; top: 456px; width: 640px; font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    #r-lineas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #r-hub {
+      position: absolute; left: 390px; top: 642px; width: 140px; height: 140px; border-radius: 50%;
+      border: 4px solid var(--cyan); background: var(--panel);
+      font-family: var(--font-display); font-weight: 700; font-size: 50px; color: var(--cyan); text-align: center; line-height: 132px;
+    }
+    .r-nodo {
+      position: absolute; width: 210px; height: 88px; padding: 0 12px; border-radius: 10px;
+      border: 3px solid var(--panel-edge); background: var(--panel);
+      display: flex; align-items: center;
+      font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 1.05; color: var(--ink); text-transform: uppercase;
+    }
+    .r-izq { left: 140px; border-left: 6px solid var(--cyan); }
+    .r-der { left: 570px; border-right: 6px solid var(--cyan); justify-content: flex-end; text-align: right; }
+    .r-f1 { top: 510px; } .r-f2 { top: 614px; } .r-f3 { top: 718px; } .r-f4 { top: 822px; }
+    #r-mil {
+      position: absolute; left: 260px; top: 960px; width: 400px; height: 70px; border-radius: 10px;
+      border: 3px dashed var(--amber); background: rgba(255, 176, 32, 0.08);
+      font-family: var(--font-display); font-weight: 700; font-size: 30px; color: var(--amber); text-align: center; line-height: 64px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="red" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-tit">¿Qué es el <b>NAS</b>?</div>
+      <div id="r-sub">la red del espacio aéreo de EE. UU.</div>
+
+      <svg id="r-lineas" viewBox="0 0 1080 1920" data-layout-ignore>
+        <g stroke="var(--cyan)" stroke-width="3" stroke-opacity="0.7">
+          <line id="r-l1" x1="350" y1="554" x2="412" y2="668" />
+          <line id="r-l2" x1="350" y1="658" x2="392" y2="690" />
+          <line id="r-l3" x1="350" y1="762" x2="392" y2="734" />
+          <line id="r-l4" x1="350" y1="866" x2="412" y2="756" />
+          <line id="r-l5" x1="570" y1="554" x2="508" y2="668" />
+          <line id="r-l6" x1="570" y1="658" x2="528" y2="690" />
+          <line id="r-l7" x1="570" y1="762" x2="528" y2="734" />
+          <line id="r-l8" x1="570" y1="866" x2="508" y2="756" />
+        </g>
+        <line id="r-lm" x1="460" y1="786" x2="460" y2="958" stroke="var(--amber)" stroke-width="3" stroke-dasharray="10 8" />
+      </svg>
+
+      <div id="r-hub">NAS</div>
+      <div id="r-n1" class="r-nodo r-izq r-f1">Aeropuertos</div>
+      <div id="r-n2" class="r-nodo r-izq r-f2">Radioayudas</div>
+      <div id="r-n3" class="r-nodo r-izq r-f3">Equipos y servicios</div>
+      <div id="r-n4" class="r-nodo r-izq r-f4">Cartas aeronáuticas</div>
+      <div id="r-n5" class="r-nodo r-der r-f1">Reglas</div>
+      <div id="r-n6" class="r-nodo r-der r-f2">Procedi&shy;mientos</div>
+      <div id="r-n7" class="r-nodo r-der r-f3">Información técnica</div>
+      <div id="r-n8" class="r-nodo r-der r-f4">Personal</div>
+      <div id="r-mil">MILITARES · USO COMPARTIDO</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"nas":"ene-0.1","eeuu":"estados","n1":"aeropuertos","n2":"radioayudas","n3":"equipos","n4":"cartas","n5":"reglas","n6":"procedimientos","n7":"información","n8":"personal","mil":"comparten-0.2"};
+    const T = {"nas": 0.135, "eeuu": 1.654, "n1": 4.002, "n2": 5.021, "n3": 6.001, "n4": 6.878, "n5": 7.665, "n6": 8.426, "n7": 9.575, "n8": 11.006, "mil": 13.632, "dur": 16.42, "fin": 16.09};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    // "El NAS es la red del espacio aéreo de Estados Unidos"
+    tl.fromTo("#r-hub", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, T.nas);
+    tl.fromTo("#r-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.eeuu);
+    // Cada componente se conecta al nodo central cuando la voz lo nombra
+    for (let i = 1; i <= 8; i++) {
+      const t = T["n" + i];
+      const x = i <= 4 ? -30 : 30;
+      tl.fromTo("#r-n" + i, { opacity: 0, x }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, t - 0.05);
+      tl.fromTo("#r-l" + i, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t + 0.1);
+      tl.fromTo("#r-n" + i, { borderTopColor: "#22d3ee" }, { borderTopColor: "#1b2731", duration: 0.6 }, t + 0.1);
+    }
+    tl.fromTo("#r-hub", { boxShadow: "0 0 0px rgba(34,211,238,0)" }, { boxShadow: "0 0 40px rgba(34,211,238,0.55)", duration: 0.5 }, T.n8 + 0.4);
+    // "Algunos componentes se comparten con los militares"
+    tl.fromTo("#r-lm", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.mil);
+    tl.fromTo("#r-mil", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.mil + 0.1);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["red"] = tl;
+  </script>
+</template>

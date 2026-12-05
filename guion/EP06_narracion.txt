@@ -1,0 +1,49 @@
+# Guion EP06 · Espacio aéreo de uso especial II: MOA, áreas de alerta, MTR, TFR y NSA
+# FAA-H-8083-15B, Cap. 1, Special Use Airspace, págs. 1-3 a 1-4.
+# ACTUALIZACIÓN: NOTAM = Notice to Air Missions (antes Notice to Airmen; cambio FAA de diciembre de 2021).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# v5 (2026-12-04): reglas definitivas (duración natural ≤ 180 s, cartas reales, cita única FAA, cierre nuevo).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Qué haces si tu ruta i efe erre pasa justo por donde entrenan los aviones militares?
+Hoy, en el episodio seis, terminamos el espacio aéreo de uso especial.
+
+## moa
+Empecemos por las áreas de operaciones militares, las eme o a. Son espacios con límites verticales y laterales definidos,
+creados para separar ciertas actividades de entrenamiento militar del tráfico i efe erre.
+Cuando una eme o a está en uso, el control puede dejarte cruzarla solo si te garantiza la separación i efe erre;
+si no puede, te cambia la ruta o te restringe. Un detalle práctico: las eme o a no llevan número sino nombre,
+como Boardman eme o a, y aparecen también en la carta en ruta de altitud baja.
+
+## alerta
+Las áreas de alerta se marcan con la letra a y un número, como a ciento veintitrés.
+Avisan de que allí puede haber mucho entrenamiento de pilotos o una actividad aérea inusual.
+Y aquí está la clave:
+quienes participan y quienes solo la cruzan son igual de responsables de evitar colisiones. Así que vuela con precaución.
+
+## mtr
+Las rutas de entrenamiento militar, o eme te erre, sirven para que los pilotos militares mantengan su pericia en vuelo táctico.
+Normalmente están por debajo de diez mil pies sobre el nivel del mar, a más de doscientos cincuenta nudos.
+Se identifican como i erre si son instrumentales, o uve erre si son visuales, seguidas de un número.
+Mira ese número: con cuatro dígitos, como i erre mil doscientos seis, ningún tramo supera mil quinientos pies sobre el terreno;
+con tres dígitos, como i erre doscientos seis, al menos un tramo pasa de esa altura.
+La carta en ruta de altitud baja muestra todas las rutas i erre y las uve erre que operan por encima de mil quinientos pies,
+y las i erre se vuelan siempre bajo reglas i efe erre, haga el tiempo que haga.
+
+## tfr
+Las restricciones temporales de vuelo, o te efe erre, se activan cuando el tráfico pondría en peligro
+o estorbaría una actividad en el aire o en tierra: un incendio forestal, un accidente químico, una inundación
+o una operación de ayuda en un desastre. Se publican por notam, que hoy significa aviso a misiones aéreas.
+
+## nsa
+Por último, las áreas de seguridad nacional, o ene ese a, protegen instalaciones en tierra que necesitan más seguridad.
+Allí el vuelo puede prohibirse temporalmente según la parte noventa y nueve del catorce ce efe erre,
+y esa prohibición también se difunde por notam.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las aerovías federales.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

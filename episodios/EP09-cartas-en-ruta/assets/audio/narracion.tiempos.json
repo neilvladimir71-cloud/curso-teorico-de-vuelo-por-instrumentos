@@ -1,0 +1,2679 @@
+{
+ "duracion": 172.584,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 9.894,
+   "texto": "¿Qué te dice en realidad una carta i efe erre en ruta cuando la despliegas por primera vez? Episodio nueve: cartas en ruta e información de aeropuertos."
+  },
+  {
+   "id": "objetivo",
+   "inicio": 10.784,
+   "fin": 33.308,
+   "texto": "En ruta, tu objetivo es navegar dentro de los límites laterales de la aerovía asignada, a una altitud de acuerdo con tu autorización del control. Y volarás con mucha más seguridad si entiendes la enorme cantidad de datos que traen las cartas. El manual dice que las produce AeroNav Products; hoy lo hacen los servicios de información aeronáutica de la efe a a."
+  },
+  {
+   "id": "alta",
+   "inicio": 34.198,
+   "fin": 62.036,
+   "texto": "Las cartas en ruta de altitud alta se usan a partir de dieciocho mil pies sobre el nivel del mar. Muestran las rutas jet y erre nav, la identificación y la frecuencia de las radioayudas, aeropuertos seleccionados, distancias, husos horarios y el espacio aéreo de uso especial. Las rutas jet establecidas entre dieciocho mil pies y el nivel de vuelo cuatrocientos cincuenta usan radioayudas separadas como máximo doscientas sesenta millas náuticas."
+  },
+  {
+   "id": "baja",
+   "inicio": 62.926,
+   "fin": 111.726,
+   "texto": "Para salir de un aeropuerto y navegar en ruta en condiciones instrumentales necesitas la carta en ruta de altitud baja, el equivalente instrumental de la carta seccional. Plegada, su portada muestra un mapa índice de los Estados Unidos con las zonas de cobertura. Las ciudades con espacio aéreo congestionado aparecen en negro, y su carta de área se indica en el recuadro inferior izquierdo. La portada también explica la oroca, la altitud de franqueamiento de obstáculos fuera de ruta, e incluye información de las rutas militares. La fecha de vigencia va al otro lado, y al desplegarla aparece la leyenda, con aeropuertos, radioayudas, comunicaciones, servicios de tránsito aéreo y espacio aéreo. Ambas series se revisan cada cincuenta y seis días."
+  },
+  {
+   "id": "aeropuertos",
+   "inicio": 112.616,
+   "fin": 154.786,
+   "texto": "Veamos los aeropuertos en esa leyenda. Su nombre, su elevación y la longitud de pista se muestran de forma parecida a la carta seccional. El nombre de la ciudad aparece solo en los aeropuertos públicos, el identificador de la efe a a en todos, y el de la oaci en los que están fuera de los Estados Unidos contiguos. Ahora fíjate en el color: un símbolo azul o verde indica que hay aproximación por instrumentos, y uno marrón que no la hay. Las estrellas indican horario parcial: de la torre, de la frecuencia atis, de la iluminación o de la clase de espacio aéreo. Y una cajita con ce o de después del nombre indica espacio clase ce o de."
+  },
+  {
+   "id": "cierre",
+   "inicio": 155.676,
+   "fin": 165.441,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: las altitudes i efe erre publicadas."
+  },
+  {
+   "id": "cta",
+   "inicio": 166.331,
+   "fin": 171.698,
+   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Qué",
+   "inicio": 0.102,
+   "fin": 0.231,
+   "escena": "gancho"
+  },
+  {
+   "texto": "te",
+   "inicio": 0.243,
+   "fin": 0.347,
+   "escena": "gancho"
+  },
+  {
+   "texto": "dice",
+   "inicio": 0.36,
+   "fin": 0.643,
+   "escena": "gancho"
+  },
+  {
+   "texto": "en",
+   "inicio": 0.656,
+   "fin": 0.734,
+   "escena": "gancho"
+  },
+  {
+   "texto": "realidad",
+   "inicio": 0.747,
+   "fin": 1.198,
+   "escena": "gancho"
+  },
+  {
+   "texto": "una",
+   "inicio": 1.211,
+   "fin": 1.366,
+   "escena": "gancho"
+  },
+  {
+   "texto": "carta",
+   "inicio": 1.379,
+   "fin": 1.779,
+   "escena": "gancho"
+  },
+  {
+   "texto": "i",
+   "inicio": 1.792,
+   "fin": 1.946,
+   "escena": "gancho"
+  },
+  {
+   "texto": "efe",
+   "inicio": 1.959,
+   "fin": 2.204,
+   "escena": "gancho"
+  },
+  {
+   "texto": "erre",
+   "inicio": 2.217,
+   "fin": 2.436,
+   "escena": "gancho"
+  },
+  {
+   "texto": "en",
+   "inicio": 2.449,
+   "fin": 2.565,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 2.578,
+   "fin": 2.901,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 2.914,
+   "fin": 3.223,
+   "escena": "gancho"
+  },
+  {
+   "texto": "la",
+   "inicio": 3.236,
+   "fin": 3.314,
+   "escena": "gancho"
+  },
+  {
+   "texto": "despliegas",
+   "inicio": 3.327,
+   "fin": 3.946,
+   "escena": "gancho"
+  },
+  {
+   "texto": "por",
+   "inicio": 3.959,
+   "fin": 4.152,
+   "escena": "gancho"
+  },
+  {
+   "texto": "primera",
+   "inicio": 4.165,
+   "fin": 4.539,
+   "escena": "gancho"
+  },
+  {
+   "texto": "vez",
+   "inicio": 4.552,
+   "fin": 4.965,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 5.869,
+   "fin": 6.476,
+   "escena": "gancho"
+  },
+  {
+   "texto": "nueve",
+   "inicio": 6.489,
+   "fin": 6.85,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 7.172,
+   "fin": 7.598,
+   "escena": "gancho"
+  },
+  {
+   "texto": "en",
+   "inicio": 7.611,
+   "fin": 7.74,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 7.753,
+   "fin": 8.127,
+   "escena": "gancho"
+  },
+  {
+   "texto": "e",
+   "inicio": 8.14,
+   "fin": 8.23,
+   "escena": "gancho"
+  },
+  {
+   "texto": "información",
+   "inicio": 8.243,
+   "fin": 8.927,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 8.94,
+   "fin": 9.03,
+   "escena": "gancho"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 9.043,
+   "fin": 9.894,
+   "escena": "gancho"
+  },
+  {
+   "texto": "En",
+   "inicio": 10.784,
+   "fin": 10.991,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 11.004,
+   "fin": 11.391,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "tu",
+   "inicio": 11.687,
+   "fin": 11.79,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "objetivo",
+   "inicio": 11.803,
+   "fin": 12.345,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "es",
+   "inicio": 12.358,
+   "fin": 12.487,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "navegar",
+   "inicio": 12.5,
+   "fin": 12.926,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 12.939,
+   "fin": 13.261,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "de",
+   "inicio": 13.274,
+   "fin": 13.377,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "los",
+   "inicio": 13.39,
+   "fin": 13.584,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "límites",
+   "inicio": 13.597,
+   "fin": 14.074,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "laterales",
+   "inicio": 14.087,
+   "fin": 14.667,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "de",
+   "inicio": 14.68,
+   "fin": 14.783,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "la",
+   "inicio": 14.796,
+   "fin": 14.899,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "aerovía",
+   "inicio": 14.912,
+   "fin": 15.415,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "asignada",
+   "inicio": 15.428,
+   "fin": 16.035,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "a",
+   "inicio": 16.331,
+   "fin": 16.447,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "una",
+   "inicio": 16.46,
+   "fin": 16.667,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 16.68,
+   "fin": 17.118,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "de",
+   "inicio": 17.131,
+   "fin": 17.196,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "acuerdo",
+   "inicio": 17.208,
+   "fin": 17.608,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "con",
+   "inicio": 17.621,
+   "fin": 17.802,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "tu",
+   "inicio": 17.815,
+   "fin": 17.892,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "autorización",
+   "inicio": 17.905,
+   "fin": 18.602,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "del",
+   "inicio": 18.615,
+   "fin": 18.744,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "control",
+   "inicio": 18.756,
+   "fin": 19.272,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "Y",
+   "inicio": 20.163,
+   "fin": 20.292,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "volarás",
+   "inicio": 20.304,
+   "fin": 20.769,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "con",
+   "inicio": 20.782,
+   "fin": 20.962,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "mucha",
+   "inicio": 20.975,
+   "fin": 21.298,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "más",
+   "inicio": 21.311,
+   "fin": 21.504,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "seguridad",
+   "inicio": 21.517,
+   "fin": 22.046,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "si",
+   "inicio": 22.059,
+   "fin": 22.175,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "entiendes",
+   "inicio": 22.188,
+   "fin": 22.743,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "la",
+   "inicio": 22.755,
+   "fin": 22.859,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "enorme",
+   "inicio": 22.872,
+   "fin": 23.259,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "cantidad",
+   "inicio": 23.271,
+   "fin": 23.8,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "de",
+   "inicio": 23.813,
+   "fin": 23.903,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "datos",
+   "inicio": 23.916,
+   "fin": 24.303,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "que",
+   "inicio": 24.316,
+   "fin": 24.458,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "traen",
+   "inicio": 24.471,
+   "fin": 24.794,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "las",
+   "inicio": 24.806,
+   "fin": 24.961,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 24.974,
+   "fin": 25.568,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "El",
+   "inicio": 26.458,
+   "fin": 26.638,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "manual",
+   "inicio": 26.651,
+   "fin": 26.999,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "dice",
+   "inicio": 27.012,
+   "fin": 27.322,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "que",
+   "inicio": 27.335,
+   "fin": 27.464,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "las",
+   "inicio": 27.477,
+   "fin": 27.632,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "produce",
+   "inicio": 27.645,
+   "fin": 28.096,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "AeroNav",
+   "inicio": 28.109,
+   "fin": 28.522,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "Products",
+   "inicio": 28.535,
+   "fin": 29.038,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "hoy",
+   "inicio": 29.36,
+   "fin": 29.515,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "lo",
+   "inicio": 29.528,
+   "fin": 29.708,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "hacen",
+   "inicio": 29.721,
+   "fin": 29.979,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "los",
+   "inicio": 29.992,
+   "fin": 30.095,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "servicios",
+   "inicio": 30.108,
+   "fin": 30.663,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "de",
+   "inicio": 30.676,
+   "fin": 30.74,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "información",
+   "inicio": 30.753,
+   "fin": 31.411,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "aeronáutica",
+   "inicio": 31.424,
+   "fin": 32.185,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "de",
+   "inicio": 32.198,
+   "fin": 32.327,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "la",
+   "inicio": 32.34,
+   "fin": 32.534,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "efe",
+   "inicio": 32.546,
+   "fin": 32.843,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "a",
+   "inicio": 32.856,
+   "fin": 33.037,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "a",
+   "inicio": 33.05,
+   "fin": 33.308,
+   "escena": "objetivo"
+  },
+  {
+   "texto": "Las",
+   "inicio": 34.198,
+   "fin": 34.443,
+   "escena": "alta"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 34.456,
+   "fin": 34.894,
+   "escena": "alta"
+  },
+  {
+   "texto": "en",
+   "inicio": 34.907,
+   "fin": 35.036,
+   "escena": "alta"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 35.049,
+   "fin": 35.32,
+   "escena": "alta"
+  },
+  {
+   "texto": "de",
+   "inicio": 35.333,
+   "fin": 35.423,
+   "escena": "alta"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 35.436,
+   "fin": 35.9,
+   "escena": "alta"
+  },
+  {
+   "texto": "alta",
+   "inicio": 35.913,
+   "fin": 36.197,
+   "escena": "alta"
+  },
+  {
+   "texto": "se",
+   "inicio": 36.21,
+   "fin": 36.378,
+   "escena": "alta"
+  },
+  {
+   "texto": "usan",
+   "inicio": 36.391,
+   "fin": 36.7,
+   "escena": "alta"
+  },
+  {
+   "texto": "a",
+   "inicio": 36.713,
+   "fin": 36.765,
+   "escena": "alta"
+  },
+  {
+   "texto": "partir",
+   "inicio": 36.778,
+   "fin": 37.19,
+   "escena": "alta"
+  },
+  {
+   "texto": "de",
+   "inicio": 37.203,
+   "fin": 37.294,
+   "escena": "alta"
+  },
+  {
+   "texto": "dieciocho",
+   "inicio": 37.306,
+   "fin": 37.822,
+   "escena": "alta"
+  },
+  {
+   "texto": "mil",
+   "inicio": 37.835,
+   "fin": 38.068,
+   "escena": "alta"
+  },
+  {
+   "texto": "pies",
+   "inicio": 38.081,
+   "fin": 38.339,
+   "escena": "alta"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 38.351,
+   "fin": 38.622,
+   "escena": "alta"
+  },
+  {
+   "texto": "el",
+   "inicio": 38.635,
+   "fin": 38.738,
+   "escena": "alta"
+  },
+  {
+   "texto": "nivel",
+   "inicio": 38.751,
+   "fin": 39.061,
+   "escena": "alta"
+  },
+  {
+   "texto": "del",
+   "inicio": 39.074,
+   "fin": 39.229,
+   "escena": "alta"
+  },
+  {
+   "texto": "mar.",
+   "inicio": 39.242,
+   "fin": 39.603,
+   "escena": "alta"
+  },
+  {
+   "texto": "Muestran",
+   "inicio": 40.493,
+   "fin": 40.957,
+   "escena": "alta"
+  },
+  {
+   "texto": "las",
+   "inicio": 40.97,
+   "fin": 41.151,
+   "escena": "alta"
+  },
+  {
+   "texto": "rutas",
+   "inicio": 41.164,
+   "fin": 41.525,
+   "escena": "alta"
+  },
+  {
+   "texto": "jet",
+   "inicio": 41.538,
+   "fin": 41.77,
+   "escena": "alta"
+  },
+  {
+   "texto": "y",
+   "inicio": 41.783,
+   "fin": 41.873,
+   "escena": "alta"
+  },
+  {
+   "texto": "erre",
+   "inicio": 41.886,
+   "fin": 42.183,
+   "escena": "alta"
+  },
+  {
+   "texto": "nav",
+   "inicio": 42.196,
+   "fin": 42.634,
+   "escena": "alta"
+  },
+  {
+   "texto": "la",
+   "inicio": 42.944,
+   "fin": 43.047,
+   "escena": "alta"
+  },
+  {
+   "texto": "identificación",
+   "inicio": 43.06,
+   "fin": 43.95,
+   "escena": "alta"
+  },
+  {
+   "texto": "y",
+   "inicio": 43.963,
+   "fin": 44.014,
+   "escena": "alta"
+  },
+  {
+   "texto": "la",
+   "inicio": 44.027,
+   "fin": 44.143,
+   "escena": "alta"
+  },
+  {
+   "texto": "frecuencia",
+   "inicio": 44.156,
+   "fin": 44.698,
+   "escena": "alta"
+  },
+  {
+   "texto": "de",
+   "inicio": 44.711,
+   "fin": 44.814,
+   "escena": "alta"
+  },
+  {
+   "texto": "las",
+   "inicio": 44.827,
+   "fin": 45.008,
+   "escena": "alta"
+  },
+  {
+   "texto": "radioayudas",
+   "inicio": 45.021,
+   "fin": 45.73,
+   "escena": "alta"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 45.962,
+   "fin": 46.633,
+   "escena": "alta"
+  },
+  {
+   "texto": "seleccionados",
+   "inicio": 46.646,
+   "fin": 47.446,
+   "escena": "alta"
+  },
+  {
+   "texto": "distancias",
+   "inicio": 47.691,
+   "fin": 48.375,
+   "escena": "alta"
+  },
+  {
+   "texto": "husos",
+   "inicio": 48.684,
+   "fin": 48.968,
+   "escena": "alta"
+  },
+  {
+   "texto": "horarios",
+   "inicio": 48.981,
+   "fin": 49.548,
+   "escena": "alta"
+  },
+  {
+   "texto": "y",
+   "inicio": 49.561,
+   "fin": 49.652,
+   "escena": "alta"
+  },
+  {
+   "texto": "el",
+   "inicio": 49.665,
+   "fin": 49.755,
+   "escena": "alta"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 49.768,
+   "fin": 50.258,
+   "escena": "alta"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 50.271,
+   "fin": 50.645,
+   "escena": "alta"
+  },
+  {
+   "texto": "de",
+   "inicio": 50.658,
+   "fin": 50.774,
+   "escena": "alta"
+  },
+  {
+   "texto": "uso",
+   "inicio": 50.787,
+   "fin": 51.045,
+   "escena": "alta"
+  },
+  {
+   "texto": "especial",
+   "inicio": 51.058,
+   "fin": 51.664,
+   "escena": "alta"
+  },
+  {
+   "texto": "Las",
+   "inicio": 52.554,
+   "fin": 52.825,
+   "escena": "alta"
+  },
+  {
+   "texto": "rutas",
+   "inicio": 52.838,
+   "fin": 53.173,
+   "escena": "alta"
+  },
+  {
+   "texto": "jet",
+   "inicio": 53.186,
+   "fin": 53.38,
+   "escena": "alta"
+  },
+  {
+   "texto": "establecidas",
+   "inicio": 53.393,
+   "fin": 54.115,
+   "escena": "alta"
+  },
+  {
+   "texto": "entre",
+   "inicio": 54.128,
+   "fin": 54.373,
+   "escena": "alta"
+  },
+  {
+   "texto": "dieciocho",
+   "inicio": 54.386,
+   "fin": 54.876,
+   "escena": "alta"
+  },
+  {
+   "texto": "mil",
+   "inicio": 54.889,
+   "fin": 55.108,
+   "escena": "alta"
+  },
+  {
+   "texto": "pies",
+   "inicio": 55.121,
+   "fin": 55.457,
+   "escena": "alta"
+  },
+  {
+   "texto": "y",
+   "inicio": 55.47,
+   "fin": 55.547,
+   "escena": "alta"
+  },
+  {
+   "texto": "el",
+   "inicio": 55.56,
+   "fin": 55.65,
+   "escena": "alta"
+  },
+  {
+   "texto": "nivel",
+   "inicio": 55.663,
+   "fin": 55.947,
+   "escena": "alta"
+  },
+  {
+   "texto": "de",
+   "inicio": 55.96,
+   "fin": 56.037,
+   "escena": "alta"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 56.05,
+   "fin": 56.36,
+   "escena": "alta"
+  },
+  {
+   "texto": "cuatrocientos",
+   "inicio": 56.373,
+   "fin": 57.03,
+   "escena": "alta"
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 57.043,
+   "fin": 57.559,
+   "escena": "alta"
+  },
+  {
+   "texto": "usan",
+   "inicio": 57.572,
+   "fin": 57.895,
+   "escena": "alta"
+  },
+  {
+   "texto": "radioayudas",
+   "inicio": 57.908,
+   "fin": 58.527,
+   "escena": "alta"
+  },
+  {
+   "texto": "separadas",
+   "inicio": 58.54,
+   "fin": 59.107,
+   "escena": "alta"
+  },
+  {
+   "texto": "como",
+   "inicio": 59.12,
+   "fin": 59.378,
+   "escena": "alta"
+  },
+  {
+   "texto": "máximo",
+   "inicio": 59.391,
+   "fin": 59.868,
+   "escena": "alta"
+  },
+  {
+   "texto": "doscientas",
+   "inicio": 59.881,
+   "fin": 60.436,
+   "escena": "alta"
+  },
+  {
+   "texto": "sesenta",
+   "inicio": 60.449,
+   "fin": 60.9,
+   "escena": "alta"
+  },
+  {
+   "texto": "millas",
+   "inicio": 60.913,
+   "fin": 61.3,
+   "escena": "alta"
+  },
+  {
+   "texto": "náuticas",
+   "inicio": 61.313,
+   "fin": 62.036,
+   "escena": "alta"
+  },
+  {
+   "texto": "Para",
+   "inicio": 62.926,
+   "fin": 63.158,
+   "escena": "baja"
+  },
+  {
+   "texto": "salir",
+   "inicio": 63.171,
+   "fin": 63.558,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 63.571,
+   "fin": 63.674,
+   "escena": "baja"
+  },
+  {
+   "texto": "un",
+   "inicio": 63.687,
+   "fin": 63.854,
+   "escena": "baja"
+  },
+  {
+   "texto": "aeropuerto",
+   "inicio": 63.867,
+   "fin": 64.448,
+   "escena": "baja"
+  },
+  {
+   "texto": "y",
+   "inicio": 64.461,
+   "fin": 64.499,
+   "escena": "baja"
+  },
+  {
+   "texto": "navegar",
+   "inicio": 64.512,
+   "fin": 64.925,
+   "escena": "baja"
+  },
+  {
+   "texto": "en",
+   "inicio": 64.938,
+   "fin": 65.054,
+   "escena": "baja"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 65.067,
+   "fin": 65.338,
+   "escena": "baja"
+  },
+  {
+   "texto": "en",
+   "inicio": 65.351,
+   "fin": 65.415,
+   "escena": "baja"
+  },
+  {
+   "texto": "condiciones",
+   "inicio": 65.428,
+   "fin": 66.112,
+   "escena": "baja"
+  },
+  {
+   "texto": "instrumentales",
+   "inicio": 66.125,
+   "fin": 66.976,
+   "escena": "baja"
+  },
+  {
+   "texto": "necesitas",
+   "inicio": 66.989,
+   "fin": 67.647,
+   "escena": "baja"
+  },
+  {
+   "texto": "la",
+   "inicio": 67.66,
+   "fin": 67.763,
+   "escena": "baja"
+  },
+  {
+   "texto": "carta",
+   "inicio": 67.776,
+   "fin": 68.111,
+   "escena": "baja"
+  },
+  {
+   "texto": "en",
+   "inicio": 68.124,
+   "fin": 68.228,
+   "escena": "baja"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 68.24,
+   "fin": 68.524,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 68.537,
+   "fin": 68.64,
+   "escena": "baja"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 68.653,
+   "fin": 69.118,
+   "escena": "baja"
+  },
+  {
+   "texto": "baja",
+   "inicio": 69.131,
+   "fin": 69.505,
+   "escena": "baja"
+  },
+  {
+   "texto": "el",
+   "inicio": 69.788,
+   "fin": 69.956,
+   "escena": "baja"
+  },
+  {
+   "texto": "equivalente",
+   "inicio": 69.969,
+   "fin": 70.575,
+   "escena": "baja"
+  },
+  {
+   "texto": "instrumental",
+   "inicio": 70.588,
+   "fin": 71.311,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 71.324,
+   "fin": 71.427,
+   "escena": "baja"
+  },
+  {
+   "texto": "la",
+   "inicio": 71.44,
+   "fin": 71.543,
+   "escena": "baja"
+  },
+  {
+   "texto": "carta",
+   "inicio": 71.556,
+   "fin": 71.917,
+   "escena": "baja"
+  },
+  {
+   "texto": "seccional",
+   "inicio": 71.93,
+   "fin": 72.614,
+   "escena": "baja"
+  },
+  {
+   "texto": "Plegada",
+   "inicio": 73.504,
+   "fin": 74.045,
+   "escena": "baja"
+  },
+  {
+   "texto": "su",
+   "inicio": 74.316,
+   "fin": 74.445,
+   "escena": "baja"
+  },
+  {
+   "texto": "portada",
+   "inicio": 74.458,
+   "fin": 74.897,
+   "escena": "baja"
+  },
+  {
+   "texto": "muestra",
+   "inicio": 74.91,
+   "fin": 75.322,
+   "escena": "baja"
+  },
+  {
+   "texto": "un",
+   "inicio": 75.335,
+   "fin": 75.464,
+   "escena": "baja"
+  },
+  {
+   "texto": "mapa",
+   "inicio": 75.477,
+   "fin": 75.787,
+   "escena": "baja"
+  },
+  {
+   "texto": "índice",
+   "inicio": 75.8,
+   "fin": 76.251,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 76.264,
+   "fin": 76.367,
+   "escena": "baja"
+  },
+  {
+   "texto": "los",
+   "inicio": 76.38,
+   "fin": 76.522,
+   "escena": "baja"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 76.535,
+   "fin": 76.999,
+   "escena": "baja"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 77.012,
+   "fin": 77.412,
+   "escena": "baja"
+  },
+  {
+   "texto": "con",
+   "inicio": 77.425,
+   "fin": 77.58,
+   "escena": "baja"
+  },
+  {
+   "texto": "las",
+   "inicio": 77.593,
+   "fin": 77.709,
+   "escena": "baja"
+  },
+  {
+   "texto": "zonas",
+   "inicio": 77.722,
+   "fin": 78.07,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 78.083,
+   "fin": 78.16,
+   "escena": "baja"
+  },
+  {
+   "texto": "cobertura",
+   "inicio": 78.173,
+   "fin": 78.844,
+   "escena": "baja"
+  },
+  {
+   "texto": "Las",
+   "inicio": 79.734,
+   "fin": 79.928,
+   "escena": "baja"
+  },
+  {
+   "texto": "ciudades",
+   "inicio": 79.941,
+   "fin": 80.405,
+   "escena": "baja"
+  },
+  {
+   "texto": "con",
+   "inicio": 80.418,
+   "fin": 80.573,
+   "escena": "baja"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 80.586,
+   "fin": 81.076,
+   "escena": "baja"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 81.089,
+   "fin": 81.424,
+   "escena": "baja"
+  },
+  {
+   "texto": "congestionado",
+   "inicio": 81.437,
+   "fin": 82.185,
+   "escena": "baja"
+  },
+  {
+   "texto": "aparecen",
+   "inicio": 82.198,
+   "fin": 82.688,
+   "escena": "baja"
+  },
+  {
+   "texto": "en",
+   "inicio": 82.701,
+   "fin": 82.817,
+   "escena": "baja"
+  },
+  {
+   "texto": "negro",
+   "inicio": 82.83,
+   "fin": 83.217,
+   "escena": "baja"
+  },
+  {
+   "texto": "y",
+   "inicio": 83.501,
+   "fin": 83.578,
+   "escena": "baja"
+  },
+  {
+   "texto": "su",
+   "inicio": 83.591,
+   "fin": 83.746,
+   "escena": "baja"
+  },
+  {
+   "texto": "carta",
+   "inicio": 83.759,
+   "fin": 84.12,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 84.133,
+   "fin": 84.275,
+   "escena": "baja"
+  },
+  {
+   "texto": "área",
+   "inicio": 84.288,
+   "fin": 84.572,
+   "escena": "baja"
+  },
+  {
+   "texto": "se",
+   "inicio": 84.585,
+   "fin": 84.727,
+   "escena": "baja"
+  },
+  {
+   "texto": "indica",
+   "inicio": 84.739,
+   "fin": 85.152,
+   "escena": "baja"
+  },
+  {
+   "texto": "en",
+   "inicio": 85.165,
+   "fin": 85.255,
+   "escena": "baja"
+  },
+  {
+   "texto": "el",
+   "inicio": 85.268,
+   "fin": 85.372,
+   "escena": "baja"
+  },
+  {
+   "texto": "recuadro",
+   "inicio": 85.384,
+   "fin": 85.797,
+   "escena": "baja"
+  },
+  {
+   "texto": "inferior",
+   "inicio": 85.81,
+   "fin": 86.236,
+   "escena": "baja"
+  },
+  {
+   "texto": "izquierdo",
+   "inicio": 86.249,
+   "fin": 86.842,
+   "escena": "baja"
+  },
+  {
+   "texto": "La",
+   "inicio": 87.732,
+   "fin": 87.9,
+   "escena": "baja"
+  },
+  {
+   "texto": "portada",
+   "inicio": 87.913,
+   "fin": 88.39,
+   "escena": "baja"
+  },
+  {
+   "texto": "también",
+   "inicio": 88.403,
+   "fin": 88.777,
+   "escena": "baja"
+  },
+  {
+   "texto": "explica",
+   "inicio": 88.79,
+   "fin": 89.293,
+   "escena": "baja"
+  },
+  {
+   "texto": "la",
+   "inicio": 89.306,
+   "fin": 89.422,
+   "escena": "baja"
+  },
+  {
+   "texto": "oroca",
+   "inicio": 89.435,
+   "fin": 89.822,
+   "escena": "baja"
+  },
+  {
+   "texto": "la",
+   "inicio": 90.17,
+   "fin": 90.235,
+   "escena": "baja"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 90.248,
+   "fin": 90.66,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 90.673,
+   "fin": 90.764,
+   "escena": "baja"
+  },
+  {
+   "texto": "franqueamiento",
+   "inicio": 90.777,
+   "fin": 91.447,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 91.46,
+   "fin": 91.551,
+   "escena": "baja"
+  },
+  {
+   "texto": "obstáculos",
+   "inicio": 91.563,
+   "fin": 92.183,
+   "escena": "baja"
+  },
+  {
+   "texto": "fuera",
+   "inicio": 92.196,
+   "fin": 92.441,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 92.454,
+   "fin": 92.57,
+   "escena": "baja"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 92.583,
+   "fin": 92.995,
+   "escena": "baja"
+  },
+  {
+   "texto": "e",
+   "inicio": 93.266,
+   "fin": 93.357,
+   "escena": "baja"
+  },
+  {
+   "texto": "incluye",
+   "inicio": 93.369,
+   "fin": 93.808,
+   "escena": "baja"
+  },
+  {
+   "texto": "información",
+   "inicio": 93.821,
+   "fin": 94.479,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 94.492,
+   "fin": 94.595,
+   "escena": "baja"
+  },
+  {
+   "texto": "las",
+   "inicio": 94.608,
+   "fin": 94.814,
+   "escena": "baja"
+  },
+  {
+   "texto": "rutas",
+   "inicio": 94.827,
+   "fin": 95.175,
+   "escena": "baja"
+  },
+  {
+   "texto": "militares",
+   "inicio": 95.188,
+   "fin": 95.937,
+   "escena": "baja"
+  },
+  {
+   "texto": "La",
+   "inicio": 96.827,
+   "fin": 97.007,
+   "escena": "baja"
+  },
+  {
+   "texto": "fecha",
+   "inicio": 97.02,
+   "fin": 97.33,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 97.343,
+   "fin": 97.446,
+   "escena": "baja"
+  },
+  {
+   "texto": "vigencia",
+   "inicio": 97.459,
+   "fin": 97.975,
+   "escena": "baja"
+  },
+  {
+   "texto": "va",
+   "inicio": 97.988,
+   "fin": 98.168,
+   "escena": "baja"
+  },
+  {
+   "texto": "al",
+   "inicio": 98.181,
+   "fin": 98.297,
+   "escena": "baja"
+  },
+  {
+   "texto": "otro",
+   "inicio": 98.31,
+   "fin": 98.555,
+   "escena": "baja"
+  },
+  {
+   "texto": "lado",
+   "inicio": 98.568,
+   "fin": 98.904,
+   "escena": "baja"
+  },
+  {
+   "texto": "y",
+   "inicio": 99.187,
+   "fin": 99.29,
+   "escena": "baja"
+  },
+  {
+   "texto": "al",
+   "inicio": 99.303,
+   "fin": 99.407,
+   "escena": "baja"
+  },
+  {
+   "texto": "desplegarla",
+   "inicio": 99.419,
+   "fin": 100.103,
+   "escena": "baja"
+  },
+  {
+   "texto": "aparece",
+   "inicio": 100.116,
+   "fin": 100.593,
+   "escena": "baja"
+  },
+  {
+   "texto": "la",
+   "inicio": 100.606,
+   "fin": 100.709,
+   "escena": "baja"
+  },
+  {
+   "texto": "leyenda",
+   "inicio": 100.722,
+   "fin": 101.225,
+   "escena": "baja"
+  },
+  {
+   "texto": "con",
+   "inicio": 101.445,
+   "fin": 101.625,
+   "escena": "baja"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 101.638,
+   "fin": 102.438,
+   "escena": "baja"
+  },
+  {
+   "texto": "radioayudas",
+   "inicio": 102.696,
+   "fin": 103.483,
+   "escena": "baja"
+  },
+  {
+   "texto": "comunicaciones",
+   "inicio": 103.702,
+   "fin": 104.631,
+   "escena": "baja"
+  },
+  {
+   "texto": "servicios",
+   "inicio": 104.876,
+   "fin": 105.534,
+   "escena": "baja"
+  },
+  {
+   "texto": "de",
+   "inicio": 105.547,
+   "fin": 105.65,
+   "escena": "baja"
+  },
+  {
+   "texto": "tránsito",
+   "inicio": 105.663,
+   "fin": 106.179,
+   "escena": "baja"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 106.192,
+   "fin": 106.695,
+   "escena": "baja"
+  },
+  {
+   "texto": "y",
+   "inicio": 106.708,
+   "fin": 106.837,
+   "escena": "baja"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 106.85,
+   "fin": 107.366,
+   "escena": "baja"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 107.379,
+   "fin": 107.856,
+   "escena": "baja"
+  },
+  {
+   "texto": "Ambas",
+   "inicio": 108.746,
+   "fin": 109.094,
+   "escena": "baja"
+  },
+  {
+   "texto": "series",
+   "inicio": 109.107,
+   "fin": 109.443,
+   "escena": "baja"
+  },
+  {
+   "texto": "se",
+   "inicio": 109.456,
+   "fin": 109.559,
+   "escena": "baja"
+  },
+  {
+   "texto": "revisan",
+   "inicio": 109.572,
+   "fin": 110.075,
+   "escena": "baja"
+  },
+  {
+   "texto": "cada",
+   "inicio": 110.088,
+   "fin": 110.371,
+   "escena": "baja"
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 110.384,
+   "fin": 110.862,
+   "escena": "baja"
+  },
+  {
+   "texto": "y",
+   "inicio": 110.875,
+   "fin": 110.926,
+   "escena": "baja"
+  },
+  {
+   "texto": "seis",
+   "inicio": 110.939,
+   "fin": 111.236,
+   "escena": "baja"
+  },
+  {
+   "texto": "días",
+   "inicio": 111.249,
+   "fin": 111.726,
+   "escena": "baja"
+  },
+  {
+   "texto": "Veamos",
+   "inicio": 112.616,
+   "fin": 113.08,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "los",
+   "inicio": 113.093,
+   "fin": 113.248,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 113.261,
+   "fin": 113.983,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "en",
+   "inicio": 113.996,
+   "fin": 114.125,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "esa",
+   "inicio": 114.138,
+   "fin": 114.37,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "leyenda",
+   "inicio": 114.383,
+   "fin": 114.951,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "Su",
+   "inicio": 115.841,
+   "fin": 116.086,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "nombre",
+   "inicio": 116.099,
+   "fin": 116.486,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "su",
+   "inicio": 116.757,
+   "fin": 116.886,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "elevación",
+   "inicio": 116.899,
+   "fin": 117.402,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "y",
+   "inicio": 117.415,
+   "fin": 117.466,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 117.479,
+   "fin": 117.583,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "longitud",
+   "inicio": 117.595,
+   "fin": 118.086,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 118.099,
+   "fin": 118.202,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "pista",
+   "inicio": 118.215,
+   "fin": 118.576,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "se",
+   "inicio": 118.589,
+   "fin": 118.718,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "muestran",
+   "inicio": 118.731,
+   "fin": 119.195,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 119.208,
+   "fin": 119.298,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "forma",
+   "inicio": 119.311,
+   "fin": 119.672,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "parecida",
+   "inicio": 119.685,
+   "fin": 120.279,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "a",
+   "inicio": 120.292,
+   "fin": 120.317,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 120.33,
+   "fin": 120.459,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "carta",
+   "inicio": 120.472,
+   "fin": 120.808,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "seccional",
+   "inicio": 120.82,
+   "fin": 121.491,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "El",
+   "inicio": 122.381,
+   "fin": 122.588,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "nombre",
+   "inicio": 122.601,
+   "fin": 122.884,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 122.897,
+   "fin": 123.026,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 123.039,
+   "fin": 123.129,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "ciudad",
+   "inicio": 123.142,
+   "fin": 123.529,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "aparece",
+   "inicio": 123.542,
+   "fin": 123.994,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "solo",
+   "inicio": 124.007,
+   "fin": 124.316,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "en",
+   "inicio": 124.329,
+   "fin": 124.394,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "los",
+   "inicio": 124.407,
+   "fin": 124.561,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 124.574,
+   "fin": 125.232,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "públicos",
+   "inicio": 125.245,
+   "fin": 125.8,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "el",
+   "inicio": 126.071,
+   "fin": 126.225,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "identificador",
+   "inicio": 126.238,
+   "fin": 127.064,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 127.077,
+   "fin": 127.193,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 127.206,
+   "fin": 127.399,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "efe",
+   "inicio": 127.412,
+   "fin": 127.709,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "a",
+   "inicio": 127.722,
+   "fin": 127.838,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "a",
+   "inicio": 127.851,
+   "fin": 127.941,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "en",
+   "inicio": 127.954,
+   "fin": 128.109,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "todos",
+   "inicio": 128.122,
+   "fin": 128.573,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "y",
+   "inicio": 128.87,
+   "fin": 128.999,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "el",
+   "inicio": 129.012,
+   "fin": 129.128,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 129.141,
+   "fin": 129.244,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 129.257,
+   "fin": 129.386,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "oaci",
+   "inicio": 129.399,
+   "fin": 129.747,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "en",
+   "inicio": 129.76,
+   "fin": 129.825,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "los",
+   "inicio": 129.837,
+   "fin": 129.992,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "que",
+   "inicio": 130.005,
+   "fin": 130.108,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "están",
+   "inicio": 130.121,
+   "fin": 130.47,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "fuera",
+   "inicio": 130.482,
+   "fin": 130.753,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 130.766,
+   "fin": 130.882,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "los",
+   "inicio": 130.895,
+   "fin": 131.063,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 131.076,
+   "fin": 131.553,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 131.566,
+   "fin": 131.979,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "contiguos",
+   "inicio": 131.992,
+   "fin": 132.753,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "Ahora",
+   "inicio": 133.643,
+   "fin": 133.991,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "fíjate",
+   "inicio": 134.004,
+   "fin": 134.443,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "en",
+   "inicio": 134.456,
+   "fin": 134.533,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "el",
+   "inicio": 134.546,
+   "fin": 134.649,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "color",
+   "inicio": 134.662,
+   "fin": 134.985,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "un",
+   "inicio": 135.32,
+   "fin": 135.423,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "símbolo",
+   "inicio": 135.436,
+   "fin": 135.862,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "azul",
+   "inicio": 135.875,
+   "fin": 136.184,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "o",
+   "inicio": 136.197,
+   "fin": 136.249,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "verde",
+   "inicio": 136.262,
+   "fin": 136.558,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "indica",
+   "inicio": 136.571,
+   "fin": 137.023,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "que",
+   "inicio": 137.036,
+   "fin": 137.203,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "hay",
+   "inicio": 137.216,
+   "fin": 137.371,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 137.384,
+   "fin": 138.119,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "por",
+   "inicio": 138.132,
+   "fin": 138.274,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 138.287,
+   "fin": 139.048,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "y",
+   "inicio": 139.293,
+   "fin": 139.396,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "uno",
+   "inicio": 139.409,
+   "fin": 139.628,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "marrón",
+   "inicio": 139.641,
+   "fin": 140.028,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "que",
+   "inicio": 140.041,
+   "fin": 140.183,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "no",
+   "inicio": 140.196,
+   "fin": 140.39,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 140.403,
+   "fin": 140.557,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "hay",
+   "inicio": 140.57,
+   "fin": 140.777,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "Las",
+   "inicio": 141.667,
+   "fin": 141.912,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "estrellas",
+   "inicio": 141.925,
+   "fin": 142.466,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "indican",
+   "inicio": 142.479,
+   "fin": 142.957,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "horario",
+   "inicio": 142.97,
+   "fin": 143.344,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "parcial",
+   "inicio": 143.357,
+   "fin": 143.86,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 144.131,
+   "fin": 144.221,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 144.234,
+   "fin": 144.35,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "torre",
+   "inicio": 144.363,
+   "fin": 144.737,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 145.021,
+   "fin": 145.111,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 145.124,
+   "fin": 145.227,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "frecuencia",
+   "inicio": 145.24,
+   "fin": 145.846,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "atis",
+   "inicio": 145.859,
+   "fin": 146.246,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 146.543,
+   "fin": 146.646,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 146.659,
+   "fin": 146.775,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "iluminación",
+   "inicio": 146.788,
+   "fin": 147.484,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "o",
+   "inicio": 147.497,
+   "fin": 147.549,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 147.562,
+   "fin": 147.678,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "la",
+   "inicio": 147.691,
+   "fin": 147.794,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "clase",
+   "inicio": 147.807,
+   "fin": 148.181,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 148.194,
+   "fin": 148.297,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 148.31,
+   "fin": 148.813,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 148.826,
+   "fin": 149.291,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "Y",
+   "inicio": 150.181,
+   "fin": 150.322,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "una",
+   "inicio": 150.335,
+   "fin": 150.516,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "cajita",
+   "inicio": 150.529,
+   "fin": 150.993,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "con",
+   "inicio": 151.006,
+   "fin": 151.225,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "ce",
+   "inicio": 151.238,
+   "fin": 151.587,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "o",
+   "inicio": 151.6,
+   "fin": 151.69,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 151.703,
+   "fin": 151.806,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "después",
+   "inicio": 151.819,
+   "fin": 152.232,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "del",
+   "inicio": 152.245,
+   "fin": 152.386,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "nombre",
+   "inicio": 152.399,
+   "fin": 152.722,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "indica",
+   "inicio": 152.735,
+   "fin": 153.109,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 153.122,
+   "fin": 153.612,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "clase",
+   "inicio": 153.625,
+   "fin": 153.986,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "ce",
+   "inicio": 153.999,
+   "fin": 154.425,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "o",
+   "inicio": 154.438,
+   "fin": 154.528,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "de",
+   "inicio": 154.541,
+   "fin": 154.786,
+   "escena": "aeropuertos"
+  },
+  {
+   "texto": "Información",
+   "inicio": 155.676,
+   "fin": 156.411,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 156.424,
+   "fin": 156.824,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 156.837,
+   "fin": 156.927,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 156.94,
+   "fin": 157.056,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 157.069,
+   "fin": 157.405,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 157.417,
+   "fin": 157.895,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 157.908,
+   "fin": 158.23,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 158.243,
+   "fin": 158.695,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 158.707,
+   "fin": 158.823,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 158.836,
+   "fin": 159.03,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 159.043,
+   "fin": 159.34,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 159.352,
+   "fin": 159.481,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 159.494,
+   "fin": 159.533,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 159.546,
+   "fin": 159.662,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 159.675,
+   "fin": 160.165,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 160.178,
+   "fin": 160.733,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 161.623,
+   "fin": 162.061,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 162.074,
+   "fin": 162.655,
+   "escena": "cierre"
+  },
+  {
+   "texto": "las",
+   "inicio": 162.977,
+   "fin": 163.145,
+   "escena": "cierre"
+  },
+  {
+   "texto": "altitudes",
+   "inicio": 163.158,
+   "fin": 163.906,
+   "escena": "cierre"
+  },
+  {
+   "texto": "i",
+   "inicio": 163.919,
+   "fin": 164.1,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 164.113,
+   "fin": 164.371,
+   "escena": "cierre"
+  },
+  {
+   "texto": "erre",
+   "inicio": 164.383,
+   "fin": 164.616,
+   "escena": "cierre"
+  },
+  {
+   "texto": "publicadas",
+   "inicio": 164.629,
+   "fin": 165.441,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 166.331,
+   "fin": 166.938,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 166.95,
+   "fin": 167.144,
+   "escena": "cta"
+  },
+  {
+   "texto": "más",
+   "inicio": 167.157,
+   "fin": 167.505,
+   "escena": "cta"
+  },
+  {
+   "texto": "muy",
+   "inicio": 167.789,
+   "fin": 167.995,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto",
+   "inicio": 168.008,
+   "fin": 168.382,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 168.395,
+   "fin": 168.731,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 168.744,
+   "fin": 169.092,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 169.105,
+   "fin": 169.569,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 169.582,
+   "fin": 169.698,
+   "escena": "cta"
+  },
+  {
+   "texto": "Vuelo",
+   "inicio": 169.711,
+   "fin": 170.034,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 170.046,
+   "fin": 170.227,
+   "escena": "cta"
+  },
+  {
+   "texto": "Instrumentos",
+   "inicio": 170.24,
+   "fin": 170.937,
+   "escena": "cta"
+  },
+  {
+   "texto": "Avanzados",
+   "inicio": 170.949,
+   "fin": 171.698,
+   "escena": "cta"
+  }
+ ]
+}

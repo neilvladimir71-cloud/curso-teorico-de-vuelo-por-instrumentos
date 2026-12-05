@@ -1,0 +1,81 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 80px; line-height: 1; text-transform: uppercase; color: var(--class-e);
+    }
+    #e-regla {
+      position: absolute; left: 140px; top: 482px; padding: 2px 12px; border: 3px solid var(--class-e);
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ink);
+    }
+    #e-svg { position: absolute; left: 140px; top: 540px; width: 640px; height: 520px; }
+  </style>
+
+  <div id="root" data-composition-id="clasee" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-tit">Clase E</div>
+      <div id="e-regla">CONTROLADO y no A·B·C·D → E</div>
+      <svg id="e-svg" viewBox="0 0 640 520">
+        <!-- Escala (esquemática, no a escala) -->
+        <line x1="160" y1="10" x2="160" y2="470" stroke="var(--ink-dim)" stroke-width="3" />
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" text-anchor="end">
+          <text id="e-lfl" x="150" y="58" fill="var(--ink-dim)">FL 600</text>
+          <text id="e-l18" x="150" y="150" fill="var(--ink-dim)">18 000</text>
+          <text id="e-l145" x="150" y="234" fill="var(--ink-dim)">14 500</text>
+          <text id="e-l12" x="150" y="390" fill="var(--ink-dim)">1200</text>
+          <text id="e-l7" x="150" y="430" fill="var(--ink-dim)">700</text>
+          <text x="150" y="476" fill="var(--ink-dim)">SFC</text>
+        </g>
+        <!-- E por encima de FL 600 -->
+        <rect id="e-sup" x="164" y="6" width="476" height="44" fill="#c084fc" fill-opacity="0.3" stroke="var(--class-e)" stroke-width="2" />
+        <text id="e-supt" x="560" y="38" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">E</text>
+        <!-- Clase A (referencia atenuada) -->
+        <rect id="e-a" x="164" y="50" width="476" height="92" fill="#9aa7b0" fill-opacity="0.12" />
+        <text id="e-at" x="560" y="106" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="30" fill="var(--ink-dim)">A</text>
+        <!-- E de 14 500 MSL a 18 000 MSL (sin incluir) -->
+        <rect id="e-banda" x="164" y="142" width="476" height="84" fill="#c084fc" fill-opacity="0.3" stroke="var(--class-e)" stroke-width="2" />
+        <text id="e-bandat" x="560" y="196" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">E</text>
+        <!-- Área de transición desde 700 AGL junto al aeropuerto -->
+        <rect id="e-tran" x="176" y="414" width="150" height="56" fill="#c084fc" fill-opacity="0.22" stroke="var(--class-e)" stroke-width="3" stroke-dasharray="10 6" />
+        <rect id="e-tran2" x="176" y="226" width="150" height="188" fill="#c084fc" fill-opacity="0.14" />
+        <text id="e-trant" x="251" y="330" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">TRANS.</text>
+        <rect x="226" y="466" width="50" height="8" fill="var(--ink)" />
+        <!-- Aerovía federal desde 1200 AGL -->
+        <rect id="e-aer" x="360" y="226" width="260" height="148" fill="#c084fc" fill-opacity="0.18" stroke="var(--class-e)" stroke-width="3" stroke-dasharray="10 6" />
+        <line id="e-aerv" x1="360" y1="300" x2="620" y2="300" stroke="var(--magenta)" stroke-width="4" />
+        <text id="e-aert" x="490" y="286" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">AEROVÍA V</text>
+        <line x1="164" y1="472" x2="640" y2="472" stroke="var(--earth)" stroke-width="6" />
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"regla":"controlado-0.1","e":"e-0.05","aer":"aerovías-0.1","tran":"transición-0.1","siete":"setecientos-0.1","mil":"doscientos-0.3","cat":"catorce-0.1","dieci":"dieciocho-0.1","fl":"seiscientos-0.2"};
+    const T = {"regla": 0.341, "e": 4.003, "aer": 5.785, "tran": 7.126, "siete": 8.468, "mil": 9.287, "cat": 14.724, "dieci": 17.859, "fl": 21.023, "dur": 22.95, "fin": 22.62};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    // "Si es controlado y no es A, B, C ni D, es clase E"
+    tl.fromTo("#e-regla", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, T.regla);
+    tl.fromTo("#e-regla", { borderColor: "#c084fc" }, { borderColor: "#ffb020", duration: 0.2, yoyo: true, repeat: 1 }, T.e);
+    // "Incluye las aerovías federales"
+    tl.fromTo(["#e-aer", "#e-aert"], { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.aer);
+    tl.fromTo("#e-aerv", { opacity: 0, scaleX: 0, svgOrigin: "360 300" }, { opacity: 1, scaleX: 1, svgOrigin: "360 300", duration: 0.5, ease: "power2.out" }, T.aer);
+    // "y áreas de transición que empiezan a 700 o 1200 pies AGL"
+    tl.fromTo(["#e-tran", "#e-tran2", "#e-trant"], { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.tran);
+    tl.fromTo("#e-l7", { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.siete);
+    tl.fromTo("#e-l12", { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.mil);
+    tl.to(["#e-l7", "#e-l12"], { fill: "#e9f1f5", duration: 0.3 }, T.cat);
+    // "comienza a 14 500 pies MSL, hasta 18 000"
+    tl.fromTo(["#e-banda", "#e-bandat"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.cat);
+    tl.fromTo("#e-l145", { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.cat);
+    tl.fromTo("#e-l18", { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.dieci);
+    tl.fromTo(["#e-a", "#e-at"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.dieci + 0.2);
+    // "y también por encima del FL 600"
+    tl.fromTo(["#e-sup", "#e-supt"], { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, T.fl);
+    tl.fromTo("#e-lfl", { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.fl);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["clasee"] = tl;
+  </script>
+</template>

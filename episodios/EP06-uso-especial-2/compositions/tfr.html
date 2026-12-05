@@ -1,0 +1,87 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #f-wrap { position: absolute; inset: 0; }
+    #f-vis { top: 568px; height: 250px; }
+    .f-ico {
+      position: absolute; top: 836px; width: 144px; height: 110px; border-radius: 10px; border: 3px solid;
+      font-family: var(--font-body); font-weight: 700; font-size: 28px; line-height: 1.1; text-align: center; color: var(--ink);
+      background: rgba(11, 18, 24, 0.94); padding-top: 64px;
+    }
+    .f-ico svg { position: absolute; left: 50%; top: 8px; margin-left: -26px; }
+    #f-i1 { left: 140px; border-color: var(--coral); }
+    #f-i2 { left: 302px; border-color: var(--green); }
+    #f-i3 { left: 464px; border-color: var(--cyan); }
+    #f-i4 { left: 626px; border-color: var(--amber); }
+    #f-notam {
+      position: absolute; left: 140px; top: 568px; width: 640px; padding: 16px 20px; border-radius: 8px;
+      background: var(--chart-paper); box-shadow: 0 0 0 3px var(--chart-frame);
+      font-family: var(--font-mono); font-size: 28px; line-height: 1.32; color: var(--chart-ink);
+    }
+    #f-notam .f-cab { color: var(--red); font-weight: 700; }
+    #f-ej { position: absolute; left: 140px; top: 966px; width: 640px; font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    #f-act {
+      position: absolute; left: 140px; top: 1014px; width: 640px; padding: 8px 16px; border-radius: 8px; border: 3px solid var(--amber);
+      background: rgba(255, 176, 32, 0.1); font-family: var(--font-body); font-size: 28px; line-height: 1.25; color: var(--ink);
+    }
+    #f-act b { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="tfr" data-width="1080" data-height="1920">
+    <div id="f-wrap">
+      <div id="f-chip" class="k-chip">TFR · RESTRICCIÓN TEMPORAL</div>
+      <div id="f-tit" class="k-tit">Vuelo restringido</div>
+
+      <div id="f-vis" class="k-panel">
+        <svg viewBox="0 0 640 250" width="640" height="250">
+          <defs>
+            <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#16324f" />
+              <stop offset="1" stop-color="#3b2142" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="250" fill="url(#f-bg)" />
+          <circle id="f-zona" cx="320" cy="125" r="100" fill="var(--red)" fill-opacity="0.22" stroke="var(--red)" stroke-width="6" stroke-dasharray="16 10" />
+          <text id="f-tt" x="320" y="138" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="44" fill="#ffffff">TFR</text>
+          <path id="f-avion" d="M40 125 L230 125" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="12 8" />
+          <text id="f-x" x="236" y="138" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="var(--red)">✕</text>
+        </svg>
+      </div>
+
+      <div id="f-i1" class="f-ico"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M26 4 C 34 18, 44 22, 40 36 C 37 46, 15 46, 12 36 C 9 26, 20 22, 26 4 Z" fill="var(--coral)" /></svg>Incendio</div>
+      <div id="f-i2" class="f-ico"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M20 4 H32 V18 L44 44 H8 L20 18 Z" fill="var(--green)" /></svg>Químico</div>
+      <div id="f-i3" class="f-ico"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M2 20 Q 15 10 26 20 T 50 20 M2 34 Q 15 24 26 34 T 50 34" fill="none" stroke="var(--cyan)" stroke-width="6" /></svg>Inundación</div>
+      <div id="f-i4" class="f-ico"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M20 4 H32 V20 H48 V32 H32 V48 H20 V32 H4 V20 H20 Z" fill="var(--amber)" /></svg>Desastre</div>
+
+      <!-- Ejemplo con el formato de un FDC NOTAM de TFR (datos ficticios) -->
+      <div id="f-notam"><span class="f-cab">!FDC 6/0000 ZXX XX..AIRSPACE</span> CIUDAD, XX..TEMPORARY FLIGHT RESTRICTIONS WI AN AREA DEFINED AS 5NM RADIUS OF ... SFC-8000FT. TO PROVIDE A SAFE ENVIRONMENT FOR FIRE FIGHTING ACFT OPS PURSUANT TO 14 CFR SECTION 91.137(A)(2) ...</div>
+      <div id="f-ej">Ejemplo ilustrativo · formato FDC NOTAM</div>
+      <div id="f-act"><b>ACTUALIZACIÓN:</b> NOTAM = <b>Notice to Air Missions</b> (antes Notice to Airmen).</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"rest":"restricciones-0.1","pel":"peligro-0.1","inc":"incendio-0.1","qui":"químico-0.1","inu":"inundación-0.1","des":"desastre-0.1","notam":"notam-0.2","mis":"misiones-0.1"};
+    const T = {"rest": 0.175, "pel": 5.476, "inc": 9.334, "qui": 11.423, "inu": 12.43, "des": 14.635, "notam": 17.012, "mis": 19.228, "dur": 21.36, "fin": 21.03};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#f-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#f-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#f-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.rest);
+    tl.fromTo("#f-zona", { scale: 0.5, svgOrigin: "320 125" }, { scale: 1, svgOrigin: "320 125", duration: 0.5, ease: "back.out(1.6)" }, T.rest);
+    tl.fromTo(["#f-avion", "#f-x"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.to("#f-avion", { opacity: 1, duration: 0.2 }, T.pel);
+    tl.fromTo("#f-avion", { strokeDashoffset: 200 }, { strokeDashoffset: 0, duration: 0.8, ease: "none" }, T.pel);
+    tl.to("#f-x", { opacity: 1, duration: 0.2 }, T.pel + 0.8);
+    tl.fromTo("#f-i1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, T.inc);
+    tl.fromTo("#f-i2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, T.qui);
+    tl.fromTo("#f-i3", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, T.inu);
+    tl.fromTo("#f-i4", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, T.des);
+    // Publicación por NOTAM
+    tl.to(["#f-vis", "#f-i1", "#f-i2", "#f-i3", "#f-i4"], { opacity: 0, duration: 0.3 }, T.notam - 0.2);
+    tl.fromTo("#f-notam", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.notam);
+    tl.fromTo("#f-ej", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.notam + 0.3);
+    tl.fromTo("#f-act", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.notam + 0.6);
+    tl.to("#f-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["tfr"] = tl;
+  </script>
+</template>

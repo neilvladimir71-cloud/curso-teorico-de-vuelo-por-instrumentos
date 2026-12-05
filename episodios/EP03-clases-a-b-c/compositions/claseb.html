@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 80px; line-height: 1; text-transform: uppercase; color: var(--class-b);
+    }
+    #b-sub { position: absolute; left: 140px; top: 482px; width: 640px; font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    #b-svg { position: absolute; left: 140px; top: 536px; width: 640px; height: 440px; }
+    .b-badge {
+      position: absolute; top: 990px; width: 312px; height: 76px; border-radius: 10px; border: 3px solid;
+      font-family: var(--font-display); font-weight: 700; font-size: 32px; line-height: 1.05; text-align: center; text-transform: uppercase;
+      display: flex; align-items: center; justify-content: center; background: var(--panel);
+    }
+    #b-aut { left: 140px; border-color: var(--amber); color: var(--amber); }
+    #b-sep { left: 468px; border-color: var(--green); color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="claseb" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-tit">Clase B</div>
+      <div id="b-sub">aeropuertos más transitados</div>
+      <svg id="b-svg" viewBox="0 0 640 440">
+        <line x1="160" y1="20" x2="160" y2="380" stroke="var(--ink-dim)" stroke-width="3" />
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" text-anchor="end">
+          <text id="b-l10a" x="150" y="62" fill="var(--ink-dim)">10 000</text>
+          <text id="b-l10b" x="150" y="94" fill="var(--ink-dim)">ft MSL</text>
+          <text x="150" y="384" fill="var(--ink-dim)">SFC</text>
+        </g>
+        <!-- "Pastel de bodas invertido": capas de fuera hacia dentro -->
+        <rect id="b-c2" x="180" y="52" width="450" height="110" fill="#3b82f6" fill-opacity="0.14" stroke="var(--class-b)" stroke-width="3" />
+        <rect id="b-c1" x="260" y="52" width="290" height="210" fill="#3b82f6" fill-opacity="0.2" stroke="var(--class-b)" stroke-width="3" />
+        <rect id="b-core" x="345" y="52" width="120" height="324" fill="#3b82f6" fill-opacity="0.3" stroke="var(--class-b)" stroke-width="4" />
+        <line id="b-top" x1="164" y1="52" x2="640" y2="52" stroke="var(--amber)" stroke-width="3" stroke-dasharray="10 8" />
+        <!-- Terreno y aeropuerto -->
+        <line x1="164" y1="378" x2="640" y2="378" stroke="var(--earth)" stroke-width="6" />
+        <rect id="b-apt" x="375" y="370" width="60" height="10" fill="var(--ink)" />
+        <text x="405" y="414" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--ink-dim)">aeropuerto</text>
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">
+          <text id="b-tsup" x="405" y="330" text-anchor="middle">SUP.</text>
+          <text id="b-tc1" x="300" y="230" text-anchor="middle">2</text>
+          <text id="b-tc2" x="218" y="130" text-anchor="middle">3</text>
+        </g>
+        <text id="b-pastel" x="402" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">PASTEL DE BODAS INVERTIDO</text>
+      </svg>
+      <div id="b-aut" class="b-badge">Autorización ATC</div>
+      <div id="b-sep" class="b-badge">Separación para todos</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"rodea":"aeropuertos-0.1","sup":"superficie-0.1","diez":"diez-0.1","medida":"medida-0.1","zona":"zona-0.1","capas":"capas-0.2","pastel":"pastel-0.1","aut":"autorización-0.1","sep":"separación-0.1"};
+    const T = {"rodea": 1.164, "sup": 3.499, "diez": 4.466, "medida": 7.111, "zona": 8.194, "capas": 9.952, "pastel": 11.174, "aut": 14.786, "sep": 18.424, "dur": 20.14, "fin": 19.81};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#b-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.rodea);
+    tl.fromTo("#b-apt", { opacity: 0.3 }, { opacity: 1, duration: 0.2, yoyo: true, repeat: 3 }, T.rodea);
+    // "desde la superficie hasta 10 000 pies"
+    tl.fromTo("#b-core", { opacity: 0, scaleY: 0, svgOrigin: "405 376" }, { opacity: 1, scaleY: 1, svgOrigin: "405 376", duration: 0.6, ease: "power3.out" }, T.sup);
+    tl.fromTo("#b-top", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.diez);
+    tl.fromTo(["#b-l10a", "#b-l10b"], { fill: "#8a9ea9" }, { fill: "#ffb020", duration: 0.2 }, T.diez);
+    // "una zona de superficie y dos o más capas"
+    tl.fromTo("#b-tsup", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.zona);
+    tl.fromTo("#b-c1", { opacity: 0, scaleX: 0.4, svgOrigin: "405 52" }, { opacity: 1, scaleX: 1, svgOrigin: "405 52", duration: 0.45, ease: "power3.out" }, T.capas);
+    tl.fromTo("#b-tc1", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.capas + 0.3);
+    tl.fromTo("#b-c2", { opacity: 0, scaleX: 0.5, svgOrigin: "405 52" }, { opacity: 1, scaleX: 1, svgOrigin: "405 52", duration: 0.45, ease: "power3.out" }, T.capas + 0.35);
+    tl.fromTo("#b-tc2", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.capas + 0.65);
+    // "como un pastel de bodas invertido"
+    tl.fromTo("#b-pastel", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.pastel);
+    // "autorización ATC" y "separación"
+    tl.fromTo("#b-aut", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.aut);
+    tl.fromTo("#b-sep", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.sep);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["claseb"] = tl;
+  </script>
+</template>

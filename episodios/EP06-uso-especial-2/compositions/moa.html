@@ -1,0 +1,119 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #m-wrap { position: absolute; inset: 0; }
+    #m-vis { top: 568px; height: 340px; }
+    #m-paper { top: 568px; height: 340px; }
+    .m-card { top: 928px; }
+    #m-c1 { border-color: var(--green); }
+    #m-c1 .k-k { color: var(--green); }
+    #m-c2 { border-color: var(--red); }
+    #m-c2 .k-k { color: var(--red); }
+    #m-c3 { border-color: var(--chart-tan); }
+    #m-c3 .k-k { color: var(--chart-tan); }
+    #m-c0 { border-color: var(--coral); }
+    #m-c0 .k-k { color: var(--coral); }
+  </style>
+
+  <div id="root" data-composition-id="moa" data-width="1080" data-height="1920">
+    <div id="m-wrap">
+      <div id="m-chip" class="k-chip">MOA · OPERACIONES MILITARES</div>
+      <div id="m-tit" class="k-tit">Militares vs. IFR</div>
+
+      <!-- Vista cenital (esquema) -->
+      <div id="m-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="m-mar" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0d3b5e" />
+              <stop offset="1" stop-color="#145c4a" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#m-mar)" />
+          <path d="M0 270 C 120 230, 210 300, 330 262 S 560 220, 640 250 L640 340 L0 340 Z" fill="#2f6b3a" opacity="0.55" />
+          <path id="m-zona" d="M150 60 L430 44 L470 170 L410 270 L180 262 L130 160 Z" fill="var(--coral)" fill-opacity="0.18" stroke="var(--coral)" stroke-width="5" stroke-linejoin="round" />
+          <text id="m-zt" x="300" y="112" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="40" fill="#ffd2bf">MOA</text>
+          <!-- Límites verticales (indicador lateral) -->
+          <g id="m-vert" font-family="JetBrains Mono, monospace" font-size="28" font-weight="700" fill="var(--amber)">
+            <line x1="560" y1="70" x2="560" y2="240" stroke="var(--amber)" stroke-width="5" />
+            <line x1="540" y1="70" x2="580" y2="70" stroke="var(--amber)" stroke-width="5" />
+            <line x1="540" y1="240" x2="580" y2="240" stroke="var(--amber)" stroke-width="5" />
+            <text x="560" y="56" text-anchor="middle">TECHO</text>
+            <text x="560" y="276" text-anchor="middle">PISO</text>
+          </g>
+          <!-- Entrenamiento: dos reactores en circuito -->
+          <ellipse id="m-circ" cx="300" cy="170" rx="110" ry="58" fill="none" stroke="#ffd2bf" stroke-width="2" stroke-dasharray="7 7" />
+          <g id="m-j1"><polygon points="0,-14 5,3 16,9 5,9 3,16 -3,16 -5,9 -16,9 -5,3" fill="var(--amber)" transform="translate(410 170)" /></g>
+          <g id="m-j2"><polygon points="0,-14 5,3 16,9 5,9 3,16 -3,16 -5,9 -16,9 -5,3" fill="var(--amber)" transform="translate(190 170)" /></g>
+          <!-- Tráfico IFR -->
+          <line id="m-cruce" x1="10" y1="200" x2="630" y2="200" stroke="var(--green)" stroke-width="6" stroke-linecap="round" />
+          <path id="m-desvio" d="M10 200 C 60 200, 60 318, 200 318 L 440 318 C 590 318, 580 200, 630 200" fill="none" stroke="var(--magenta)" stroke-width="6" stroke-linecap="round" />
+          <g id="m-ifr"><polygon points="0,-13 10,11 0,6 -10,11" fill="#ffffff" transform="translate(20 200) rotate(90)" /></g>
+        </svg>
+      </div>
+
+      <!-- Carta en ruta baja: símbolo real de MOA (borde rayado marrón, con nombre) -->
+      <div id="m-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g stroke="var(--chart-grat)" stroke-width="2">
+            <line x1="0" y1="110" x2="640" y2="110" />
+            <line x1="420" y1="0" x2="420" y2="340" />
+          </g>
+          <path id="m-hatch" d="M90 70 L380 56 L430 170 L370 280 L120 272 L70 170 Z" fill="none" stroke="var(--chart-tan)" stroke-width="16" stroke-dasharray="2.5 4.5" stroke-linejoin="round" />
+          <text id="m-nom" x="250" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="30" letter-spacing="1" fill="var(--chart-tan)">BOARDMAN MOA</text>
+          <g font-family="JetBrains Mono, monospace" font-size="28" fill="var(--chart-ink)">
+            <text x="470" y="60">IFR ENROUTE</text>
+            <text x="470" y="96">LOW</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="m-c0" class="k-card m-card"><span class="k-k">LÍMITES DEFINIDOS</span>Verticales y laterales, para separar el entrenamiento militar del <b>tráfico IFR</b>.</div>
+      <div id="m-c1" class="k-card m-card"><span class="k-k">MOA EN USO + SEPARACIÓN</span>ATC puede autorizarte a <b>cruzarla</b> si garantiza la separación IFR.</div>
+      <div id="m-c2" class="k-card m-card"><span class="k-k">SIN SEPARACIÓN POSIBLE</span>ATC te <b>cambia la ruta</b> o te restringe.</div>
+      <div id="m-c3" class="k-card m-card"><span class="k-k">EN LA CARTA EN RUTA BAJA</span>Sin número, con <b>nombre</b> y borde rayado marrón.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ops":"operaciones-0.1","lim":"límites-0.1","vert":"verticales-0.05","lat":"laterales-0.05","ent":"entrenamiento-0.1","ifr":"tráfico-0.1","uso":"uso-0.1","cruz":"cruzarla-0.1","nop":"puede@2-0.1","camb":"cambia-0.1","det":"detalle-0.2","nom":"boardman-0.1","carta":"carta-0.1"};
+    const T = {"ops": 1.369, "lim": 5.935, "vert": 6.475, "lat": 7.249, "ent": 11.134, "ifr": 12.514, "uso": 16.358, "cruz": 18.319, "nop": 22.241, "camb": 23.002, "det": 25.636, "nom": 29.787, "carta": 32.561, "dur": 35.33, "fin": 35.0};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#m-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#m-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#m-circ", "#m-j1", "#m-j2", "#m-cruce", "#m-desvio", "#m-ifr", "#m-vert"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    // Área con límites definidos
+    tl.fromTo("#m-zona", { opacity: 0, scale: 0.85, svgOrigin: "300 160" }, { opacity: 1, scale: 1, svgOrigin: "300 160", duration: 0.5, ease: "back.out(1.4)" }, T.ops);
+    tl.fromTo("#m-zt", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.ops + 0.2);
+    tl.fromTo("#m-c0", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lim);
+    tl.to("#m-vert", { opacity: 1, duration: 0.35 }, T.vert);
+    tl.fromTo("#m-zona", { strokeWidth: 5 }, { strokeWidth: 10, duration: 0.3, yoyo: true, repeat: 1 }, T.lat);
+    // Entrenamiento militar en circuito
+    tl.to(["#m-circ", "#m-j1", "#m-j2"], { opacity: 1, duration: 0.3 }, T.ent);
+    tl.fromTo(["#m-j1", "#m-j2"], { rotation: 0 }, { rotation: -720, svgOrigin: "300 170", duration: 30, ease: "none" }, T.ent);
+    // En uso: se cruza con separación
+    tl.to("#m-c0", { opacity: 0, duration: 0.25 }, T.uso - 0.3);
+    tl.fromTo("#m-zona", { fillOpacity: 0.18 }, { fillOpacity: 0.34, duration: 0.3 }, T.uso);
+    tl.fromTo("#m-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.uso);
+    tl.to(["#m-cruce", "#m-ifr"], { opacity: 1, duration: 0.2 }, T.cruz);
+    tl.fromTo("#m-cruce", { strokeDasharray: 640, strokeDashoffset: 640 }, { strokeDashoffset: 0, duration: 1.4, ease: "none" }, T.cruz);
+    tl.fromTo("#m-ifr", { x: 0 }, { x: 600, duration: 1.4, ease: "none" }, T.cruz);
+    // Sin separación: desvío
+    tl.to("#m-c1", { opacity: 0, duration: 0.25 }, T.nop - 0.3);
+    tl.to("#m-cruce", { opacity: 0.15, duration: 0.3 }, T.nop);
+    tl.fromTo("#m-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.nop);
+    tl.to("#m-ifr", { opacity: 0, duration: 0.2 }, T.nop);
+    tl.to("#m-desvio", { opacity: 1, duration: 0.2 }, T.camb);
+    tl.fromTo("#m-desvio", { strokeDasharray: 900, strokeDashoffset: 900 }, { strokeDashoffset: 0, duration: 1.6, ease: "power1.inOut" }, T.camb);
+    // La carta real: MOA con nombre
+    tl.to(["#m-vis", "#m-c2"], { opacity: 0, duration: 0.35 }, T.det);
+    tl.fromTo("#m-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.det + 0.1);
+    tl.fromTo("#m-hatch", { strokeDashoffset: 0, opacity: 0 }, { opacity: 1, duration: 0.5 }, T.det + 0.4);
+    tl.fromTo("#m-nom", { opacity: 0, scale: 0.9, svgOrigin: "250 170" }, { opacity: 1, scale: 1, svgOrigin: "250 170", duration: 0.35, ease: "back.out(2)" }, T.nom);
+    tl.fromTo("#m-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.nom);
+    tl.fromTo("#m-paper", { scale: 1 }, { scale: 1.04, duration: 0.35, yoyo: true, repeat: 1, transformOrigin: "50% 50%" }, T.carta);
+    tl.to("#m-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["moa"] = tl;
+  </script>
+</template>

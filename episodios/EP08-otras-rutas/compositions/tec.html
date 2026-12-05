@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap2 { position: absolute; inset: 0; }
+    #tc-vis { top: 568px; height: 340px; }
+    .tc-card { top: 928px; }
+    #tc-c1 { border-color: var(--cyan); }
+    #tc-c1 .k-k { color: var(--cyan); }
+    #tc-c2 { border-color: var(--green); }
+    #tc-c2 .k-k { color: var(--green); }
+    #tc-c3 { border-color: var(--amber); }
+    #tc-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="tec" data-width="1080" data-height="1920">
+    <div id="c-wrap2">
+      <div id="tc-chip" class="k-chip">TEC · TOWER EN ROUTE CONTROL</div>
+      <div id="tc-tit" class="k-tit">De torre en torre</div>
+
+      <!-- Esquema: radares de aproximación superpuestos -->
+      <div id="tc-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="tc-bg" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#0d2f4f" />
+              <stop offset="1" stop-color="#2a1d52" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#tc-bg)" />
+          <circle id="tc-r1" cx="130" cy="170" r="120" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="4" />
+          <circle id="tc-r2" cx="320" cy="170" r="120" fill="var(--violet)" fill-opacity="0.22" stroke="#c4b5fd" stroke-width="4" />
+          <circle id="tc-r3" cx="510" cy="170" r="120" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="4" />
+          <g id="tc-tw" fill="#ffffff">
+            <path d="M122 186 H138 L134 150 H126 Z M118 146 H142 V138 H118 Z" />
+            <path d="M312 186 H328 L324 150 H316 Z M308 146 H332 V138 H308 Z" />
+            <path d="M502 186 H518 L514 150 H506 Z M498 146 H522 V138 H498 Z" />
+          </g>
+          <path id="tc-ruta" d="M60 250 L580 250" stroke="var(--amber)" stroke-width="6" stroke-dasharray="16 10" />
+          <g id="tc-av"><polygon points="0,-13 10,11 0,6 -10,11" fill="var(--amber)" transform="translate(60 250) rotate(90)" /></g>
+          <g id="tc-k" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">
+            <text x="130" y="40" text-anchor="middle">APP 1</text>
+            <text x="320" y="40" text-anchor="middle">APP 2</text>
+            <text x="510" y="40" text-anchor="middle">APP 3</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="tc-c1" class="k-card tc-card"><span class="k-k">CÓMO FUNCIONA</span>Radar de <b>aproximación superpuesto</b> para darte autorizaciones IFR.</div>
+      <div id="tc-c2" class="k-card tc-card"><span class="k-k">VENTAJAS</span>Plan de vuelo <b>abreviado</b> · menos <b>separación</b> requerida.</div>
+      <div id="tc-c3" class="k-card tc-card"><span class="k-k">LIMITACIONES</span>Depende de la <b>carga de trabajo</b> del ATC y cambia según la <b>zona</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"torres":"torres@1-0.1","app":"aproximación-0.1","sup":"superpuestos-0.1","aut":"autorizaciones-0.1","enc":"encaminando-0.1","vent":"ventajas-0.1","abr":"abreviados-0.1","sep":"separación-0.1","carga":"carga-0.1","zona":"zona-0.1"};
+    const T = {"torres": 1.898, "app": 7.406, "sup": 8.451, "aut": 10.851, "enc": 14.798, "vent": 18.965, "abr": 20.474, "sep": 23.918, "carga": 26.395, "zona": 29.968, "dur": 31.91, "fin": 31.58};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#tc-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#tc-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#tc-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#tc-r1", "#tc-r2", "#tc-r3", "#tc-k", "#tc-ruta", "#tc-av"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#tc-tw", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.torres);
+    tl.to(["#tc-r1", "#tc-k"], { opacity: 1, duration: 0.35 }, T.app);
+    tl.to("#tc-r2", { opacity: 1, duration: 0.35 }, T.sup);
+    tl.to("#tc-r3", { opacity: 1, duration: 0.35 }, T.sup + 0.4);
+    tl.fromTo("#tc-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.app);
+    tl.to(["#tc-ruta", "#tc-av"], { opacity: 1, duration: 0.3 }, T.aut);
+    tl.fromTo("#tc-av", { x: 0 }, { x: 520, duration: 9, ease: "none" }, T.enc);
+    tl.fromTo("#tc-r1", { fillOpacity: 0.18 }, { fillOpacity: 0.42, duration: 0.3, yoyo: true, repeat: 1 }, T.enc + 0.3);
+    tl.fromTo("#tc-r2", { fillOpacity: 0.22 }, { fillOpacity: 0.46, duration: 0.3, yoyo: true, repeat: 1 }, T.enc + 3.3);
+    tl.fromTo("#tc-r3", { fillOpacity: 0.18 }, { fillOpacity: 0.42, duration: 0.3, yoyo: true, repeat: 1 }, T.enc + 6.6);
+    tl.to("#tc-c1", { opacity: 0, duration: 0.25 }, T.vent - 0.3);
+    tl.fromTo("#tc-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vent);
+    tl.fromTo("#tc-c2 b", { color: "#e9f1f5" }, { color: "#ffb020", duration: 0.25, stagger: 1.6 }, T.abr);
+    tl.to("#tc-c2", { opacity: 0, duration: 0.25 }, T.carga - 0.5);
+    tl.fromTo("#tc-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.carga - 0.3);
+    tl.to("#c-wrap2", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["tec"] = tl;
+  </script>
+</template>

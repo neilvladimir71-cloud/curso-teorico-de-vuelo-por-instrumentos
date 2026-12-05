@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #w-wrap { position: absolute; inset: 0; }
+    #w-chip {
+      position: absolute; left: 140px; top: 392px; padding: 2px 12px; background: var(--cyan);
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ground);
+    }
+    #w-tit {
+      position: absolute; left: 140px; top: 446px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 72px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    #w-jur {
+      position: absolute; left: 140px; top: 534px; width: 640px;
+      font-family: var(--font-body); font-size: 32px; line-height: 1.25; color: var(--ink-dim);
+    }
+    #w-jur b { color: var(--cyan); font-weight: 700; }
+    #w-mapa { position: absolute; left: 140px; top: 666px; width: 640px; height: 300px; }
+    #w-upd {
+      position: absolute; left: 140px; top: 980px; width: 640px; padding: 10px 16px;
+      border: 3px solid var(--amber); border-radius: 8px; background: rgba(255, 176, 32, 0.08);
+      font-family: var(--font-body); font-size: 30px; line-height: 1.25; color: var(--ink);
+    }
+    #w-upd b { font-family: var(--font-mono); color: var(--amber); }
+    #w-upd s { color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="advertencia" data-width="1080" data-height="1920">
+    <div id="w-wrap">
+      <div id="w-chip">ÁREA DE ADVERTENCIA · W</div>
+      <div id="w-tit">Sobre el mar</div>
+      <div id="w-jur">Como una restringida, pero <b>sin jurisdicción exclusiva</b> de EE. UU.: aguas nacionales o internacionales</div>
+      <!-- Vista cenital: costa, regla de distancia y área W sobre el agua -->
+      <svg id="w-mapa" viewBox="0 0 640 300">
+        <rect x="0" y="0" width="640" height="300" fill="#0b1218" stroke="var(--panel-edge)" stroke-width="2" />
+        <rect x="0" y="0" width="120" height="300" fill="#8a5a2b" fill-opacity="0.35" />
+        <rect x="120" y="0" width="520" height="300" fill="#1e6fd9" fill-opacity="0.16" />
+        <line x1="120" y1="0" x2="120" y2="300" stroke="var(--sky)" stroke-width="4" />
+        <text x="60" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" fill="var(--ink-dim)">COSTA</text>
+        <!-- Área W (desde 3 NM, AIM vigente) -->
+        <g id="w-zona">
+          <rect x="230" y="30" width="390" height="170" rx="10" fill="#22d3ee" fill-opacity="0.1" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="6 9" />
+          <text id="w-num" x="425" y="130" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--cyan)">W-123</text>
+        </g>
+        <!-- Regla de distancia: 12 NM (manual 2012) vs 3 NM (AIM vigente) -->
+        <g id="w-r12">
+          <line x1="120" y1="240" x2="560" y2="240" stroke="var(--ink-dim)" stroke-width="3" stroke-dasharray="8 6" />
+          <line x1="560" y1="226" x2="560" y2="254" stroke="var(--ink-dim)" stroke-width="3" />
+          <text x="560" y="278" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">12 NM</text>
+        </g>
+        <g id="w-r3">
+          <line x1="120" y1="215" x2="230" y2="215" stroke="var(--amber)" stroke-width="5" />
+          <line x1="230" y1="200" x2="230" y2="230" stroke="var(--amber)" stroke-width="5" />
+          <text x="176" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">3 NM</text>
+        </g>
+      </svg>
+      <div id="w-upd"><b>ACTUALIZACIÓN</b> · Manual 2012: desde <s>12 NM</s> de la costa. AIM vigente: desde <b>3 NM</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"par":"parecidas-0.2","jur":"jurisdicción-0.2","doce":"doce-0.1","hoy":"hoy-0.1","tres":"tres-0.1","w":"doble-0.1"};
+    const T = {"par": 1.034, "jur": 2.956, "doce": 7.984, "hoy": 9.622, "tres": 10.989, "w": 13.247, "dur": 14.8, "fin": 14.47};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#w-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#w-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#w-zona", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, T.par);
+    tl.fromTo("#w-jur", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.jur);
+    // Distancia del manual (12 NM) y la vigente (3 NM)
+    tl.fromTo("#w-r12", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.doce);
+    tl.fromTo("#w-upd", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.hoy);
+    tl.to("#w-r12", { opacity: 0.35, duration: 0.3 }, T.tres);
+    tl.fromTo("#w-r3", { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, svgOrigin: "120 215", duration: 0.4, ease: "power2.out" }, T.tres);
+    tl.fromTo("#w-num", { fill: "#22d3ee" }, { fill: "#ffb020", duration: 0.25 }, T.w);
+    tl.fromTo("#w-num", { scale: 1 }, { scale: 1.15, svgOrigin: "425 118", duration: 0.2, yoyo: true, repeat: 1 }, T.w);
+    tl.to("#w-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["advertencia"] = tl;
+  </script>
+</template>

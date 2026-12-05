@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #o-wrap { position: absolute; inset: 0; }
+    #o-vis { top: 568px; height: 340px; }
+    #o-paper { top: 568px; height: 340px; }
+    .o-card { top: 928px; }
+    #o-c1 { border-color: var(--magenta); }
+    #o-c1 .k-k { color: var(--magenta); }
+    #o-c2 { border-color: var(--cyan); }
+    #o-c2 .k-k { color: var(--cyan); }
+    #o-c3 { border-color: var(--amber); }
+    #o-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="objetivo" data-width="1080" data-height="1920">
+    <div id="o-wrap">
+      <div id="o-chip" class="k-chip">OBJETIVO EN RUTA</div>
+      <div id="o-tit" class="k-tit">Aerovía y altitud</div>
+
+      <div id="o-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="o-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0d3b5e" />
+              <stop offset="1" stop-color="#1b2a55" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#o-bg)" />
+          <rect id="o-corr" x="20" y="110" width="600" height="120" fill="var(--magenta)" fill-opacity="0.16" />
+          <line x1="20" y1="110" x2="620" y2="110" stroke="var(--magenta)" stroke-width="3" stroke-dasharray="12 8" />
+          <line x1="20" y1="230" x2="620" y2="230" stroke="var(--magenta)" stroke-width="3" stroke-dasharray="12 8" />
+          <line x1="20" y1="170" x2="620" y2="170" stroke="#ffffff" stroke-width="3" />
+          <text x="30" y="96" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">LÍMITES LATERALES</text>
+          <g id="o-av"><polygon points="0,-14 10,12 0,6 -10,12" fill="#ffffff" transform="translate(60 170) rotate(90)" /></g>
+          <g id="o-alt">
+            <rect x="380" y="256" width="236" height="52" rx="8" fill="var(--cyan)" />
+            <text x="498" y="292" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">ALT. AUTORIZADA</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Fragmento redibujado de la carta baja de ejemplo de la guía de cartas FAA -->
+      <div id="o-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <text x="30" y="318" font-family="Inter, sans-serif" font-size="96" fill="var(--chart-oroca)" opacity="0.7">16<tspan font-size="46" dy="-40">1</tspan></text>
+          <line x1="0" y1="60" x2="640" y2="60" stroke="var(--chart-grat)" stroke-width="2" />
+          <line x1="20" y1="200" x2="620" y2="170" stroke="var(--chart-ink)" stroke-width="4" />
+          <rect x="250" y="168" width="92" height="34" fill="var(--chart-ink)" transform="rotate(-3 296 185)" />
+          <text x="296" y="195" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#ffffff" transform="rotate(-3 296 185)">V330</text>
+          <text x="210" y="168" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">14000</text>
+          <text x="236" y="232" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">28</text>
+          <polygon points="110,176 124,200 96,200" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+          <text x="80" y="160" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">PINE</text>
+          <g>
+            <rect x="350" y="214" width="268" height="96" rx="6" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="2" />
+            <text x="484" y="246" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">JACKSON (L)(L)</text>
+            <text x="484" y="282" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)"><tspan text-decoration="underline">115.4</tspan> JAC 101</text>
+          </g>
+          <text x="20" y="40" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Guía de cartas FAA · ejemplo</text>
+        </svg>
+      </div>
+
+      <div id="o-c1" class="k-card o-card"><span class="k-k">NAVEGAR</span>Dentro de los <b>límites laterales</b> de la aerovía asignada.</div>
+      <div id="o-c2" class="k-card o-card"><span class="k-k">ALTITUD</span>De acuerdo con tu <b>autorización ATC</b>.</div>
+      <div id="o-c3" class="k-card o-card"><span class="k-k">ACTUALIZACIÓN</span>El manual dice AeroNav Products; hoy las produce <b>FAA AIS</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"obj":"objetivo-0.1","lat":"laterales-0.1","alt":"altitud-0.1","aut":"autorización-0.1","seg":"seguridad-0.2","datos":"datos-0.1","aero":"aeronav-0.2","ais":"servicios-0.1"};
+    const T = {"obj": 0.923, "lat": 3.207, "alt": 5.8, "aut": 7.025, "seg": 10.537, "datos": 13.036, "aero": 17.129, "ais": 19.228, "dur": 23.41, "fin": 23.08};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#o-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#o-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.obj);
+    tl.fromTo("#o-av", { x: 0 }, { x: 520, duration: 10, ease: "none" }, T.obj);
+    tl.fromTo("#o-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lat - 0.5);
+    tl.fromTo("#o-corr", { fillOpacity: 0.16 }, { fillOpacity: 0.36, duration: 0.3, yoyo: true, repeat: 1 }, T.lat);
+    tl.fromTo("#o-alt", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, T.alt);
+    tl.to("#o-c1", { opacity: 0, duration: 0.25 }, T.alt - 0.2);
+    tl.fromTo("#o-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.alt);
+    // La carta: muchos datos
+    tl.to(["#o-vis", "#o-c2"], { opacity: 0, duration: 0.3 }, T.seg);
+    tl.fromTo("#o-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.seg + 0.2);
+    tl.fromTo("#o-paper", { scale: 1 }, { scale: 1.04, duration: 0.35, yoyo: true, repeat: 1, transformOrigin: "50% 50%" }, T.datos);
+    tl.fromTo("#o-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.aero);
+    tl.fromTo("#o-c3 b", { color: "#ffb020" }, { color: "#3ddc84", duration: 0.3 }, T.ais);
+    tl.to("#o-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["objetivo"] = tl;
+  </script>
+</template>

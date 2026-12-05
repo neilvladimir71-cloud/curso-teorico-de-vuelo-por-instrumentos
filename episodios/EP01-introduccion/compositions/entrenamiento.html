@@ -1,0 +1,138 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap, #e-b12, #e-b3 { position: absolute; inset: 0; }
+    #e-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 52px; line-height: 1.05; text-transform: uppercase;
+    }
+    /* Barra de pericia */
+    #e-track { position: absolute; left: 140px; top: 540px; width: 640px; height: 40px; border: 3px solid var(--panel-edge); border-radius: 6px; background: var(--panel); }
+    #e-fill { position: absolute; left: 0; top: 0; width: 634px; height: 34px; background: var(--cyan); transform-origin: 0 50%; }
+    #e-min { position: absolute; left: 420px; top: 520px; width: 4px; height: 80px; background: var(--ink); }
+    #e-min-l { position: absolute; left: 290px; top: 482px; width: 260px; text-align: center; font-family: var(--font-mono); font-size: 28px; color: var(--ink); }
+    #e-tu-l { position: absolute; left: 140px; top: 594px; font-family: var(--font-mono); font-size: 28px; color: var(--cyan); }
+    #e-listo {
+      position: absolute; left: 520px; top: 588px; padding: 2px 12px; border: 3px solid var(--green); border-radius: 6px;
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--green);
+    }
+    /* Dispositivos */
+    .e-dev {
+      position: absolute; top: 668px; height: 50px; border: 3px solid var(--panel-edge); border-radius: 8px; background: var(--panel);
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ink); text-align: center; line-height: 44px;
+    }
+    #e-d1 { left: 140px; width: 190px; } #e-d2 { left: 340px; width: 120px; } #e-d3 { left: 470px; width: 150px; } #e-d4 { left: 630px; width: 150px; }
+    /* Maniobras */
+    .e-man { position: absolute; top: 740px; width: 200px; height: 330px; border: 3px solid var(--panel-edge); border-radius: 12px; background: var(--panel); }
+    #e-m1 { left: 140px; } #e-m2 { left: 360px; } #e-m3 { left: 580px; }
+    .e-man svg { position: absolute; left: 10px; top: 14px; width: 174px; height: 230px; }
+    .e-man div {
+      position: absolute; left: 0; top: 262px; width: 194px; text-align: center;
+      font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.05; color: var(--ink);
+    }
+    /* Mito */
+    #e-recuerda { position: absolute; left: 140px; top: 420px; font-family: var(--font-mono); font-size: 32px; color: var(--amber); letter-spacing: 0.06em; }
+    #e-mito {
+      position: absolute; left: 140px; top: 480px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 96px; line-height: 1; color: var(--ink-dim); text-transform: uppercase;
+    }
+    #e-tacha { position: absolute; left: 130px; top: 522px; width: 540px; height: 10px; background: var(--red); transform-origin: 0 50%; }
+    #e-tacha2 { position: absolute; left: 130px; top: 618px; width: 320px; height: 10px; background: var(--red); transform-origin: 0 50%; }
+    #e-x { position: absolute; left: 700px; top: 470px; font-family: var(--font-display); font-weight: 700; font-size: 110px; color: var(--red); }
+    #e-verdad1 {
+      position: absolute; left: 140px; top: 720px; width: 640px;
+      font-family: var(--font-body); font-size: 34px; line-height: 1.3; color: var(--ink);
+    }
+    #e-verdad2 {
+      position: absolute; left: 140px; top: 850px; width: 640px; padding: 18px 22px; border-left: 8px solid var(--green); background: rgba(61, 220, 132, 0.08);
+      font-family: var(--font-display); font-weight: 700; font-size: 58px; line-height: 1.05; color: var(--green); text-transform: uppercase;
+    }
+  </style>
+
+  <div id="root" data-composition-id="entrenamiento" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-b12">
+        <div id="e-tit">¿Cuánto entrenamiento?</div>
+        <div id="e-min-l">MÍNIMO LEGAL</div>
+        <div id="e-track"><div id="e-fill"></div></div>
+        <div id="e-min"></div>
+        <div id="e-tu-l">TU PERICIA</div>
+        <div id="e-listo">✓ LISTO</div>
+
+        <div id="e-d1" class="e-dev">SIMULADOR</div>
+        <div id="e-d2" class="e-dev">FTD</div>
+        <div id="e-d3" class="e-dev">BATD</div>
+        <div id="e-d4" class="e-dev">AATD</div>
+
+        <div id="e-m1" class="e-man">
+          <svg viewBox="0 0 174 230">
+            <circle cx="87" cy="70" r="7" fill="var(--amber)" />
+            <path id="e-p1" d="M87,70 L87,170 A30,30 0 0 1 147,170 L147,70 A30,30 0 0 0 87,70" fill="none" stroke="var(--magenta)" stroke-width="5" />
+          </svg>
+          <div>ESPERAS</div>
+        </div>
+        <div id="e-m2" class="e-man">
+          <svg viewBox="0 0 174 230">
+            <line x1="110" y1="10" x2="110" y2="220" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 8" />
+            <path id="e-p2" d="M20,210 L20,170 Q20,120 70,95 L110,70 L110,10" fill="none" stroke="var(--cyan)" stroke-width="5" />
+          </svg>
+          <div>INTERCEP­TACIONES</div>
+        </div>
+        <div id="e-m3" class="e-man">
+          <svg viewBox="0 0 174 230">
+            <path d="M60,220 L114,220 L100,160 L74,160 Z" fill="#26333d" stroke="var(--ink-dim)" stroke-width="2" />
+            <line x1="87" y1="168" x2="87" y2="214" stroke="var(--ink)" stroke-width="3" stroke-dasharray="8 6" />
+            <path id="e-p3" d="M10,30 L87,160" fill="none" stroke="var(--green)" stroke-width="5" />
+          </svg>
+          <div>APROXIMA­CIONES</div>
+        </div>
+      </div>
+
+      <div id="e-b3">
+        <div id="e-recuerda">RECUERDA</div>
+        <div id="e-mito">Piloto todo tiempo</div>
+        <div id="e-tacha"></div>
+        <div id="e-tacha2"></div>
+        <div id="e-x">✗</div>
+        <div id="e-verdad1">Certifica mínimos, no todo clima.</div>
+        <div id="e-verdad2">Criterio para respetar tus límites</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"fill":"norma","min":"mínimos","pericia":"instructor","listo":"listo-0.05","d1":"simuladores-0.1","man":"aceleran-0.1","p1":"esperas","p2":"interceptaciones","p3":"aproximaciones","sale":"recuerda-0.35","recuerda":"recuerda","mito":"recuerda+0.25","tacha":"todo","verdad1":"piloto-0.1","verdad2":"todo-0.15"};
+    const T = {"fill": 0.183, "min": 0.88, "pericia": 1.848, "listo": 3.41, "d1": 4.289, "man": 4.972, "p1": 5.601, "p2": 6.362, "p3": 7.498, "sale": 9.07, "recuerda": 9.42, "mito": 9.67, "tacha": 11.329, "verdad1": 10.777, "verdad2": 11.179, "dur": 12.99, "fin": 12.66};
+    const tl = gsap.timeline({ paused: true });
+    const traza = (sel) => { const p = document.querySelector(sel); const L = p.getTotalLength(); p.style.strokeDasharray = L; return L; };
+    const L1 = traza("#e-p1"), L2 = traza("#e-p2"), L3 = traza("#e-p3");
+
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo(["#e-track", "#e-tu-l"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.1);
+    // la regulación fija mínimos
+    tl.fromTo("#e-fill", { scaleX: 0 }, { scaleX: 0.44, duration: Math.max(0.5, T.min - T.fill), ease: "power2.out" }, T.fill);
+    tl.fromTo(["#e-min", "#e-min-l"], { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.min);
+    // pero tu instructor decide cuándo estás listo
+    tl.to("#e-fill", { scaleX: 0.9, duration: Math.max(0.6, T.listo - T.pericia), ease: "power2.inOut" }, T.pericia);
+    tl.fromTo("#e-listo", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)" }, T.listo);
+    // simuladores y dispositivos
+    tl.fromTo([".e-dev"], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out", stagger: 0.12 }, T.d1);
+    // esperas, interceptaciones y aproximaciones
+    tl.fromTo(".e-man", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", stagger: 0.1 }, T.man);
+    tl.fromTo("#e-p1", { strokeDashoffset: L1 }, { strokeDashoffset: 0, duration: 1.0, ease: "none" }, T.p1);
+    tl.fromTo("#e-p2", { strokeDashoffset: L2 }, { strokeDashoffset: 0, duration: 0.9, ease: "power1.inOut" }, T.p2);
+    tl.fromTo("#e-p3", { strokeDashoffset: L3 }, { strokeDashoffset: 0, duration: 0.9, ease: "power1.in" }, T.p3);
+    // Recuerda: no te convierte en piloto todo tiempo
+    tl.to("#e-b12", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, T.sale);
+    tl.fromTo("#e-recuerda", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.recuerda);
+    tl.fromTo("#e-mito", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, T.mito);
+    tl.fromTo("#e-tacha", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power3.in" }, T.tacha);
+    tl.fromTo("#e-tacha2", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.in" }, T.tacha + 0.25);
+    tl.fromTo("#e-x", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, T.tacha + 0.4);
+    tl.fromTo("#e-verdad1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.verdad1);
+    // exige criterio para respetar tus límites
+    tl.fromTo("#e-verdad2", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, T.verdad2);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["entrenamiento"] = tl;
+  </script>
+</template>

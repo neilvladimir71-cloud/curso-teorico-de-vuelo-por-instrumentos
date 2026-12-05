@@ -1,0 +1,30 @@
+# Guion EP07 · Aerovías federales: Victor, Jet, RNAV (Q/T) y RNAV aleatoria
+# FAA-H-8083-15B, Cap. 1, Federal Airways, págs. 1-4 a 1-5 (Fig. 1-2).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+# Cifras contrastadas con AIM 5-3-4 y AIP ENR 3 (jet 18,000 MSL–FL 450; Q alta, T baja).
+# Voz es-US-AlonsoNeural +2 % / -2 Hz en una sola toma.
+
+## gancho
+¿Cómo viaja el tráfico i efe erre entre ciudades? Por autopistas invisibles: episodio siete, aerovías federales.
+
+## eje
+Cada aerovía sigue un eje entre radioayudas o fijos y abarca cuatro millas náuticas a cada lado.
+Su piso suele estar a mil doscientos pies sobre el terreno y nunca incluye un área prohibida.
+
+## victor
+Las Victor van de mil doscientos pies sobre el terreno hasta antes de dieciocho mil y se marcan con uve, como uve veintitrés:
+normalmente impares de norte a sur y pares de este a oeste.
+
+## jet
+Arriba, las rutas jet van de dieciocho mil pies al nivel de vuelo cuatrocientos cincuenta, solo en clase A, como jota doce.
+
+## rnav
+Las rutas erre nav se dibujan en azul: cu en altitud alta y te en baja. Y con aprobación del control puedes volar
+una ruta erre nav aleatoria, siempre con vigilancia radar, aunque navegar sigue siendo tu responsabilidad.
+
+## cierre
+Son normas efe a a en el marco oaci y pueden variar en tu país. Próximo: otras rutas i efe erre.
+
+## cta
+Prepárate para dar el gran salto: muy pronto lanzaremos nuestro curso teórico completo
+de Vuelo por Instrumentos Avanzados y Procedimientos i efe erre a profundidad. Síguenos para no perderte el estreno.

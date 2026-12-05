@@ -1,0 +1,158 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: var(--ground);
+      font-family: var(--font-body);
+      color: var(--ink);
+      overflow: hidden;
+    }
+    /* Retícula técnica de fondo (decorativa) */
+    #pt-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    #pt-vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 45%, transparent 35%, rgba(0, 0, 0, 0.75) 100%);
+    }
+    /* Marco HUD dentro de la zona segura 9:16 (y 288–1248, x 120–888) */
+    #pt-frame {
+      position: absolute;
+      left: 120px;
+      top: 288px;
+      width: 768px;
+      height: 960px;
+    }
+    .pt-corner {
+      position: absolute;
+      width: 56px;
+      height: 56px;
+      border-color: var(--cyan);
+      border-style: solid;
+      border-width: 0;
+    }
+    #pt-c1 { left: 0; top: 0; border-top-width: 4px; border-left-width: 4px; }
+    #pt-c2 { right: 0; top: 0; border-top-width: 4px; border-right-width: 4px; }
+    #pt-c3 { left: 0; bottom: 0; border-bottom-width: 4px; border-left-width: 4px; }
+    #pt-c4 { right: 0; bottom: 0; border-bottom-width: 4px; border-right-width: 4px; }
+
+    #pt-serie {
+      position: absolute;
+      left: 40px;
+      top: 48px;
+      font-family: var(--font-mono);
+      font-size: 28px;
+      letter-spacing: 0.08em;
+      color: var(--cyan);
+    }
+    /* Instrumento: anillo de rumbo giratorio */
+    #pt-dial {
+      position: absolute;
+      left: 184px;
+      top: 150px;
+      width: 400px;
+      height: 400px;
+    }
+    #pt-chip {
+      position: absolute;
+      left: 40px;
+      top: 600px;
+      padding: 8px 20px;
+      border: 3px solid var(--amber);
+      color: var(--amber);
+      font-family: var(--font-mono);
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    #pt-titulo {
+      position: absolute;
+      left: 40px;
+      top: 680px;
+      width: 600px;
+      font-family: var(--font-display);
+      font-size: 96px;
+      line-height: 1.02;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    #pt-seccion {
+      position: absolute;
+      left: 40px;
+      top: 900px;
+      width: 600px;
+      font-family: var(--font-mono);
+      font-size: 28px;
+      color: var(--ink-dim);
+    }
+  </style>
+
+  <div id="root" data-composition-id="portada" data-width="1080" data-height="1920">
+    <div id="pt-grid"></div>
+    <div id="pt-vignette"></div>
+
+    <div id="pt-frame">
+      <div id="pt-c1" class="pt-corner"></div>
+      <div id="pt-c2" class="pt-corner"></div>
+      <div id="pt-c3" class="pt-corner"></div>
+      <div id="pt-c4" class="pt-corner"></div>
+
+      <div id="pt-serie" data-var-text="serie">CURSO IFR · VUELO POR INSTRUMENTOS</div>
+
+      <svg id="pt-dial" viewBox="-200 -200 400 400" data-layout-ignore>
+        <circle r="190" fill="var(--panel)" stroke="var(--panel-edge)" stroke-width="6" />
+        <g id="pt-card">
+          <g stroke="var(--ink)" stroke-width="3">
+            <line x1="0" y1="-178" x2="0" y2="-150" />
+            <line x1="0" y1="178" x2="0" y2="150" />
+            <line x1="-178" y1="0" x2="-150" y2="0" />
+            <line x1="178" y1="0" x2="150" y2="0" />
+          </g>
+          <g stroke="var(--ink-dim)" stroke-width="2">
+            <line x1="126" y1="-126" x2="110" y2="-110" />
+            <line x1="-126" y1="-126" x2="-110" y2="-110" />
+            <line x1="126" y1="126" x2="110" y2="110" />
+            <line x1="-126" y1="126" x2="-110" y2="110" />
+          </g>
+          <g fill="var(--ink)" font-family="JetBrains Mono, monospace" font-size="34" font-weight="700" text-anchor="middle">
+            <text x="0" y="-112">N</text>
+            <text x="0" y="136">S</text>
+            <text x="-124" y="12">W</text>
+            <text x="124" y="12">E</text>
+          </g>
+        </g>
+        <!-- Avión de referencia fijo -->
+        <path d="M0,-60 L8,-10 L60,6 L60,16 L8,8 L6,44 L22,56 L22,64 L0,58 L-22,64 L-22,56 L-6,44 L-8,8 L-60,16 L-60,6 L-8,-10 Z" fill="var(--amber)" />
+        <!-- Índice de curso -->
+        <path id="pt-course" d="M0,-150 L0,150 M-10,-130 L0,-150 L10,-130" stroke="var(--magenta)" stroke-width="6" fill="none" />
+      </svg>
+
+      <div id="pt-chip" data-var-text="episodio">EP 00</div>
+      <div id="pt-titulo" data-var-text="titulo">Proyecto base</div>
+      <div id="pt-seccion" data-var-text="seccion">FAA-H-8083-15B · Carta de ajuste</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Marco HUD se cierra sobre la zona segura
+    tl.fromTo(".pt-corner", { opacity: 0.4, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out", stagger: 0.06 }, 0);
+    tl.fromTo("#pt-serie", { opacity: 0.5, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 0.2);
+    // Instrumento: entra y la rosa de rumbos gira hacia 030°
+    tl.fromTo("#pt-dial", { opacity: 0.5, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.3);
+    tl.fromTo("#pt-card", { rotation: 90, svgOrigin: "0 0" }, { rotation: -30, svgOrigin: "0 0", duration: 3.2, ease: "power1.inOut" }, 0.5);
+    tl.fromTo("#pt-course", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.2);
+    // Textos: visibles desde el fotograma 0 (miniatura/gancho); solo un leve asentamiento
+    tl.fromTo("#pt-titulo", { y: 12 }, { y: 0, duration: 0.6, ease: "power3.out" }, 0);
+    tl.fromTo("#pt-seccion", { opacity: 0.6 }, { opacity: 1, duration: 0.6 }, 0);
+    window.__timelines["portada"] = tl;
+  </script>
+</template>

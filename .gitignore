@@ -1,0 +1,8 @@
+# Estado local de HyperFrames (caché, bloqueos)
+.hyperframes/
+node_modules/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.env
+.render.log

@@ -1,0 +1,103 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #x-wrap { position: absolute; inset: 0; }
+    #x-vis { top: 568px; height: 340px; }
+    #x-paper { top: 568px; height: 340px; }
+    .x-card { top: 928px; }
+    #x-c1 { border-color: var(--amber); }
+    #x-c1 .k-k { color: var(--amber); }
+    #x-c2 { border-color: var(--green); }
+    #x-c2 .k-k { color: var(--green); }
+    #x-c3 { border-color: var(--cyan); }
+    #x-c3 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="mca" data-width="1080" data-height="1920">
+    <div id="x-wrap">
+      <div id="x-chip" class="k-chip">MCA · ALTITUD MÍNIMA DE CRUCE</div>
+      <div id="x-tit" class="k-tit">Cruza ya arriba</div>
+
+      <!-- Perfil (no a escala): MEA baja, intersección, MEA alta por terreno que sube -->
+      <div id="x-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="x-sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0b2f63" />
+              <stop offset="1" stop-color="#2f86d4" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#x-sky)" />
+          <path id="x-ter" d="M0 340 L0 310 L300 300 L360 220 L420 150 L520 170 L640 160 L640 340 Z" fill="#7a5530" />
+          <line x1="0" y1="230" x2="320" y2="230" stroke="var(--cyan)" stroke-width="4" />
+          <text x="16" y="218" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">MEA</text>
+          <line id="x-hi" x1="320" y1="90" x2="640" y2="90" stroke="var(--cyan)" stroke-width="4" />
+          <text x="626" y="78" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">MEA ALTA</text>
+          <line x1="320" y1="40" x2="320" y2="300" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 6" />
+          <polygon points="320,286 334,308 306,308" fill="none" stroke="#ffffff" stroke-width="3" />
+          <g id="x-mca">
+            <circle cx="320" cy="90" r="12" fill="var(--amber)" />
+            <text x="200" y="66" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">MCA</text>
+          </g>
+          <path id="x-tray" d="M20 230 L120 230 L320 90 L630 90" fill="none" stroke="var(--amber)" stroke-width="5" />
+          <path id="x-mal" d="M20 230 L320 230 L420 90" fill="none" stroke="#ff5b5b" stroke-width="4" stroke-dasharray="10 8" />
+        </svg>
+      </div>
+
+      <!-- Carta baja: bandera de MCA en la intersección (ejemplo del manual) -->
+      <div id="x-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="20" y1="220" x2="620" y2="200" stroke="var(--chart-ink)" stroke-width="4" />
+          <polygon points="320,192 340,224 300,224" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+          <g id="x-flag">
+            <line x1="320" y1="192" x2="320" y2="110" stroke="var(--chart-ink)" stroke-width="3" />
+            <polygon points="320,110 366,126 320,142" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
+            <text x="335" y="136" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">X</text>
+          </g>
+          <g id="x-txt" font-family="Inter, sans-serif" font-size="30" fill="var(--chart-ink)">
+            <text id="x-t1" x="400" y="96">V24</text>
+            <text id="x-t2" x="400" y="134">8000</text>
+            <text id="x-t3" x="400" y="172">SE</text>
+          </g>
+          <text x="20" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">AEROVÍA · ALTITUD · SENTIDO</text>
+          <text x="626" y="326" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="28" fill="#5b5b57">Ejemplo del manual</text>
+        </svg>
+      </div>
+
+      <div id="x-c1" class="k-card x-card"><span class="k-k">CUÁNDO SE PUBLICA</span>Antes de un tramo con <b>MEA más alta</b>, por terreno que sube bruscamente.</div>
+      <div id="x-c2" class="k-card x-card"><span class="k-k">QUÉ HACES</span>Inicia el ascenso para <b>cruzar la intersección</b> ya a esa altitud.</div>
+      <div id="x-c3" class="k-card x-card"><span class="k-k">EN LA CARTA</span><b>V24 · 8,000 ft · SE</b>: aerovía, altitud y sentido.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"mca":"cruce-0.1","alta":"alta-0.1","terreno":"terreno-0.1","inic":"iniciar-0.1","cruzar":"cruzar-0.1","carta":"carta-0.1","v24":"veinticuatro-0.1","ocho":"ocho-0.1","se":"sureste-0.1"};
+    const T = {"mca": 2.356, "alta": 6.458, "terreno": 8.071, "inic": 11.128, "cruzar": 12.418, "carta": 16.095, "v24": 20.532, "ocho": 21.461, "se": 22.261, "dur": 23.84, "fin": 23.51};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#x-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#x-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#x-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#x-mca", "#x-tray", "#x-mal"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#x-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.mca);
+    tl.fromTo("#x-hi", { strokeDasharray: 320, strokeDashoffset: 320 }, { strokeDashoffset: 0, duration: 0.6, ease: "power2.out" }, T.alta);
+    tl.fromTo("#x-ter", { fill: "#7a5530" }, { fill: "#a0703f", duration: 0.3, yoyo: true, repeat: 1 }, T.terreno);
+    // Ascenso antes de la intersección
+    tl.to("#x-c1", { opacity: 0, duration: 0.25 }, T.inic - 0.3);
+    tl.fromTo("#x-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.inic);
+    tl.to("#x-mal", { opacity: 1, duration: 0.3 }, T.inic);
+    tl.to("#x-mal", { opacity: 0.25, duration: 0.3 }, T.cruzar - 0.4);
+    tl.to("#x-tray", { opacity: 1, duration: 0.2 }, T.cruzar - 0.4);
+    tl.fromTo("#x-tray", { strokeDasharray: 820, strokeDashoffset: 820 }, { strokeDashoffset: 0, duration: 1.4, ease: "power1.inOut" }, T.cruzar - 0.4);
+    tl.to("#x-mca", { opacity: 1, duration: 0.3 }, T.cruzar + 0.6);
+    // Carta
+    tl.to(["#x-vis", "#x-c2"], { opacity: 0, duration: 0.3 }, T.carta - 0.2);
+    tl.fromTo("#x-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.carta);
+    tl.fromTo("#x-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.carta + 0.2);
+    tl.fromTo(["#x-t1", "#x-t2", "#x-t3"], { opacity: 0.2 }, { opacity: 0.2, duration: 0.01 }, 0);
+    tl.to("#x-t1", { opacity: 1, duration: 0.25 }, T.v24);
+    tl.to("#x-t2", { opacity: 1, duration: 0.25 }, T.ocho);
+    tl.to("#x-t3", { opacity: 1, duration: 0.25 }, T.se);
+    tl.to("#x-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["mca"] = tl;
+  </script>
+</template>

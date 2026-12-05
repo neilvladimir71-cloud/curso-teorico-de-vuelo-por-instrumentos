@@ -1,0 +1,128 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-paper { top: 568px; height: 340px; }
+    #r-vis { top: 568px; height: 340px; }
+    .r-card { top: 928px; }
+    #r-c1 { border-color: var(--chart-blue); }
+    #r-c1 .k-k { color: #6aa5ff; }
+    #r-c2 { border-color: var(--magenta); }
+    #r-c2 .k-k { color: var(--magenta); }
+    #r-c3 { border-color: var(--green); }
+    #r-c3 .k-k { color: var(--green); }
+    #r-c4 { border-color: var(--amber); }
+    #r-c4 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="rnav" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">RNAV · Q Y T</div>
+      <div id="r-tit" class="k-tit">Rutas RNAV</div>
+
+      <!-- Leyenda de cartas FAA: rutas RNAV en azul -->
+      <div id="r-paper" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <line x1="0" y1="170" x2="640" y2="170" stroke="var(--chart-frame)" stroke-width="3" />
+          <g id="r-q">
+            <text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ALTA · HIGH</text>
+            <line x1="40" y1="110" x2="600" y2="110" stroke="var(--chart-blue)" stroke-width="5" />
+            <rect x="270" y="91" width="96" height="38" fill="var(--chart-blue)" />
+            <text x="318" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="#ffffff">Q00</text>
+            <path d="M120 96 L125 110 L120 124 L115 110 Z M106 110 L120 105 L134 110 L120 115 Z" fill="var(--chart-blue)" />
+            <path d="M520 96 L525 110 L520 124 L515 110 Z M506 110 L520 105 L534 110 L520 115 Z" fill="var(--chart-blue)" />
+          </g>
+          <g id="r-t">
+            <text x="20" y="214" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">BAJA · LOW</text>
+            <line x1="40" y1="280" x2="600" y2="280" stroke="var(--chart-blue)" stroke-width="5" />
+            <rect x="262" y="261" width="112" height="38" fill="var(--chart-blue)" />
+            <text x="318" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="#ffffff">T000</text>
+            <text x="440" y="266" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-blue)">5000G</text>
+            <path d="M120 266 L125 280 L120 294 L115 280 Z M106 280 L120 275 L134 280 L120 285 Z" fill="var(--chart-blue)" />
+            <path d="M560 266 L565 280 L560 294 L555 280 Z M546 280 L560 275 L574 280 L560 285 Z" fill="var(--chart-blue)" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Ruta RNAV aleatoria (esquema) -->
+      <div id="r-vis" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs>
+            <linearGradient id="r-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0f2a4d" />
+              <stop offset="1" stop-color="#2a1b4a" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="340" fill="url(#r-bg)" />
+          <!-- Radar -->
+          <g id="r-radar">
+            <circle cx="320" cy="170" r="150" fill="none" stroke="var(--green)" stroke-width="2" opacity="0.6" />
+            <circle cx="320" cy="170" r="95" fill="none" stroke="var(--green)" stroke-width="2" opacity="0.4" />
+            <path id="r-barrido" d="M320 170 L320 20 A150 150 0 0 1 426 64 Z" fill="var(--green)" fill-opacity="0.25" />
+          </g>
+          <!-- 1) Latitud / longitud -->
+          <g id="r-w1">
+            <line x1="70" y1="60" x2="70" y2="130" stroke="#6aa5ff" stroke-width="2" />
+            <line x1="20" y1="95" x2="120" y2="95" stroke="#6aa5ff" stroke-width="2" />
+            <path d="M70 80 L75 95 L70 110 L65 95 Z M55 95 L70 90 L85 95 L70 100 Z" fill="#6aa5ff" />
+            <text x="20" y="160" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">LAT/LONG</text>
+          </g>
+          <!-- 2) Radial y distancia -->
+          <g id="r-w2">
+            <polygon points="262,262 278,262 286,276 278,290 262,290 254,276" fill="none" stroke="#ffffff" stroke-width="3" />
+            <line x1="286" y1="276" x2="420" y2="276" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 6" />
+            <path d="M430 262 L435 276 L430 290 L425 276 Z M416 276 L430 271 L444 276 L430 281 Z" fill="#6aa5ff" />
+            <text x="250" y="326" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">RADIAL/DIST</text>
+          </g>
+          <!-- 3) Desplazado de una aerovía -->
+          <g id="r-w3">
+            <line x1="470" y1="40" x2="620" y2="40" stroke="#9aa7b0" stroke-width="5" />
+            <line x1="470" y1="90" x2="620" y2="90" stroke="#6aa5ff" stroke-width="3" stroke-dasharray="10 6" />
+            <path d="M540 76 L545 90 L540 104 L535 90 Z M526 90 L540 85 L554 90 L540 95 Z" fill="#6aa5ff" />
+            <text x="470" y="140" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">OFFSET</text>
+          </g>
+          <!-- Ruta directa entre puntos -->
+          <path id="r-dir" d="M70 95 L430 276 L540 90" fill="none" stroke="var(--magenta)" stroke-width="6" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <div id="r-c1" class="k-card r-card"><span class="k-k">EN LAS DOS ESTRUCTURAS</span><b>Q</b> en altitud alta · <b>T</b> en baja · rutas y datos en <b>azul</b>.</div>
+      <div id="r-c2" class="k-card r-card"><span class="k-k">RNAV ALEATORIA · APROBACIÓN ATC</span>Directa entre puntos: <b>lat/long</b>, <b>radial-distancia</b> o <b>desplazados</b>.</div>
+      <div id="r-c3" class="k-card r-card"><span class="k-k">SOLO EN ENTORNO RADAR</span>Según el <b>volumen</b> y el <b>flujo</b> del tráfico.</div>
+      <div id="r-c4" class="k-card r-card"><span class="k-k">ATC TE VIGILA POR RADAR</span>Pero la <b>navegación</b> es tu responsabilidad.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"rut":"rutas-0.1","est":"estructuras-0.1","q":"cu-0.1","t":"te@1-0.1","azul":"azul-0.1","alea":"aleatoria-0.2","lat":"latitud-0.1","rad":"radial-0.1","desp":"desplazados-0.1","radar":"radar@1-0.2","vol":"volumen-0.1","vig":"vigila-0.2","resp":"responsabilidad-0.4"};
+    const T = {"rut": 1.591, "est": 3.088, "q": 6.803, "t": 8.957, "azul": 11.369, "alea": 17.294, "lat": 20.709, "rad": 22.283, "desp": 23.689, "radar": 27.691, "vol": 28.9, "vig": 32.167, "resp": 35.618, "dur": 37.94, "fin": 37.61};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-paper", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.rut);
+    tl.fromTo(["#r-q", "#r-t", "#r-w1", "#r-w2", "#r-w3", "#r-dir", "#r-radar"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.est);
+    tl.to("#r-q", { opacity: 1, duration: 0.35 }, T.q);
+    tl.to("#r-t", { opacity: 1, duration: 0.35 }, T.t);
+    tl.fromTo("#r-paper", { scale: 1 }, { scale: 1.04, duration: 0.3, yoyo: true, repeat: 1, transformOrigin: "50% 50%" }, T.azul);
+    // RNAV aleatoria
+    tl.to(["#r-paper", "#r-c1"], { opacity: 0, duration: 0.3 }, T.alea - 0.2);
+    tl.fromTo("#r-vis", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.alea);
+    tl.fromTo("#r-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.alea);
+    tl.to("#r-w1", { opacity: 1, duration: 0.3 }, T.lat);
+    tl.to("#r-w2", { opacity: 1, duration: 0.3 }, T.rad);
+    tl.to("#r-w3", { opacity: 1, duration: 0.3 }, T.desp);
+    tl.to("#r-dir", { opacity: 1, duration: 0.2 }, T.desp + 0.8);
+    tl.fromTo("#r-dir", { strokeDasharray: 620, strokeDashoffset: 620 }, { strokeDashoffset: 0, duration: 1.4, ease: "power1.inOut" }, T.desp + 0.8);
+    // Entorno radar
+    tl.to("#r-c2", { opacity: 0, duration: 0.25 }, T.radar - 0.3);
+    tl.fromTo("#r-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.radar);
+    tl.to("#r-radar", { opacity: 1, duration: 0.3 }, T.radar);
+    tl.fromTo("#r-barrido", { rotation: 0 }, { rotation: 1080, svgOrigin: "320 170", duration: 12, ease: "none" }, T.radar);
+    tl.to("#r-c3", { opacity: 0, duration: 0.25 }, T.vig - 0.3);
+    tl.fromTo("#r-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vig);
+    tl.fromTo("#r-c4 b", { color: "#ffb020" }, { color: "#3ddc84", duration: 0.3 }, T.resp);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["rnav"] = tl;
+  </script>
+</template>

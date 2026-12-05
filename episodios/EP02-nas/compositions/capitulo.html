@@ -1,0 +1,87 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-tit {
+      position: absolute; left: 140px; top: 392px; width: 640px;
+      font-family: var(--font-display); font-weight: 700; font-size: 56px; line-height: 1; text-transform: uppercase; color: var(--ink);
+    }
+    #k-perfil { position: absolute; left: 140px; top: 470px; width: 640px; height: 420px; }
+    #k-aim {
+      position: absolute; left: 140px; top: 920px; width: 640px; height: 150px; padding: 18px 20px 0 140px;
+      border: 3px solid var(--panel-edge); border-radius: 12px; background: var(--panel);
+    }
+    #k-aim svg { position: absolute; left: 22px; top: 18px; width: 96px; height: 110px; }
+    #k-aim-a { font-family: var(--font-display); font-weight: 700; font-size: 46px; line-height: 1; color: var(--ink); }
+    #k-aim-b { margin-top: 8px; font-family: var(--font-mono); font-size: 28px; line-height: 1.25; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="capitulo" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-tit">En este capítulo</div>
+
+      <svg id="k-perfil" viewBox="0 0 640 420">
+        <!-- Capas de espacio aéreo (clasificación) -->
+        <g id="k-capas">
+          <rect x="0" y="20" width="640" height="80" fill="var(--class-a)" fill-opacity="0.14" />
+          <rect x="0" y="100" width="640" height="200" fill="var(--class-e)" fill-opacity="0.10" />
+          <rect x="0" y="300" width="640" height="80" fill="var(--class-g)" fill-opacity="0.3" />
+          <g font-family="Oswald, sans-serif" font-weight="700" font-size="28" fill="var(--ink-dim)">
+            <text x="10" y="52">A</text><text x="10" y="132">E</text><text x="10" y="332">G</text>
+          </g>
+        </g>
+        <text id="k-tclas" x="630" y="72" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">CLASIFICACIÓN DEL ESPACIO AÉREO</text>
+        <line x1="0" y1="384" x2="640" y2="384" stroke="var(--earth)" stroke-width="6" />
+        <rect x="30" y="376" width="80" height="8" fill="var(--ink-dim)" />
+        <rect x="530" y="376" width="80" height="8" fill="var(--ink-dim)" />
+        <!-- Perfil de vuelo por fases -->
+        <g fill="none" stroke-width="6" stroke-linecap="round">
+          <path id="k-sal" d="M70,376 L190,150" stroke="var(--ink-dim)" />
+          <path id="k-ruta" d="M190,150 L430,150" stroke="var(--ink-dim)" />
+          <path id="k-lleg" d="M430,150 L500,260" stroke="var(--ink-dim)" />
+          <path id="k-apr" d="M500,260 L570,376" stroke="var(--ink-dim)" />
+        </g>
+        <g font-family="JetBrains Mono, monospace" font-weight="700" font-size="28">
+          <text id="k-lruta" x="310" y="200" text-anchor="middle" fill="var(--magenta)">EN RUTA</text>
+          <text id="k-lterm" x="150" y="290" fill="var(--cyan)" text-anchor="start">TERMINAL</text>
+          <text id="k-lterm2" x="470" y="200" fill="var(--cyan)" text-anchor="start">TERMINAL</text>
+          <text id="k-lapr" x="400" y="300" fill="var(--green)" text-anchor="middle">APROXIMACIÓN</text>
+        </g>
+      </svg>
+
+      <div id="k-aim">
+        <svg viewBox="0 0 96 110">
+          <rect x="6" y="6" width="80" height="98" rx="6" fill="#111a22" stroke="var(--amber)" stroke-width="4" />
+          <line x1="20" y1="6" x2="20" y2="104" stroke="var(--amber)" stroke-width="4" />
+          <text x="54" y="64" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="28" fill="var(--amber)">AIM</text>
+        </svg>
+        <div id="k-aim-a">AIM</div>
+        <div id="k-aim-b">Manual de Información Aeronáutica · el detalle completo</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"clas":"clasificación-0.1","ruta":"ruta-0.1","term":"terminales-0.1","apr":"aproximación-0.1","aim":"manual-0.15"};
+    const T = {"clas": 1.485, "ruta": 4.607, "term": 5.265, "apr": 6.129, "aim": 7.421, "dur": 10.42, "fin": 10.09};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo(["#k-sal", "#k-ruta", "#k-lleg", "#k-apr"], { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.08 }, 0.2);
+    // "la clasificación del espacio aéreo": aparecen las capas
+    tl.fromTo("#k-capas rect", { opacity: 0, scaleY: 0, svgOrigin: "320 384" }, { opacity: 1, scaleY: 1, svgOrigin: "320 384", duration: 0.45, ease: "power3.out", stagger: 0.08 }, T.clas);
+    tl.fromTo(["#k-capas text", "#k-tclas"], { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.clas + 0.3);
+    // "procedimientos en ruta"
+    tl.to("#k-ruta", { stroke: "#ff3df0", duration: 0.2 }, T.ruta);
+    tl.fromTo("#k-lruta", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25 }, T.ruta);
+    // "terminales"
+    tl.to(["#k-sal", "#k-lleg"], { stroke: "#22d3ee", duration: 0.2 }, T.term);
+    tl.fromTo(["#k-lterm", "#k-lterm2"], { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25 }, T.term);
+    // "y de aproximación"
+    tl.to("#k-apr", { stroke: "#3ddc84", duration: 0.2 }, T.apr);
+    tl.fromTo("#k-lapr", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25 }, T.apr);
+    // "el detalle completo está en el AIM"
+    tl.fromTo("#k-aim", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, T.aim);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["capitulo"] = tl;
+  </script>
+</template>

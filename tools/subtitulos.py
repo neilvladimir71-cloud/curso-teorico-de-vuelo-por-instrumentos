@@ -1,0 +1,208 @@
+"""Genera compositions/subtitulos.html (subtítulos quemados) a partir de narracion.tiempos.json.
+
+Uso:  python tools/subtitulos.py episodios/EP01-introduccion [--sin cta]
+
+- Agrupa palabras en frases de hasta 5 palabras (corta en pausas >= 0,15 s y entre escenas).
+- Convierte la pronunciación fonética del guion a la forma escrita (i efe erre -> IFR, cincuenta -> 50).
+- La palabra que se está diciendo se resalta en ámbar.
+"""
+
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+# Secuencias fonéticas -> texto en pantalla (las más largas primero)
+SUSTITUCIONES = [
+    ("veintidós millas náuticas", "22 NM"),
+    ("eme erre a", "MRA"),
+    ("eme ce a", "MCA"),
+    ("eme a a", "MAA"),
+    ("eme e a", "MEA"),
+    ("de eme e", "DME"),
+    ("moca", "MOCA"),
+    ("te de lado", "T de lado"),
+    ("dos mil pies", "2000 pies"),
+    ("mil pies", "1000 pies"),
+    ("cincuenta y seis días", "56 días"),
+    ("espacio clase ce o de", "espacio clase C o D"),
+    ("con ce o de", "con C o D"),
+    ("episodio nueve", "episodio 9"),
+    ("episodio diez", "episodio 10"),
+    ("oroca", "OROCA"),
+    ("atis", "ATIS"),
+    ("nivel de vuelo cuatrocientos cincuenta", "FL 450"),
+    ("nivel de vuelo doscientos noventa", "FL 290"),
+    ("cuatro millas náuticas", "4 NM"),
+    ("uve veintitrés", "V23"),
+    ("jota doce", "J12"),
+    ("con uve", "con V"),
+    ("cu en", "Q en"),
+    ("te en baja", "T en baja"),
+    ("episodio siete", "episodio 7"),
+    ("episodio ocho", "episodio 8"),
+    ("te e ce", "TEC"),
+    ("ene erre pe", "NRP"),
+    ("doscientas millas", "200 millas"),
+    ("erre cinco siete cero uno", "R-5701"),
+    ("pe ciento veintitrés", "P-123"),
+    ("doble u", "W"),
+    ("con pe", "con P"),
+    ("doscientos cincuenta", "250"),
+    ("mil quinientos", "1500"),
+    ("cuatro dígitos", "4 dígitos"),
+    ("te efe erre", "TFR"),
+    ("ene ese a", "NSA"),
+    ("eme o a", "MOA"),
+    ("uve erre", "VR"),
+    ("i erre", "IR"),
+    ("notam", "NOTAM"),
+    ("con erre", "con R"),
+    ("nivel de vuelo seiscientos", "FL 600"),
+    ("catorce mil quinientos", "14 500"),
+    ("dos mil quinientos", "2500"),
+    ("dieciocho mil", "18 000"),
+    ("setecientos", "700"),
+    ("diez mil", "10 000"),
+    ("cuatro mil", "4000"),
+    ("mil doscientos", "1200"),
+    ("doscientas cincuenta", "250"),
+    ("capítulo uno", "capítulo 1"),
+    ("episodio uno", "episodio 1"),
+    ("episodio dos", "episodio 2"),
+    ("episodio tres", "episodio 3"),
+    ("episodio cuatro", "episodio 4"),
+    ("ene a ese", "NAS"),
+    ("efe a a", "FAA"),
+    ("a i eme", "AIM"),
+    ("erre nav", "RNAV"),
+    ("ele pe uve", "LPV"),
+    ("i efe erre", "IFR"),
+    ("uve efe erre", "VFR"),
+    ("de eme e", "DME"),
+    ("i ele ese", "ILS"),
+    ("ge pe ese", "GPS"),
+    ("i pe ce", "IPC"),
+    ("oaci", "OACI"),
+    ("vor", "VOR"),
+    ("cincuenta", "50"),
+    ("doce", "12"),
+    ("diez", "10"),
+    ("cinco", "5"),
+    ("cuarenta", "40"),
+    ("quince", "15"),
+    ("seis", "6"),
+    ("tres", "3"),
+]
+MAX_PALABRAS = 5
+PAUSA_CORTE = 0.15
+
+
+def limpiar(t: str) -> str:
+    return re.sub(r"[^\wáéíóúüñÁÉÍÓÚÜÑ]", "", t).lower()
+
+
+def aplicar_sustituciones(palabras: list[dict]) -> list[dict]:
+    out, i = [], 0
+    while i < len(palabras):
+        hecho = False
+        for fon, esc in SUSTITUCIONES:
+            n = len(fon.split())
+            trozo = palabras[i : i + n]
+            if len(trozo) == n and [limpiar(p["texto"]) for p in trozo] == fon.split() and len({p["escena"] for p in trozo}) == 1:
+                out.append({"texto": esc, "inicio": trozo[0]["inicio"], "fin": trozo[-1]["fin"], "escena": trozo[0]["escena"]})
+                i += n
+                hecho = True
+                break
+        if not hecho:
+            out.append(dict(palabras[i]))
+            i += 1
+    return out
+
+
+def agrupar(palabras: list[dict]) -> list[list[dict]]:
+    # 1) frases: cortes en pausas y cambios de escena
+    frases, actual = [], []
+    for p in palabras:
+        if actual and (p["escena"] != actual[-1]["escena"] or p["inicio"] - actual[-1]["fin"] >= PAUSA_CORTE):
+            frases.append(actual)
+            actual = []
+        actual.append(p)
+    if actual:
+        frases.append(actual)
+    # 2) cada frase se reparte en trozos equilibrados de <= MAX_PALABRAS (sin palabras huérfanas)
+    grupos = []
+    for f in frases:
+        n = -(-len(f) // MAX_PALABRAS)
+        base, resto = divmod(len(f), n)
+        i = 0
+        for k in range(n):
+            tam = base + (1 if k < resto else 0)
+            grupos.append(f[i : i + tam])
+            i += tam
+    return grupos
+
+
+def main() -> None:
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("episodio", type=Path)
+    ap.add_argument("--sin", nargs="*", default=[], help="escenas sin subtítulos (su texto ya está en pantalla)")
+    a = ap.parse_args()
+    ep = a.episodio
+    datos = json.loads((ep / "assets/audio/narracion.tiempos.json").read_text(encoding="utf-8"))
+    palabras = [w for w in datos["palabras"] if w["escena"] not in a.sin]
+    grupos = agrupar(aplicar_sustituciones(palabras))
+
+    marcado, js = [], []
+    for gi, g in enumerate(grupos):
+        ini = max(0.1, g[0]["inicio"] - 0.08)
+        sig = grupos[gi + 1][0]["inicio"] - 0.08 if gi + 1 < len(grupos) else g[-1]["fin"] + 0.6
+        fin = min(g[-1]["fin"] + 0.5, sig)
+        spans = " ".join(
+            f'<span id="sb-w{gi}-{wi}" class="sb-w">{html.escape(w["texto"].rstrip("."))}</span>' for wi, w in enumerate(g)
+        )
+        marcado.append(f'    <div id="sb-g{gi}" class="sb-g"><span class="sb-t">{spans}</span></div>')
+        js.append(f'    tl.set("#sb-g{gi}", {{ opacity: 1, visibility: "visible" }}, {ini:.3f});')
+        for wi, w in enumerate(g):
+            js.append(f'    tl.set("#sb-w{gi}-{wi}", {{ color: "#ffb020" }}, {w["inicio"]:.3f});')
+            js.append(f'    tl.set("#sb-w{gi}-{wi}", {{ color: "#e9f1f5" }}, {max(w["fin"], w["inicio"] + 0.12):.3f});')
+        js.append(f'    tl.to("#sb-g{gi}", {{ opacity: 0, duration: 0.1, ease: "power2.in" }}, {fin - 0.1:.3f});')
+        js.append(f'    tl.set("#sb-g{gi}", {{ opacity: 0, visibility: "hidden" }}, {fin:.3f});')
+
+    salida = ep / "compositions" / "subtitulos.html"
+    salida.write_text(
+        f"""<template>
+  <style>
+    #root {{ position: absolute; inset: 0; pointer-events: none; }}
+    /* Franja de subtítulos: borde inferior en y=1240 (zona segura 9:16), x 140–780 */
+    .sb-g {{
+      position: absolute; left: 140px; width: 640px; bottom: 680px;
+      text-align: center; opacity: 0; visibility: hidden; overflow: visible;
+    }}
+    .sb-t {{
+      display: inline; padding: 6px 14px; line-height: 1.42;
+      background: rgba(5, 8, 11, 0.72); box-decoration-break: clone; -webkit-box-decoration-break: clone;
+      font-family: var(--font-body); font-weight: 700; font-size: 44px; color: var(--ink);
+    }}
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+{chr(10).join(marcado)}
+  </div>
+  <script>
+    const tl = gsap.timeline({{ paused: true }});
+{chr(10).join(js)}
+    window.__timelines["subtitulos"] = tl;
+  </script>
+</template>
+""",
+        encoding="utf-8",
+    )
+    print(f"OK {salida} ({len(grupos)} grupos)")
+    for g in grupos:
+        print(f"  {g[0]['inicio']:6.2f}  " + " ".join(w["texto"] for w in g))
+
+
+if __name__ == "__main__":
+    main()
