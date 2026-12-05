@@ -207,3 +207,25 @@ Las animaciones no usan segundos escritos a mano: cada escena declara
 y `tools/sincronizar.py episodios/EPNN-slug` calcula `const T = {...}`, los `data-start` /
 `data-duration` de cada escena, la duración total y el audio en `index.html`. Tras regenerar la
 voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
+
+## 8. Comandos exactos, referencias y control de versiones
+
+- **CLI HyperFrames**: `node C:/Users/USUARIO/.claude/skills/hyperframes/scripts/plugin-cli.mjs <check|snapshot|render>`
+  dentro de `episodios/EPNN-slug` (equivale a `npx hyperframes …`). Render final: `render -q delivery`.
+- **Pipeline completo** de un episodio:
+  `python tools/narracion.py guion/EPNN_narracion.txt episodios/EPNN-slug/assets/audio/narracion.mp3` → `python tools/sincronizar.py episodios/EPNN-slug --cola 1.5` →
+  `python tools/subtitulos.py episodios/EPNN-slug --sin cta` → `check --json` → `snapshot` → (aprobación) → render
+  → `ffprobe` para confirmar ≤ 180 s, 1080×1920, 30 fps, h264/aac → `renders/EPNN-post.txt` → `REVIEW.md`.
+- **Anclas**: `"palabra@n±desfase"`, donde `@n` es la n-ésima aparición (base 1) **dentro de la escena**.
+- **Maqueta común de escenas** (EP06–EP10): clases `.k-chip`, `.k-tit` (título a top 440, 72 px Oswald,
+  ≈ 18 caracteres antes de partir línea: acortar títulos), `.k-panel` / `.k-paper` (top 568, alto 340,
+  SVG 640×340; `.k-paper` = fondo papel de carta), `.k-card` (top 928). Reutilizar EP10 como plantilla.
+- **Referencias** en `referencias/` (copia única; `renders/` es solo MP4 + post.txt):
+  `FAA-Chart-Users-Guide-2026-07-09.pdf` (simbología real de cartas, regla 4A) y el
+  *Instrument Procedures Handbook* FAA-H-8083-16B. Manual base: `../curso-vuelo-instrumentos.pdf`;
+  emblema original: `../logo.jpg`.
+- **Git / GitHub**: este directorio es el repo privado
+  `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
+  entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
+  `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
+- **Estado**: EP01–EP10 renderizados y entregados. Siguiente: EP11 según [EPISODIOS.md](EPISODIOS.md).

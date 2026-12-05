@@ -1,4 +1,4 @@
-# Índice de episodios (propuesto) — Introducción y Capítulo 1
+# Índice de episodios (aprobado) — Introducción y Capítulo 1
 
 Fuente: FAA-H-8083-15B *Instrument Flying Handbook*. Orden idéntico al índice del manual.
 Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
@@ -30,7 +30,7 @@ Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
 
 Notas:
 - Las Clases de espacio aéreo y el Espacio de uso especial se dividen en dos episodios cada
-  uno para mantenerse en 60–90 s; se pueden fusionar si se prefieren videos más largos.
+  uno (decisión original de 60–90 s). Desde EP06 rige la duración natural con tope de 180 s (CLAUDE.md §2); no se fusionan episodios ya publicados.
 - Cap. 1 es 100 % normativo/cartográfico → todos los episodios usan diagramas SVG (regla 4A).
   La pantalla dividida aeronave + instrumentos (regla 4B) empieza con los capítulos de
   instrumentos y maniobras.
