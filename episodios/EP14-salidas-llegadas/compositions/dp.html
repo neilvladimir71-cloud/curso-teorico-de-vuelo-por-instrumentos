@@ -2,54 +2,41 @@
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #p-wrap { position: absolute; inset: 0; }
-    #p-p1 { top: 568px; height: 340px; }
-    #p-p2 { top: 568px; height: 340px; }
-    #p-c1 { top: 928px; border-color: var(--cyan); } #p-c1 .k-k { color: var(--cyan); }
-    #p-c2 { top: 928px; border-color: var(--green); } #p-c2 .k-k { color: var(--green); }
-    #p-c3 { top: 928px; border-color: var(--amber); } #p-c3 .k-k { color: var(--amber); }
-    #p-c4 { top: 928px; border-color: var(--magenta); } #p-c4 .k-k { color: var(--magenta); }
-    #p-c5 { top: 928px; border-color: var(--cyan); } #p-c5 .k-k { color: var(--cyan); }
-    #p-c6 { top: 928px; border-color: var(--red); } #p-c6 .k-k { color: var(--red); }
+    #p-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #p-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
   </style>
 
   <div id="root" data-composition-id="dp" data-width="1080" data-height="1920">
     <div id="p-wrap">
       <div id="p-chip" class="k-chip">PROCEDIMIENTOS DE SALIDA</div>
       <div id="p-tit" class="k-tit">ODP o SID</div>
-      <div id="p-p1" class="k-panel">
-        <svg viewBox="0 0 640 340" width="640" height="340">
-          <g id="p-odp"><rect x="30" y="40" width="270" height="200" rx="14" fill="#0b1218" stroke="var(--cyan)" stroke-width="4" />
-            <text x="165" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="44" fill="var(--cyan)">ODP</text>
-            <text x="165" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">salida por</text>
-            <text x="165" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">obstáculos</text></g>
-          <g id="p-sid"><rect x="340" y="40" width="270" height="200" rx="14" fill="#0b1218" stroke="var(--magenta)" stroke-width="4" />
-            <text x="475" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="44" fill="var(--magenta)">SID</text>
-            <text x="475" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">salida</text>
-            <text x="475" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">normalizada</text></g>
-          <g id="p-pro"><rect x="140" y="262" width="360" height="56" rx="10" fill="var(--green)" />
-            <text x="320" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">IMC · obstáculos</text></g>
-        </svg>
+      <div id="p-visor">
+      <div id="p-pg-to" class="cz-pg"><div id="p-cam-to" class="cz-cam"><img src="assets/cartas/to.png" width="2324" height="3564" alt="Carta FAA to" /><div id="p-mk1" class="cz-mk" style="left: 125.2px; top: 961.1px; width: 856.2px; height: 121.9px; border: 5.47px solid var(--amber); border-radius: 8.20px; box-shadow: 0 0 21.9px var(--amber);"></div><div id="p-mk2" class="cz-mk" style="left: 168.2px; top: 1116.0px; width: 510.1px; height: 145.8px; border: 5.47px solid var(--cyan); border-radius: 8.20px; box-shadow: 0 0 21.9px var(--cyan);"></div></div></div>
+      <div id="p-pg-nytes" class="cz-pg"><div id="p-cam-nytes" class="cz-cam"><img src="assets/cartas/nytes.png" width="2324" height="3564" alt="Carta FAA nytes" /><div id="p-mk3" class="cz-mk" style="left: 106.6px; top: 183.1px; width: 822.0px; height: 90.7px; border: 35.36px solid var(--magenta); border-radius: 53.04px; box-shadow: 0 0 141.4px var(--magenta);"></div><div id="p-mk4" class="cz-mk" style="left: 660.0px; top: 960.0px; width: 912.0px; height: 612.0px; border: 10.16px solid var(--magenta); border-radius: 15.23px; box-shadow: 0 0 40.6px var(--magenta);"></div><div id="p-mk5" class="cz-mk" style="left: 106.6px; top: 183.1px; width: 822.0px; height: 90.7px; border: 7.27px solid var(--red); border-radius: 10.90px; box-shadow: 0 0 29.1px var(--red);"></div></div></div>
+
+        <div id="p-fuente">KORL · d-TPP 2612</div>
       </div>
-      <div id="p-p2" class="k-paper">
-        <svg viewBox="0 0 640 340" width="640" height="340">
-          <text x="24" y="32" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ADA, OK</text>
-          <text x="24" y="62" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ADA MUNI (ADH)</text>
-          <text x="24" y="92" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">AMDT 3  09127 (FAA)</text>
-          <g id="p-tom"><text x="24" y="126" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">TAKE-OFF MINIMUMS: Rwy 13,</text>
-            <text x="24" y="156" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">300-1¼ or std. w/ min. climb of</text>
-            <text x="24" y="186" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">307' per NM to 1300.</text></g>
-          <g id="p-dep"><text x="24" y="220" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">DEPARTURE PROCEDURE: Rwy 17,</text>
-            <text x="24" y="250" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">climb heading 174° to 1600 before</text>
-            <text x="24" y="280" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">proceeding on course.</text></g>
-          <text x="626" y="330" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#c2410c">Fig. 1-8 · no vigente</text>
-        </svg>
-      </div>
-      <div id="p-c1" class="k-card"><span class="k-k">DOS TIPOS</span><b>ODP</b>: por obstáculos. <b>SID</b>: salida normalizada.</div>
-      <div id="p-c2" class="k-card"><span class="k-k">LOS DOS</span>Te protegen de obstáculos en IMC y <b>reducen comunicaciones y demoras</b>.</div>
-      <div id="p-c3" class="k-card"><span class="k-k">ODP REAL EN TEXTO</span>Ejemplo del manual: mínimos de despegue y <b>procedimiento de salida</b>.</div>
-      <div id="p-c4" class="k-card"><span class="k-k">RECOMENDADO</span>De noche o con mal tiempo: <b>solicita y vuela uno</b>.</div>
-      <div id="p-c5" class="k-card"><span class="k-k">ODP</span>Sin autorización si <b>no te asignan SID ni vectores</b>.</div>
-      <div id="p-c6" class="k-card"><span class="k-k">SID</span><b>Siempre</b> requiere autorización del control.</div>
+      <div id="p-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">DOS TIPOS</span><b>ODP</b>: por obstáculos. <b>SID</b>: salida normalizada.</div>
+      <div id="p-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">ODP EN TEXTO · KORL</span><b>Rwy 25</b>: rumbo 253° a 700; <b>Rwy 31</b>: 317° a 600.</div>
+      <div id="p-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">SID · NYTES TWO</span>Salida normalizada <b>en forma gráfica</b>.</div>
+      <div id="p-n4" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">LOS DOS</span>Te protegen en IMC y <b>reducen comunicaciones y demoras</b>.</div>
+      <div id="p-n5" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">TEXTO, GRÁFICA O AMBAS</span>Todos te sacan con seguridad <b>a la ruta</b>.</div>
+      <div id="p-n6" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">SID GRÁFICA · NYTES TWO</span>073° a 620 y directo a <b>NYTES</b> a 1500 o menos.</div>
+      <div id="p-n7" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">RECOMENDADO</span>De noche o con mal tiempo: <b>solicita y vuela uno</b>.</div>
+      <div id="p-n8" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">ODP</span>Sin autorización si <b>no te asignan SID ni vectores</b>.</div>
+      <div id="p-n9" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">SID</span><b>Siempre</b> requiere autorización del control.</div>
     </div>
   </div>
 
@@ -59,26 +46,45 @@
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
     tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
-    tl.fromTo("#p-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
-    tl.to("#p-p1", { opacity: 0, duration: 0.3 }, T.texto-0.3);
-    tl.fromTo("#p-p2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.texto);
-    tl.fromTo(["#p-pro"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
-    tl.fromTo("#p-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tipos);
-    tl.to("#p-c1", { opacity: 0, duration: 0.25 }, T.prot - 0.3);
-    tl.fromTo("#p-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.prot);
-    tl.to("#p-c2", { opacity: 0, duration: 0.25 }, T.texto - 0.3);
-    tl.fromTo("#p-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.texto);
-    tl.to("#p-c3", { opacity: 0, duration: 0.25 }, T.noche - 0.3);
-    tl.fromTo("#p-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.noche);
-    tl.to("#p-c4", { opacity: 0, duration: 0.25 }, T.odpsin - 0.3);
-    tl.fromTo("#p-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.odpsin);
-    tl.to("#p-c5", { opacity: 0, duration: 0.25 }, T.sidreq - 0.3);
-    tl.fromTo("#p-c6", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sidreq);
-    tl.fromTo("#p-odp", { scale: 1 }, { scale: 1.12, svgOrigin: "165 140", duration: 0.25, yoyo: true, repeat: 1 }, T.odp);
-    tl.fromTo("#p-sid", { scale: 1 }, { scale: 1.12, svgOrigin: "475 140", duration: 0.25, yoyo: true, repeat: 1 }, T.sid);
-    tl.to("#p-pro", { opacity: 1, duration: 0.35 }, T.prot);
-    tl.fromTo("#p-tom", { scale: 1 }, { scale: 1.12, svgOrigin: "200 156", duration: 0.25, yoyo: true, repeat: 1 }, T.texto+1.4);
-    tl.fromTo("#p-dep", { scale: 1 }, { scale: 1.12, svgOrigin: "220 250", duration: 0.25, yoyo: true, repeat: 1 }, T.graf+1.5);
+    tl.fromTo("#p-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#p-cam-to", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#p-pg-to", { opacity: 1 }, 0);
+    tl.set("#p-cam-nytes", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#p-pg-nytes", { opacity: 0 }, 0);
+    tl.to("#p-cam-to", { ...{"x": -74.97, "y": -601.89, "rotation": 0, "scale": 0.73143}, duration: 1.0, ease: "power2.inOut" }, T.odp-0.3-0.2);
+    tl.fromTo("#p-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.odp+0.4);
+    tl.to("#p-mk1", { opacity: 0, duration: 0.25 }, T.sid-0.3);
+    tl.fromTo("#p-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.odp+1.8);
+    tl.to("#p-mk2", { opacity: 0, duration: 0.25 }, T.sid-0.3);
+    tl.to("#p-pg-to", { opacity: 0, duration: 0.4 }, T.sid-0.4);
+    tl.to("#p-pg-nytes", { opacity: 1, duration: 0.4 }, T.sid-0.4);
+    tl.fromTo("#p-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sid+0.5);
+    tl.to("#p-mk3", { opacity: 0, duration: 0.25 }, T.graf-0.3);
+    tl.to("#p-cam-nytes", { ...{"x": -128.98, "y": -262.62, "rotation": 0, "scale": 0.39385}, duration: 1.0, ease: "power2.inOut" }, T.graf-0.2);
+    tl.fromTo("#p-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.graf+0.6);
+    tl.to("#p-mk4", { opacity: 0, duration: 0.25 }, T.sidreq-1.2);
+    tl.to("#p-cam-nytes", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.sidreq-1.15);
+    tl.to("#p-cam-nytes", { ...{"x": -33.45, "y": 81.17, "rotation": 0, "scale": 0.55054}, duration: 0.95, ease: "power2.inOut" }, T.sidreq-0.25);
+    tl.fromTo("#p-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sidreq+0.4);
+    tl.to("#p-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.tipos);
+    tl.to("#p-n1", { opacity: 0, duration: 0.2 }, T.odp-0.25);
+    tl.fromTo("#p-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.odp);
+    tl.to("#p-n2", { opacity: 0, duration: 0.2 }, T.sid-0.25);
+    tl.fromTo("#p-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sid);
+    tl.to("#p-n3", { opacity: 0, duration: 0.2 }, T.prot-0.25);
+    tl.fromTo("#p-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.prot);
+    tl.to("#p-n4", { opacity: 0, duration: 0.2 }, T.texto-0.25);
+    tl.fromTo("#p-n5", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.texto);
+    tl.to("#p-n5", { opacity: 0, duration: 0.2 }, T.graf-0.25);
+    tl.fromTo("#p-n6", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.graf);
+    tl.to("#p-n6", { opacity: 0, duration: 0.2 }, T.noche-0.25);
+    tl.fromTo("#p-n7", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.noche);
+    tl.to("#p-n7", { opacity: 0, duration: 0.2 }, T.odpsin-0.25);
+    tl.fromTo("#p-n8", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.odpsin);
+    tl.to("#p-n8", { opacity: 0, duration: 0.2 }, T.sidreq-0.25);
+    tl.fromTo("#p-n9", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sidreq);
+    tl.to("#p-fuente", { opacity: 0, duration: 0.3 }, T.odp-0.3-0.2);
     tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
     window.__timelines["dp"] = tl;
   </script>

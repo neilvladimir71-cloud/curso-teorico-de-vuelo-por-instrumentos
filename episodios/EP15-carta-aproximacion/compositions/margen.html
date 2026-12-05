@@ -2,42 +2,37 @@
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #m-wrap { position: absolute; inset: 0; }
-    #m-p1 { top: 568px; height: 340px; }
-    #m-c1 { top: 928px; border-color: var(--cyan); } #m-c1 .k-k { color: var(--cyan); }
-    #m-c2 { top: 928px; border-color: var(--amber); } #m-c2 .k-k { color: var(--amber); }
-    #m-c3 { top: 928px; border-color: var(--green); } #m-c3 .k-k { color: var(--green); }
-    #m-c4 { top: 928px; border-color: var(--red); } #m-c4 .k-k { color: var(--red); }
-    #m-c5 { top: 928px; border-color: var(--magenta); } #m-c5 .k-k { color: var(--magenta); }
+    #m-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #m-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
   </style>
 
   <div id="root" data-composition-id="margen" data-width="1080" data-height="1920">
     <div id="m-wrap">
       <div id="m-chip" class="k-chip">IDENTIFICACIÓN DEL MARGEN</div>
       <div id="m-tit" class="k-tit">El margen</div>
-      <div id="m-p1" class="k-paper">
-        <svg viewBox="0 0 640 340" width="640" height="340">
-          <rect x="0" y="0" width="640" height="340" fill="#f4efe1" />
-          <g id="m-top">
-            <text id="m-al" x="230" y="40" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">AL-18 (FAA)</text>
-            <text id="m-jul" x="626" y="40" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#c2410c">05300</text>
-            <text x="626" y="82" text-anchor="end" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="var(--chart-ink)">ILS RWY 7</text>
-            <text x="626" y="118" text-anchor="end" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">ORLANDO EXECUTIVE (ORL)</text>
-            <line x1="10" y1="134" x2="630" y2="134" stroke="var(--chart-ink)" stroke-width="3" /></g>
-          <rect x="10" y="142" width="620" height="60" fill="#ffffff" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" />
-          <text x="320" y="182" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">… carta (ejemplo de formato) …</text>
-          <g id="m-bot"><line x1="10" y1="210" x2="630" y2="210" stroke="var(--chart-ink)" stroke-width="3" />
-            <text id="m-cd" x="14" y="246" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">ORLANDO, FLORIDA</text>
-            <text id="m-am" x="14" y="282" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#c2410c">Amdt 2  15OCT26</text>
-            <text x="626" y="246" text-anchor="end" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">ILS RWY 7</text>
-            <text x="626" y="282" text-anchor="end" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">ORLANDO EXEC (ORL)</text>
-            <text id="m-co" x="320" y="326" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">28°33'N-81°20'W</text></g>
-        </svg>
+      <div id="m-visor">
+      <div id="m-pg-il7" class="cz-pg"><div id="m-cam-il7" class="cz-cam"><img src="assets/cartas/il7.png" width="2324" height="3564" alt="Carta FAA il7" /><div id="m-mk1" class="cz-mk" style="left: 84.0px; top: 162.0px; width: 2166.0px; height: 234.0px; border: 35.36px solid var(--cyan); border-radius: 53.04px; box-shadow: 0 0 141.4px var(--cyan);"></div><div id="m-mk2" class="cz-mk" style="left: 84.0px; top: 3324.0px; width: 2166.0px; height: 204.0px; border: 35.36px solid var(--cyan); border-radius: 53.04px; box-shadow: 0 0 141.4px var(--cyan);"></div><div id="m-mk3" class="cz-mk" style="left: 99.7px; top: 176.8px; width: 350.3px; height: 56.7px; border: 5.39px solid var(--amber); border-radius: 8.09px; box-shadow: 0 0 21.6px var(--amber);"></div><div id="m-mk4" class="cz-mk" style="left: 1038.2px; top: 176.8px; width: 267.8px; height: 56.7px; border: 5.08px solid var(--amber); border-radius: 7.62px; box-shadow: 0 0 20.3px var(--amber);"></div><div id="m-mk5" class="cz-mk" style="left: 2095.7px; top: 176.8px; width: 132.2px; height: 56.7px; border: 4.61px solid var(--amber); border-radius: 6.91px; box-shadow: 0 0 18.4px var(--amber);"></div><div id="m-mk6" class="cz-mk" style="left: 99.7px; top: 3392.1px; width: 370.6px; height: 56.7px; border: 5.00px solid var(--amber); border-radius: 7.50px; box-shadow: 0 0 20.0px var(--amber);"></div><div id="m-mk7" class="cz-mk" style="left: 992.9px; top: 3406.8px; width: 279.6px; height: 56.7px; border: 4.69px solid var(--amber); border-radius: 7.03px; box-shadow: 0 0 18.8px var(--amber);"></div></div></div>
+
+        <div id="m-fuente">KORL · d-TPP 2612</div>
       </div>
-      <div id="m-c1" class="k-card"><span class="k-k">MARGEN</span>Arriba y abajo identifica <b>aeropuerto y procedimiento</b>.</div>
-      <div id="m-c2" class="k-card"><span class="k-k">ORDEN EN EL TPP</span>Por <b>ciudad</b>, luego aeropuerto y estado: Orlando → <b>O</b>.</div>
-      <div id="m-c3" class="k-card"><span class="k-k">NÚMERO AL</span>Referencia FAA con la <b>autoridad que aprueba</b>.</div>
-      <div id="m-c4" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>Fecha juliana <b>arriba</b>: 05300 = día 300 de 2005.</div>
-      <div id="m-c5" class="k-card"><span class="k-k">MARGEN INFERIOR</span><b>Enmienda</b> con fecha efectiva y, al centro, <b>coordenadas</b>.</div>
+      <div id="m-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">MARGEN</span>Arriba y abajo identifica <b>aeropuerto y procedimiento</b>.</div>
+      <div id="m-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">ORDEN EN EL TPP</span>Por <b>ciudad</b>, luego aeropuerto y estado: Orlando → <b>O</b>.</div>
+      <div id="m-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">NÚMERO DE REFERENCIA</span><b>AL-305 (FAA)</b>: autoridad que lo aprueba.</div>
+      <div id="m-n4" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">ACTUALIZACIÓN · FECHA JULIANA</span>Hoy arriba: <b>26190</b> = día 190 de 2026.</div>
+      <div id="m-n5" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">MARGEN INFERIOR</span><b>Amdt 24C 07SEP23</b>: enmienda y fecha efectiva.</div>
+      <div id="m-n6" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">COORDENADAS</span>Del aeropuerto, al centro: <b>28°33′N 81°20′W</b>.</div>
     </div>
   </div>
 
@@ -47,23 +42,43 @@
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#m-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
     tl.fromTo("#m-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
-    tl.fromTo("#m-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
-    tl.fromTo(["#m-bot", "#m-co"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
-    tl.fromTo("#m-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
-    tl.to("#m-c1", { opacity: 0, duration: 0.25 }, T.las - 0.3);
-    tl.fromTo("#m-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.las);
-    tl.to("#m-c2", { opacity: 0, duration: 0.25 }, T.en - 0.3);
-    tl.fromTo("#m-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.en);
-    tl.to("#m-c3", { opacity: 0, duration: 0.25 }, T.man - 0.3);
-    tl.fromTo("#m-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.man);
-    tl.to("#m-c4", { opacity: 0, duration: 0.25 }, T.abajo - 0.3);
-    tl.fromTo("#m-c5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.abajo);
-    tl.to("#m-bot", { opacity: 1, duration: 0.35 }, T.ini+1.2);
-    tl.fromTo("#m-cd", { scale: 1 }, { scale: 1.12, svgOrigin: "120 240", duration: 0.25, yoyo: true, repeat: 1 }, T.orl);
-    tl.fromTo("#m-al", { scale: 1 }, { scale: 1.12, svgOrigin: "230 32", duration: 0.25, yoyo: true, repeat: 1 }, T.num);
-    tl.fromTo("#m-jul", { scale: 1 }, { scale: 1.12, svgOrigin: "580 32", duration: 0.25, yoyo: true, repeat: 1 }, T.cero);
-    tl.fromTo("#m-am", { scale: 1 }, { scale: 1.12, svgOrigin: "120 276", duration: 0.25, yoyo: true, repeat: 1 }, T.abajo+0.6);
-    tl.to("#m-co", { opacity: 1, duration: 0.35 }, T.coord);
+    tl.fromTo("#m-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#m-cam-il7", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#m-pg-il7", { opacity: 1 }, 0);
+    tl.fromTo("#m-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini+0.3);
+    tl.to("#m-mk1", { opacity: 0, duration: 0.25 }, T.las-0.3);
+    tl.fromTo("#m-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini+0.6);
+    tl.to("#m-mk2", { opacity: 0, duration: 0.25 }, T.las-0.3);
+    tl.to("#m-cam-il7", { ...{"x": -40.63, "y": 5.2, "rotation": 0, "scale": 0.74203}, duration: 1.0, ease: "power2.inOut" }, T.las-0.2);
+    tl.fromTo("#m-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.orl);
+    tl.to("#m-mk3", { opacity: 0, duration: 0.25 }, T.en-1.2);
+    tl.to("#m-cam-il7", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.en-1.15);
+    tl.to("#m-cam-il7", { ...{"x": -601.6, "y": 30.41, "rotation": 0, "scale": 0.78769}, duration: 0.95, ease: "power2.inOut" }, T.en-0.25);
+    tl.fromTo("#m-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.num);
+    tl.to("#m-mk4", { opacity: 0, duration: 0.25 }, T.man-1.2);
+    tl.to("#m-cam-il7", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.man-1.15);
+    tl.to("#m-cam-il7", { ...{"x": -1351.38, "y": -19.1, "rotation": 0, "scale": 0.8678}, duration: 0.95, ease: "power2.inOut" }, T.man-0.25);
+    tl.fromTo("#m-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cero);
+    tl.to("#m-mk5", { opacity: 0, duration: 0.25 }, T.abajo-1.2);
+    tl.to("#m-cam-il7", { ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313}, duration: 0.75, ease: "power2.inOut" }, T.abajo-1.15);
+    tl.to("#m-cam-il7", { ...{"x": -44.8, "y": -2506.8, "rotation": 0, "scale": 0.8}, duration: 0.95, ease: "power2.inOut" }, T.abajo-0.25);
+    tl.fromTo("#m-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.abajo+0.6);
+    tl.to("#m-mk6", { opacity: 0, duration: 0.25 }, T.coord-0.3);
+    tl.to("#m-cam-il7", { ...{"x": -704.0, "y": -2713.52, "rotation": 0, "scale": 0.85333}, duration: 1.0, ease: "power2.inOut" }, T.coord-0.2);
+    tl.fromTo("#m-mk7", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.coord+0.1);
+    tl.to("#m-mk7", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#m-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#m-n1", { opacity: 0, duration: 0.2 }, T.las-0.25);
+    tl.fromTo("#m-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.las);
+    tl.to("#m-n2", { opacity: 0, duration: 0.2 }, T.en-0.25);
+    tl.fromTo("#m-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.en);
+    tl.to("#m-n3", { opacity: 0, duration: 0.2 }, T.man-0.25);
+    tl.fromTo("#m-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.man);
+    tl.to("#m-n4", { opacity: 0, duration: 0.2 }, T.abajo-0.25);
+    tl.fromTo("#m-n5", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.abajo);
+    tl.to("#m-n5", { opacity: 0, duration: 0.2 }, T.coord-0.25);
+    tl.fromTo("#m-n6", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.coord);
+    tl.to("#m-fuente", { opacity: 0, duration: 0.3 }, T.las-0.2);
     tl.to("#m-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
     window.__timelines["margen"] = tl;
   </script>

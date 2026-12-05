@@ -58,9 +58,11 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   sustituye por dibujos sin pedirlo. `escena.montar()` la instala (`intro=True`) y
   `sincronizar.py` retrasa voz, escenas, marco y subtítulos 10 s. El tope de 180 s **incluye** la
   portada: el guion dispone de ≈ 168 s (≈ 355 palabras). EP01–EP15 se re-renderizaron con la portada el 2026-12-05 (EP06, EP09, EP11 y EP12 con recorte de muletillas en el guion para no pasar de 180 s).
-- Fotograma 0: con la portada, es su primer fotograma (la nube real). La **miniatura** se elige al
-  publicar con un fotograma del gancho (título del episodio o diagrama clave visible). Nunca negro,
-  nunca solo un logo.
+- Fotograma 0 (**desde EP03**, pedido del usuario 2026-12-05): la portada muestra desde el primer
+  fotograma un **"EP NN" grande en ámbar** (Oswald 220 px, recuadro, + "CURSO IFR") en el centro
+  (y≈700–960), visible ≈2,2 s y disuelto antes del nombre de la serie; así la cuadrícula del perfil de
+  TikTok/Reels muestra el número de cada video y no una pantalla llena de nubes iguales.
+  `tools/intro.py` lo pone solo a partir del nombre de la carpeta (EP01–EP02 ya publicados sin él).
 - Texto mínimo 28 px; títulos ≥ 72 px; máx. ~6 palabras por línea en afirmaciones.
 - **Identidad de marca flyhnd / FlyWithMe (obligatoria)**: el emblema oficial es
   `../logo.jpg` (parche circular "FLY WITH ME" con helicóptero y alas), copiado en
@@ -105,6 +107,20 @@ Cap. 1, Cap. 2, partes regulatorias):
   símbolos, tipografía, códigos y colores reales, para que el espectador se familiarice con las
   publicaciones auténticas. Se redibujan en SVG (no capturas rasterizadas) e indican la carta o
   publicación de referencia; si el dato no es vigente o es un ejemplo, se rotula como tal.
+- **Carta original con zoom (obligatorio desde la revisión de EP14–EP15, 2026-12-05)**: cuando el
+  episodio explica información **dentro** de una publicación (salidas DP/SID/ODP, STAR, cartas de
+  aproximación, descensos, Chart Supplement…), se usa la **página original** de la publicación FAA
+  (PDF oficial del d-TPP u otra publicación, renderizado en alta resolución; esto sustituye aquí al
+  redibujo SVG):
+  1. se muestra primero la **carta completa**;
+  2. **acercamiento** de cámara a la sección que nombra la voz;
+  3. al cambiar de sección, **alejamiento** a la carta completa y nuevo acercamiento a la siguiente;
+  4. las **letras o cifras** de la sección se **resaltan** (recuadro/subrayado ámbar) en el momento
+     en que la voz las menciona, sincronizadas por anclas.
+  Rotular siempre la carta (aeropuerto, procedimiento, ciclo AIRAC) y, si no está vigente, como ejemplo.
+- **Solo material de libre uso**: nada con derechos de autor. Publicaciones FAA = dominio público
+  (17 U.S.C. §105); no usar Jeppesen ni fotos/videos de terceros. Música y SFX solo del catálogo
+  HeyGen, Pixabay o grabados por el usuario; anotar la fuente en `REVIEW.md`.
 
 **B) Episodios de maniobras o instrumentos de vuelo** (Cap. 4 en adelante: instrumentos,
 actitud, virajes, ascensos, aproximaciones, recuperaciones):
@@ -231,6 +247,13 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
 - **Maqueta común de escenas** (EP06–EP10): clases `.k-chip`, `.k-tit` (título a top 440, 72 px Oswald,
   ≈ 18 caracteres antes de partir línea: acortar títulos), `.k-panel` / `.k-paper` (top 568, alto 340,
   SVG 640×340; `.k-paper` = fondo papel de carta), `.k-card` (top 928). Reutilizar EP10 como plantilla. Desde EP12 las escenas se generan con `tools/escena.py` (ver `episodios/EP14-salidas-llegadas/build.py`).
+- **Escenas de carta original** (regla 4A): `tools/carta.py` → `Pagina(EP, clave, pdf, pagina)` renderiza la
+  página PDF a `assets/cartas/clave.png` (6 px/pt) y ubica texto con `.caja("texto", n=, clip=)`;
+  `carta(id, pfx, chip, tit, ANCLAS, tomas=[Toma(t, pagina, region_pt, rot=0|±90, marcas=[(t, caja, color)], directo=)],
+  notas=[(t, color, CLAVE, html)], fuente="KORL · d-TPP 2612", paneles=[...])`. Visor 640×420 en y 528, nota en y 958
+  (máx. 3 líneas para no tocar los subtítulos). Dos tomas con zoom seguidas pasan solas por la carta completa.
+  Ejemplos: `episodios/EP14-salidas-llegadas/build.py` y `EP15-carta-aproximacion/build.py`. Las cartas descargadas
+  del d-TPP viven en `referencias/cartas-AAAA/` (ciclo) y se renderizan por episodio.
 - **Referencias** en `referencias/` (copia única; `renders/` es solo MP4 + post.txt):
   `FAA-Chart-Users-Guide-2026-07-09.pdf` (simbología real de cartas, regla 4A) y el
   *Instrument Procedures Handbook* FAA-H-8083-16B. Manual base: `../curso-vuelo-instrumentos.pdf`;

@@ -2,40 +2,37 @@
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s-wrap { position: absolute; inset: 0; }
-    #s-p1 { top: 568px; height: 340px; }
-    #s-c1 { top: 928px; border-color: var(--magenta); } #s-c1 .k-k { color: var(--magenta); }
-    #s-c2 { top: 928px; border-color: var(--red); } #s-c2 .k-k { color: var(--red); }
-    #s-c3 { top: 928px; border-color: var(--amber); } #s-c3 .k-k { color: var(--amber); }
-    #s-c4 { top: 928px; border-color: var(--cyan); } #s-c4 .k-k { color: var(--cyan); }
+    #s-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #s-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
   </style>
 
   <div id="root" data-composition-id="star" data-width="1080" data-height="1920">
     <div id="s-wrap">
       <div id="s-chip" class="k-chip">LLEGADAS NORMALIZADAS</div>
       <div id="s-tit" class="k-tit">La STAR</div>
-      <div id="s-p1" class="k-paper">
-        <svg viewBox="0 0 640 340" width="640" height="340">
-          <path id="s-r1" d="M90 60 L330 190" stroke="var(--chart-ink)" stroke-width="4" fill="none" />
-          <path id="s-r2" d="M90 280 L330 190" stroke="var(--chart-ink)" stroke-width="4" fill="none" />
-          <path id="s-r3" d="M330 190 L560 190" stroke="var(--magenta)" stroke-width="6" fill="none" />
-          <polygon points="90,46 103,69 77,69" fill="var(--chart-ink)" /><text x="90" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">BAKER</text>
-          <polygon points="90,266 103,289 77,289" fill="var(--chart-ink)" /><text x="90" y="322" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">DELTA</text>
-          <polygon points="330,176 343,199 317,199" fill="var(--chart-ink)" /><text x="330" y="234" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">MARIO</text>
-          <g id="s-iaf"><circle cx="560" cy="190" r="20" fill="none" stroke="var(--magenta)" stroke-width="5" />
-            <text x="560" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">IAF</text></g>
-          <text x="160" y="160" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">070°</text>
-          <text x="160" y="240" font-family="Inter, sans-serif" font-size="28" fill="var(--chart-ink)">120°</text>
-          <text x="400" y="230" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--chart-ink)">090°</text>
-          <g id="s-fp"><rect x="300" y="250" width="330" height="80" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
-            <text x="314" y="282" font-family="Inter, sans-serif" font-size="28" fill="#5b5b57">Remarks:</text>
-            <text x="314" y="318" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#c2410c">NO STAR</text></g>
-          <text x="626" y="36" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#5b5b57">Esquema</text>
-        </svg>
+      <div id="s-visor">
+      <div id="s-pg-minee" class="cz-pg"><div id="s-cam-minee" class="cz-cam"><img src="assets/cartas/minee.png" width="2324" height="3564" alt="Carta FAA minee" /><div id="s-mk1" class="cz-mk" style="left: 94.6px; top: 172.4px; width: 748.9px; height: 99.9px; border: 35.36px solid var(--magenta); border-radius: 53.04px; box-shadow: 0 0 141.4px var(--magenta);"></div><div id="s-mk2" class="cz-mk" style="left: 954.4px; top: 690.9px; width: 65.3px; height: 162.3px; border: 8.93px solid var(--magenta); border-radius: 13.39px; box-shadow: 0 0 35.7px var(--magenta);"></div><div id="s-mk3" class="cz-mk" style="left: 269.6px; top: 884.6px; width: 143.0px; height: 260.0px; border: 8.93px solid var(--amber); border-radius: 13.39px; box-shadow: 0 0 35.7px var(--amber);"></div></div></div>
+      <div id="s-pg-minee2" class="cz-pg"><div id="s-cam-minee2" class="cz-cam"><img src="assets/cartas/minee2.png" width="2324" height="3564" alt="Carta FAA minee2" /><div id="s-mk4" class="cz-mk" style="left: 229.4px; top: 655.6px; width: 1899.0px; height: 584.2px; border: 13.36px solid var(--amber); border-radius: 20.04px; box-shadow: 0 0 53.4px var(--amber);"></div></div></div>
+
+        <div id="s-fuente">KORL · d-TPP 2612</div>
       </div>
-      <div id="s-c1" class="k-card"><span class="k-k">STAR</span>De la <b>estructura en ruta</b> a un fijo del área terminal.</div>
-      <div id="s-c2" class="k-card"><span class="k-k">SIN LA CARTA</span>Escribe <b>NO STAR</b> en el plan de vuelo.</div>
-      <div id="s-c3" class="k-card"><span class="k-k">AUN ASÍ</span>El ATC puede darte esa ruta y pedirte <b>copiar todo el texto</b>.</div>
-      <div id="s-c4" class="k-card"><span class="k-k">EN EL TPP</span>En <b>orden alfabético</b>, al principio de cada cuadernillo.</div>
+      <div id="s-n1" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">STAR · MINEE SIX</span>De la <b>estructura en ruta</b> a un fijo del área terminal.</div>
+      <div id="s-n2" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">FIN DE LA STAR</span>UNITY → <b>ORL VORTAC</b>: desde aquí, la aproximación.</div>
+      <div id="s-n3" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">SIN LA CARTA</span>Escribe <b>NO STAR</b> en el plan de vuelo.</div>
+      <div id="s-n4" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">AUN ASÍ</span>El ATC puede darte la ruta y pedirte <b>copiar el texto</b>.</div>
+      <div id="s-n5" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">EN EL TPP</span>En <b>orden alfabético</b>, al principio de cada cuadernillo.</div>
     </div>
   </div>
 
@@ -45,20 +42,36 @@
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#s-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
     tl.fromTo("#s-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
-    tl.fromTo("#s-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
-    tl.fromTo(["#s-iaf", "#s-fp"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
-    tl.fromTo("#s-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.star);
-    tl.to("#s-c1", { opacity: 0, duration: 0.25 }, T.esc - 0.3);
-    tl.fromTo("#s-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.esc);
-    tl.to("#s-c2", { opacity: 0, duration: 0.25 }, T.ocu - 0.3);
-    tl.fromTo("#s-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ocu);
-    tl.to("#s-c3", { opacity: 0, duration: 0.25 }, T.alf - 0.3);
-    tl.fromTo("#s-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.alf);
-    tl.fromTo("#s-r3", { scale: 1 }, { scale: 1.12, svgOrigin: "445 190", duration: 0.25, yoyo: true, repeat: 1 }, T.star+0.6);
-    tl.to("#s-iaf", { opacity: 1, duration: 0.35 }, T.fijo);
-    tl.fromTo("#s-iaf", { scale: 1 }, { scale: 1.12, svgOrigin: "560 190", duration: 0.25, yoyo: true, repeat: 1 }, T.fijo+0.8);
-    tl.to("#s-fp", { opacity: 1, duration: 0.35 }, T.esc);
-    tl.fromTo("#s-fp", { scale: 1 }, { scale: 1.12, svgOrigin: "465 290", duration: 0.25, yoyo: true, repeat: 1 }, T.esc+0.8);
+    tl.fromTo("#s-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#s-cam-minee", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#s-pg-minee", { opacity: 1 }, 0);
+    tl.set("#s-cam-minee2", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#s-pg-minee2", { opacity: 0 }, 0);
+    tl.fromTo("#s-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 0.6);
+    tl.to("#s-mk1", { opacity: 0, duration: 0.25 }, T.star-0.3);
+    tl.to("#s-cam-minee", { ...{"x": 654.5, "y": -7.37, "rotation": 90, "scale": 0.18771}, duration: 1.0, ease: "power2.inOut" }, T.star-0.2);
+    tl.to("#s-cam-minee", { ...{"x": 627.2, "y": 9.67, "rotation": 90, "scale": 0.17239}, duration: 0.75, ease: "power2.inOut" }, T.fijo-1.15);
+    tl.to("#s-cam-minee", { ...{"x": 717.82, "y": -88.37, "rotation": 90, "scale": 0.448}, duration: 0.95, ease: "power2.inOut" }, T.fijo-0.25);
+    tl.fromTo("#s-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fijo+0.6);
+    tl.to("#s-mk2", { opacity: 0, duration: 0.25 }, T.esc-0.3);
+    tl.fromTo("#s-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fijo+1.2);
+    tl.to("#s-mk3", { opacity: 0, duration: 0.25 }, T.esc-0.3);
+    tl.to("#s-cam-minee", { ...{"x": 627.2, "y": 9.67, "rotation": 90, "scale": 0.17239}, duration: 1.0, ease: "power2.inOut" }, T.esc-0.2);
+    tl.to("#s-pg-minee", { opacity: 0, duration: 0.4 }, T.cop-0.4);
+    tl.to("#s-pg-minee2", { opacity: 1, duration: 0.4 }, T.cop-0.4);
+    tl.to("#s-cam-minee2", { ...{"x": -41.09, "y": -39.71, "rotation": 0, "scale": 0.29942}, duration: 1.0, ease: "power2.inOut" }, T.cop);
+    tl.fromTo("#s-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cop+0.6);
+    tl.to("#s-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#s-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.star);
+    tl.to("#s-n1", { opacity: 0, duration: 0.2 }, T.fijo-0.25);
+    tl.fromTo("#s-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.fijo);
+    tl.to("#s-n2", { opacity: 0, duration: 0.2 }, T.esc-0.25);
+    tl.fromTo("#s-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.esc);
+    tl.to("#s-n3", { opacity: 0, duration: 0.2 }, T.ocu-0.25);
+    tl.fromTo("#s-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ocu);
+    tl.to("#s-n4", { opacity: 0, duration: 0.2 }, T.alf-0.25);
+    tl.fromTo("#s-n5", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.alf);
+    tl.to("#s-fuente", { opacity: 0, duration: 0.3 }, T.star-0.2);
     tl.to("#s-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
     window.__timelines["star"] = tl;
   </script>

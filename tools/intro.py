@@ -34,7 +34,8 @@ POR = "POR"  # firma antes del escudo ("BY" si se prefiere en inglés)
 ARCHIVOS = [NUBE[0], CABINA[0]] + [x[1] for x in SONIDOS]
 
 
-def html():
+def html(ep=None):
+    """ep: número de episodio ('03'…) que se ve desde el fotograma 0 (portada de la cuadrícula de TikTok/Reels)."""
     def letras(txt, cls):
         return "".join(f'<span class="{cls}">{ch if ch != " " else "&nbsp;"}</span>' for ch in txt)
 
@@ -45,6 +46,9 @@ def html():
 
     audio = "\n    ".join(f'<audio id="{i}" class="clip" src="assets/intro/{f}" data-start="{t}" data-volume="{v}" data-track-index="{n}"></audio>'
                            for n, (i, f, t, v) in enumerate(SONIDOS, start=1))
+    epdiv = (f'<div id="i-ep"><div id="i-ep-n">EP {ep}</div><div id="i-ep-s">CURSO IFR</div></div>' if ep else "")
+    # visible desde el fotograma 0 (miniatura del perfil); se disuelve antes de que llegue el nombre de la serie
+    epjs = ('    tl.to("#i-ep", { opacity: 0, scale: 1.25, duration: 0.8, ease: "power2.in" }, 2.2);\n' if ep else "")
     return f"""<template>
   <style>
     #root {{ position: absolute; inset: 0; overflow: hidden; background: var(--ground); }}
@@ -64,6 +68,12 @@ def html():
       text-transform: uppercase; color: var(--ink); text-shadow: 0 4px 20px rgba(5, 8, 11, 0.85); }}
     .i-l {{ display: inline-block; }}
     #i-linea {{ width: 320px; height: 8px; margin: 22px auto 0; background: var(--amber); }}
+    #i-ep {{ position: absolute; z-index: 3; left: 190px; top: 700px; width: 700px; text-align: center; }}
+    #i-ep-n {{ display: inline-block; padding: 6px 40px 2px; border: 8px solid var(--amber); border-radius: 18px;
+      background: rgba(5, 8, 11, 0.72); font-family: var(--font-display); font-weight: 700; font-size: 220px; line-height: 1;
+      color: var(--amber); letter-spacing: 0.02em; }}
+    #i-ep-s {{ margin-top: 18px; font-family: var(--font-mono); font-weight: 700; font-size: 44px; letter-spacing: 0.18em; color: var(--ink);
+      text-shadow: 0 2px 12px rgba(5, 8, 11, 0.9); }}
   </style>
 
   <div id="root" data-composition-id="intro" data-width="1080" data-height="1920">
@@ -77,12 +87,13 @@ def html():
       <div id="i-nombre">Vuelo por<br />Instrumentos</div>
       <div id="i-linea"></div>
     </div>
+    {epdiv}
     {audio}
   </div>
 
   <script>
     const tl = gsap.timeline({{ paused: true }});
-    // 0–5.4 s: dentro de la nube, que se abre sobre la costa (video real)
+{epjs}    // 0–5.4 s: dentro de la nube, que se abre sobre la costa (video real)
     // 3.4–5.0 s: a medida que sale, el nombre de la serie se acerca desde el fondo hasta verse en grande
     tl.fromTo("#i-titulo", {{ opacity: 0, scale: 0.12 }}, {{ opacity: 1, scale: 1, duration: 1.6, ease: "power2.out" }}, 3.4);
     tl.fromTo("#i-velo", {{ opacity: 0 }}, {{ opacity: 1, duration: 1.0 }}, 3.8);
@@ -110,7 +121,10 @@ def instalar(ep_dir):
     (ep / "assets" / "intro").mkdir(parents=True, exist_ok=True)
     for f in ARCHIVOS:
         shutil.copy(MEDIA / f, ep / "assets" / "intro" / f)
-    (ep / "compositions" / "intro.html").write_text(html(), encoding="utf-8")
+    num = re.match(r"EP(\d+)", ep.name)
+    # EP01 y EP02 ya se publicaron sin número; desde EP03 el número se ve en el fotograma 0
+    n = num.group(1) if num and int(num.group(1)) >= 3 else None
+    (ep / "compositions" / "intro.html").write_text(html(n), encoding="utf-8")
     idx = ep / "index.html"
     s = idx.read_text(encoding="utf-8")
     if 'id="intro"' not in s:

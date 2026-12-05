@@ -12,3 +12,11 @@
 ## Portada de la serie (2026-12-05)
 
 Re-render con la portada de 10 s (`tools/intro.py`, video real de cabina + POR + escudo FlyWithMe). Voz, escenas, marco y subtítulos retrasados 10 s con `sincronizar.py`. Duración final: 175.60 s · 1080×1920 · 30 fps · h264/aac. `check --json` sin errores.
+
+## Número de episodio en el fotograma 0 (2026-12-05)
+
+La portada muestra "EP 15" grande desde el primer fotograma (≈2,2 s) para que la cuadrícula del perfil de TikTok/Reels distinga cada video. Re-render entregado.
+
+## Carta original con zoom (2026-12-05)
+
+Escenas centrales rehechas con `tools/carta.py` sobre las páginas oficiales del d-TPP ciclo 2612 de Orlando Executive (KORL), dominio público FAA (17 U.S.C. §105), en `referencias/cartas-2612/`: ILS or LOC RWY 7, NYTES TWO (RNAV) DP, MINEE SIX ARRIVAL (+ continuación) y TAKEOFF MINIMUMS SE-3 pág. L28. Carta completa → acercamiento a la sección → alejamiento → nueva sección; recuadros ámbar sincronizados con la voz. Voz sin cambios. `check --json` sin errores; snapshots revisados.

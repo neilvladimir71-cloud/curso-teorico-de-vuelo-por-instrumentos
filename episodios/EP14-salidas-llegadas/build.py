@@ -2,6 +2,7 @@
 import sys
 sys.path.insert(0, "tools")
 from escena import contenido, gancho, cierre, montar
+from carta import Pagina, Toma, carta
 
 EP = "episodios/EP14-salidas-llegadas"
 INK = 'fill="var(--chart-ink)"'
@@ -32,130 +33,120 @@ escenas.append(gancho(
     steps=[("pulse", "#g-ruta", "T.obs", "380 170")],
 ))
 
-escenas.append(contenido(
-    "tpp", "t", "TERMINAL PROCEDURES", "El cuadernillo TPP",
+RAIZ = "referencias/cartas-2612/"
+IL7 = Pagina(EP, "il7", RAIZ + "KORL-00305il7.pdf")
+NY = Pagina(EP, "nytes", RAIZ + "KORL-00305nytes.pdf")
+MN = Pagina(EP, "minee", RAIZ + "KORL-00571minee.pdf")
+MC = Pagina(EP, "minee2", RAIZ + "KORL-00571minee_c.pdf")
+TO = Pagina(EP, "to", RAIZ + "KORL-se3to.pdf", pagina=27)
+FTE = "KORL · d-TPP 2612"
+
+# 1) TPP: el volumen regional (SE-3) y lo que trae
+escenas.append(carta(
+    "tpp", "t", "TERMINAL PROCEDURES", "El TPP",
     {"ruta": "ruta-0.2", "pub": "publicación-0.1", "cuad": "cuadernillos-0.1", "apr": "aproximaciones-0.1",
      "lleg": "llegadas-0.1", "sal": "salida-0.1", "diag": "diagramas-0.1"},
-    [{"svg": f"""          <rect x="44" y="24" width="250" height="296" fill="#1d4e6b" stroke="var(--chart-ink)" stroke-width="3" />
-          <text x="169" y="76" text-anchor="middle" {F} font-weight="700" font-size="28" fill="#ffffff">U.S. TERMINAL</text>
-          <text x="169" y="110" text-anchor="middle" {F} font-weight="700" font-size="28" fill="#ffffff">PROCEDURES</text>
-          <rect x="84" y="140" width="170" height="60" fill="#ffffff" />
-          <text x="169" y="182" text-anchor="middle" {M} font-size="34" {INK}>SC-3</text>
-          <text x="169" y="250" text-anchor="middle" {F} font-size="28" fill="#ffffff">Volumen</text>
-          <text x="169" y="284" text-anchor="middle" {F} font-size="28" fill="#ffffff">regional</text>
-          <g id="t-a"><rect x="330" y="24" width="290" height="50" rx="8" fill="var(--green)" /><text x="346" y="58" {M} font-size="28" fill="#05080b">IAP · aproxim.</text></g>
-          <g id="t-s"><rect x="330" y="86" width="290" height="50" rx="8" fill="var(--magenta)" /><text x="346" y="120" {M} font-size="28" fill="#ffffff">STAR · llegadas</text></g>
-          <g id="t-d"><rect x="330" y="148" width="290" height="50" rx="8" fill="var(--cyan)" /><text x="346" y="182" {M} font-size="28" fill="#05080b">DP · salidas</text></g>
-          <g id="t-g"><rect x="330" y="210" width="290" height="50" rx="8" fill="var(--amber)" /><text x="346" y="244" {M} font-size="28" fill="#05080b">APD · diagramas</text></g>
-          <text x="626" y="312" text-anchor="end" {M} font-size="28" fill="#c2410c">ACTUALIZ.: FAA AIS</text>"""}],
-    [("EN RUTA → TERMINAL", "cyan", "Cerca del aeropuerto te guía el <b>TPP</b>.", "T.ruta"),
-     ("ACTUALIZACIÓN", "red", "Lo edita hoy la <b>FAA AIS</b> (antes AeroNav Products).", "T.pub"),
-     ("TPP · CUADERNILLOS", "amber", "Uno por región, con <b>todos los procedimientos</b>.", "T.cuad")],
-    ocultos=["#t-a", "#t-s", "#t-d", "#t-g"],
-    steps=[("show", "#t-a", "T.apr"), ("show", "#t-s", "T.lleg"), ("show", "#t-d", "T.sal"), ("show", "#t-g", "T.diag")],
+    [Toma("0", IL7),
+     Toma("T.cuad", IL7, (3, 228, 15, 398), rot=-90, marcas=[("T.cuad+0.8", IL7.une(IL7.caja("SE-3"), IL7.caja("24 DEC 2026")))]),
+     Toma("T.apr", IL7),
+     Toma("T.lleg", MN),
+     Toma("T.sal", NY),
+     Toma("T.diag", IL7, (256, 357, 376, 492))],
+    [("T.ruta", "cyan", "EN RUTA → TERMINAL", "Cerca del aeropuerto te guía el <b>TPP</b>."),
+     ("T.pub", "red", "ACTUALIZACIÓN", "Lo edita hoy la <b>FAA AIS</b> (antes AeroNav Products)."),
+     ("T.cuad", "amber", "UN CUADERNILLO POR REGIÓN", "<b>SE-3</b>: sureste, vigente 26 NOV – 24 DIC 2026."),
+     ("T.apr", "green", "APROXIMACIONES (IAP)", "ILS or LOC RWY 7 · Orlando Executive."),
+     ("T.lleg", "magenta", "LLEGADAS (STAR)", "<b>MINEE SIX</b> ARRIVAL."),
+     ("T.sal", "cyan", "SALIDAS (DP)", "<b>NYTES TWO</b> DEPARTURE (RNAV)."),
+     ("T.diag", "amber", "DIAGRAMAS DE AEROPUERTO", "Aquí, el croquis de la IAP; el TPP trae <b>uno completo</b>.")],
+    fuente=FTE,
 ))
 
-escenas.append(contenido(
+# 2) ODP (texto, mínimos de despegue) y SID (gráfica)
+ODP = (20, 158, 160, 212)
+escenas.append(carta(
     "dp", "p", "PROCEDIMIENTOS DE SALIDA", "ODP o SID",
     {"tipos": "tipos-0.1", "odp": "obstáculos@1-0.1", "sid": "sid@1-0.1", "prot": "protegen-0.1", "texto": "texto-0.1",
      "graf": "gráfica-0.1", "noche": "noche-0.3", "odpsin": "un@1-0.1", "sidreq": "pero-0.1"},
-    [{"kind": "panel", "fin": "T.texto-0.3", "svg": f"""          <g id="p-odp"><rect x="30" y="40" width="270" height="200" rx="14" fill="#0b1218" stroke="var(--cyan)" stroke-width="4" />
-            <text x="165" y="110" text-anchor="middle" {M} font-size="44" fill="var(--cyan)">ODP</text>
-            <text x="165" y="160" text-anchor="middle" {F} font-size="28" fill="#e9eef2">salida por</text>
-            <text x="165" y="196" text-anchor="middle" {F} font-size="28" fill="#e9eef2">obstáculos</text></g>
-          <g id="p-sid"><rect x="340" y="40" width="270" height="200" rx="14" fill="#0b1218" stroke="var(--magenta)" stroke-width="4" />
-            <text x="475" y="110" text-anchor="middle" {M} font-size="44" fill="var(--magenta)">SID</text>
-            <text x="475" y="160" text-anchor="middle" {F} font-size="28" fill="#e9eef2">salida</text>
-            <text x="475" y="196" text-anchor="middle" {F} font-size="28" fill="#e9eef2">normalizada</text></g>
-          <g id="p-pro"><rect x="140" y="262" width="360" height="56" rx="10" fill="var(--green)" />
-            <text x="320" y="300" text-anchor="middle" {M} font-size="28" fill="#05080b">IMC · obstáculos</text></g>"""},
-     {"t": "T.texto", "svg": f"""          <text x="24" y="32" {M} font-size="28" {INK}>ADA, OK</text>
-          <text x="24" y="62" {M} font-size="28" {INK}>ADA MUNI (ADH)</text>
-          <text x="24" y="92" {F} font-size="28" {GRIS}>AMDT 3  09127 (FAA)</text>
-          <g id="p-tom"><text x="24" y="126" {F} font-weight="700" font-size="28" {INK}>TAKE-OFF MINIMUMS: Rwy 13,</text>
-            <text x="24" y="156" {F} font-size="28" {INK}>300-1¼ or std. w/ min. climb of</text>
-            <text x="24" y="186" {F} font-size="28" {INK}>307' per NM to 1300.</text></g>
-          <g id="p-dep"><text x="24" y="220" {F} font-weight="700" font-size="28" {INK}>DEPARTURE PROCEDURE: Rwy 17,</text>
-            <text x="24" y="250" {F} font-size="28" {INK}>climb heading 174° to 1600 before</text>
-            <text x="24" y="280" {F} font-size="28" {INK}>proceeding on course.</text></g>
-          <text x="626" y="330" text-anchor="end" {M} font-size="28" fill="#c2410c">Fig. 1-8 · no vigente</text>"""}],
-    [("DOS TIPOS", "cyan", "<b>ODP</b>: por obstáculos. <b>SID</b>: salida normalizada.", "T.tipos"),
-     ("LOS DOS", "green", "Te protegen de obstáculos en IMC y <b>reducen comunicaciones y demoras</b>.", "T.prot"),
-     ("ODP REAL EN TEXTO", "amber", "Ejemplo del manual: mínimos de despegue y <b>procedimiento de salida</b>.", "T.texto"),
-     ("RECOMENDADO", "magenta", "De noche o con mal tiempo: <b>solicita y vuela uno</b>.", "T.noche"),
-     ("ODP", "cyan", "Sin autorización si <b>no te asignan SID ni vectores</b>.", "T.odpsin"),
-     ("SID", "red", "<b>Siempre</b> requiere autorización del control.", "T.sidreq")],
-    ocultos=["#p-pro"],
-    steps=[("pulse", "#p-odp", "T.odp", "165 140"), ("pulse", "#p-sid", "T.sid", "475 140"), ("show", "#p-pro", "T.prot"),
-           ("pulse", "#p-tom", "T.texto+1.4", "200 156"), ("pulse", "#p-dep", "T.graf+1.5", "220 250")],
+    [Toma("0", TO),
+     Toma("T.odp-0.3", TO, ODP, marcas=[("T.odp+0.4", TO.une(TO.caja("ORLANDO EXEC (ORL)"), TO.caja("TAKEOFF MINIMUMS AND (OBSTACLE)"))),
+                                       ("T.odp+1.8", TO.une(TO.caja("DEPARTURE PROCEDURE:"), TO.caja("climb heading 317")), "cyan")]),
+     Toma("T.sid", NY, marcas=[("T.sid+0.5", NY.caja("NYTES TWO DEPARTURE"), "magenta")]),
+     Toma("T.graf", NY, (60, 130, 320, 270), marcas=[("T.graf+0.6", (110, 160, 262, 262), "magenta")]),
+     Toma("T.sidreq", NY, (14, 28, 200, 50), marcas=[("T.sidreq+0.4", NY.caja("NYTES TWO DEPARTURE"), "red")])],
+    [("T.tipos", "cyan", "DOS TIPOS", "<b>ODP</b>: por obstáculos. <b>SID</b>: salida normalizada."),
+     ("T.odp", "amber", "ODP EN TEXTO · KORL", "<b>Rwy 25</b>: rumbo 253° a 700; <b>Rwy 31</b>: 317° a 600."),
+     ("T.sid", "magenta", "SID · NYTES TWO", "Salida normalizada <b>en forma gráfica</b>."),
+     ("T.prot", "green", "LOS DOS", "Te protegen en IMC y <b>reducen comunicaciones y demoras</b>."),
+     ("T.texto", "amber", "TEXTO, GRÁFICA O AMBAS", "Todos te sacan con seguridad <b>a la ruta</b>."),
+     ("T.graf", "magenta", "SID GRÁFICA · NYTES TWO", "073° a 620 y directo a <b>NYTES</b> a 1500 o menos."),
+     ("T.noche", "magenta", "RECOMENDADO", "De noche o con mal tiempo: <b>solicita y vuela uno</b>."),
+     ("T.odpsin", "cyan", "ODP", "Sin autorización si <b>no te asignan SID ni vectores</b>."),
+     ("T.sidreq", "red", "SID", "<b>Siempre</b> requiere autorización del control.")],
+    fuente=FTE,
 ))
 
-escenas.append(contenido(
-    "margen", "m", "FRANQUEAMIENTO", "Tres condiciones",
-    {"ini": "garantizan-0.3", "cruz": "cruzas-0.1", "subes": "subes-0.1", "asc": "asciendes-0.1", "grad": "gradiente@1-0.1",
-     "si": "si@2-0.1", "vect": "vectores-0.1", "los": "los-0.1", "sid": "sid-0.1"},
-    [{"kind": "panel", "fin": "T.los-0.3", "svg": f"""          <defs><linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2a44" /><stop offset="1" stop-color="#173b55" /></linearGradient></defs>
+# 3) Tres condiciones (diagrama) → gradiente mayor publicado (SID real) → dónde están los ODP (TPP real)
+DIAG = """<svg viewBox="0 0 640 340" width="640" height="420" preserveAspectRatio="xMidYMid meet">          <defs><linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2a44" /><stop offset="1" stop-color="#173b55" /></linearGradient></defs>
           <rect x="0" y="0" width="640" height="340" fill="url(#m-sky)" />
           <rect x="0" y="290" width="640" height="50" fill="#3f5a2a" />
           <rect x="20" y="284" width="190" height="12" fill="#2a2f33" />
-          <text x="115" y="328" text-anchor="middle" {F} font-size="28" fill="#e9eef2">pista</text>
+          <text x="115" y="328" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#e9eef2">pista</text>
           <path id="m-ruta" d="M90 286 L210 266 L600 40" stroke="var(--magenta)" stroke-width="6" fill="none" />
           <g id="m-35"><line x1="210" y1="266" x2="210" y2="290" stroke="var(--amber)" stroke-width="4" />
-            <text x="222" y="256" {M} font-size="28" fill="var(--amber)">35 ft</text></g>
+            <text x="222" y="256" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">35 ft</text></g>
           <g id="m-400"><line x1="0" y1="170" x2="640" y2="170" stroke="var(--cyan)" stroke-width="3" stroke-dasharray="10 8" />
-            <text x="20" y="160" {M} font-size="28" fill="var(--cyan)">400 ft</text>
+            <text x="20" y="160" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">400 ft</text>
             <path d="M376 170 Q410 120 470 130" stroke="var(--green)" stroke-width="5" fill="none" />
             <polygon points="470,116 492,132 466,144" fill="var(--green)" /></g>
           <g id="m-200"><path d="M420 200 H540 V130" stroke="var(--amber)" stroke-width="3" fill="none" />
-            <text x="548" y="226" text-anchor="middle" {M} font-size="28" fill="var(--amber)">200 ft/NM</text></g>
+            <text x="548" y="226" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">200 ft/NM</text></g>
           <g id="m-vec"><rect x="20" y="20" width="270" height="52" rx="10" fill="var(--red)" />
-            <text x="155" y="56" text-anchor="middle" {M} font-size="28" fill="#ffffff">VECTORES ATC</text></g>"""},
-     {"t": "T.los", "svg": f"""          <rect x="30" y="24" width="580" height="60" fill="#1d4e6b" />
-          <text x="320" y="64" text-anchor="middle" {F} font-weight="700" font-size="28" fill="#ffffff">TPP · SECCIONES</text>
-          <g id="m-sec1"><rect x="30" y="104" width="580" height="90" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
-            <text x="48" y="142" {F} font-weight="700" font-size="28" {INK}>TAKE-OFF MINIMUMS &amp; (O) DP</text>
-            <text x="48" y="178" {F} font-size="28" fill="var(--cyan)">→ ODP en texto</text></g>
-          <g id="m-sec2"><rect x="30" y="212" width="580" height="90" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
-            <text x="48" y="250" {F} font-weight="700" font-size="28" {INK}>Aeropuerto: IAP… y luego</text>
-            <text x="48" y="286" {F} font-size="28" fill="var(--magenta)">→ las SID</text></g>"""}],
-    [("TRES CONDICIONES", "cyan", "Si las cumples, tienes <b>franqueamiento de obstáculos</b>.", "T.ini"),
-     ("1 · FIN DE PISTA", "amber", "La cruzas a <b>35 ft AGL</b> como mínimo.", "T.cruz"),
-     ("2 · ANTES DE VIRAR", "amber", "Subes hasta <b>400 ft</b> sobre la elevación del aeropuerto.", "T.subes"),
-     ("3 · GRADIENTE", "amber", "Mínimo <b>200 ft/NM</b> hasta la altitud asignada, salvo que se exija más.", "T.asc"),
-     ("CON VECTORES", "red", "Ese gradiente <b>se sigue exigiendo</b>.", "T.si"),
-     ("DÓNDE ESTÁN", "green", "ODP: en <b>mínimos de despegue</b>. SID: tras las aproximaciones.", "T.los")],
-    ocultos=["#m-ruta", "#m-35", "#m-400", "#m-200", "#m-vec", "#m-sec2"],
-    steps=[("show", "#m-ruta", "T.ini"), ("show", "#m-35", "T.cruz"), ("pulse", "#m-35", "T.cruz+1.6", "240 256"),
-           ("show", "#m-400", "T.subes"), ("show", "#m-200", "T.asc"), ("pulse", "#m-200", "T.asc+1.0", "500 200"),
-           ("show", "#m-vec", "T.vect"), ("show", "#m-sec2", "T.sid")],
+            <text x="155" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">VECTORES ATC</text></g></svg>"""
+escenas.append(carta(
+    "margen", "m", "FRANQUEAMIENTO", "Tres condiciones",
+    {"ini": "garantizan-0.3", "cruz": "cruzas-0.1", "subes": "subes-0.1", "asc": "asciendes-0.1", "grad": "gradiente@1-0.1",
+     "si": "si@2-0.1", "vect": "vectores-0.1", "los": "los-0.1", "sid": "sid-0.1"},
+    [Toma("0", NY),
+     Toma("T.grad-0.4", NY, (40, 396, 260, 424), marcas=[("T.grad+0.5", NY.une(NY.caja("Rwy 7: Standard"), NY.caja("620.")))]),
+     Toma("T.los", TO, (20, 14, 270, 40), marcas=[("T.los+0.6", TO.caja("TAKEOFF MINS"))]),
+     Toma("T.sid", TO, ODP, directo=False, marcas=[("T.sid+0.3", TO.caja("TAKEOFF MINIMUMS AND (OBSTACLE)"))])],
+    [("T.ini", "cyan", "TRES CONDICIONES", "Si las cumples, tienes <b>franqueamiento de obstáculos</b>."),
+     ("T.cruz", "amber", "1 · FIN DE PISTA", "La cruzas a <b>35 ft AGL</b> como mínimo."),
+     ("T.subes", "amber", "2 · ANTES DE VIRAR", "Subes a <b>400 ft</b> sobre el aeropuerto."),
+     ("T.asc", "amber", "3 · GRADIENTE", "Mínimo <b>200 ft/NM</b> hasta la altitud asignada."),
+     ("T.grad", "red", "GRADIENTE MAYOR · NYTES TWO", "Rwy 7: <b>500 ft/NM</b> hasta 620 ft."),
+     ("T.si", "red", "CON VECTORES", "Ese gradiente <b>se sigue exigiendo</b>."),
+     ("T.los", "green", "ODP EN TEXTO", "En la sección <b>TAKEOFF MINS</b> del TPP."),
+     ("T.sid", "magenta", "SID", "Después de las <b>aproximaciones</b> de cada aeropuerto.")],
+    fuente="",
+    paneles=[("m-diag", DIAG, None, "T.grad-0.6")],
+    extra_js=[
+        'tl.fromTo(["#m-ruta", "#m-35", "#m-400", "#m-200", "#m-vec"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);',
+        'tl.to("#m-ruta", { opacity: 1, duration: 0.35 }, T.ini);',
+        'tl.to("#m-35", { opacity: 1, duration: 0.35 }, T.cruz);',
+        'tl.to("#m-400", { opacity: 1, duration: 0.35 }, T.subes);',
+        'tl.to("#m-200", { opacity: 1, duration: 0.35 }, T.asc);',
+    ],
 ))
 
-escenas.append(contenido(
+# 4) STAR real: MINEE SIX (se gira como el piloto) y su descripción en texto
+escenas.append(carta(
     "star", "s", "LLEGADAS NORMALIZADAS", "La STAR",
     {"star": "star@1-0.1", "fijo": "fijo-0.1", "si": "si@1-0.1", "esc": "escribe-0.1", "aun": "aun-0.1",
      "ocu": "ocupado-0.3", "cop": "copies-0.1", "alf": "aparecen-0.3"},
-    [{"svg": f"""          <path id="s-r1" d="M90 60 L330 190" stroke="var(--chart-ink)" stroke-width="4" fill="none" />
-          <path id="s-r2" d="M90 280 L330 190" stroke="var(--chart-ink)" stroke-width="4" fill="none" />
-          <path id="s-r3" d="M330 190 L560 190" stroke="var(--magenta)" stroke-width="6" fill="none" />
-          {fix(90, 60, "BAKER", -22)}
-          {fix(90, 280, "DELTA", 42)}
-          {fix(330, 190, "MARIO", 44)}
-          <g id="s-iaf"><circle cx="560" cy="190" r="20" fill="none" stroke="var(--magenta)" stroke-width="5" />
-            <text x="560" y="150" text-anchor="middle" {M} font-size="28" {INK}>IAF</text></g>
-          <text x="160" y="160" {F} font-size="28" {INK}>070°</text>
-          <text x="160" y="240" {F} font-size="28" {INK}>120°</text>
-          <text x="400" y="230" {F} font-weight="700" font-size="28" {INK}>090°</text>
-          <g id="s-fp"><rect x="300" y="250" width="330" height="80" fill="#ffffff" stroke="var(--chart-ink)" stroke-width="3" />
-            <text x="314" y="282" {F} font-size="28" {GRIS}>Remarks:</text>
-            <text x="314" y="318" {M} font-size="30" fill="#c2410c">NO STAR</text></g>
-          <text x="626" y="36" text-anchor="end" {M} font-size="28" fill="#5b5b57">Esquema</text>"""}],
-    [("STAR", "magenta", "De la <b>estructura en ruta</b> a un fijo del área terminal.", "T.star"),
-     ("SIN LA CARTA", "red", "Escribe <b>NO STAR</b> en el plan de vuelo.", "T.esc"),
-     ("AUN ASÍ", "amber", "El ATC puede darte esa ruta y pedirte <b>copiar todo el texto</b>.", "T.ocu"),
-     ("EN EL TPP", "cyan", "En <b>orden alfabético</b>, al principio de cada cuadernillo.", "T.alf")],
-    ocultos=["#s-iaf", "#s-fp"],
-    steps=[("pulse", "#s-r3", "T.star+0.6", "445 190"), ("show", "#s-iaf", "T.fijo"), ("pulse", "#s-iaf", "T.fijo+0.8", "560 190"),
-           ("show", "#s-fp", "T.esc"), ("pulse", "#s-fp", "T.esc+0.8", "465 290")],
+    [Toma("0", MN, marcas=[("0.6", MN.caja("MINEE SIX ARRIVAL"), "magenta")]),
+     Toma("T.star", MN, (14, 46, 372, 548), rot=90),
+     Toma("T.fijo", MN, (36, 100, 186, 196), rot=90, marcas=[("T.fijo+0.6", MN.caja("UNITY"), "magenta"),
+                                                          ("T.fijo+1.2", MN.une(MN.caja("ORLANDO", n=3), MN.caja("112.2"), MN.caja("Chan 59")))]),
+     Toma("T.esc", MN, None, rot=90),
+     Toma("T.cop", MC, (30, 66, 372, 212), marcas=[("T.cop+0.6", MC.une(MC.caja("BOXKR TRANSITION"), MC.caja("ORL VORTAC.")))])],
+    [("T.star", "magenta", "STAR · MINEE SIX", "De la <b>estructura en ruta</b> a un fijo del área terminal."),
+     ("T.fijo", "magenta", "FIN DE LA STAR", "UNITY → <b>ORL VORTAC</b>: desde aquí, la aproximación."),
+     ("T.esc", "red", "SIN LA CARTA", "Escribe <b>NO STAR</b> en el plan de vuelo."),
+     ("T.ocu", "amber", "AUN ASÍ", "El ATC puede darte la ruta y pedirte <b>copiar el texto</b>."),
+     ("T.alf", "cyan", "EN EL TPP", "En <b>orden alfabético</b>, al principio de cada cuadernillo.")],
+    fuente=FTE,
 ))
 
 escenas.append(cierre("15", "La carta de aproximación",

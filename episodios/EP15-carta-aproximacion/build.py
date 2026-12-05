@@ -2,6 +2,7 @@
 import sys
 sys.path.insert(0, "tools")
 from escena import contenido, gancho, cierre, montar
+from carta import Pagina, Toma, carta
 
 EP = "episodios/EP15-carta-aproximacion"
 INK = 'fill="var(--chart-ink)"'
@@ -42,117 +43,90 @@ escenas.append(gancho(
     steps=[("pulse", "#g-m", "T.sub", "320 25"), ("pulse", "#g-b", "T.sub+0.7", "320 76")],
 ))
 
-escenas.append(contenido(
+IL7 = Pagina(EP, "il7", "referencias/cartas-2612/KORL-00305il7.pdf")
+FTE = "KORL · d-TPP 2612"
+c = IL7.caja
+TIT = (255, 38, 378, 66)
+
+# 1) Carta completa con sus seis secciones
+escenas.append(carta(
     "iap", "i", "APROXIMACIÓN POR INSTRUMENTOS", "Carta IAP",
     {"carta": "carta@1-0.1", "efe": "efe-0.2", "terps": "terps-0.2", "seis": "seis-0.1", "mg": "margen-0.1", "br": "briefing-0.1",
      "pl": "planta-0.2", "pr": "perfil-0.2", "mi": "mínimos-0.1", "dg": "diagrama-0.1"},
-    [{"svg": f"""          <rect x="0" y="0" width="640" height="340" fill="#f4efe1" />
-          <rect x="10" y="6" width="620" height="34" fill="none" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" /><rect x="10" y="46" width="620" height="50" fill="none" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" /><rect x="10" y="102" width="620" height="104" fill="none" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" /><rect x="10" y="212" width="620" height="50" fill="none" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" /><rect x="10" y="268" width="380" height="64" fill="none" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" /><rect x="400" y="268" width="230" height="64" fill="none" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" />
-          {seccion("i-mg", 10, 6, 620, 34, "#d9d4c4", "1 · Margen")}
-          {seccion("i-br", 10, 46, 620, 50, "var(--cyan)", "2 · Briefing y notas")}
-          {seccion("i-pl", 10, 102, 620, 104, "var(--green)", "3 · Vista en planta")}
-          {seccion("i-pr", 10, 212, 620, 50, "var(--magenta)", "4 · Vista de perfil")}
-          {seccion("i-mi", 10, 268, 380, 64, "var(--amber)", "5 · Mínimos")}
-          {seccion("i-dg", 400, 268, 230, 64, "var(--coral)", "6 · Aeropuerto")}
-          <g id="i-tp"><rect x="200" y="120" width="240" height="80" rx="12" fill="#0b1218" />
-            <text x="320" y="172" text-anchor="middle" {M} font-size="36" fill="var(--amber)">TERPS</text></g>"""}],
-    [("CARTA IAP", "cyan", "Método para <b>descender y aterrizar</b> con poca visibilidad.", "T.carta"),
-     ("CRITERIOS TERPS", "amber", "La FAA analiza <b>obstáculos, terreno y radioayudas</b>.", "T.efe"),
-     ("SEIS SECCIONES", "green", "Margen, briefing, planta, perfil, mínimos y <b>diagrama</b>.", "T.seis")],
-    ocultos=["#i-mg", "#i-br", "#i-pl", "#i-pr", "#i-mi", "#i-dg", "#i-tp"],
-    steps=[("show", "#i-tp", "T.efe"), ("hide", "#i-tp", "T.seis"), ("show", "#i-mg", "T.mg"), ("show", "#i-br", "T.br"),
-           ("show", "#i-pl", "T.pl"), ("show", "#i-pr", "T.pr"), ("show", "#i-mi", "T.mi"), ("show", "#i-dg", "T.dg")],
+    [Toma("0", IL7, marcas=[("T.mg", (14, 27, 375, 40), "cyan"), ("T.mg+0.2", (14, 554, 375, 588), "cyan"),
+                            ("T.br", (16, 39, 375, 138), "amber"), ("T.pl", (16, 139, 375, 357), "green"),
+                            ("T.pr", (16, 357, 256, 492), "magenta"), ("T.mi", (16, 492, 375, 554), "violet"),
+                            ("T.dg", (256, 357, 375, 492), "coral")])],
+    [("T.carta", "cyan", "ILS OR LOC RWY 7 · KORL", "Método para <b>descender y aterrizar</b> con poca visibilidad."),
+     ("T.efe", "amber", "CRITERIOS TERPS", "La FAA analiza <b>obstáculos, terreno y radioayudas</b>."),
+     ("T.seis", "green", "SEIS SECCIONES", "Margen, briefing, planta, perfil, mínimos y <b>diagrama</b>.")],
+    fuente=FTE,
 ))
 
-escenas.append(contenido(
+# 2) Margen: arriba (ciudad, número AL, fecha juliana) → abajo (enmienda, coordenadas)
+escenas.append(carta(
     "margen", "m", "IDENTIFICACIÓN DEL MARGEN", "El margen",
     {"ini": "margen@1-0.1", "las": "las@1-0.1", "orl": "orlando@1-0.1", "en": "en@1-0.1", "num": "número@1-0.1",
      "man": "manual-0.2", "hoy": "hoy-0.1", "cero": "cero@1-0.1", "abajo": "abajo@2-0.1", "coord": "coordenadas-0.1"},
-    [{"svg": f"""          <rect x="0" y="0" width="640" height="340" fill="#f4efe1" />
-          <g id="m-top">
-            <text id="m-al" x="230" y="40" text-anchor="middle" {M} font-size="28" {INK}>AL-18 (FAA)</text>
-            <text id="m-jul" x="626" y="40" text-anchor="end" {M} font-size="28" fill="#c2410c">05300</text>
-            <text x="626" y="82" text-anchor="end" {F} font-weight="700" font-size="34" {INK}>ILS RWY 7</text>
-            <text x="626" y="118" text-anchor="end" {F} font-weight="700" font-size="28" {INK}>ORLANDO EXECUTIVE (ORL)</text>
-            <line x1="10" y1="134" x2="630" y2="134" {ST} /></g>
-          <rect x="10" y="142" width="620" height="60" fill="#ffffff" stroke="#5b5b57" stroke-width="2" stroke-dasharray="8 6" />
-          <text x="320" y="182" text-anchor="middle" {F} font-size="28" {GRIS}>… carta (ejemplo de formato) …</text>
-          <g id="m-bot"><line x1="10" y1="210" x2="630" y2="210" {ST} />
-            <text id="m-cd" x="14" y="246" {F} font-weight="700" font-size="28" {INK}>ORLANDO, FLORIDA</text>
-            <text id="m-am" x="14" y="282" {M} font-size="28" fill="#c2410c">Amdt 2  15OCT26</text>
-            <text x="626" y="246" text-anchor="end" {F} font-weight="700" font-size="28" {INK}>ILS RWY 7</text>
-            <text x="626" y="282" text-anchor="end" {F} font-size="28" {INK}>ORLANDO EXEC (ORL)</text>
-            <text id="m-co" x="320" y="326" text-anchor="middle" {M} font-size="28" {INK}>28°33'N-81°20'W</text></g>"""}],
-    [("MARGEN", "cyan", "Arriba y abajo identifica <b>aeropuerto y procedimiento</b>.", "T.ini"),
-     ("ORDEN EN EL TPP", "amber", "Por <b>ciudad</b>, luego aeropuerto y estado: Orlando → <b>O</b>.", "T.las"),
-     ("NÚMERO AL", "green", "Referencia FAA con la <b>autoridad que aprueba</b>.", "T.en"),
-     ("ACTUALIZACIÓN", "red", "Fecha juliana <b>arriba</b>: 05300 = día 300 de 2005.", "T.man"),
-     ("MARGEN INFERIOR", "magenta", "<b>Enmienda</b> con fecha efectiva y, al centro, <b>coordenadas</b>.", "T.abajo")],
-    ocultos=["#m-bot", "#m-co"],
-    steps=[("show", "#m-bot", "T.ini+1.2"), ("pulse", "#m-cd", "T.orl", "120 240"), ("pulse", "#m-al", "T.num", "230 32"),
-           ("pulse", "#m-jul", "T.cero", "580 32"), ("pulse", "#m-am", "T.abajo+0.6", "120 276"), ("show", "#m-co", "T.coord")],
+    [Toma("0", IL7, marcas=[("T.ini+0.3", (14, 27, 375, 66), "cyan"), ("T.ini+0.6", (14, 554, 375, 588), "cyan")]),
+     Toma("T.las", IL7, (12, 26, 150, 66), marcas=[("T.orl", c("ORLANDO, FLORIDA"))]),
+     Toma("T.en", IL7, (130, 26, 260, 50), marcas=[("T.num", IL7.une(c("AL-305"), c("(FAA)")))]),
+     Toma("T.man", IL7, (262, 26, 380, 62), marcas=[("T.cero", c("26190"))]),
+     Toma("T.abajo", IL7, (12, 552, 140, 580), marcas=[("T.abajo+0.6", IL7.une(c("Amdt 24C"), c("07SEP23")))]),
+     Toma("T.coord", IL7, (140, 560, 260, 582), marcas=[("T.coord+0.1", IL7.une(c("28°33"), c("81°20")))], directo=True)],
+    [("T.ini", "cyan", "MARGEN", "Arriba y abajo identifica <b>aeropuerto y procedimiento</b>."),
+     ("T.las", "amber", "ORDEN EN EL TPP", "Por <b>ciudad</b>, luego aeropuerto y estado: Orlando → <b>O</b>."),
+     ("T.en", "green", "NÚMERO DE REFERENCIA", "<b>AL-305 (FAA)</b>: autoridad que lo aprueba."),
+     ("T.man", "red", "ACTUALIZACIÓN · FECHA JULIANA", "Hoy arriba: <b>26190</b> = día 190 de 2026."),
+     ("T.abajo", "magenta", "MARGEN INFERIOR", "<b>Amdt 24C 07SEP23</b>: enmienda y fecha efectiva."),
+     ("T.coord", "magenta", "COORDENADAS", "Del aeropuerto, al centro: <b>28°33′N 81°20′W</b>.")],
+    fuente=FTE,
 ))
 
-
-def fila(i, id_, titulo, nota, color):
-    y = 6 + i * 56
-    return (f'<g id="{id_}"><rect x="10" y="{y}" width="620" height="50" rx="8" fill="#0b1218" stroke="{color}" stroke-width="3" />'
-            f'<text x="26" y="{y + 36}" {M} font-size="28" fill="{color}">{titulo}</text>'
-            f'<text x="614" y="{y + 36}" text-anchor="end" {F} font-size="28" fill="#e9eef2">{nota}</text></g>')
-
-
-escenas.append(contenido(
+# 3) Título: ILS · RWY 7 · "or" en la carta real; los demás formatos como ejemplos
+escenas.append(carta(
     "titulo", "t", "TÍTULO DEL PROCEDIMIENTO", "Lee el título",
-    {"ini": "título@1-0.1", "si1": "si@1-0.1", "si2": "si@2-0.1", "letra": "letra@1-0.1", "barra": "barra@1-0.1",
-     "pal": "palabra@1-0.1", "rep": "repetidas-0.4", "z": "zeta-0.6", "hel": "helicóptero-0.1", "cop": "copter-0.2"},
-    [{"kind": "panel", "svg": f"""          {fila(0, "t-1", "ILS RWY 28", "directa ≤ 30°", "var(--green)")}
-          {fila(1, "t-2", "VOR-A", "circulación", "var(--amber)")}
-          {fila(2, "t-3", "VOR/DME RWY 31", "ambos", "var(--magenta)")}
-          {fila(3, "t-4", "VOR or GPS RWY 15", "cualquiera", "var(--violet)")}
-          {fila(4, "t-5", "ILS Z RWY 28", "repetida", "var(--coral)")}
-          {fila(5, "t-6", "COPTER LOC/DME 25L", "helicóptero", "var(--cyan)")}"""}],
-    [("TÍTULO", "cyan", "Sale de la radioayuda que da la <b>guía en la final</b>.", "T.ini"),
-     ("CURSO ≤ 30° CON LA PISTA", "green", "Número de pista: <b>aterrizaje directo</b>.", "T.si1"),
-     ("LETRA · CIRCULACIÓN", "amber", "Curso &gt; 30° o descenso &gt; <b>400 ft/NM</b>.", "T.si2"),
-     ("BARRA ( / )", "magenta", "Exige <b>los dos equipos</b>.", "T.barra"),
-     ("PALABRA \"OR\"", "violet", "Acepta <b>cualquiera de los dos</b>.", "T.pal"),
-     ("REPETIDAS", "coral", "Letra del final del alfabeto: <b>ILS Z</b>.", "T.rep"),
-     ("HELICÓPTERO", "cyan", "Llevan la palabra <b>COPTER</b>.", "T.hel")],
-    ocultos=["#t-1", "#t-2", "#t-3", "#t-4", "#t-5", "#t-6"],
-    steps=[("show", "#t-1", "T.si1+0.6"), ("show", "#t-2", "T.letra"), ("show", "#t-3", "T.barra"), ("show", "#t-4", "T.pal"),
-           ("show", "#t-5", "T.z"), ("show", "#t-6", "T.cop")],
+    {"ini": "título@1-0.1", "rad": "radioayuda-0.1", "si1": "si@1-0.1", "pista": "pista@2-0.1", "si2": "si@2-0.1", "letra": "letra@1-0.1",
+     "barra": "barra@1-0.1", "pal": "palabra@1-0.1", "rep": "repetidas-0.4", "hel": "helicóptero-0.1"},
+    [Toma("0", IL7),
+     Toma("T.rad", IL7, TIT, marcas=[("T.rad+0.8", IL7.une(c("ILS", clip=TIT), c("LOC", clip=TIT))),
+                                     ("T.pista", IL7.une(c("RWY", clip=TIT), c("7", clip=TIT))),
+                                     ("T.pal", c("or", clip=TIT), "green")])],
+    [("T.ini", "cyan", "TÍTULO", "La radioayuda de la <b>guía final</b>: ILS o LOC."),
+     ("T.si1", "green", "CURSO ≤ 30° CON LA PISTA", "Lleva el <b>número de pista</b>: aterrizaje directo."),
+     ("T.si2", "amber", "OTRO EJEMPLO · VOR-A", "Letra = <b>circulación</b> (&gt; 30° o &gt; 400 ft/NM)."),
+     ("T.barra", "magenta", "OTRO EJEMPLO · VOR/DME", "La barra exige <b>los dos equipos</b>."),
+     ("T.pal", "green", "\"OR\" EN ESTA CARTA", "ILS <b>or</b> LOC: acepta <b>cualquiera de los dos</b>."),
+     ("T.rep", "coral", "OTRO EJEMPLO · ILS Z RWY 28", "Repetidas: letra del <b>final del alfabeto</b>."),
+     ("T.hel", "cyan", "OTRO EJEMPLO · COPTER", "Las de helicóptero llevan la palabra <b>COPTER</b>.")],
+    fuente=FTE,
 ))
 
-escenas.append(contenido(
+# 4) Briefing: fila superior → notas → comunicaciones (en orden de uso)
+BR = (14, 38, 150, 66)
+NOT = (14, 64, 150, 117)
+COM1 = (14, 114, 140, 139)
+COM2 = (128, 114, 254, 139)
+COM3 = (250, 114, 376, 139)
+escenas.append(carta(
     "briefing", "b", "BRIEFING DEL PILOTO", "El briefing",
     {"ini": "arriba-0.1", "nav": "radioayuda-0.1", "crs": "curso-0.1", "pista": "datos-0.1", "notas": "notas-0.2",
      "tri": "triángulo-0.1", "uno": "uno-0.1", "na": "ene-0.3", "frq": "frecuencias-0.2", "orden": "orden-0.1"},
-    [{"svg": f"""          <rect x="0" y="0" width="640" height="340" fill="#f4efe1" />
-          <g id="b-nav"><rect x="10" y="8" width="200" height="90" fill="#ffffff" {ST} />
-            <text x="22" y="44" {F} font-size="28" {GRIS}>LOC I-XXX</text><text x="22" y="82" {M} font-size="30" {INK}>109.9</text></g>
-          <g id="b-crs"><rect x="220" y="8" width="200" height="90" fill="#ffffff" {ST} />
-            <text x="232" y="44" {F} font-size="28" {GRIS}>APP CRS</text><text x="232" y="82" {M} font-size="30" {INK}>070°</text></g>
-          <g id="b-rwy"><rect x="430" y="8" width="200" height="90" fill="#ffffff" {ST} />
-            <text x="442" y="44" {F} font-size="28" {GRIS}>Rwy Idg</text><text x="442" y="82" {M} font-size="30" {INK}>6004</text></g>
-          <g id="b-not"><rect x="10" y="106" width="620" height="90" fill="#ffffff" {ST} />
-            <g id="b-t">{tri(60, 152, "T")}</g>
-            <g id="b-a">{tri(170, 152, "A")}</g>
-            <g id="b-na">{tri(280, 152, "A", True)}</g>
-            <text x="620" y="164" text-anchor="end" {F} font-size="28" {GRIS}>Notas</text></g>
-          <g id="b-f1"><rect x="10" y="204" width="148" height="96" fill="#ffffff" {ST} /><text x="22" y="240" {F} font-size="28" {GRIS}>ATIS</text><text x="22" y="282" {M} font-size="26" {INK}>127.25</text></g>
-          <g id="b-f2"><rect x="167" y="204" width="148" height="96" fill="#ffffff" {ST} /><text x="179" y="240" {F} font-size="28" {GRIS}>APP</text><text x="179" y="282" {M} font-size="26" {INK}>121.1</text></g>
-          <g id="b-f3"><rect x="324" y="204" width="148" height="96" fill="#ffffff" {ST} /><text x="336" y="240" {F} font-size="28" {GRIS}>TWR</text><text x="336" y="282" {M} font-size="26" {INK}>118.7</text></g>
-          <g id="b-f4"><rect x="481" y="204" width="149" height="96" fill="#ffffff" {ST} /><text x="493" y="240" {F} font-size="28" {GRIS}>GND</text><text x="493" y="282" {M} font-size="26" {INK}>121.4</text></g>
-          <text x="626" y="332" text-anchor="end" {M} font-size="28" fill="#5b5b57">Datos de ejemplo</text>"""}],
-    [("BRIEFING DEL PILOTO", "cyan", "Radioayuda, frecuencia, <b>curso final</b> y datos de pista.", "T.ini"),
-     ("TRIÁNGULO CON T", "amber", "Mínimos de <b>despegue</b> no estándar.", "T.tri"),
-     ("TRIÁNGULO CON A", "amber", "Mínimos de <b>alternativa</b> no estándar.", "T.uno"),
-     ("A NA", "red", "<b>No autorizado</b> como alternativa.", "T.na"),
-     ("COMUNICACIONES", "green", "En el <b>orden en que las usarás</b> en la aproximación.", "T.frq")],
-    ocultos=["#b-t", "#b-a", "#b-na", "#b-f1", "#b-f2", "#b-f3", "#b-f4"],
-    steps=[("pulse", "#b-nav", "T.nav", "110 53"), ("pulse", "#b-crs", "T.crs", "320 53"), ("pulse", "#b-rwy", "T.pista", "530 53"),
-           ("pulse", "#b-not", "T.notas", "320 151"), ("show", "#b-t", "T.tri"), ("show", "#b-a", "T.uno"), ("show", "#b-na", "T.na"),
-           ("show", "#b-f1", "T.orden"), ("show", "#b-f2", "T.orden+0.4"), ("show", "#b-f3", "T.orden+0.8"), ("show", "#b-f4", "T.orden+1.2")],
+    [Toma("0", IL7),
+     Toma("T.nav-0.4", IL7, BR, marcas=[("T.nav+0.6", IL7.une(c("LOC", clip=BR), c("109.9", clip=BR))),
+                                    ("T.crs", c("073°", clip=BR)),
+                                    ("T.pista", IL7.une(c("Rwy", clip=BR), c("113", clip=BR)))]),
+     Toma("T.notas", IL7, NOT, marcas=[("T.tri", (19, 76.5, 33.5, 86.5)), ("T.uno", (18, 87, 32.5, 97))]),
+     Toma("T.frq", IL7, COM1, marcas=[("T.frq+0.8", c("127.25")), ("T.frq+1.4", IL7.une(c("119.4"), c("125.225")))]),
+     Toma("T.orden-0.2", IL7, COM2, directo=True, dur=0.7, marcas=[("T.orden+0.4", c("118.7"))]),
+     Toma("T.orden+1.2", IL7, COM3, directo=True, dur=0.7, marcas=[("T.orden+1.7", c("121.4")), ("T.orden+2.2", c("122.95"))])],
+    [("T.ini", "cyan", "BRIEFING DEL PILOTO", "LOC <b>109.9</b>, curso <b>073°</b> y datos de pista."),
+     ("T.notas", "cyan", "NOTAS", "Restricciones y avisos del procedimiento."),
+     ("T.tri", "amber", "TRIÁNGULO CON T", "Mínimos de <b>despegue</b> no estándar."),
+     ("T.uno", "amber", "TRIÁNGULO CON A", "Mínimos de <b>alternativa</b> no estándar."),
+     ("T.na", "red", "A NA (NO EN ESTA CARTA)", "<b>No autorizado</b> como alternativa."),
+     ("T.frq", "green", "COMUNICACIONES", "ATIS → APP → TORRE → GND: <b>en orden de uso</b>.")],
+    fuente=FTE,
 ))
 
 escenas.append(cierre("16", "La vista en planta",
