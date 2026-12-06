@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* ===== Tokens de cabina oscura (copiados de la base de la serie) ===== */
+      :root {
+        --ground: #05080b;
+        --panel: #0b1218;
+        --panel-edge: #1b2731;
+        --grid: rgba(120, 180, 200, 0.07);
+        --ink: #e9f1f5;
+        --ink-dim: #8a9ea9;
+        --cyan: #22d3ee;
+        --magenta: #ff3df0;
+        --green: #3ddc84;
+        --amber: #ffb020;
+        --red: #ff4d4d;
+        --sky: #1e6fd9;
+        --earth: #8a5a2b;
+        --class-a: #9aa7b0;
+        --class-b: #3b82f6;
+        --class-c: #d946ef;
+        --class-d: #60a5fa;
+        --class-e: #c084fc;
+        --class-g: #4b5563;
+        /* Cartas FAA reales (Chart Users' Guide 2026) y paleta viva (v5) */
+        --chart-paper: #f6f3ea;
+        --chart-frame: #c9d6e2;
+        --chart-ink: #1d1d1b;
+        --chart-blue: #1f5fae;
+        --chart-sua: #5d86c8;
+        --chart-tan: #c98a4b;
+        --chart-brown: #8b5e34;
+        --chart-green: #2e8b45;
+        --chart-oroca: #c7a271;
+        --chart-grat: #a9c3de;
+        --violet: #8b5cf6;
+        --coral: #ff7a45;
+        --sky-top: #0b2f63;
+        --sky-low: #2f86d4;
+        --font-display: "Oswald", sans-serif;
+        --font-body: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--ground);
+      }
+      #root { width: 100%; height: 100%; font-family: var(--font-body); color: var(--ink); }
+      #fondo {
+        position: absolute; inset: 0; z-index: 0;
+        background-image:
+          radial-gradient(ellipse at 50% 42%, transparent 30%, rgba(0, 0, 0, 0.8) 100%),
+          linear-gradient(var(--grid) 1px, transparent 1px),
+          linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+        background-size: 100% 100%, 60px 60px, 60px 60px;
+      }
+      .escena { z-index: 2; }
+      #marco { z-index: 5; }
+      #subtitulos { z-index: 6; }
+      /* ===== Piezas compartidas de escena (v5) ===== */
+      .k-chip { position: absolute; left: 140px; top: 392px; padding: 2px 12px; background: var(--amber); font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--ground); }
+      .k-tit { position: absolute; left: 140px; top: 440px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 72px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+      .k-card { position: absolute; left: 140px; width: 640px; padding: 12px 18px; border-radius: 10px; background: rgba(11, 18, 24, 0.94); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 32px; line-height: 1.25; color: var(--ink); }
+      .k-card b { font-weight: 700; color: var(--amber); }
+      .k-k { display: block; margin-bottom: 4px; font-family: var(--font-mono); font-size: 28px; font-weight: 700; letter-spacing: 0.04em; }
+      .k-paper { position: absolute; left: 140px; width: 640px; border-radius: 8px; overflow: hidden; background: var(--chart-paper); box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+      .k-src { position: absolute; left: 140px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.25; color: var(--ink-dim); }
+      .k-panel { position: absolute; left: 140px; width: 640px; border-radius: 10px; overflow: hidden; border: 3px solid var(--panel-edge); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="152.45" data-width="1080" data-height="1920">
+      <div id="fondo" data-layout-ignore></div>
+
+      <!-- Escenas: una por bloque del guion; tiempos = tools/sincronizar.py -->
+      <!-- Portada de la serie (tools/intro.py) -->
+      <div id="intro" class="escena" data-composition-id="intro" data-composition-src="compositions/intro.html"
+        data-start="0" data-duration="10" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="gancho" class="escena" data-composition-id="gancho" data-composition-src="compositions/gancho.html"
+        data-start="10" data-duration="9.74" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="una-carta" class="escena" data-composition-id="una-carta" data-composition-src="compositions/una-carta.html"
+        data-start="19.74" data-duration="20.42" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="lineas" class="escena" data-composition-id="lineas" data-composition-src="compositions/lineas.html"
+        data-start="40.16" data-duration="18.25" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="asheville" class="escena" data-composition-id="asheville" data-composition-src="compositions/asheville.html"
+        data-start="58.41" data-duration="29.94" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="terminos" class="escena" data-composition-id="terminos" data-composition-src="compositions/terminos.html"
+        data-start="88.35" data-duration="25.03" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="tch" class="escena" data-composition-id="tch" data-composition-src="compositions/tch.html"
+        data-start="113.38" data-duration="18.89" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="cierre" class="escena" data-composition-id="cierre" data-composition-src="compositions/cierre.html"
+        data-start="132.27" data-duration="12.44" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="cta" class="escena" data-composition-id="cta" data-composition-src="compositions/cta.html"
+        data-start="144.7" data-duration="7.75" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Marco HUD persistente -->
+      <div id="marco" data-composition-id="marco" data-composition-src="compositions/marco.html"
+        data-start="10" data-duration="142.45" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Subtítulos quemados (tools/subtitulos.py) -->
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html"
+        data-start="10" data-duration="142.45" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+
+      <!-- Voz en off (tools/narracion.py, edge-tts es-US-AlonsoNeural +2% / -2Hz, una sola toma) -->
+      <audio id="narracion" class="clip" src="assets/audio/narracion.mp3"
+        data-start="10" data-duration="140.95" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

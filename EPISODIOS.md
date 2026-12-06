@@ -28,6 +28,13 @@ Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
 | 21 | Croquis/diagrama del aeropuerto + Componentes inoperativos (1-27 a 1-30) | TDZE, luces, incursiones en pista; tabla de componentes inoperativos | N: diagrama de aeropuerto animado |
 | 22 | Cartas de aproximación RNAV (1-30 a 1-32) | Líneas de mínimos GLS/LPV, LNAV/VNAV, LNAV, circulación | N: comparativa de mínimos con sendas |
 
+## Capítulo 2 · El sistema de control de tránsito aéreo (propuesto)
+
+| EP | Sección del manual (pág.) | Contenido clave | Gráfico |
+|----|---------------------------|-----------------|---------|
+| 23 | 2 · Introducción + Equipo de comunicación NAV/COM (2-1 a 2-3) | VHF 118.000–136.975 MHz, espaciado 25 kHz, símplex/dúplex (122.1 + VOR), panel de audio, micrófono de brazo, COM1/COM2, balizas 75 MHz, GPS-COM; 3 temas avanzados del capítulo | N: radio NAV/COM y panel de audio |
+| 24 | Radar y transpondedores + Modo C (2-3) | Ecos primarios/secundarios, código, IDENT, ALT, Kollsman sin efecto, Modo C en B/C y 30 NM; ACTUALIZACIÓN ADS-B Out (14 CFR 91.225, 2020) | N: pantalla del controlador + transpondedor |
+
 Notas:
 - Las Clases de espacio aéreo y el Espacio de uso especial se dividen en dos episodios cada
   uno (decisión original de 60–90 s). Desde EP06 rige la duración natural con tope de 180 s (CLAUDE.md §2); no se fusionan episodios ya publicados.

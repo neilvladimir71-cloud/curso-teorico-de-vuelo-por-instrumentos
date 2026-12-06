@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 1 · EP 22</div>
+      <div id="g-tit">Cartas RNAV</div>
+      <div id="g-sub">LPV · LNAV/VNAV · LNAV</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#ffffff" />
+          <rect x="14" y="14" width="612" height="312" fill="none" stroke="var(--chart-ink)" stroke-width="3" />
+          <line x1="14" y1="90" x2="626" y2="90" stroke="var(--chart-ink)" stroke-width="2" />
+          <line x1="14" y1="166" x2="626" y2="166" stroke="var(--chart-ink)" stroke-width="2" />
+          <line x1="14" y1="242" x2="626" y2="242" stroke="var(--chart-ink)" stroke-width="2" />
+          <line x1="250" y1="14" x2="250" y2="326" stroke="var(--chart-ink)" stroke-width="2" />
+          <g id="g-l1"><text x="30" y="64" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">LPV  DA</text>
+            <text x="270" y="64" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">2364-½  200</text></g>
+          <text x="30" y="140" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">LNAV/VNAV DA</text>
+          <text x="270" y="140" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">2960-1¾  796</text>
+          <text x="30" y="216" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">LNAV MDA</text>
+          <text x="270" y="216" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">2880-½   716</text>
+          <text x="30" y="292" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">CIRCLING</text>
+          <text x="270" y="292" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">2880-1   716</text>
+          <rect id="g-hl" x="20" y="22" width="600" height="62" fill="none" stroke="var(--amber)" stroke-width="5" />
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 1 · RNAV Instrument Approach Charts · pág. 1-30 a 1-32</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"min": "mínimos-0.1", "ep": "episodio-0.05", "sub": "aproximación-0.1"};
+    const T = {"min": 3.123, "ep": 5.239, "sub": 7.472, "dur": 9.74, "fin": 9.41};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-hl", { scale: 1 }, { scale: 1.15, svgOrigin: "320 53", duration: 0.25, yoyo: true, repeat: 1 }, T.min);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-p1 { top: 568px; height: 340px; }
+    #c-c1 { top: 928px; border-color: var(--ink-dim); } #c-c1 .k-k { color: var(--ink-dim); }
+    #c-c2 { top: 928px; border-color: var(--cyan); } #c-c2 .k-k { color: var(--cyan); }
+    #c-c3 { top: 928px; border-color: var(--red); } #c-c3 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="modoc" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip" class="k-chip">MODO C · ALTITUD</div>
+      <div id="c-tit" class="k-tit">Modo C</div>
+      <div id="c-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#05080b" />
+          <circle cx="170" cy="170" r="140" fill="#071a12" stroke="var(--green)" stroke-opacity="0.5" stroke-width="3" />
+          <circle cx="170" cy="170" r="93" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" />
+          <circle cx="170" cy="170" r="46" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" />
+          <line id="c-sw" x1="170" y1="170" x2="170" y2="30" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+          <g id="c-rb"><line x1="170" y1="170" x2="250" y2="90" stroke="var(--ink-dim)" stroke-width="3" stroke-dasharray="8 6" />
+            <circle cx="250" cy="90" r="7" fill="var(--green)" fill-opacity="0.5" /><text x="20" y="334" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">DIST + MARCACIÓN</text></g>
+          <g id="c-b"><rect x="121" y="241" width="18" height="18" fill="none" stroke="var(--green)" stroke-width="3" /><line x1="140" y1="240" x2="164" y2="216" stroke="var(--green)" stroke-width="2" /><text x="168" y="210" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">N123</text><text x="168" y="240" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">065 12</text></g>
+          <g id="c-xp"><rect x="400" y="40" width="224" height="150" rx="10" fill="#11181f" stroke="var(--panel-edge)" stroke-width="3" /><text x="414" y="74" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">XPDR</text><circle id="c-rl" cx="596" cy="66" r="10" fill="var(--green)" fill-opacity="0.25" /><rect x="414" y="86" width="196" height="52" rx="6" fill="#05080b" /><text id="c-cod" x="512" y="126" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--green)">4521</text><g id="c-alt"><rect x="414" y="146" width="90" height="36" rx="6" fill="var(--cyan)" fill-opacity="0.2" stroke="var(--cyan)" stroke-width="3" /><text x="459" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ALT</text></g><g id="c-id"><rect x="514" y="146" width="96" height="36" rx="6" fill="var(--amber)" fill-opacity="0.2" stroke="var(--amber)" stroke-width="3" /><text x="562" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">IDENT</text></g></g>
+          <g id="c-kol"><rect x="400" y="210" width="224" height="60" rx="8" fill="#11181f" stroke="var(--panel-edge)" stroke-width="3" />
+            <text x="512" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">30.12 inHg</text>
+            <text x="512" y="310" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">ATC: IGUAL</text></g>
+        </svg>
+      </div>
+      <div id="c-c1" class="k-card"><span class="k-k">SOLO PRIMARIO</span>Da solo <b>distancia y marcación</b> desde la antena.</div>
+      <div id="c-c2" class="k-card"><span class="k-k">MODO C · ALT</span>Con altímetro codificador envía tu <b>altitud de presión</b>.</div>
+      <div id="c-c3" class="k-card"><span class="k-k">KOLLSMAN</span>Ajustarla <b>no cambia</b> la altitud que ve el controlador.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "primario-0.1", "cod": "codificador-0.1", "alt": "ele@1-0.2", "env": "envía-0.1", "mc": "ce-0.1", "kol": "kollsman-0.1"};
+    const T = {"ini": 0.352, "cod": 5.267, "alt": 7.192, "env": 9.021, "mc": 11.433, "kol": 14.142, "dur": 17.96, "fin": 17.63};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#c-rb", "#c-b", "#c-kol"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#c-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#c-c1", { opacity: 0, duration: 0.25 }, T.cod - 0.3);
+    tl.fromTo("#c-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cod);
+    tl.to("#c-c2", { opacity: 0, duration: 0.25 }, T.kol - 0.3);
+    tl.fromTo("#c-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.kol);
+    tl.fromTo("#c-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "170 170", duration: 40, ease: "none" }, 0);
+    tl.to("#c-rb", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.fromTo("#c-alt", { scale: 1 }, { scale: 1.12, svgOrigin: "459 164", duration: 0.25, yoyo: true, repeat: 1 }, T.alt);
+    tl.to("#c-b", { opacity: 1, duration: 0.35 }, T.env);
+    tl.fromTo("#c-b", { scale: 1 }, { scale: 1.12, svgOrigin: "160 230", duration: 0.25, yoyo: true, repeat: 1 }, T.mc);
+    tl.to("#c-kol", { opacity: 1, duration: 0.35 }, T.kol);
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["modoc"] = tl;
+  </script>
+</template>

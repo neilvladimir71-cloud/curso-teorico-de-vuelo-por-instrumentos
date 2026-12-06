@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--green); } #r-c1 .k-k { color: var(--green); }
+    #r-c2 { top: 928px; border-color: var(--cyan); } #r-c2 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="radar" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">ECOS DE RADAR</div>
+      <div id="r-tit" class="k-tit">Dos tipos de eco</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#05080b" />
+          <circle cx="200" cy="170" r="150" fill="#071a12" stroke="var(--green)" stroke-opacity="0.5" stroke-width="3" />
+          <circle cx="200" cy="170" r="100" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" />
+          <circle cx="200" cy="170" r="50" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" />
+          <line id="r-sw" x1="200" y1="170" x2="200" y2="20" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+          <circle id="r-p" cx="250" cy="110" r="7" fill="var(--green)" fill-opacity="0.45" />
+          <g id="r-s"><rect x="131" y="221" width="18" height="18" fill="none" stroke="var(--green)" stroke-width="3" /><line x1="150" y1="220" x2="174" y2="196" stroke="var(--green)" stroke-width="2" /><text x="178" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">N123</text><text x="178" y="220" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">065 12</text></g>
+          <g id="r-l1"><rect x="390" y="60" width="230" height="56" rx="8" fill="var(--green)" fill-opacity="0.12" stroke="var(--green)" stroke-opacity="0.5" stroke-width="3" />
+            <text x="406" y="98" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">PRIMARIO</text></g>
+          <g id="r-l2"><rect x="390" y="200" width="230" height="56" rx="8" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-width="3" />
+            <text x="406" y="238" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">SECUNDARIO</text></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">ECO PRIMARIO</span>Energía que <b>rebota</b> en la estructura metálica.</div>
+      <div id="r-c2" class="k-card"><span class="k-k">ECO SECUNDARIO</span>La <b>respuesta del transpondedor</b>: hace posible la automatización.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "radar@1-0.1", "pri": "primarios-0.1", "reb": "rebota-0.1", "aut": "automatización-0.1", "sec": "secundarios-0.1", "res": "respuestas-0.1"};
+    const T = {"ini": 0.11, "pri": 3.309, "reb": 5.36, "aut": 9.72, "sec": 11.281, "res": 12.519, "dur": 16.77, "fin": 16.44};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#r-p", "#r-s", "#r-l1", "#r-l2"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.pri);
+    tl.to("#r-c1", { opacity: 0, duration: 0.25 }, T.aut - 0.3);
+    tl.fromTo("#r-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.aut);
+    tl.to("#r-p", { opacity: 1, duration: 0.35 }, T.pri);
+    tl.to("#r-l1", { opacity: 1, duration: 0.35 }, T.pri);
+    tl.fromTo("#r-p", { scale: 1 }, { scale: 1.12, svgOrigin: "250 110", duration: 0.25, yoyo: true, repeat: 1 }, T.reb);
+    tl.to("#r-s", { opacity: 1, duration: 0.35 }, T.sec);
+    tl.to("#r-l2", { opacity: 1, duration: 0.35 }, T.sec);
+    tl.fromTo("#r-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "200 170", duration: 40, ease: "none" }, 0);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["radar"] = tl;
+  </script>
+</template>

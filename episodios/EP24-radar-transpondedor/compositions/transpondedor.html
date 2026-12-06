@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-p1 { top: 568px; height: 340px; }
+    #t-c1 { top: 928px; border-color: var(--cyan); } #t-c1 .k-k { color: var(--cyan); }
+    #t-c2 { top: 928px; border-color: var(--green); } #t-c2 .k-k { color: var(--green); }
+    #t-c3 { top: 928px; border-color: var(--amber); } #t-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="transpondedor" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">TRANSPONDEDOR</div>
+      <div id="t-tit" class="k-tit">El transpondedor</div>
+      <div id="t-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#05080b" />
+          <circle cx="170" cy="170" r="140" fill="#071a12" stroke="var(--green)" stroke-opacity="0.5" stroke-width="3" />
+          <circle cx="170" cy="170" r="93" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" />
+          <circle cx="170" cy="170" r="46" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" />
+          <line id="t-sw" x1="170" y1="170" x2="170" y2="30" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+          <g id="t-ond"><path d="M330 150 Q360 170 330 190" stroke="var(--amber)" stroke-width="4" fill="none" />
+            <path d="M350 136 Q390 170 350 204" stroke="var(--amber)" stroke-width="4" fill="none" />
+            <text x="290" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">INTERROGACIÓN</text></g>
+          <g id="t-b"><rect x="121" y="231" width="18" height="18" fill="none" stroke="var(--green)" stroke-width="3" /><line x1="140" y1="230" x2="164" y2="206" stroke="var(--green)" stroke-width="2" /><text x="168" y="200" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">N123</text><text x="168" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">065 12</text></g>
+          <g id="t-xp"><rect x="400" y="40" width="224" height="150" rx="10" fill="#11181f" stroke="var(--panel-edge)" stroke-width="3" /><text x="414" y="74" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">XPDR</text><circle id="t-rl" cx="596" cy="66" r="10" fill="var(--green)" fill-opacity="0.25" /><rect x="414" y="86" width="196" height="52" rx="6" fill="#05080b" /><text id="t-cod" x="512" y="126" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--green)">4521</text><g id="t-alt"><rect x="414" y="146" width="90" height="36" rx="6" fill="var(--cyan)" fill-opacity="0.2" stroke="var(--cyan)" stroke-width="3" /><text x="459" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ALT</text></g><g id="t-id"><rect x="514" y="146" width="96" height="36" rx="6" fill="var(--amber)" fill-opacity="0.2" stroke="var(--amber)" stroke-width="3" /><text x="562" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">IDENT</text></g></g>
+        </svg>
+      </div>
+      <div id="t-c1" class="k-card"><span class="k-k">TRANSPONDEDOR</span>Emisor-receptor de <b>baliza radar</b> en el panel.</div>
+      <div id="t-c2" class="k-card"><span class="k-k">RESPONDE CON UN CÓDIGO</span>Aparece en la pantalla; la <b>luz de respuesta</b> parpadea.</div>
+      <div id="t-c3" class="k-card"><span class="k-k">CÓDIGO ASIGNADO</span>El código te lo asigna <b>el control</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "emisor-0.1", "pan": "panel-0.1", "gir": "gira-0.1", "int": "interroga-0.1", "cod": "código@1-0.1", "par": "parpadea-0.1", "asi": "asigna-0.1"};
+    const T = {"ini": 1.141, "pan": 3.76, "gir": 5.553, "int": 7.94, "cod": 10.442, "par": 15.486, "asi": 18.93, "dur": 20.92, "fin": 20.59};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#t-ond", "#t-b", "#t-xp"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#t-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#t-c1", { opacity: 0, duration: 0.25 }, T.int - 0.3);
+    tl.fromTo("#t-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.int);
+    tl.to("#t-c2", { opacity: 0, duration: 0.25 }, T.par - 0.3);
+    tl.fromTo("#t-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.par);
+    tl.to("#t-xp", { opacity: 1, duration: 0.35 }, T.pan);
+    tl.fromTo("#t-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "170 170", duration: 40, ease: "none" }, 0);
+    tl.to("#t-ond", { opacity: 1, duration: 0.35 }, T.int);
+    tl.to("#t-b", { opacity: 1, duration: 0.35 }, T.cod);
+    tl.fromTo("#t-rl", { fillOpacity: 0.25 }, { fillOpacity: 1, duration: 0.18, yoyo: true, repeat: 7 }, T.par);
+    tl.fromTo("#t-cod", { scale: 1 }, { scale: 1.12, svgOrigin: "512 112", duration: 0.25, yoyo: true, repeat: 1 }, T.asi);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["transpondedor"] = tl;
+  </script>
+</template>

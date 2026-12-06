@@ -109,7 +109,7 @@ def contenido(id_, pfx, chip, tit, anclas, paneles, tarjetas, ocultos=(), steps=
 """
 
 
-def gancho(ep_num, titulo, sub, svg, fuente, anclas, steps=()):
+def gancho(ep_num, titulo, sub, svg, fuente, anclas, steps=(), cap=1):
     """Portada/gancho: fotograma 0 con título y diagrama ya visibles (miniatura)."""
     js = []
     for s in steps:
@@ -133,7 +133,7 @@ def gancho(ep_num, titulo, sub, svg, fuente, anclas, steps=()):
 
   <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
     <div id="g-wrap">
-      <div id="g-chip">CAP. 1 · EP {ep_num}</div>
+      <div id="g-chip">CAP. {cap} · EP {ep_num}</div>
       <div id="g-tit">{titulo}</div>
       <div id="g-sub">{sub}</div>
       <div id="g-carta" class="k-paper">

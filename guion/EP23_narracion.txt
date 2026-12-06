@@ -1,0 +1,35 @@
+# Guion EP23 · Cap. 2 · El sistema de control de tránsito aéreo: equipo de comunicación
+# FAA-H-8083-15B, Cap. 2, Introduction y Communication Equipment (Navigation/Communication Equipment), págs. 2-1 a 2-3 (Fig. 2-1 a 2-4).
+# Episodio inicial del Capítulo 2: incluye 3 temas avanzados antes del CTA (CLAUDE.md §2).
+# Datos: VHF 118.000–136.975 MHz; espaciado 25 kHz (134.500, 134.575, 134.600); simplex; dúplex FSS 122.1 MHz + frecuencia VOR;
+# panel de audio (altavoz / auriculares), micrófono de brazo, PTT; COM1/COM2; ATIS; balizas 75 MHz; GPS-COM.
+# Gráfico: N (panel de radio NAV/COM y panel de audio en SVG, frecuencias en JetBrains Mono).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Con qué radio hablas con el control cuando vuelas dentro de las nubes? Capítulo dos, episodio veintitrés: el sistema de control de tránsito aéreo.
+
+## capitulo
+En este capítulo veremos el equipo de comunicación, los procedimientos para hablar con el control y las dependencias que te atienden en un vuelo i efe erre dentro del ene a ese.
+
+## vhf
+Los pilotos civiles hablan con el control en muy alta frecuencia, entre ciento dieciocho y ciento treinta y seis coma nueve siete cinco megahercios. Para aprovechar todo el sistema necesitas una radio con separación de veinticinco kilohercios, capaz de sintonizar ciento treinta y cuatro coma cinco siete cinco, por ejemplo. Si el control te asigna una frecuencia que tu radio no puede seleccionar, pide otra.
+
+## simplex
+En la radio típica tienes una frecuencia activa para transmitir y recibir, y otra en reserva: eso es operación símplex. Con algunas estaciones de servicio de vuelo puedes transmitir en ciento veintidós coma uno y escuchar la respuesta por la frecuencia de un vor: eso es operación dúplex.
+
+## audio
+El panel de audio te deja ajustar el volumen de cada receptor y elegir el transmisor, por altavoz o por auriculares. Usa auriculares con micrófono de brazo pegado a los labios: así el ruido de la cabina no tapa tus mensajes. Al cambiar entre com uno y com dos cambias el transmisor y el receptor, y eso sirve para escuchar el atis por una radio mientras hablas con el control por la otra.
+
+## balizas
+El panel también trae el receptor de radiobalizas. Todas transmiten en setenta y cinco megahercios, así que no hay selector de frecuencia. Y muchas radios modernas combinan ge pe ese y comunicaciones: detectan cuándo cruzas un límite de espacio aéreo y te proponen la frecuencia correcta.
+
+## avanzado
+En el programa completo profundizaremos en tres temas avanzados de este capítulo: la copia de autorizaciones con el método craft, las altitudes mínimas de vectoreo con las alertas de altitud mínima segura, y la lectura del radar meteorológico del control.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el radar y el transpondedor.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

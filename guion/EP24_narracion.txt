@@ -1,0 +1,33 @@
+# Guion EP24 · Cap. 2 · Radar y transpondedores; Modo C
+# FAA-H-8083-15B, Cap. 2, Radar and Transponders y Mode C (Altitude Reporting), pág. 2-3.
+# ACTUALIZACIÓN verificada (eCFR vía LII, 2026-12-05): 14 CFR 91.215(b)/(c) — Modo C en Clase A, B y C, 30 NM de aeropuertos
+# primarios de Clase B (superficie–10,000 ft MSL), sobre el techo de B/C hasta 10,000 MSL y a/sobre 10,000 MSL excepto ≤ 2,500 AGL;
+# transpondedor instalado operado "in all controlled airspace". 14 CFR 91.225: ADS-B Out obligatorio desde el 1-ene-2020
+# en el mismo espacio aéreo (más Clase A), transmitiendo en todo momento (91.225(f)).
+# Gráfico: N (pantalla del controlador: eco primario vs. bloque de datos; transpondedor con ALT/IDENT; antena radar rotando).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Cómo sabe el controlador quién eres y a qué altitud vuelas si solo ve un punto en su pantalla? Episodio veinticuatro: el radar y el transpondedor.
+
+## radar
+El radar del control tiene poca capacidad para mostrar ecos primarios, que son la energía que rebota en la estructura metálica del avión. Lo que hace posible la automatización son los ecos secundarios: las respuestas de tu transpondedor a la interrogación desde tierra.
+
+## transpondedor
+El transpondedor es un emisor receptor de baliza radar instalado en el panel. Mientras gira la antena, la estación de tierra lo interroga sin parar, y él responde con un código que aparece en la pantalla del controlador. Cada vez que responde, parpadea la luz de respuesta. El código te lo asigna el control.
+
+## ident
+Cuando el controlador te pide ident, presiona brevemente el botón: tu eco se intensifica en su pantalla para identificarte con precisión. Es buena práctica confirmar de viva voz que cambiaste el código o que presionaste ident.
+
+## modoc
+El eco primario solo da distancia y marcación desde la antena. Con un altímetro codificador, y el selector en a ele te, el transpondedor envía tu altitud de presión: es el modo ce. Ajustar la ventanilla de Kollsman no cambia la altitud que ve el controlador.
+
+## norma
+Si tienes transpondedor, debe ir encendido siempre en el espacio aéreo controlado. El reporte de altitud es obligatorio en las clases a, be y ce, y dentro de un círculo de treinta millas alrededor del aeropuerto principal de una clase be. Y una actualización: desde el uno de enero de dos mil veinte, en esos mismos espacios también se exige a de ese be out, transmitiendo en todo momento.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: los procedimientos de comunicación con el control.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

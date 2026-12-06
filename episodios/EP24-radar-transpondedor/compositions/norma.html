@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-p1 { top: 568px; height: 340px; }
+    #n-c1 { top: 928px; border-color: var(--green); } #n-c1 .k-k { color: var(--green); }
+    #n-c2 { top: 928px; border-color: var(--cyan); } #n-c2 .k-k { color: var(--cyan); }
+    #n-c3 { top: 928px; border-color: var(--red); } #n-c3 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="norma" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-chip" class="k-chip">14 CFR 91.215 · 91.225</div>
+      <div id="n-tit" class="k-tit">¿Obligatorio?</div>
+      <div id="n-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g id="n-vel"><circle cx="200" cy="170" r="150" fill="none" stroke="var(--amber)" stroke-width="4" stroke-dasharray="12 8" />
+            <text x="200" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">30 NM</text></g>
+          <g id="n-cls"><circle cx="200" cy="170" r="90" fill="var(--class-b)" fill-opacity="0.25" stroke="var(--class-b)" stroke-width="5" />
+            <circle cx="200" cy="170" r="45" fill="var(--class-b)" fill-opacity="0.35" stroke="var(--class-b)" stroke-width="4" />
+            <text x="200" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#ffffff">B</text></g>
+          <g id="n-abc"><rect x="380" y="30" width="240" height="60" rx="8" fill="var(--class-a)" fill-opacity="0.25" stroke="var(--class-a)" stroke-width="3" />
+            <text x="500" y="70" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">A · B · C</text>
+            <text x="500" y="130" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">MODO C</text></g>
+          <g id="n-ads"><rect x="380" y="180" width="240" height="120" rx="10" fill="var(--red)" fill-opacity="0.15" stroke="var(--red)" stroke-width="4" />
+            <text x="500" y="226" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--red)">ADS-B OUT</text>
+            <text x="500" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">1 ENE 2020</text></g>
+        </svg>
+      </div>
+      <div id="n-c1" class="k-card"><span class="k-k">ESPACIO AÉREO CONTROLADO</span>Si lo tienes, el transpondedor va <b>siempre encendido</b>.</div>
+      <div id="n-c2" class="k-card"><span class="k-k">MODO C OBLIGATORIO</span>Clases <b>A, B y C</b> y en <b>30 NM</b> del aeropuerto principal de una B.</div>
+      <div id="n-c3" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>Desde 2020, <b>ADS-B Out</b> ahí, transmitiendo siempre.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "encendido-0.1", "rep": "reporte-0.1", "cls": "clases-0.1", "vel": "círculo-0.1", "act": "actualización-0.1", "ads": "out-0.4"};
+    const T = {"ini": 1.987, "rep": 5.947, "cls": 7.986, "vel": 10.695, "act": 16.358, "ads": 22.456, "dur": 25.98, "fin": 25.65};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#n-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#n-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#n-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#n-vel", "#n-cls", "#n-abc", "#n-ads"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#n-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#n-c1", { opacity: 0, duration: 0.25 }, T.rep - 0.3);
+    tl.fromTo("#n-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.rep);
+    tl.to("#n-c2", { opacity: 0, duration: 0.25 }, T.act - 0.3);
+    tl.fromTo("#n-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.act);
+    tl.to("#n-abc", { opacity: 1, duration: 0.35 }, T.cls);
+    tl.to("#n-cls", { opacity: 1, duration: 0.35 }, T.cls+0.6);
+    tl.to("#n-vel", { opacity: 1, duration: 0.35 }, T.vel);
+    tl.to("#n-ads", { opacity: 1, duration: 0.35 }, T.act);
+    tl.fromTo("#n-ads", { scale: 1 }, { scale: 1.12, svgOrigin: "500 240", duration: 0.25, yoyo: true, repeat: 1 }, T.ads);
+    tl.to("#n-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["norma"] = tl;
+  </script>
+</template>

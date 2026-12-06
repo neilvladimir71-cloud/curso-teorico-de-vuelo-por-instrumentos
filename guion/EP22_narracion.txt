@@ -1,0 +1,32 @@
+# Guion EP22 · Cartas de aproximación RNAV
+# FAA-H-8083-15B, Cap. 1, RNAV Instrument Approach Charts, págs. 1-30 a 1-32 (Fig. 1-24).
+# Carta real d-TPP 2612: KAVL RNAV (GPS) RWY 17 (AL-5061, ciclo 26190), dominio público FAA.
+# Datos de la carta: LPV DA 2364-½ HAT 200; LNAV/VNAV DA 2960-1¾ HAT 796; LNAV MDA 2880-½ HAT 716 (cat A/B);
+# circulación 2880-1 (A), 3460-3 (C), 3720-3 (D); GP 3.00°, TCH 55; WAAS CH 93641, W17A; FAF STOSS.
+# ACTUALIZACIÓN en pantalla: LAAS → GBAS (mínimos GLS). AeroNav Products → FAA AIS (no se narra).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Por qué una sola carta erre nav puede tener tres o cuatro mínimos distintos? Episodio veintidós: las cartas de aproximación erre nav.
+
+## una-carta
+Para no multiplicar cartas, en una misma carta van los mínimos para ge pe ese sin aumentación, para el uaas, de área amplia, y para el de área local, que hoy se llama ge bas. Las cartas tituladas erre nav pista tal se pueden volar con cualquier equipo que cumpla la precisión de navegación requerida en cada segmento.
+
+## lineas
+La carta puede traer hasta cuatro líneas de mínimos: ge ele ese, uaas, ele nav barra ve nav, ele nav y circulación. Ele nav barra ve nav es una aproximación con guía lateral y vertical, con límites de integridad parecidos a los de la navegación vertical barométrica.
+
+## asheville
+Veamos la erre nav ge pe ese pista diecisiete de Asheville. Abajo, la línea ele pe uve te lleva por la senda hasta una altitud de decisión de dos mil trescientos sesenta y cuatro pies, apenas doscientos pies sobre la pista, con media milla de visibilidad. Con ele nav barra ve nav, la altitud de decisión sube a dos mil novecientos sesenta. Y con ele nav, solo guía lateral, usas una altitud mínima de descenso de dos mil ochocientos ochenta.
+
+## terminos
+Fíjate en el título de cada línea. Si dice de a, tienes guía vertical, y la altitud de decisión se mide sobre el nivel del mar. Si dice eme de a, solo hay guía lateral, y por debajo de la eme de a no puedes descender. Al llegar a la de a sin referencias visuales, inicias la frustrada, pero sigues el curso final al menos hasta el umbral antes de virar.
+
+## tch
+En el perfil verás la senda de tres grados y la altura de cruce del umbral, te ce hache, que aquí es de cincuenta y cinco pies; lo típico es entre treinta y cincuenta. Y recuerda: la autorización para una erre nav te permite usar cualquier mínimo para el que tu aeronave esté certificada.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: comenzamos el capítulo dos, el sistema de control de tránsito aéreo.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

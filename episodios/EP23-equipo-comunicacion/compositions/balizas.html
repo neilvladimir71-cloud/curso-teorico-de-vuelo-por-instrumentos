@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-p1 { top: 568px; height: 340px; }
+    #b-c1 { top: 928px; border-color: var(--amber); } #b-c1 .k-k { color: var(--amber); }
+    #b-c2 { top: 928px; border-color: var(--green); } #b-c2 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="balizas" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">MARCADORES · GPS-COM</div>
+      <div id="b-tit" class="k-tit">Balizas y GPS</div>
+      <div id="b-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g id="b-mkr"><rect x="20" y="20" width="600" height="110" rx="12" fill="#11181f" stroke="var(--panel-edge)" stroke-width="3" />
+            <circle cx="80" cy="75" r="30" fill="var(--chart-blue)" /><text x="80" y="85" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">O</text>
+            <circle cx="160" cy="75" r="30" fill="var(--amber)" /><text x="160" y="85" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">M</text>
+            <circle cx="240" cy="75" r="30" fill="var(--ink)" /><text x="240" y="85" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">I</text>
+            <text x="300" y="86" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">MKR · 75 MHz</text></g>
+          <g id="b-gps"><rect x="20" y="150" width="600" height="176" rx="12" fill="#05080b" stroke="var(--green)" stroke-width="3" />
+            <path d="M330 150 Q300 240 360 326" stroke="var(--class-c)" stroke-width="6" fill="none" />
+            <path d="M60 300 L420 190" stroke="var(--magenta)" stroke-width="5" />
+            <polygon id="b-av" points="230,250 246,270 232,266 220,280" fill="#ffffff" />
+            <g id="b-fre"><g><rect x="400" y="250" width="200" height="60" rx="6" fill="#05080b" stroke="var(--panel-edge)" stroke-width="3" /><text x="500.0" y="292.24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--green)">119.65</text></g><text x="500" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">SUGERIDA</text></g></g>
+        </svg>
+      </div>
+      <div id="b-c1" class="k-card"><span class="k-k">RADIOBALIZAS</span>Todas en <b>75 MHz</b>: no hay selector de frecuencia.</div>
+      <div id="b-c2" class="k-card"><span class="k-k">GPS-COM</span>Detecta el <b>límite de espacio aéreo</b> y propone la frecuencia.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "radiobalizas-0.1", "mhz": "setenta-0.1", "gps": "combinan-0.1", "lim": "límite-0.1", "fre": "correcta-0.3"};
+    const T = {"ini": 2.025, "mhz": 4.94, "gps": 11.21, "lim": 15.054, "fre": 17.808, "dur": 19.57, "fin": 19.24};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#b-gps", "#b-fre"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#b-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#b-c1", { opacity: 0, duration: 0.25 }, T.gps - 0.3);
+    tl.fromTo("#b-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.gps);
+    tl.fromTo("#b-mkr", { scale: 1 }, { scale: 1.12, svgOrigin: "320 75", duration: 0.25, yoyo: true, repeat: 1 }, T.mhz);
+    tl.to("#b-gps", { opacity: 1, duration: 0.35 }, T.gps);
+    tl.fromTo("#b-av", { x: 0, y: 0 }, { ...{x: 110, y: -34}, duration: 1.2, ease: "power1.inOut" }, T.lim-0.8);
+    tl.to("#b-fre", { opacity: 1, duration: 0.35 }, T.fre);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["balizas"] = tl;
+  </script>
+</template>

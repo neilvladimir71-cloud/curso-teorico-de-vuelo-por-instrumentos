@@ -1,0 +1,66 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #l-wrap { position: absolute; inset: 0; }
+    #l-p1 { top: 568px; height: 340px; }
+    #l-c1 { top: 928px; border-color: var(--cyan); } #l-c1 .k-k { color: var(--cyan); }
+    #l-c2 { top: 928px; border-color: var(--cyan); } #l-c2 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="lineas" data-width="1080" data-height="1920">
+    <div id="l-wrap">
+      <div id="l-chip" class="k-chip">LÍNEAS DE MÍNIMOS</div>
+      <div id="l-tit" class="k-tit">Hasta 4 líneas</div>
+      <div id="l-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="l-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs>
+          <rect x="0" y="0" width="640" height="340" fill="url(#l-cielo)" />
+          <rect x="0" y="300" width="640" height="40" fill="var(--earth)" />
+          <rect x="560" y="294" width="80" height="10" fill="#ffffff" />
+          <text x="600" y="330" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">17</text>
+          <circle cx="270" cy="40" r="8" fill="#ffffff" />
+          <g id="l-r1"><rect x="14" y="20" width="236" height="42" rx="8" fill="var(--violet)" fill-opacity="0.18" stroke="var(--violet)" stroke-width="3" /><text x="28" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--violet)">GLS</text></g>
+          <g id="l-r2"><rect x="14" y="76" width="236" height="42" rx="8" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="3" /><text x="28" y="106" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">LPV</text></g>
+          <g id="l-r3"><rect x="14" y="132" width="236" height="42" rx="8" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="3" /><text x="28" y="162" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LNAV/VNAV</text></g>
+          <g id="l-r4"><rect x="14" y="188" width="236" height="42" rx="8" fill="var(--magenta)" fill-opacity="0.18" stroke="var(--magenta)" stroke-width="3" /><text x="28" y="218" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">LNAV</text></g>
+          <g id="l-r5"><rect x="14" y="244" width="236" height="42" rx="8" fill="var(--amber)" fill-opacity="0.18" stroke="var(--amber)" stroke-width="3" /><text x="28" y="274" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">CIRCLING</text></g>
+          <g id="l-s1"><path d="M270 36 L564.5 268" stroke="var(--violet)" stroke-width="4" stroke-dasharray="10 8" fill="none" /></g>
+          <g id="l-s2"><path d="M270 40 L572.1 278" stroke="var(--green)" stroke-width="6" fill="none" />
+            <line x1="558.1" y1="278" x2="586.1" y2="278" stroke="var(--green)" stroke-width="6" /></g>
+          <g id="l-s3"><path d="M270 40 L488.3 212" stroke="var(--cyan)" stroke-width="6" fill="none" />
+            <line x1="474.3" y1="212" x2="502.3" y2="212" stroke="var(--cyan)" stroke-width="6" /></g>
+          <g id="l-s4"><path d="M270 40 L360 221 L590 221" stroke="var(--magenta)" stroke-width="5" stroke-dasharray="14 8" fill="none" /></g>
+          <g id="l-s5"><ellipse cx="600" cy="258" rx="44" ry="26" fill="none" stroke="var(--amber)" stroke-width="5" stroke-dasharray="10 6" /></g>
+        </svg>
+      </div>
+      <div id="l-c1" class="k-card"><span class="k-k">4 LÍNEAS + CIRCLING</span>GLS · WAAS (LPV) · <b>LNAV/VNAV</b> · LNAV · circulación.</div>
+      <div id="l-c2" class="k-card"><span class="k-k">LNAV/VNAV</span>Guía <b>lateral y vertical</b>, integridad parecida a la <b>Baro-VNAV</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "cuatro-0.1", "gls": "ge@1-0.1", "waas": "uaas-0.1", "lv": "barra@1-0.1", "ln": "nav@3-0.1", "cir": "circulación-0.1", "def": "barra@2-0.3", "int": "integridad-0.1"};
+    const T = {"ini": 1.358, "gls": 3.06, "waas": 4.157, "lv": 5.344, "ln": 6.582, "cir": 6.918, "def": 9.001, "int": 13.625, "dur": 18.25, "fin": 17.92};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#l-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#l-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#l-r1", "#l-r2", "#l-r3", "#l-r4", "#l-r5", "#l-s1", "#l-s2", "#l-s3", "#l-s4", "#l-s5"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#l-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#l-c1", { opacity: 0, duration: 0.25 }, T.def - 0.3);
+    tl.fromTo("#l-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.def);
+    tl.to("#l-r1", { opacity: 1, duration: 0.35 }, T.gls);
+    tl.to("#l-s1", { opacity: 1, duration: 0.35 }, T.gls);
+    tl.to("#l-r2", { opacity: 1, duration: 0.35 }, T.waas);
+    tl.to("#l-s2", { opacity: 1, duration: 0.35 }, T.waas);
+    tl.to("#l-r3", { opacity: 1, duration: 0.35 }, T.lv);
+    tl.to("#l-s3", { opacity: 1, duration: 0.35 }, T.lv);
+    tl.to("#l-r4", { opacity: 1, duration: 0.35 }, T.ln);
+    tl.to("#l-s4", { opacity: 1, duration: 0.35 }, T.ln);
+    tl.to("#l-r5", { opacity: 1, duration: 0.35 }, T.cir);
+    tl.to("#l-s5", { opacity: 1, duration: 0.35 }, T.cir);
+    tl.fromTo("#l-r3", { scale: 1 }, { scale: 1.12, svgOrigin: "132 147", duration: 0.25, yoyo: true, repeat: 1 }, T.int);
+    tl.to("#l-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["lineas"] = tl;
+  </script>
+</template>

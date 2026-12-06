@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #u-wrap { position: absolute; inset: 0; }
+    #u-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #u-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="una-carta" data-width="1080" data-height="1920">
+    <div id="u-wrap">
+      <div id="u-chip" class="k-chip">UNA SOLA CARTA</div>
+      <div id="u-tit" class="k-tit">Una carta</div>
+      <div id="u-visor">
+      <div id="u-pg-r17" class="cz-pg"><div id="u-cam-r17" class="cz-cam"><img src="assets/cartas/r17.png" width="2324" height="3564" alt="Carta FAA r17" /><div id="u-mk1" class="cz-mk" style="left: 176.8px; top: 241.9px; width: 150.6px; height: 155.9px; border: 14.06px solid var(--amber); border-radius: 21.09px; box-shadow: 0 0 56.3px var(--amber);"></div><div id="u-mk2" class="cz-mk" style="left: 1453.5px; top: 239.4px; width: 785.3px; height: 99.9px; border: 14.06px solid var(--magenta); border-radius: 21.09px; box-shadow: 0 0 56.3px var(--magenta);"></div><div id="u-mk3" class="cz-mk" style="left: 121.2px; top: 393.5px; width: 218.1px; height: 56.7px; border: 14.06px solid var(--cyan); border-radius: 21.09px; box-shadow: 0 0 56.3px var(--cyan);"></div></div></div>
+
+        <div id="u-fuente">KAVL · RNAV (GPS) RWY 17 · d-TPP 2612</div>
+      </div>
+      <div id="u-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">MÍNIMOS EN UNA CARTA</span>GPS sin aumentación, <b>WAAS</b> y el sistema de área local.</div>
+      <div id="u-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">ACTUALIZACIÓN</span>El <b>LAAS</b> del manual hoy se llama <b>GBAS</b> (mínimos GLS).</div>
+      <div id="u-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">“RNAV RWY XX”</span>Para equipos que cumplen el <b>RNP</b> de cada segmento.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "multiplicar-0.1", "gps": "aumentación-0.4", "waas": "uaas-0.1", "loc": "local-0.1", "gbas": "bas-0.1", "tit": "tituladas-0.1", "rnp": "precisión-0.1"};
+    const T = {"ini": 0.312, "gps": 4.424, "waas": 6.027, "loc": 8.749, "gbas": 10.452, "tit": 12.425, "rnp": 16.631, "dur": 20.42, "fin": 20.09};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#u-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#u-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#u-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#u-cam-r17", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#u-pg-r17", { opacity: 1 }, 0);
+    tl.to("#u-cam-r17", { ...{"x": -14.51, "y": 99.07, "rotation": 0, "scale": 0.28444}, duration: 1.0, ease: "power2.inOut" }, T.gps-0.4-0.2);
+    tl.fromTo("#u-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.waas);
+    tl.to("#u-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#u-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tit);
+    tl.to("#u-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#u-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rnp);
+    tl.to("#u-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#u-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#u-n1", { opacity: 0, duration: 0.2 }, T.loc-0.25);
+    tl.fromTo("#u-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.loc);
+    tl.to("#u-n2", { opacity: 0, duration: 0.2 }, T.rnp-0.25);
+    tl.fromTo("#u-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rnp);
+    tl.to("#u-fuente", { opacity: 0, duration: 0.3 }, T.gps-0.4-0.2);
+    tl.to("#u-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["una-carta"] = tl;
+  </script>
+</template>

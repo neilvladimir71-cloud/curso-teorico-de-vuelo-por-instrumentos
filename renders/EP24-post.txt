@@ -1,0 +1,13 @@
+Radar, transpondedor y Modo C | EP24
+
+Ecos primarios y secundarios, el código del transpondedor, IDENT y el Modo C, y dónde es obligatorio reportar altitud. ACTUALIZACIÓN: desde el 1 de enero de 2020 se exige ADS-B Out en esos espacios (14 CFR 91.225).
+
+Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
+
+Material de apoyo teórico con fines educativos. No sustituye la instrucción de un instructor de vuelo certificado.
+
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
+
+flyhnd / FlyWithMe · @flyhnd
+
+#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #Transponder #ADSB

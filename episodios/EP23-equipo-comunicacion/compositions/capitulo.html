@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--cyan); } #k-c1 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="capitulo" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">CAPÍTULO 2</div>
+      <div id="k-tit" class="k-tit">El sistema ATC</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g id="k-f1"><rect x="30" y="20" width="580" height="84" rx="12" fill="var(--green)" fill-opacity="0.16" stroke="var(--green)" stroke-width="4" /><text x="56" y="76" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--green)">1</text><text x="120" y="74" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="var(--ink)">Equipo de comunicación</text></g>
+          <g id="k-f2"><rect x="30" y="126" width="580" height="84" rx="12" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="4" /><text x="56" y="182" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--cyan)">2</text><text x="120" y="180" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="var(--ink)">Procedimientos con ATC</text></g>
+          <g id="k-f3"><rect x="30" y="232" width="580" height="84" rx="12" fill="var(--magenta)" fill-opacity="0.16" stroke="var(--magenta)" stroke-width="4" /><text x="56" y="288" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--magenta)">3</text><text x="120" y="286" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="var(--ink)">Dependencias del ATC</text></g>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">VUELO IFR EN EL NAS</span>Equipo, procedimientos y <b>FSS · Torre · TRACON · ARTCC</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "capítulo-0.1", "eq": "equipo-0.1", "pro": "procedimientos-0.1", "dep": "dependencias-0.1"};
+    const T = {"ini": 0.379, "eq": 1.515, "pro": 3.295, "dep": 5.617, "dur": 10.88, "fin": 10.55};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#k-f1", "#k-f2", "#k-f3"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#k-f1", { opacity: 1, duration: 0.35 }, T.eq);
+    tl.to("#k-f2", { opacity: 1, duration: 0.35 }, T.pro);
+    tl.to("#k-f3", { opacity: 1, duration: 0.35 }, T.dep);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["capitulo"] = tl;
+  </script>
+</template>
