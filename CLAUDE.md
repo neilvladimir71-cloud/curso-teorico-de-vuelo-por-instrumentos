@@ -121,6 +121,14 @@ Cap. 1, Cap. 2, partes regulatorias):
 - **Solo material de libre uso**: nada con derechos de autor. Publicaciones FAA = dominio público
   (17 U.S.C. §105); no usar Jeppesen ni fotos/videos de terceros. Música y SFX solo del catálogo
   HeyGen, Pixabay o grabados por el usuario; anotar la fuente en `REVIEW.md`.
+- **Fotografías reales de equipos de cabina (desde EP25, pedido del usuario 2026-12-05)**: cuando
+  enriquezca el tema (radios COM/NAV, panel de audio, transpondedor, GPS, pantallas…), ilustrar con
+  **fotos reales de la cabina mostrando sus controles y pantalla**, combinadas con los gráficos SVG
+  (p. ej. foto con recuadros/zoom ámbar sobre el control que nombra la voz). Fuentes, por orden de
+  preferencia: 1) fotos/video del propio usuario (flyhnd), 2) imágenes del gobierno de EE. UU. de dominio
+  público (figuras del manual FAA, FAA, NASA) sin crédito "courtesy of" de un fabricante, 3) fotos con
+  licencia libre (Pixabay, CC0/dominio público). Nunca fotos de terceros con copyright. Anotar origen y
+  licencia de cada foto en `REVIEW.md`. Solo cuando aporte; si no hay foto válida, se usa el dibujo SVG.
 
 **B) Episodios de maniobras o instrumentos de vuelo** (Cap. 4 en adelante: instrumentos,
 actitud, virajes, ascensos, aproximaciones, recuperaciones):
