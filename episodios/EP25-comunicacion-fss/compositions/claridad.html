@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-p1 { top: 568px; height: 340px; }
+    #c-c1 { top: 928px; border-color: var(--cyan); } #c-c1 .k-k { color: var(--cyan); }
+    #c-c2 { top: 928px; border-color: var(--amber); } #c-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="claridad" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip" class="k-chip">CLARIDAD</div>
+      <div id="c-tit" class="k-tit">Hablar igual</div>
+      <div id="c-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g id="c-pil"><circle cx="90" cy="90" r="46" fill="var(--cyan)" fill-opacity="0.2" stroke="var(--cyan)" stroke-width="4" />
+            <text x="90" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">PIL</text></g>
+          <g id="c-atc"><circle cx="550" cy="90" r="46" fill="var(--green)" fill-opacity="0.2" stroke="var(--green)" stroke-width="4" />
+            <text x="550" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">ATC</text></g>
+          <path d="M146 90 H494" stroke="var(--ink-dim)" stroke-width="4" stroke-dasharray="12 8" />
+          <g id="c-aim"><rect x="200" y="150" width="240" height="160" rx="10" fill="var(--chart-paper)" stroke="var(--amber)" stroke-width="5" />
+            <text x="320" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-ink)">AIM</text>
+            <text x="320" y="260" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">P/CG</text>
+            <text x="320" y="294" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">Glossary</text></g>
+          <g id="c-rev"><rect x="470" y="200" width="150" height="90" rx="10" fill="var(--amber)" fill-opacity="0.18" stroke="var(--amber)" stroke-width="4" />
+            <text x="545" y="240" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">2×</text>
+            <text x="545" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">/ AÑO</text></g>
+        </svg>
+      </div>
+      <div id="c-c1" class="k-card"><span class="k-k">CLARIDAD ESENCIAL</span>Términos que <b>piloto y controlador</b> entiendan igual.</div>
+      <div id="c-c2" class="k-card"><span class="k-k">GLOSARIO PILOTO/CONTROLADOR</span>En el <b>AIM</b>: se revisa <b>dos veces al año</b>; repásalo.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "claridad-0.1", "ter": "términos-0.1", "glo": "glosario-0.1", "rev": "revisa-0.1", "rep": "repasarlo-0.1"};
+    const T = {"ini": 1.374, "ter": 5.541, "glo": 8.598, "rev": 13.036, "rep": 16.88, "dur": 19.05, "fin": 18.72};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#c-aim", "#c-rev"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#c-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#c-c1", { opacity: 0, duration: 0.25 }, T.glo - 0.3);
+    tl.fromTo("#c-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.glo);
+    tl.fromTo("#c-pil", { scale: 1 }, { scale: 1.12, svgOrigin: "90 90", duration: 0.25, yoyo: true, repeat: 1 }, T.ter);
+    tl.fromTo("#c-atc", { scale: 1 }, { scale: 1.12, svgOrigin: "550 90", duration: 0.25, yoyo: true, repeat: 1 }, T.ter+0.4);
+    tl.to("#c-aim", { opacity: 1, duration: 0.35 }, T.glo);
+    tl.to("#c-rev", { opacity: 1, duration: 0.35 }, T.rev);
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["claridad"] = tl;
+  </script>
+</template>

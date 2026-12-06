@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #d-wrap { position: absolute; inset: 0; }
+    #d-p1 { top: 568px; height: 340px; }
+    #d-c1 { top: 928px; border-color: var(--cyan); } #d-c1 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="dependencias" data-width="1080" data-height="1920">
+    <div id="d-wrap">
+      <div id="d-chip" class="k-chip">DEPENDENCIAS ATC</div>
+      <div id="d-tit" class="k-tit">Quién te atiende</div>
+      <div id="d-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g id="d-n1"><rect x="24" y="26" width="280" height="130" rx="14" fill="var(--amber)" fill-opacity="0.16" stroke="var(--amber)" stroke-width="4" /><text x="164" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--amber)">FSS</text><text x="164" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--ink)">Servicio de vuelo</text></g>
+          <g id="d-n2"><rect x="336" y="26" width="280" height="130" rx="14" fill="var(--green)" fill-opacity="0.16" stroke="var(--green)" stroke-width="4" /><text x="476" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--green)">ATCT</text><text x="476" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--ink)">Torre</text></g>
+          <g id="d-n3"><rect x="24" y="184" width="280" height="130" rx="14" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="4" /><text x="164" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--cyan)">TRACON</text><text x="164" y="284" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--ink)">Aproximación radar</text></g>
+          <g id="d-n4"><rect x="336" y="184" width="280" height="130" rx="14" fill="var(--magenta)" fill-opacity="0.16" stroke="var(--magenta)" stroke-width="4" /><text x="476" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--magenta)">ARTCC</text><text x="476" y="284" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="var(--ink)">Centro en ruta</text></g>
+        </svg>
+      </div>
+      <div id="d-c1" class="k-card"><span class="k-k">TAREA PRINCIPAL</span>Separar a las aeronaves <b>IFR</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "responsabilidad-0.1", "sep": "separar-0.1", "fss": "estaciones-0.1", "twr": "torres-0.1", "tra": "aproximación-0.1", "cen": "centros-0.1"};
+    const T = {"ini": 0.096, "sep": 2.392, "fss": 6.881, "twr": 9.1, "tra": 11.229, "cen": 12.712, "dur": 15.22, "fin": 14.89};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#d-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#d-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#d-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#d-n1", "#d-n2", "#d-n3", "#d-n4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#d-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#d-n1", { opacity: 1, duration: 0.35 }, T.fss);
+    tl.to("#d-n2", { opacity: 1, duration: 0.35 }, T.twr);
+    tl.to("#d-n3", { opacity: 1, duration: 0.35 }, T.tra);
+    tl.to("#d-n4", { opacity: 1, duration: 0.35 }, T.cen);
+    tl.to("#d-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["dependencias"] = tl;
+  </script>
+</template>

@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s-wrap { position: absolute; inset: 0; }
+    #s-p1 { top: 568px; height: 340px; }
+    #s-c1 { top: 928px; border-color: var(--amber); } #s-c1 .k-k { color: var(--amber); }
+    #s-c2 { top: 928px; border-color: var(--red); } #s-c2 .k-k { color: var(--red); }
+    #s-c3 { top: 928px; border-color: var(--red); } #s-c3 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="fss" data-width="1080" data-height="1920">
+    <div id="s-wrap">
+      <div id="s-chip" class="k-chip">FSS · SERVICIO DE VUELO</div>
+      <div id="s-tit" class="k-tit">La FSS</div>
+      <div id="s-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <rect x="24" y="40" width="200" height="260" rx="16" fill="var(--amber)" fill-opacity="0.12" stroke="var(--amber)" stroke-width="4" />
+          <text x="124" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="48" fill="var(--amber)">FSS</text>
+          <text x="124" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">RADIO</text>
+          <text x="124" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">TELÉFONO</text>
+          <g id="s-k1"><rect x="250" y="10" width="370" height="46" rx="10" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="3" /><text x="268" y="43" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">BRIEFING</text></g>
+          <g id="s-k2"><rect x="250" y="64" width="370" height="46" rx="10" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="3" /><text x="268" y="97" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">PLAN DE VUELO</text></g>
+          <g id="s-k3"><rect x="250" y="118" width="370" height="46" rx="10" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="3" /><text x="268" y="151" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">AUTORIZACIONES</text></g>
+          <g id="s-k4"><rect x="250" y="172" width="370" height="46" rx="10" fill="var(--amber)" fill-opacity="0.18" stroke="var(--amber)" stroke-width="3" /><text x="268" y="205" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">NOTAM</text></g>
+          <g id="s-k5"><rect x="250" y="226" width="370" height="46" rx="10" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="3" /><text x="268" y="259" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">METEOROLOGÍA</text></g>
+          <g id="s-efas"><g ><rect x="250" y="280" width="370" height="46" rx="10" fill="var(--red)" fill-opacity="0.18" stroke="var(--red)" stroke-width="3" /><text x="268" y="313" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">EFAS</text></g><line x1="260" y1="303" x2="610" y2="303" stroke="var(--red)" stroke-width="5" /></g>
+        </svg>
+      </div>
+      <div id="s-c1" class="k-card"><span class="k-k">PRIMER CONTACTO</span>Normalmente con la <b>FSS</b>, por radio o por teléfono.</div>
+      <div id="s-c2" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>NOTAM = <b>Notice to Air Missions</b>.</div>
+      <div id="s-c3" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>El servicio <b>EFAS (Flight Watch)</b> ya no existe.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "primer-0.1", "tel": "teléfono-0.1", "bri": "briefing-0.1", "pla": "plan-0.1", "aut": "autorizaciones-0.1", "not": "notam-0.1", "met": "meteorológica-0.1", "efa": "asesoramiento-0.1", "ya": "existe-0.1"};
+    const T = {"ini": 0.046, "tel": 4.613, "bri": 6.483, "pla": 8.341, "aut": 10.005, "not": 11.824, "met": 13.398, "efa": 17.371, "ya": 19.538, "dur": 21.07, "fin": 20.74};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#s-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#s-k1", "#s-k2", "#s-k3", "#s-k4", "#s-k5", "#s-efas"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#s-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#s-c1", { opacity: 0, duration: 0.25 }, T.not - 0.3);
+    tl.fromTo("#s-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.not);
+    tl.to("#s-c2", { opacity: 0, duration: 0.25 }, T.efa - 0.3);
+    tl.fromTo("#s-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.efa);
+    tl.to("#s-k1", { opacity: 1, duration: 0.35 }, T.bri);
+    tl.to("#s-k2", { opacity: 1, duration: 0.35 }, T.pla);
+    tl.to("#s-k3", { opacity: 1, duration: 0.35 }, T.aut);
+    tl.to("#s-k4", { opacity: 1, duration: 0.35 }, T.not);
+    tl.to("#s-k5", { opacity: 1, duration: 0.35 }, T.met);
+    tl.to("#s-efas", { opacity: 1, duration: 0.35 }, T.efa);
+    tl.to("#s-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["fss"] = tl;
+  </script>
+</template>

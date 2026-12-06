@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s-wrap { position: absolute; inset: 0; }
+    #s-p1 { top: 568px; height: 340px; }
+    #s-c1 { top: 928px; border-color: var(--cyan); } #s-c1 .k-k { color: var(--cyan); }
+    #s-c2 { top: 928px; border-color: var(--green); } #s-c2 .k-k { color: var(--green); }
+    #s-c3 { top: 928px; border-color: var(--violet); } #s-c3 .k-k { color: var(--violet); }
+  </style>
+
+  <div id="root" data-composition-id="seattle" data-width="1080" data-height="1920">
+    <div id="s-wrap">
+      <div id="s-chip" class="k-chip">EJEMPLO DEL MANUAL</div>
+      <div id="s-tit" class="k-tit">SEA → SAC</div>
+      <div id="s-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <rect x="20" y="10" width="600" height="320" rx="10" fill="var(--chart-paper)" />
+          <line x1="96" y1="10" x2="96" y2="330" stroke="var(--red)" stroke-width="3" />
+          <line x1="20" y1="74" x2="620" y2="74" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="s-l0" x="58" y="64" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">C</text>
+          <text id="s-v0" x="116" y="64" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">SAC</text>
+          <line x1="20" y1="136" x2="620" y2="136" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="s-l1" x="58" y="126" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">R</text>
+          <text id="s-v1" x="116" y="126" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">SEATTLE TWO – V23</text>
+          <line x1="20" y1="198" x2="620" y2="198" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="s-l2" x="58" y="188" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">A</text>
+          <text id="s-v2" x="116" y="188" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">70</text>
+          <line x1="20" y1="260" x2="620" y2="260" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="s-l3" x="58" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">F</text>
+          <text id="s-v3" x="116" y="250" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">(DEP · carta)</text>
+          <line x1="20" y1="322" x2="620" y2="322" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="s-l4" x="58" y="312" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">T</text>
+          <text id="s-v4" x="116" y="312" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">_ _ _ _</text>
+        </svg>
+      </div>
+      <div id="s-c1" class="k-card"><span class="k-k">PLAN · EJEMPLO 2012</span>Seattle → Sacramento por <b>V23</b> a <b>7000 ft</b>.</div>
+      <div id="s-c2" class="k-card"><span class="k-k">ESCUCHA ANTES</span>En entrega oyes qué <b>salida</b> asignan al sur.</div>
+      <div id="s-c3" class="k-card"><span class="k-k">T EN BLANCO</span>El <b>código</b> lo genera el computador.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "imagina-0.1", "esc": "escuchando-0.1", "c": "escribes-0.1", "r": "veintitrés@2-0.3", "a": "setenta-0.1", "f": "carta-0.3", "t": "blanco-0.1", "pc": "computador-0.1"};
+    const T = {"ini": 0.0, "esc": 5.947, "c": 11.701, "r": 15.461, "a": 17.557, "f": 21.266, "t": 23.956, "pc": 26.097, "dur": 27.84, "fin": 27.51};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#s-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#s-v0", "#s-v1", "#s-v2", "#s-v3", "#s-v4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#s-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#s-c1", { opacity: 0, duration: 0.25 }, T.esc - 0.3);
+    tl.fromTo("#s-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.esc);
+    tl.to("#s-c2", { opacity: 0, duration: 0.25 }, T.t - 0.3);
+    tl.fromTo("#s-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.t);
+    tl.to("#s-v0", { opacity: 1, duration: 0.35 }, T.c);
+    tl.to("#s-v1", { opacity: 1, duration: 0.35 }, T.r);
+    tl.to("#s-v2", { opacity: 1, duration: 0.35 }, T.a);
+    tl.to("#s-v3", { opacity: 1, duration: 0.35 }, T.f);
+    tl.to("#s-v4", { opacity: 1, duration: 0.35 }, T.t);
+    tl.to("#s-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["seattle"] = tl;
+  </script>
+</template>

@@ -1,0 +1,34 @@
+# Guion EP27 · Cap. 2 · Copiar la autorización IFR: el método C-R-A-F-T
+# FAA-H-8083-15B, Cap. 2, ATC Towers (clearance copying), págs. 2-5 a 2-6.
+# Ejemplo del propio manual (edición 2012, ilustrativo): Seattle-Tacoma → Sacramento por V23 a 7,000 ft, salida SEATTLE TWO.
+# Gráfico: libreta de copia SVG que se rellena letra por letra (C SAC / R SEATTLE TWO – V23 / A 70 / F … / T en blanco), tachado de cambios,
+#          y perfil de ascenso 2,000 → 8,000 ft para "la última autorización reemplaza a las anteriores".
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Cómo copias una autorización larga sin perder ni un dato? Episodio veintisiete: el método craft.
+
+## lectura
+Se recomienda colacionar tu autorización i efe erre al controlador de entrega. Copiarla palabra por palabra puede abrumarte, pero siempre sigue un formato que te deja preparado antes de decir listo para copiar.
+
+## formato
+El formato es el límite de la autorización, que suele ser el aeropuerto de destino; la ruta, incluida la salida; la altitud inicial; la frecuencia del control de salida; y el código del transpondedor. De ahí sale craft: ce, erre, a, efe y te. Salvo el código, conoces casi todo antes de arrancar el motor.
+
+## seattle
+Imagina un plan de Seattle a Sacramento por la aerovía uve veintitrés a siete mil pies. Escuchando la frecuencia de entrega sabes qué salida asignan hacia el sur. Junto a la ce escribes ese a ce; junto a la erre, Seattle dos, uve veintitrés; junto a la a, setenta; junto a la efe, la frecuencia de salida que trae la carta de aproximación; y la te la dejas en blanco, porque el código lo genera el computador.
+
+## cambios
+Cuando el controlador te lea la autorización, compárala con lo que ya escribiste. Si algo cambia, táchalo y anota el dato nuevo. Casi siempre los cambios son mínimos, y con tu propia taquigrafía copiarás mucho menos.
+
+## salida
+Debes tener el texto o el gráfico del procedimiento de salida y revisarlo antes de aceptar la autorización. Si la salida ya incluye una altitud o una frecuencia, esos datos no se repiten en la autorización.
+
+## ultima
+Y recuerda: la última autorización que recibes reemplaza a todas las anteriores. Si la salida dice asciende a dos mil pies y espera más altitud en seis millas, pero el control de salida te dice asciende y mantén ocho mil pies, la restricción de dos mil pies queda cancelada.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la torre y el control de aproximación por radar.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

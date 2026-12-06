@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--cyan); } #k-c1 .k-k { color: var(--cyan); }
+    #k-c2 { top: 928px; border-color: var(--red); } #k-c2 .k-k { color: var(--red); }
+    #k-c3 { top: 928px; border-color: var(--green); } #k-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="cambios" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">AL ESCUCHAR</div>
+      <div id="k-tit" class="k-tit">Tacha y corrige</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <rect x="20" y="10" width="600" height="320" rx="10" fill="var(--chart-paper)" />
+          <line x1="96" y1="10" x2="96" y2="330" stroke="var(--red)" stroke-width="3" />
+          <line x1="20" y1="74" x2="620" y2="74" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="k-l0" x="58" y="64" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">C</text>
+          <text id="k-v0" x="116" y="64" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">SAC</text>
+          <line x1="20" y1="136" x2="620" y2="136" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="k-l1" x="58" y="126" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">R</text>
+          <text id="k-v1" x="116" y="126" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">SEATTLE TWO – V23</text>
+          <line x1="20" y1="198" x2="620" y2="198" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="k-l2" x="58" y="188" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">A</text>
+          <text id="k-v2" x="116" y="188" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">70</text>
+          <line x1="20" y1="260" x2="620" y2="260" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="k-l3" x="58" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">F</text>
+          <text id="k-v3" x="116" y="250" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">(DEP · carta)</text>
+          <line x1="20" y1="322" x2="620" y2="322" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="k-l4" x="58" y="312" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">T</text>
+          <text id="k-v4" x="116" y="312" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">4521</text>
+          <line id="k-x" x1="110" y1="176" x2="170" y2="176" stroke="var(--red)" stroke-width="5" />
+          <text id="k-n" x="190" y="188" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--red)">50 (ej.)</text>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">COMPARA</span>Lo que oyes contra <b>lo que ya escribiste</b>.</div>
+      <div id="k-c2" class="k-card"><span class="k-k">SI CAMBIA</span><b>Táchalo</b> y anota el dato nuevo.</div>
+      <div id="k-c3" class="k-card"><span class="k-k">TAQUIGRAFÍA</span>Con la tuya <b>copias mucho menos</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "lea-0.1", "com": "compárala-0.1", "tac": "táchalo-0.1", "nue": "nuevo-0.1", "min": "mínimos-0.1", "taq": "taquigrafía-0.1"};
+    const T = {"ini": 1.069, "com": 2.501, "tac": 6.642, "nue": 7.996, "min": 10.744, "taq": 12.331, "dur": 15.47, "fin": 15.14};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#k-x", "#k-n", "#k-v4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.com);
+    tl.to("#k-c1", { opacity: 0, duration: 0.25 }, T.tac - 0.3);
+    tl.fromTo("#k-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tac);
+    tl.to("#k-c2", { opacity: 0, duration: 0.25 }, T.taq - 0.3);
+    tl.fromTo("#k-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.taq);
+    tl.to("#k-v4", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.to("#k-x", { opacity: 1, duration: 0.35 }, T.tac);
+    tl.to("#k-n", { opacity: 1, duration: 0.35 }, T.nue);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["cambios"] = tl;
+  </script>
+</template>

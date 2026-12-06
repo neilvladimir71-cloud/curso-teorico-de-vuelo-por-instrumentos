@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 2 · EP 27</div>
+      <div id="g-tit">Método CRAFT</div>
+      <div id="g-sub">Copia tu autorización</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <rect x="20" y="10" width="600" height="320" rx="10" fill="var(--chart-paper)" />
+          <line x1="96" y1="10" x2="96" y2="330" stroke="var(--red)" stroke-width="3" />
+          <line x1="20" y1="60" x2="620" y2="60" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="g-l0" x="58" y="50" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">C</text>
+          <text id="g-v0" x="116" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">SAC</text>
+          <line x1="20" y1="124" x2="620" y2="124" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="g-l1" x="58" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">R</text>
+          <text id="g-v1" x="116" y="114" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">SEATTLE2 V23</text>
+          <line x1="20" y1="188" x2="620" y2="188" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="g-l2" x="58" y="178" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">A</text>
+          <text id="g-v2" x="116" y="178" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">70</text>
+          <line x1="20" y1="252" x2="620" y2="252" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="g-l3" x="58" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">F</text>
+          <text id="g-v3" x="116" y="242" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--chart-ink)">(DEP)</text>
+          <line x1="20" y1="316" x2="620" y2="316" stroke="var(--chart-grat)" stroke-width="2" />
+          <text id="g-l4" x="58" y="306" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--chart-blue)">T</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 2 · ATC Towers · Clearance copying · pág. 2-5 a 2-6</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"cop": "copias-0.1", "ep": "episodio-0.05", "sub": "craft-0.1"};
+    const T = {"cop": 0.26, "ep": 4.246, "sub": 6.414, "dur": 7.86, "fin": 7.53};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-l0", { scale: 1 }, { scale: 1.15, svgOrigin: "58 34", duration: 0.25, yoyo: true, repeat: 1 }, T.sub);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

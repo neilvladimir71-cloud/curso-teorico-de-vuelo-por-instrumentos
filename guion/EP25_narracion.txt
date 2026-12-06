@@ -1,0 +1,35 @@
+# Guion EP25 · Cap. 2 · Procedimientos de comunicación y estaciones de servicio de vuelo (FSS)
+# FAA-H-8083-15B, Cap. 2, Communication Procedures, Communication Facilities y Flight Service Stations (FSS), pág. 2-4 (Fig. 2-5).
+# Gráfico: Fig. 2-5 original del manual (dominio público) con zoom + SVG de dependencias y FSS. Fotos reales de radio si el usuario las aporta.
+# ACTUALIZACIÓN en pantalla (verificado en el AIM vigente, 2026-12-05):
+#   NOTAM = Notice to Air Missions; EFAS / Flight Watch ya no existe (no figura en el AIM); A/FD → Chart Supplement.
+#   1-800-WX-BRIEF (1-800-992-7433) sigue vigente (AIM 5-1).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Por qué en la radio nunca dices be, sino bravo? Episodio veinticinco: cómo comunicarte con el control.
+
+## claridad
+En vuelo por instrumentos la claridad es esencial. Pilotos y controladores deben usar términos que ambos entiendan, y la mejor fuente es el glosario piloto controlador del a i eme. Como el a i eme se revisa dos veces al año y suma definiciones nuevas, conviene repasarlo a menudo.
+
+## fonetico
+Como las autorizaciones son casi todo letras y números, existe una guía de pronunciación fonética: alfa, bravo, charli, delta, eco. Y los números también tienen su pronunciación, como el nueve, que se dice náiner.
+
+## fraseologia
+El controlador sigue el manual de control de tránsito aéreo, con una fraseología precisa para cada situación. Eso te ayuda, porque cuando reconoces el formato ya sabes qué esperar. Estudia los ejemplos del a i eme, escucha a otros pilotos y, si no entiendes una autorización, pide que te la aclaren, incluso en lenguaje sencillo. Un vuelo seguro nace de la cooperación entre controlador y piloto.
+
+## dependencias
+La responsabilidad principal del controlador es separar a las aeronaves i efe erre. Para eso cuenta con las estaciones de servicio de vuelo, las torres de control, los controles de aproximación por radar y los centros de control en ruta.
+
+## fss
+Tu primer contacto suele ser con una estación de servicio de vuelo, por radio o por teléfono. Te da el briefing, recibe y procesa tu plan de vuelo, retransmite autorizaciones, emite los notam y difunde información meteorológica. El manual también menciona el servicio de asesoramiento en ruta, que hoy ya no existe.
+
+## contacto
+Por teléfono marcas uno ochocientos doble u equis brif desde cualquier lugar de Estados Unidos. Por radio puedes transmitir directo, por salidas remotas de comunicación, por salidas de comunicación terrestres o en dúplex a través de una radioayuda. Las frecuencias están en el chart supplement y en las cartas seccionales.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: del plan de vuelo a tu autorización.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

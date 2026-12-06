@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #d-wrap { position: absolute; inset: 0; }
+    #d-p1 { top: 568px; height: 340px; }
+    #d-c1 { top: 928px; border-color: var(--cyan); } #d-c1 .k-k { color: var(--cyan); }
+    #d-c2 { top: 928px; border-color: var(--amber); } #d-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="salida" data-width="1080" data-height="1920">
+    <div id="d-wrap">
+      <div id="d-chip" class="k-chip">PROCEDIMIENTO DE SALIDA</div>
+      <div id="d-tit" class="k-tit">La salida (DP)</div>
+      <div id="d-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <rect x="30" y="20" width="250" height="300" rx="8" fill="var(--chart-paper)" stroke="var(--cyan)" stroke-width="4" />
+          <text x="155" y="70" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">DP</text>
+          <line x1="60" y1="100" x2="250" y2="100" stroke="var(--chart-ink)" stroke-width="3" />
+          <path d="M80 290 L150 200 L230 130" stroke="var(--chart-ink)" stroke-width="4" fill="none" />
+          <g id="d-alt"><rect x="320" y="60" width="290" height="70" rx="10" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="4" />
+            <text x="465" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">ALTITUD ✓</text></g>
+          <g id="d-frq"><rect x="320" y="150" width="290" height="70" rx="10" fill="var(--amber)" fill-opacity="0.18" stroke="var(--amber)" stroke-width="4" />
+            <text x="465" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">FRECUENCIA ✓</text></g>
+          <g id="d-no"><text x="465" y="280" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">NO SE REPITEN</text></g>
+        </svg>
+      </div>
+      <div id="d-c1" class="k-card"><span class="k-k">OBLIGATORIO</span>Ten el <b>texto o el gráfico</b> del DP y revísalo antes de aceptar.</div>
+      <div id="d-c2" class="k-card"><span class="k-k">YA EN EL DP</span>Altitud y frecuencia del DP <b>no van en la autorización</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "texto-0.1", "rev": "revisarlo-0.1", "alt": "altitud-0.1", "rep": "repiten-0.1"};
+    const T = {"ini": 0.792, "rev": 3.604, "alt": 8.687, "rep": 11.538, "dur": 14.1, "fin": 13.77};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#d-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#d-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#d-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#d-alt", "#d-frq", "#d-no"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#d-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#d-c1", { opacity: 0, duration: 0.25 }, T.alt - 0.3);
+    tl.fromTo("#d-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.alt);
+    tl.to("#d-alt", { opacity: 1, duration: 0.35 }, T.alt);
+    tl.to("#d-frq", { opacity: 1, duration: 0.35 }, T.alt+0.6);
+    tl.to("#d-no", { opacity: 1, duration: 0.35 }, T.rep);
+    tl.to("#d-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["salida"] = tl;
+  </script>
+</template>

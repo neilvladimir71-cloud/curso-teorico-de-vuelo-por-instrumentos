@@ -1,0 +1,60 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--green); } #r-c1 .k-k { color: var(--green); }
+    #r-c2 { top: 928px; border-color: var(--cyan); } #r-c2 .k-k { color: var(--cyan); }
+    #r-c3 { top: 928px; border-color: var(--amber); } #r-c3 .k-k { color: var(--amber); }
+    #r-c4 { top: 928px; border-color: var(--green); } #r-c4 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="fraseologia" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">FRASEOLOGÍA</div>
+      <div id="r-tit" class="k-tit">Formato fijo</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g id="r-man"><rect x="24" y="24" width="190" height="130" rx="10" fill="var(--chart-paper)" stroke="var(--green)" stroke-width="4" />
+            <text x="119" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">MANUAL</text>
+            <text x="119" y="118" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ATC</text></g>
+          <g id="r-b1"><rect x="240" y="30" width="380" height="56" rx="28" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="3" />
+            <text x="430" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">“CLEARED TO…”</text></g>
+          <g id="r-b2"><rect x="240" y="98" width="380" height="56" rx="28" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="3" />
+            <text x="430" y="136" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">“…READY TO COPY”</text></g>
+          <g id="r-q"><rect x="24" y="186" width="596" height="64" rx="12" fill="var(--amber)" fill-opacity="0.15" stroke="var(--amber)" stroke-width="4" />
+            <text x="322" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">“SAY AGAIN…” · ¿DUDAS? PREGUNTA</text></g>
+          <g id="r-co"><text x="322" y="306" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="var(--ink)">PILOTO + ATC = SEGURIDAD</text></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">MANUAL DE CONTROL</span>Fraseología <b>precisa</b> para cada situación.</div>
+      <div id="r-c2" class="k-card"><span class="k-k">RECONOCE EL FORMATO</span>Sabrás <b>qué esperar</b> en la siguiente transmisión.</div>
+      <div id="r-c3" class="k-card"><span class="k-k">SI NO ENTIENDES</span>Pide aclaración, <b>incluso en lenguaje sencillo</b>.</div>
+      <div id="r-c4" class="k-card"><span class="k-k">COOPERACIÓN</span>Un vuelo seguro nace de <b>controlador y piloto</b> juntos.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "manual-0.1", "pre": "precisa-0.1", "for": "formato-0.1", "est": "estudia-0.1", "esc": "escucha-0.1", "acl": "aclaren-0.1", "sen": "sencillo-0.1", "coo": "cooperación-0.1"};
+    const T = {"ini": 1.207, "pre": 4.548, "for": 9.605, "est": 12.249, "esc": 14.391, "acl": 19.176, "sen": 20.982, "coo": 23.949, "dur": 27.13, "fin": 26.8};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#r-b1", "#r-b2", "#r-q", "#r-co"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#r-c1", { opacity: 0, duration: 0.25 }, T.for - 0.3);
+    tl.fromTo("#r-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.for);
+    tl.to("#r-c2", { opacity: 0, duration: 0.25 }, T.acl - 0.3);
+    tl.fromTo("#r-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.acl);
+    tl.to("#r-c3", { opacity: 0, duration: 0.25 }, T.coo - 0.3);
+    tl.fromTo("#r-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.coo);
+    tl.to("#r-b1", { opacity: 1, duration: 0.35 }, T.pre);
+    tl.to("#r-b2", { opacity: 1, duration: 0.35 }, T.for);
+    tl.to("#r-q", { opacity: 1, duration: 0.35 }, T.acl);
+    tl.to("#r-co", { opacity: 1, duration: 0.35 }, T.coo);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["fraseologia"] = tl;
+  </script>
+</template>

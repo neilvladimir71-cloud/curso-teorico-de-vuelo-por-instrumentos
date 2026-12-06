@@ -34,6 +34,9 @@ Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
 |----|---------------------------|-----------------|---------|
 | 23 | 2 · Introducción + Equipo de comunicación NAV/COM (2-1 a 2-3) | VHF 118.000–136.975 MHz, espaciado 25 kHz, símplex/dúplex (122.1 + VOR), panel de audio, micrófono de brazo, COM1/COM2, balizas 75 MHz, GPS-COM; 3 temas avanzados del capítulo | N: radio NAV/COM y panel de audio |
 | 24 | Radar y transpondedores + Modo C (2-3) | Ecos primarios/secundarios, código, IDENT, ALT, Kollsman sin efecto, Modo C en B/C y 30 NM; ACTUALIZACIÓN ADS-B Out (14 CFR 91.225, 2020) | N: pantalla del controlador + transpondedor |
+| 25 | Procedimientos de comunicación + Dependencias + FSS (2-4) | Glosario P/CG del AIM, alfabeto fonético (Fig. 2-5), fraseología, FSS, 1-800-WX-BRIEF, RCO/GCO/dúplex; ACTUALIZACIÓN NOTAM, EFAS, Chart Supplement | N: Fig. 2-5 original + dependencias |
+| 26 | FSS: plan de vuelo y fichas + Torres ATC (2-5) | Fichas 30 min, caducidad 2 h, clase G: hora límite/liberación (ACTUALIZACIÓN AIM 30 min), entrega de autorizaciones, rodaje ≤ 10 min | N: Fig. 2-6 original + línea de tiempo |
+| 27 | Copia de autorizaciones C-R-A-F-T (2-5 a 2-6) | Colación, formato CRAFT, ejemplo SEA→SAC V23, cambios, DP, última autorización prevalece | N: libreta CRAFT animada |
 
 Notas:
 - Las Clases de espacio aéreo y el Espacio de uso especial se dividen en dos episodios cada

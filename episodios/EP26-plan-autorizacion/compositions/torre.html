@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-p1 { top: 568px; height: 340px; }
+    #t-c1 { top: 928px; border-color: var(--amber); } #t-c1 .k-k { color: var(--amber); }
+    #t-c2 { top: 928px; border-color: var(--green); } #t-c2 .k-k { color: var(--green); }
+    #t-c3 { top: 928px; border-color: var(--cyan); } #t-c3 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="torre" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">TORRE DE CONTROL</div>
+      <div id="t-tit" class="k-tit">En la torre</div>
+      <div id="t-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <polygon points="80,40 240,40 220,110 100,110" fill="var(--cyan)" fill-opacity="0.25" stroke="var(--cyan)" stroke-width="4" />
+          <rect x="130" y="110" width="60" height="200" fill="var(--panel-edge)" />
+          <rect x="60" y="300" width="200" height="20" fill="var(--ink-dim)" />
+          <g id="t-p1"><rect x="300" y="20" width="320" height="56" rx="10" fill="var(--amber)" fill-opacity="0.18" stroke="var(--amber)" stroke-width="3" /><text x="316" y="58" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">CLEARANCE DEL.</text></g>
+          <g id="t-p2"><rect x="300" y="90" width="320" height="56" rx="10" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="3" /><text x="316" y="128" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">GROUND</text></g>
+          <g id="t-p3"><rect x="300" y="160" width="320" height="56" rx="10" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="3" /><text x="316" y="198" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">PRE-TAXI</text></g>
+          <g id="t-10"><rect x="300" y="236" width="320" height="80" rx="12" fill="#05080b" stroke="var(--amber)" stroke-width="4" />
+            <text x="460" y="288" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">≤ 10 MIN</text></g>
+        </svg>
+      </div>
+      <div id="t-c1" class="k-card"><span class="k-k">ENTREGA DE AUTORIZACIONES</span>Frecuencia en el <b>Chart Supplement</b> y en la carta de aproximación.</div>
+      <div id="t-c2" class="k-card"><span class="k-k">SIN ESA POSICIÓN</span>La función la cumple el <b>controlador de tierra</b>.</div>
+      <div id="t-c3" class="k-card"><span class="k-k">RODAJE</span>Pídelo <b>no más de 10 min</b> antes de la hora prevista.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "torre-0.1", "ent": "entrega-0.1", "cs": "supplement-0.3", "car": "carta-0.1", "tie": "tierra-0.1", "con": "congestionados-0.1", "diez": "diez-0.1"};
+    const T = {"ini": 0.213, "ent": 4.508, "cs": 7.482, "car": 8.585, "tie": 14.609, "con": 17.241, "diez": 22.091, "dur": 25.33, "fin": 25.0};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#t-p1", "#t-p2", "#t-p3", "#t-10"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#t-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ent);
+    tl.to("#t-c1", { opacity: 0, duration: 0.25 }, T.tie - 0.3);
+    tl.fromTo("#t-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tie);
+    tl.to("#t-c2", { opacity: 0, duration: 0.25 }, T.diez-0.8 - 0.3);
+    tl.fromTo("#t-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.diez-0.8);
+    tl.to("#t-p1", { opacity: 1, duration: 0.35 }, T.ent);
+    tl.to("#t-p2", { opacity: 1, duration: 0.35 }, T.tie);
+    tl.to("#t-p3", { opacity: 1, duration: 0.35 }, T.con);
+    tl.to("#t-10", { opacity: 1, duration: 0.35 }, T.diez);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["torre"] = tl;
+  </script>
+</template>

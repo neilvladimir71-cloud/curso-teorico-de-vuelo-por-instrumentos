@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #f-wrap { position: absolute; inset: 0; }
+    #f-p1 { top: 568px; height: 340px; }
+    #f-c1 { top: 928px; border-color: var(--cyan); } #f-c1 .k-k { color: var(--cyan); }
+    #f-c2 { top: 928px; border-color: var(--green); } #f-c2 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="formato" data-width="1080" data-height="1920">
+    <div id="f-wrap">
+      <div id="f-chip" class="k-chip">FORMATO</div>
+      <div id="f-tit" class="k-tit">C-R-A-F-T</div>
+      <div id="f-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g id="f-r0"><rect x="20" y="8" width="600" height="56" rx="10" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="3" /><text x="52" y="49" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--cyan)">C</text><text x="96" y="46" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">Límite · destino</text></g>
+          <g id="f-r1"><rect x="20" y="74" width="600" height="56" rx="10" fill="var(--magenta)" fill-opacity="0.16" stroke="var(--magenta)" stroke-width="3" /><text x="52" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--magenta)">R</text><text x="96" y="112" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">Ruta · incluida la salida</text></g>
+          <g id="f-r2"><rect x="20" y="140" width="600" height="56" rx="10" fill="var(--green)" fill-opacity="0.16" stroke="var(--green)" stroke-width="3" /><text x="52" y="181" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--green)">A</text><text x="96" y="178" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">Altitud inicial</text></g>
+          <g id="f-r3"><rect x="20" y="206" width="600" height="56" rx="10" fill="var(--amber)" fill-opacity="0.16" stroke="var(--amber)" stroke-width="3" /><text x="52" y="247" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--amber)">F</text><text x="96" y="244" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">Frecuencia de salida</text></g>
+          <g id="f-r4"><rect x="20" y="272" width="600" height="56" rx="10" fill="var(--violet)" fill-opacity="0.16" stroke="var(--violet)" stroke-width="3" /><text x="52" y="313" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--violet)">T</text><text x="96" y="310" font-family="Inter, sans-serif" font-weight="700" font-size="30" fill="var(--ink)">Transpondedor · código</text></g>
+        </svg>
+      </div>
+      <div id="f-c1" class="k-card"><span class="k-k">EL FORMATO</span>Siempre en el <b>mismo orden</b>.</div>
+      <div id="f-c2" class="k-card"><span class="k-k">ANTES DE ARRANCAR</span>Salvo el <b>código</b>, ya conoces casi todo.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "formato-0.1", "c": "límite-0.1", "r": "ruta-0.1", "a": "altitud-0.1", "f": "frecuencia-0.1", "t": "código@1-0.1", "cr": "craft-0.1", "sal": "salvo-0.1"};
+    const T = {"ini": 0.097, "c": 0.91, "r": 5.141, "a": 7.36, "f": 8.753, "t": 10.985, "cr": 14.081, "sal": 18.093, "dur": 23.01, "fin": 22.68};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#f-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#f-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#f-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#f-r0", "#f-r1", "#f-r2", "#f-r3", "#f-r4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#f-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#f-c1", { opacity: 0, duration: 0.25 }, T.sal - 0.3);
+    tl.fromTo("#f-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sal);
+    tl.to("#f-r0", { opacity: 1, duration: 0.35 }, T.c);
+    tl.to("#f-r1", { opacity: 1, duration: 0.35 }, T.r);
+    tl.to("#f-r2", { opacity: 1, duration: 0.35 }, T.a);
+    tl.to("#f-r3", { opacity: 1, duration: 0.35 }, T.f);
+    tl.to("#f-r4", { opacity: 1, duration: 0.35 }, T.t);
+    tl.fromTo(["#f-r0", "#f-r1", "#f-r2", "#f-r3", "#f-r4"], { x: 0 }, { x: 14, duration: 0.15, yoyo: true, repeat: 1, stagger: 0.12 }, T.cr);
+    tl.to("#f-r4", { opacity: 0.35, duration: 0.3 }, T.sal);
+    tl.to("#f-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["formato"] = tl;
+  </script>
+</template>

@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-p1 { top: 568px; height: 340px; }
+    #g-c1 { top: 928px; border-color: var(--amber); } #g-c1 .k-k { color: var(--amber); }
+    #g-c2 { top: 928px; border-color: var(--red); } #g-c2 .k-k { color: var(--red); }
+    #g-c3 { top: 928px; border-color: var(--green); } #g-c3 .k-k { color: var(--green); }
+    #g-c4 { top: 928px; border-color: var(--red); } #g-c4 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="claseg" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip" class="k-chip">SALIDA EN CLASE G</div>
+      <div id="g-tit" class="k-tit">Void y release</div>
+      <div id="g-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <line x1="30" y1="200" x2="610" y2="200" stroke="var(--ink-dim)" stroke-width="4" />
+          <g id="g-rel"><line x1="150" y1="160" x2="150" y2="240" stroke="var(--green)" stroke-width="6" />
+            <text x="150" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">RELEASE</text></g>
+          <g id="g-void"><line x1="470" y1="160" x2="470" y2="240" stroke="var(--red)" stroke-width="6" />
+            <text x="470" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">VOID 10:10</text>
+            <rect x="160" y="190" width="300" height="20" fill="var(--green)" fill-opacity="0.35" />
+            <text x="310" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">EN EL AIRE ANTES</text></g>
+          <g id="g-x"><text x="470" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--red)">10:10 ✗</text>
+            <polygon points="470,96 486,124 470,116 454,124" fill="var(--red)" /></g>
+        </svg>
+      </div>
+      <div id="g-c1" class="k-card"><span class="k-k">CLASE G · FSS</span>Autorización IFR de la <b>FSS</b> por radio o teléfono.</div>
+      <div id="g-c2" class="k-card"><span class="k-k">VOID TIME</span>Hora límite: debes estar <b>en el aire antes</b>.</div>
+      <div id="g-c3" class="k-card"><span class="k-k">RELEASE TIME</span>Hora de liberación: <b>no despegues antes</b>.</div>
+      <div id="g-c4" class="k-card"><span class="k-k">EJEMPLO</span>Void 10:10 y despegas a las 10:10: <b>ya no vale</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "clase-0.1", "fss": "servicio-0.1", "lim": "límite@1-0.1", "air": "aire-0.1", "lib": "liberación@1-0.1", "ant": "antes@2-0.1", "ej": "diez@1-0.1", "des": "despegas-0.1", "val": "vale-0.1"};
+    const T = {"ini": 1.965, "fss": 5.731, "lim": 10.491, "air": 13.433, "lib": 15.858, "ant": 17.909, "ej": 21.173, "des": 21.908, "val": 25.223, "dur": 26.57, "fin": 26.24};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#g-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#g-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#g-rel", "#g-void", "#g-x"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#g-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#g-c1", { opacity: 0, duration: 0.25 }, T.lim - 0.3);
+    tl.fromTo("#g-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lim);
+    tl.to("#g-c2", { opacity: 0, duration: 0.25 }, T.lib - 0.3);
+    tl.fromTo("#g-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lib);
+    tl.to("#g-c3", { opacity: 0, duration: 0.25 }, T.ej - 0.3);
+    tl.fromTo("#g-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ej);
+    tl.to("#g-void", { opacity: 1, duration: 0.35 }, T.lim);
+    tl.to("#g-rel", { opacity: 1, duration: 0.35 }, T.lib);
+    tl.to("#g-x", { opacity: 1, duration: 0.35 }, T.des);
+    tl.fromTo("#g-x", { scale: 1 }, { scale: 1.12, svgOrigin: "470 80", duration: 0.25, yoyo: true, repeat: 1 }, T.val);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["claseg"] = tl;
+  </script>
+</template>

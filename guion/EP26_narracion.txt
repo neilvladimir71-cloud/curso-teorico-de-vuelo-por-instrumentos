@@ -1,0 +1,33 @@
+# Guion EP26 · Cap. 2 · Del plan de vuelo a la autorización: fichas de progreso, hora límite y torres
+# FAA-H-8083-15B, Cap. 2, Flight Service Stations (cont.) y ATC Towers, pág. 2-5 (Fig. 2-6).
+# Gráfico: Fig. 2-6 (flight strip) original del manual con zoom; SVG de flujo del plan de vuelo y línea de tiempo de hora límite.
+# ACTUALIZACIÓN en pantalla (AIM vigente, verificado 2026-12-05):
+#   AIM 5-2-7: si no despegas antes de la hora límite, avisa al ATC; plazo máximo 30 min, luego búsqueda y salvamento.
+#   AIM 5-1: los centros borran el plan como mínimo 2 h después de la hora propuesta; avisa si te retrasas 2 h o más.
+#   AIM 5-2-1: pide el rodaje (o pre-taxi) no más de 10 min antes. A/FD → Chart Supplement.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Qué pasa con tu plan de vuelo después de presentarlo? Episodio veintiséis: del plan de vuelo a tu autorización.
+
+## fichas
+El especialista envía tu plan de vuelo al computador del centro de control en ruta. Una vez procesado, el computador manda fichas de progreso de vuelo a la torre, al radar que maneja tu salida y al controlador del primer sector del centro que vas a cruzar. Las fichas llegan unos treinta minutos antes de la hora propuesta de salida, y a cada dependencia en ruta, treinta minutos antes de que entres en su espacio.
+
+## caduca
+Si no activas el plan, caduca dos horas después de la hora propuesta de salida. Por eso, si vas a salir con dos horas o más de retraso, avisa al control de tu nueva hora.
+
+## claseg
+Si sales de un aeropuerto en espacio clase ge, recibes la autorización i efe erre de la estación de servicio de vuelo, por radio o por teléfono. Puede traer una hora límite de validez, y entonces debes estar en el aire antes de esa hora, o una hora de liberación, y no puedes despegar antes de ella. Si la hora límite es a las diez y diez y despegas justo a las diez y diez, la autorización ya no vale.
+
+## limite
+Y una actualización del a i eme: si no despegas antes de la hora límite, avisa al control cuanto antes. Tienes como máximo treinta minutos; si no, te considerarán atrasado y empezará la búsqueda y salvamento.
+
+## torre
+En la torre trabajan varios controladores. Si hay una posición de entrega de autorizaciones, su frecuencia está en el chart supplement y en la carta de aproximación del aeropuerto de salida; si no la hay, esa función la cumple el controlador de tierra. En los aeropuertos más congestionados se exige autorización antes de rodar, y el rodaje se pide no más de diez minutos antes de la hora prevista.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: cómo copiar tu autorización con el método craft.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

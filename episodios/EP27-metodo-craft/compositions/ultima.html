@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #u-wrap { position: absolute; inset: 0; }
+    #u-p1 { top: 568px; height: 340px; }
+    #u-c1 { top: 928px; border-color: var(--green); } #u-c1 .k-k { color: var(--green); }
+    #u-c2 { top: 928px; border-color: var(--red); } #u-c2 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="ultima" data-width="1080" data-height="1920">
+    <div id="u-wrap">
+      <div id="u-chip" class="k-chip">LA ÚLTIMA MANDA</div>
+      <div id="u-tit" class="k-tit">La última vale</div>
+      <div id="u-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="u-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs>
+          <rect x="0" y="0" width="640" height="340" fill="url(#u-cielo)" />
+          <rect x="0" y="310" width="640" height="30" fill="var(--earth)" />
+          <g id="u-2k"><path d="M30 310 L200 230 L600 230" stroke="var(--amber)" stroke-width="5" stroke-dasharray="14 8" fill="none" />
+            <text x="420" y="220" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">2000 ft · DP</text></g>
+          <g id="u-x"><line x1="330" y1="200" x2="510" y2="240" stroke="var(--red)" stroke-width="6" /></g>
+          <g id="u-8k"><path d="M200 230 L360 60 L600 60" stroke="var(--green)" stroke-width="6" fill="none" />
+            <text x="480" y="46" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">8000 ft · ATC</text></g>
+        </svg>
+      </div>
+      <div id="u-c1" class="k-card"><span class="k-k">REGLA</span>La última autorización <b>reemplaza</b> a todas las anteriores.</div>
+      <div id="u-c2" class="k-card"><span class="k-k">EJEMPLO DEL MANUAL</span>“Climb and maintain 8000” cancela la restricción de <b>2000 ft</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "última-0.1", "dp": "dos@1-0.1", "esp": "seis-0.1", "nue": "ocho-0.1", "can": "cancelada-0.1"};
+    const T = {"ini": 1.063, "dp": 7.397, "esp": 9.538, "nue": 13.292, "can": 16.323, "dur": 18.05, "fin": 17.72};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#u-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#u-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#u-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#u-2k", "#u-x", "#u-8k"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#u-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#u-c1", { opacity: 0, duration: 0.25 }, T.nue - 0.3);
+    tl.fromTo("#u-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.nue);
+    tl.to("#u-2k", { opacity: 1, duration: 0.35 }, T.dp);
+    tl.to("#u-8k", { opacity: 1, duration: 0.35 }, T.nue);
+    tl.to("#u-x", { opacity: 1, duration: 0.35 }, T.can);
+    tl.to("#u-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["ultima"] = tl;
+  </script>
+</template>

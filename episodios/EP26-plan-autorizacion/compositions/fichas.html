@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #h-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="fichas" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">FICHAS DE PROGRESO</div>
+      <div id="h-tit" class="k-tit">Las fichas</div>
+      <div id="h-visor">
+      <div id="h-pg-fig2-6" class="cz-pg"><div id="h-cam-fig2-6" class="cz-cam"><img src="assets/cartas/fig2-6.png" width="3564" height="4644" alt="Carta FAA fig2-6" /><div id="h-mk1" class="cz-mk" style="left: 396.0px; top: 3494.5px; width: 899.9px; height: 429.5px; border: 19.14px solid var(--cyan); border-radius: 28.71px; box-shadow: 0 0 76.6px var(--cyan);"></div><div id="h-mk2" class="cz-mk" style="left: 1518.0px; top: 3494.5px; width: 616.0px; height: 357.5px; border: 19.14px solid var(--green); border-radius: 28.71px; box-shadow: 0 0 76.6px var(--green);"></div><div id="h-mk3" class="cz-mk" style="left: 1392.0px; top: 3798.0px; width: 712.3px; height: 323.8px; border: 19.14px solid var(--amber); border-radius: 28.71px; box-shadow: 0 0 76.6px var(--amber);"></div><div id="h-mk4" class="cz-mk" style="left: 1824.0px; top: 3972.0px; width: 1162.6px; height: 149.8px; border: 19.14px solid var(--magenta); border-radius: 28.71px; box-shadow: 0 0 76.6px var(--magenta);"></div></div></div>
+        <div id="h-flujo" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1218" />
+          <g id="h-n0"><rect x="225" y="20" width="190" height="70" rx="12" fill="var(--amber)" fill-opacity="0.18" stroke="var(--amber)" stroke-width="4" /><text x="320" y="65" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">FSS</text></g>
+          <path d="M320 90 V130" stroke="var(--ink-dim)" stroke-width="4" />
+          <g id="h-n5"><rect x="225" y="130" width="190" height="70" rx="12" fill="var(--magenta)" fill-opacity="0.18" stroke="var(--magenta)" stroke-width="4" /><text x="320" y="175" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">ARTCC · PC</text></g>
+          <g id="h-l1"><path d="M320 200 L110 290" stroke="var(--green)" stroke-width="4" /><g id="h-n1"><rect x="20" y="290" width="190" height="70" rx="12" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="4" /><text x="115" y="335" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">TORRE</text></g></g>
+          <g id="h-l2"><path d="M320 200 V290" stroke="var(--cyan)" stroke-width="4" /><g id="h-n2"><rect x="225" y="290" width="190" height="70" rx="12" fill="var(--cyan)" fill-opacity="0.18" stroke="var(--cyan)" stroke-width="4" /><text x="320" y="335" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">SALIDA</text></g></g>
+          <g id="h-l3"><path d="M320 200 L530 290" stroke="var(--magenta)" stroke-width="4" /><g id="h-n3"><rect x="430" y="290" width="190" height="70" rx="12" fill="var(--magenta)" fill-opacity="0.18" stroke="var(--magenta)" stroke-width="4" /><text x="525" y="335" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">CENTRO</text></g></g>
+          <text x="320" y="400" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">FICHAS · 30 MIN ANTES</text>
+        </svg></div>
+        <div id="h-fuente">FAA-H-8083-15B · Fig. 2-6</div>
+      </div>
+      <div id="h-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">PLAN → CENTRO</span>El especialista lo envía al <b>computador del ARTCC</b>.</div>
+      <div id="h-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">FIG. 2-6 · FLIGHT STRIP</span>Llega <b>≈30 min</b> antes de la hora propuesta de salida.</div>
+      <div id="h-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">EN RUTA</span><b>30 min</b> antes de entrar en el espacio de cada dependencia.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "especialista-0.1", "pc": "computador@1-0.1", "twr": "torre-0.1", "rad": "radar-0.1", "cen": "controlador-0.1", "lle": "llegan-0.1", "t30": "treinta@1-0.1", "ruta": "ruta@2-0.1", "t30b": "treinta@2-0.1"};
+    const T = {"ini": 0.096, "pc": 2.044, "twr": 9.384, "rad": 10.222, "cen": 12.028, "lle": 16.814, "t30": 17.42, "ruta": 21.793, "t30b": 22.477, "dur": 26.17, "fin": 25.84};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#h-cam-fig2-6", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#h-pg-fig2-6", { opacity: 1 }, 0);
+    tl.to("#h-cam-fig2-6", { ...{"x": -62.43, "y": -593.74, "rotation": 0, "scale": 0.20898}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.to("#h-cam-fig2-6", { ...{"x": -62.43, "y": -584.96, "rotation": 0, "scale": 0.20898}, duration: 1.0, ease: "power2.inOut" }, T.lle+0.3-0.2);
+    tl.fromTo("#h-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.lle+0.8);
+    tl.to("#h-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.lle+1.6);
+    tl.to("#h-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.t30);
+    tl.to("#h-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ruta);
+    tl.to("#h-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#h-n1", { opacity: 0, duration: 0.2 }, T.lle-0.25);
+    tl.fromTo("#h-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.lle);
+    tl.to("#h-n2", { opacity: 0, duration: 0.2 }, T.ruta-0.25);
+    tl.fromTo("#h-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ruta);
+    tl.to("#h-flujo", { opacity: 0, duration: 0.5 }, T.lle-0.2);
+    tl.to("#h-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.fromTo(["#h-l1", "#h-l2", "#h-l3", "#h-n5"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.to("#h-n5", { opacity: 1, duration: 0.3 }, T.pc);
+    tl.to("#h-l1", { opacity: 1, duration: 0.3 }, T.twr);
+    tl.to("#h-l2", { opacity: 1, duration: 0.3 }, T.rad);
+    tl.to("#h-l3", { opacity: 1, duration: 0.3 }, T.cen);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["fichas"] = tl;
+  </script>
+</template>
