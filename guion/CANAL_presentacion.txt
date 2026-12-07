@@ -1,0 +1,21 @@
+# Guion · Video de presentación del canal FlyWithMe (tráiler)
+# Dos versiones con la misma voz: horizontal 16:9 (tráiler de YouTube, portada de Facebook) y vertical 9:16
+# (video fijado en TikTok, Instagram y Shorts). Abre con la portada de la serie (10 s). Voz ≈ 45 s.
+# Imágenes: video y fotos reales de flyhnd (nube, costa, rack de radios GNS 530 / GTX 330; el helicóptero NO es IFR: se presentan como equipos reales), fragmentos de episodios ya hechos
+#   (perfil de espacio aéreo, carta FAA con zoom, radar del TRACON) y el emblema al cierre.
+# Guion FONÉTICO para edge-tts (Alonso, +2 %, -2 Hz); en pantalla van las siglas reales.
+
+## gancho
+¿Qué haces cuando entras en una nube y el horizonte desaparece? Vuelas por instrumentos, y aquí te enseñamos cómo.
+
+## que
+Esto es FlyWithMe: un curso de vuelo por instrumentos en español, paso a paso y en el mismo orden del manual de vuelo por instrumentos de la efe a a.
+
+## como
+Cada episodio explica un tema con gráficos animados, cartas originales de la efe a a y fotos de equipos reales de cabina. Y cuando un dato del manual cambió, te lo marcamos como actualización.
+
+## para
+Es para estudiantes de aviación, para pilotos que quieren repasar, para quienes vuelan en simuladores y quieren dominar las maniobras por instrumentos, y para escuelas de aviación que buscan material de apoyo.
+
+## cta
+Un episodio nuevo cada día. Empieza por el episodio uno, síguenos y vuela con nosotros.

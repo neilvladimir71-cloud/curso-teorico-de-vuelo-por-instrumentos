@@ -1,0 +1,819 @@
+{
+ "duracion": 51.144,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 7.34,
+   "texto": "¿Qué haces cuando entras en una nube y el horizonte desaparece? Vuelas por instrumentos, y aquí te enseñamos cómo."
+  },
+  {
+   "id": "que",
+   "inicio": 8.23,
+   "fin": 17.299,
+   "texto": "Esto es FlyWithMe: un curso de vuelo por instrumentos en español, paso a paso y en el mismo orden del manual de vuelo por instrumentos de la efe a a."
+  },
+  {
+   "id": "como",
+   "inicio": 18.189,
+   "fin": 30.457,
+   "texto": "Cada episodio explica un tema con gráficos animados, cartas originales de la efe a a y fotos de equipos reales de cabina. Y cuando un dato del manual cambió, te lo marcamos como actualización."
+  },
+  {
+   "id": "para",
+   "inicio": 31.347,
+   "fin": 42.828,
+   "texto": "Es para estudiantes de aviación, para pilotos que quieren repasar, para quienes vuelan en simuladores y quieren dominar las maniobras por instrumentos, y para escuelas de aviación que buscan material de apoyo."
+  },
+  {
+   "id": "cta",
+   "inicio": 43.718,
+   "fin": 50.258,
+   "texto": "Un episodio nuevo cada día. Empieza por el episodio uno, síguenos y vuela con nosotros."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Qué",
+   "inicio": 0.102,
+   "fin": 0.256,
+   "escena": "gancho"
+  },
+  {
+   "texto": "haces",
+   "inicio": 0.269,
+   "fin": 0.553,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 0.566,
+   "fin": 0.863,
+   "escena": "gancho"
+  },
+  {
+   "texto": "entras",
+   "inicio": 0.876,
+   "fin": 1.224,
+   "escena": "gancho"
+  },
+  {
+   "texto": "en",
+   "inicio": 1.237,
+   "fin": 1.34,
+   "escena": "gancho"
+  },
+  {
+   "texto": "una",
+   "inicio": 1.353,
+   "fin": 1.521,
+   "escena": "gancho"
+  },
+  {
+   "texto": "nube",
+   "inicio": 1.534,
+   "fin": 1.882,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 1.895,
+   "fin": 2.049,
+   "escena": "gancho"
+  },
+  {
+   "texto": "el",
+   "inicio": 2.062,
+   "fin": 2.166,
+   "escena": "gancho"
+  },
+  {
+   "texto": "horizonte",
+   "inicio": 2.179,
+   "fin": 2.682,
+   "escena": "gancho"
+  },
+  {
+   "texto": "desaparece",
+   "inicio": 2.694,
+   "fin": 3.468,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Vuelas",
+   "inicio": 4.36,
+   "fin": 4.721,
+   "escena": "gancho"
+  },
+  {
+   "texto": "por",
+   "inicio": 4.734,
+   "fin": 4.863,
+   "escena": "gancho"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 4.876,
+   "fin": 5.624,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 5.869,
+   "fin": 5.973,
+   "escena": "gancho"
+  },
+  {
+   "texto": "aquí",
+   "inicio": 5.986,
+   "fin": 6.244,
+   "escena": "gancho"
+  },
+  {
+   "texto": "te",
+   "inicio": 6.256,
+   "fin": 6.347,
+   "escena": "gancho"
+  },
+  {
+   "texto": "enseñamos",
+   "inicio": 6.36,
+   "fin": 6.979,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 6.992,
+   "fin": 7.34,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 8.23,
+   "fin": 8.553,
+   "escena": "que"
+  },
+  {
+   "texto": "es",
+   "inicio": 8.566,
+   "fin": 8.695,
+   "escena": "que"
+  },
+  {
+   "texto": "FlyWithMe",
+   "inicio": 8.707,
+   "fin": 9.404,
+   "escena": "que"
+  },
+  {
+   "texto": "un",
+   "inicio": 9.739,
+   "fin": 9.855,
+   "escena": "que"
+  },
+  {
+   "texto": "curso",
+   "inicio": 9.868,
+   "fin": 10.242,
+   "escena": "que"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.255,
+   "fin": 10.346,
+   "escena": "que"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 10.359,
+   "fin": 10.655,
+   "escena": "que"
+  },
+  {
+   "texto": "por",
+   "inicio": 10.668,
+   "fin": 10.849,
+   "escena": "que"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 10.862,
+   "fin": 11.545,
+   "escena": "que"
+  },
+  {
+   "texto": "en",
+   "inicio": 11.558,
+   "fin": 11.636,
+   "escena": "que"
+  },
+  {
+   "texto": "español",
+   "inicio": 11.649,
+   "fin": 12.203,
+   "escena": "que"
+  },
+  {
+   "texto": "paso",
+   "inicio": 12.513,
+   "fin": 12.822,
+   "escena": "que"
+  },
+  {
+   "texto": "a",
+   "inicio": 12.835,
+   "fin": 12.887,
+   "escena": "que"
+  },
+  {
+   "texto": "paso",
+   "inicio": 12.9,
+   "fin": 13.287,
+   "escena": "que"
+  },
+  {
+   "texto": "y",
+   "inicio": 13.3,
+   "fin": 13.416,
+   "escena": "que"
+  },
+  {
+   "texto": "en",
+   "inicio": 13.429,
+   "fin": 13.532,
+   "escena": "que"
+  },
+  {
+   "texto": "el",
+   "inicio": 13.545,
+   "fin": 13.674,
+   "escena": "que"
+  },
+  {
+   "texto": "mismo",
+   "inicio": 13.687,
+   "fin": 14.087,
+   "escena": "que"
+  },
+  {
+   "texto": "orden",
+   "inicio": 14.1,
+   "fin": 14.435,
+   "escena": "que"
+  },
+  {
+   "texto": "del",
+   "inicio": 14.448,
+   "fin": 14.59,
+   "escena": "que"
+  },
+  {
+   "texto": "manual",
+   "inicio": 14.603,
+   "fin": 14.925,
+   "escena": "que"
+  },
+  {
+   "texto": "de",
+   "inicio": 14.938,
+   "fin": 15.015,
+   "escena": "que"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 15.028,
+   "fin": 15.338,
+   "escena": "que"
+  },
+  {
+   "texto": "por",
+   "inicio": 15.351,
+   "fin": 15.531,
+   "escena": "que"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 15.544,
+   "fin": 16.241,
+   "escena": "que"
+  },
+  {
+   "texto": "de",
+   "inicio": 16.254,
+   "fin": 16.357,
+   "escena": "que"
+  },
+  {
+   "texto": "la",
+   "inicio": 16.37,
+   "fin": 16.551,
+   "escena": "que"
+  },
+  {
+   "texto": "efe",
+   "inicio": 16.563,
+   "fin": 16.86,
+   "escena": "que"
+  },
+  {
+   "texto": "a",
+   "inicio": 16.873,
+   "fin": 17.041,
+   "escena": "que"
+  },
+  {
+   "texto": "a",
+   "inicio": 17.054,
+   "fin": 17.299,
+   "escena": "que"
+  },
+  {
+   "texto": "Cada",
+   "inicio": 18.189,
+   "fin": 18.421,
+   "escena": "como"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 18.434,
+   "fin": 18.924,
+   "escena": "como"
+  },
+  {
+   "texto": "explica",
+   "inicio": 18.937,
+   "fin": 19.401,
+   "escena": "como"
+  },
+  {
+   "texto": "un",
+   "inicio": 19.414,
+   "fin": 19.569,
+   "escena": "como"
+  },
+  {
+   "texto": "tema",
+   "inicio": 19.582,
+   "fin": 19.866,
+   "escena": "como"
+  },
+  {
+   "texto": "con",
+   "inicio": 19.879,
+   "fin": 20.072,
+   "escena": "como"
+  },
+  {
+   "texto": "gráficos",
+   "inicio": 20.085,
+   "fin": 20.614,
+   "escena": "como"
+  },
+  {
+   "texto": "animados",
+   "inicio": 20.627,
+   "fin": 21.22,
+   "escena": "como"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 21.491,
+   "fin": 21.917,
+   "escena": "como"
+  },
+  {
+   "texto": "originales",
+   "inicio": 21.93,
+   "fin": 22.601,
+   "escena": "como"
+  },
+  {
+   "texto": "de",
+   "inicio": 22.613,
+   "fin": 22.717,
+   "escena": "como"
+  },
+  {
+   "texto": "la",
+   "inicio": 22.73,
+   "fin": 22.923,
+   "escena": "como"
+  },
+  {
+   "texto": "efe",
+   "inicio": 22.936,
+   "fin": 23.233,
+   "escena": "como"
+  },
+  {
+   "texto": "a",
+   "inicio": 23.246,
+   "fin": 23.362,
+   "escena": "como"
+  },
+  {
+   "texto": "a",
+   "inicio": 23.375,
+   "fin": 23.478,
+   "escena": "como"
+  },
+  {
+   "texto": "y",
+   "inicio": 23.491,
+   "fin": 23.568,
+   "escena": "como"
+  },
+  {
+   "texto": "fotos",
+   "inicio": 23.581,
+   "fin": 23.981,
+   "escena": "como"
+  },
+  {
+   "texto": "de",
+   "inicio": 23.994,
+   "fin": 24.084,
+   "escena": "como"
+  },
+  {
+   "texto": "equipos",
+   "inicio": 24.097,
+   "fin": 24.549,
+   "escena": "como"
+  },
+  {
+   "texto": "reales",
+   "inicio": 24.561,
+   "fin": 24.948,
+   "escena": "como"
+  },
+  {
+   "texto": "de",
+   "inicio": 24.961,
+   "fin": 25.052,
+   "escena": "como"
+  },
+  {
+   "texto": "cabina",
+   "inicio": 25.064,
+   "fin": 25.581,
+   "escena": "como"
+  },
+  {
+   "texto": "Y",
+   "inicio": 26.471,
+   "fin": 26.612,
+   "escena": "como"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 26.625,
+   "fin": 26.909,
+   "escena": "como"
+  },
+  {
+   "texto": "un",
+   "inicio": 26.922,
+   "fin": 27.077,
+   "escena": "como"
+  },
+  {
+   "texto": "dato",
+   "inicio": 27.09,
+   "fin": 27.361,
+   "escena": "como"
+  },
+  {
+   "texto": "del",
+   "inicio": 27.374,
+   "fin": 27.528,
+   "escena": "como"
+  },
+  {
+   "texto": "manual",
+   "inicio": 27.541,
+   "fin": 27.864,
+   "escena": "como"
+  },
+  {
+   "texto": "cambió",
+   "inicio": 27.877,
+   "fin": 28.315,
+   "escena": "como"
+  },
+  {
+   "texto": "te",
+   "inicio": 28.599,
+   "fin": 28.702,
+   "escena": "como"
+  },
+  {
+   "texto": "lo",
+   "inicio": 28.715,
+   "fin": 28.818,
+   "escena": "como"
+  },
+  {
+   "texto": "marcamos",
+   "inicio": 28.831,
+   "fin": 29.36,
+   "escena": "como"
+  },
+  {
+   "texto": "como",
+   "inicio": 29.373,
+   "fin": 29.592,
+   "escena": "como"
+  },
+  {
+   "texto": "actualización",
+   "inicio": 29.605,
+   "fin": 30.457,
+   "escena": "como"
+  },
+  {
+   "texto": "Es",
+   "inicio": 31.347,
+   "fin": 31.566,
+   "escena": "para"
+  },
+  {
+   "texto": "para",
+   "inicio": 31.579,
+   "fin": 31.76,
+   "escena": "para"
+  },
+  {
+   "texto": "estudiantes",
+   "inicio": 31.772,
+   "fin": 32.392,
+   "escena": "para"
+  },
+  {
+   "texto": "de",
+   "inicio": 32.405,
+   "fin": 32.469,
+   "escena": "para"
+  },
+  {
+   "texto": "aviación",
+   "inicio": 32.482,
+   "fin": 32.998,
+   "escena": "para"
+  },
+  {
+   "texto": "para",
+   "inicio": 33.269,
+   "fin": 33.488,
+   "escena": "para"
+  },
+  {
+   "texto": "pilotos",
+   "inicio": 33.501,
+   "fin": 34.004,
+   "escena": "para"
+  },
+  {
+   "texto": "que",
+   "inicio": 34.017,
+   "fin": 34.146,
+   "escena": "para"
+  },
+  {
+   "texto": "quieren",
+   "inicio": 34.159,
+   "fin": 34.468,
+   "escena": "para"
+  },
+  {
+   "texto": "repasar",
+   "inicio": 34.481,
+   "fin": 35.01,
+   "escena": "para"
+  },
+  {
+   "texto": "para",
+   "inicio": 35.307,
+   "fin": 35.526,
+   "escena": "para"
+  },
+  {
+   "texto": "quienes",
+   "inicio": 35.539,
+   "fin": 35.887,
+   "escena": "para"
+  },
+  {
+   "texto": "vuelan",
+   "inicio": 35.9,
+   "fin": 36.21,
+   "escena": "para"
+  },
+  {
+   "texto": "en",
+   "inicio": 36.223,
+   "fin": 36.326,
+   "escena": "para"
+  },
+  {
+   "texto": "simuladores",
+   "inicio": 36.339,
+   "fin": 37.061,
+   "escena": "para"
+  },
+  {
+   "texto": "y",
+   "inicio": 37.074,
+   "fin": 37.152,
+   "escena": "para"
+  },
+  {
+   "texto": "quieren",
+   "inicio": 37.165,
+   "fin": 37.5,
+   "escena": "para"
+  },
+  {
+   "texto": "dominar",
+   "inicio": 37.513,
+   "fin": 37.951,
+   "escena": "para"
+  },
+  {
+   "texto": "las",
+   "inicio": 37.964,
+   "fin": 38.145,
+   "escena": "para"
+  },
+  {
+   "texto": "maniobras",
+   "inicio": 38.158,
+   "fin": 38.687,
+   "escena": "para"
+  },
+  {
+   "texto": "por",
+   "inicio": 38.7,
+   "fin": 38.854,
+   "escena": "para"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 38.867,
+   "fin": 39.616,
+   "escena": "para"
+  },
+  {
+   "texto": "y",
+   "inicio": 39.861,
+   "fin": 39.951,
+   "escena": "para"
+  },
+  {
+   "texto": "para",
+   "inicio": 39.964,
+   "fin": 40.183,
+   "escena": "para"
+  },
+  {
+   "texto": "escuelas",
+   "inicio": 40.196,
+   "fin": 40.66,
+   "escena": "para"
+  },
+  {
+   "texto": "de",
+   "inicio": 40.673,
+   "fin": 40.738,
+   "escena": "para"
+  },
+  {
+   "texto": "aviación",
+   "inicio": 40.751,
+   "fin": 41.228,
+   "escena": "para"
+  },
+  {
+   "texto": "que",
+   "inicio": 41.241,
+   "fin": 41.37,
+   "escena": "para"
+  },
+  {
+   "texto": "buscan",
+   "inicio": 41.383,
+   "fin": 41.757,
+   "escena": "para"
+  },
+  {
+   "texto": "material",
+   "inicio": 41.77,
+   "fin": 42.26,
+   "escena": "para"
+  },
+  {
+   "texto": "de",
+   "inicio": 42.273,
+   "fin": 42.337,
+   "escena": "para"
+  },
+  {
+   "texto": "apoyo",
+   "inicio": 42.35,
+   "fin": 42.828,
+   "escena": "para"
+  },
+  {
+   "texto": "Un",
+   "inicio": 43.718,
+   "fin": 43.873,
+   "escena": "cta"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 43.885,
+   "fin": 44.44,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuevo",
+   "inicio": 44.453,
+   "fin": 44.776,
+   "escena": "cta"
+  },
+  {
+   "texto": "cada",
+   "inicio": 44.788,
+   "fin": 45.046,
+   "escena": "cta"
+  },
+  {
+   "texto": "día",
+   "inicio": 45.059,
+   "fin": 45.433,
+   "escena": "cta"
+  },
+  {
+   "texto": "Empieza",
+   "inicio": 46.324,
+   "fin": 46.852,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 46.865,
+   "fin": 47.033,
+   "escena": "cta"
+  },
+  {
+   "texto": "el",
+   "inicio": 47.046,
+   "fin": 47.136,
+   "escena": "cta"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 47.149,
+   "fin": 47.704,
+   "escena": "cta"
+  },
+  {
+   "texto": "uno",
+   "inicio": 47.717,
+   "fin": 48.078,
+   "escena": "cta"
+  },
+  {
+   "texto": "síguenos",
+   "inicio": 48.4,
+   "fin": 48.955,
+   "escena": "cta"
+  },
+  {
+   "texto": "y",
+   "inicio": 48.968,
+   "fin": 49.033,
+   "escena": "cta"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 49.045,
+   "fin": 49.355,
+   "escena": "cta"
+  },
+  {
+   "texto": "con",
+   "inicio": 49.368,
+   "fin": 49.523,
+   "escena": "cta"
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 49.536,
+   "fin": 50.258,
+   "escena": "cta"
+  }
+ ]
+}
