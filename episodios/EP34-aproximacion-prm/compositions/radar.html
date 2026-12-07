@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--cyan); } #r-c1 .k-k { color: var(--cyan); }
+    #r-c2 { top: 928px; border-color: var(--green); } #r-c2 .k-k { color: var(--green); }
+    #r-c3 { top: 928px; border-color: var(--amber); } #r-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="radar" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">PRM RADAR · MSSR</div>
+      <div id="r-tit" class="k-tit">Hasta cada 1 s</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="r-a"><text x="30" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">MSSR · BARRIDO ELECTRÓNICO</text>
+            <g id="r-el"><rect x="60" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.45" /><rect x="86" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.65" /><rect x="112" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.8500000000000001" /><rect x="138" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.45" /><rect x="164" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.65" /><rect x="190" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.8500000000000001" /><rect x="216" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.45" /><rect x="242" y="80" width="18" height="70" rx="3" fill="var(--cyan)" fill-opacity="0.65" />
+              <text x="60" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">≤ 1 s</text></g>
+            <g id="r-cv"><g transform="translate(470 150)"><rect x="-60" y="-12" width="120" height="24" rx="6" fill="var(--ink-dim)" />
+              <line x1="0" y1="12" x2="0" y2="50" stroke="var(--ink-dim)" stroke-width="6" /></g>
+              <path d="M400 110 A80 30 0 1 1 540 110" fill="none" stroke="var(--ink-dim)" stroke-width="3" stroke-dasharray="6 6" />
+              <text x="370" y="240" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">CONVENCIONAL</text>
+              <text x="410" y="276" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">(GIRA)</text></g></g>
+          <g id="r-b"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+            <g transform="translate(80 300)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--cyan)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--cyan)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--cyan)" stroke-width="3" /></g>
+            <path d="M96 250 L600 120 L600 300 L96 290 Z" fill="var(--cyan)" fill-opacity="0.1" />
+            <g id="r-30"><line x1="96" y1="320" x2="600" y2="320" stroke="var(--amber)" stroke-width="4" />
+              <text x="300" y="312" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">&gt; 30 NM</text></g>
+            <g id="r-15"><line x1="620" y1="300" x2="620" y2="40" stroke="var(--amber)" stroke-width="4" />
+              <text x="380" y="70" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">&gt; 15,000 ft</text></g>
+            <g id="r-av"><g transform="translate(380 200) rotate(180) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--magenta)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--magenta)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--magenta)" /></g></g>
+            <g id="r-al"><rect x="130" y="90" width="210" height="56" rx="10" fill="var(--red)" fill-opacity="0.85" />
+              <text x="235" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">ALERTA ◉ ♪</text></g></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">RADAR SECUNDARIO MONOPULSO</span>Antenas de <b>barrido electrónico</b>, sin antena que gire.</div>
+      <div id="r-c2" class="k-card"><span class="k-k">ACTUALIZA HASTA CADA 1 s</span>Mejor posición y <b>hacia dónde va</b> cada avión.</div>
+      <div id="r-c3" class="k-card"><span class="k-k">COBERTURA</span>&gt; 30 NM y &gt; 15,000 ft; <b>alertas visuales y sonoras</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "radar@1-0.1", "mon": "monopulso-0.1", "bar": "barrido-0.1", "gir": "gira-0.1", "seg": "segundo-0.1", "con": "convencional-0.1", "sig": "sigue-0.1", "tre": "treinta-0.1", "qui": "quince-0.1", "ale": "alertas-0.1"};
+    const T = {"ini": 0.154, "mon": 1.753, "bar": 3.495, "gir": 7.326, "seg": 9.893, "con": 12.331, "sig": 18.02, "tre": 20.471, "qui": 22.329, "ale": 24.586, "dur": 28.29, "fin": 27.96};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#r-el", "#r-cv", "#r-b", "#r-30", "#r-15", "#r-al"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#r-c1", { opacity: 0, duration: 0.25 }, T.seg - 0.3);
+    tl.fromTo("#r-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.seg);
+    tl.to("#r-c2", { opacity: 0, duration: 0.25 }, T.sig - 0.3);
+    tl.fromTo("#r-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sig);
+    tl.to("#r-el", { opacity: 1, duration: 0.35 }, T.bar);
+    tl.to("#r-cv", { opacity: 1, duration: 0.35 }, T.gir);
+    tl.fromTo("#r-el", { scale: 1 }, { scale: 1.12, svgOrigin: "150 115", duration: 0.25, yoyo: true, repeat: 1 }, T.seg);
+    tl.to("#r-b", { opacity: 1, duration: 0.35 }, T.sig);
+    tl.to("#r-a", { opacity: 0, duration: 0.3 }, T.sig+0.4);
+    tl.to("#r-30", { opacity: 1, duration: 0.35 }, T.tre);
+    tl.to("#r-15", { opacity: 1, duration: 0.35 }, T.qui);
+    tl.to("#r-al", { opacity: 1, duration: 0.35 }, T.ale);
+    tl.fromTo("#r-al", { scale: 1 }, { scale: 1.12, svgOrigin: "235 118", duration: 0.25, yoyo: true, repeat: 1 }, T.ale+0.4);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["radar"] = tl;
+  </script>
+</template>

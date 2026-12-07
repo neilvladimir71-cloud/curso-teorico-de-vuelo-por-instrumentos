@@ -1,0 +1,2325 @@
+{
+ "duracion": 150.912,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 11.636,
+   "texto": "¿Cómo aterrizan dos aviones al mismo tiempo en pistas paralelas muy cercanas, sin ver nada? Episodio treinta y cuatro: el control de aproximación y el monitor de pistas paralelas."
+  },
+  {
+   "id": "aproximacion",
+   "inicio": 12.526,
+   "fin": 30.495,
+   "texto": "El control de aproximación es una dependencia terminal que da servicio a los vuelos que llegan y salen, visuales e instrumentales, y a veces también a vuelos en ruta. Y en aeropuertos con pistas paralelas con aproximaciones i ele ese o ele de a, además vigila esas aproximaciones."
+  },
+  {
+   "id": "prm",
+   "inicio": 31.385,
+   "fin": 47.846,
+   "texto": "Para eso existe el pe erre eme, el monitor de precisión de pistas. Permite usar pistas paralelas más cerca una de otra, y tiene tres partes: un radar de actualización rápida, pantallas de alta resolución y controladores certificados en pe erre eme."
+  },
+  {
+   "id": "radar",
+   "inicio": 48.736,
+   "fin": 76.135,
+   "texto": "Su radar es un radar secundario monopulso, con antenas de barrido electrónico. Como no depende de una antena que gira, actualiza la posición hasta cada un segundo, mucho más rápido que un radar convencional. Así muestra mejor dónde está cada avión y hacia dónde va. Sigue a los aviones con transpondedor en más de treinta millas de alcance y más de quince mil pies de altura, y genera alertas visuales y sonoras para el controlador."
+  },
+  {
+   "id": "ntz",
+   "inicio": 77.025,
+   "fin": 101.561,
+   "texto": "Se usa en aproximaciones dobles con ejes separados menos de cuatro mil trescientos pies, pero no menos de tres mil. Entre los dos cursos finales hay una zona de no transgresión, la ene te zeta, vigilada por dos controladores, uno para cada aproximación. Su pantalla les da la identificación, la posición, la velocidad y la posición proyectada de cada avión, con alertas."
+  },
+  {
+   "id": "hoy",
+   "inicio": 102.451,
+   "fin": 123.878,
+   "texto": "Hoy, según el AIM, estas aproximaciones llevan pe erre eme en el título de la carta, exigen entrenamiento del piloto, una página de atención a todos los usuarios y escuchar una segunda frecuencia del controlador monitor. Si otro avión entra en la ene te zeta, el controlador te saca del final con un rumbo: eso se llama breakout."
+  },
+  {
+   "id": "repaso",
+   "inicio": 124.781,
+   "fin": 130.895,
+   "texto": "Recuerda: en una aproximación pe erre eme sigue el curso con precisión y escucha las dos frecuencias."
+  },
+  {
+   "id": "cierre",
+   "inicio": 131.785,
+   "fin": 143.782,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: la secuencia de control de un vuelo i efe erre, y cerramos el capítulo dos."
+  },
+  {
+   "id": "cta",
+   "inicio": 144.672,
+   "fin": 150.039,
+   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Cómo",
+   "inicio": 0.102,
+   "fin": 0.321,
+   "escena": "gancho"
+  },
+  {
+   "texto": "aterrizan",
+   "inicio": 0.334,
+   "fin": 0.888,
+   "escena": "gancho"
+  },
+  {
+   "texto": "dos",
+   "inicio": 0.901,
+   "fin": 1.108,
+   "escena": "gancho"
+  },
+  {
+   "texto": "aviones",
+   "inicio": 1.121,
+   "fin": 1.559,
+   "escena": "gancho"
+  },
+  {
+   "texto": "al",
+   "inicio": 1.572,
+   "fin": 1.688,
+   "escena": "gancho"
+  },
+  {
+   "texto": "mismo",
+   "inicio": 1.701,
+   "fin": 2.049,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 2.062,
+   "fin": 2.398,
+   "escena": "gancho"
+  },
+  {
+   "texto": "en",
+   "inicio": 2.411,
+   "fin": 2.527,
+   "escena": "gancho"
+  },
+  {
+   "texto": "pistas",
+   "inicio": 2.54,
+   "fin": 2.965,
+   "escena": "gancho"
+  },
+  {
+   "texto": "paralelas",
+   "inicio": 2.978,
+   "fin": 3.585,
+   "escena": "gancho"
+  },
+  {
+   "texto": "muy",
+   "inicio": 3.597,
+   "fin": 3.765,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cercanas",
+   "inicio": 3.778,
+   "fin": 4.41,
+   "escena": "gancho"
+  },
+  {
+   "texto": "sin",
+   "inicio": 4.642,
+   "fin": 4.913,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ver",
+   "inicio": 4.926,
+   "fin": 5.145,
+   "escena": "gancho"
+  },
+  {
+   "texto": "nada",
+   "inicio": 5.158,
+   "fin": 5.571,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 6.463,
+   "fin": 7.082,
+   "escena": "gancho"
+  },
+  {
+   "texto": "treinta",
+   "inicio": 7.095,
+   "fin": 7.417,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 7.43,
+   "fin": 7.469,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 7.482,
+   "fin": 7.895,
+   "escena": "gancho"
+  },
+  {
+   "texto": "el",
+   "inicio": 8.166,
+   "fin": 8.32,
+   "escena": "gancho"
+  },
+  {
+   "texto": "control",
+   "inicio": 8.333,
+   "fin": 8.785,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 8.798,
+   "fin": 8.862,
+   "escena": "gancho"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 8.875,
+   "fin": 9.61,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 9.623,
+   "fin": 9.714,
+   "escena": "gancho"
+  },
+  {
+   "texto": "el",
+   "inicio": 9.727,
+   "fin": 9.817,
+   "escena": "gancho"
+  },
+  {
+   "texto": "monitor",
+   "inicio": 9.83,
+   "fin": 10.281,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.294,
+   "fin": 10.41,
+   "escena": "gancho"
+  },
+  {
+   "texto": "pistas",
+   "inicio": 10.423,
+   "fin": 10.862,
+   "escena": "gancho"
+  },
+  {
+   "texto": "paralelas",
+   "inicio": 10.875,
+   "fin": 11.636,
+   "escena": "gancho"
+  },
+  {
+   "texto": "El",
+   "inicio": 12.526,
+   "fin": 12.719,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "control",
+   "inicio": 12.732,
+   "fin": 13.158,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 13.171,
+   "fin": 13.235,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 13.248,
+   "fin": 13.945,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 13.958,
+   "fin": 14.1,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "una",
+   "inicio": 14.113,
+   "fin": 14.254,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "dependencia",
+   "inicio": 14.267,
+   "fin": 14.964,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "terminal",
+   "inicio": 14.977,
+   "fin": 15.493,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "que",
+   "inicio": 15.506,
+   "fin": 15.635,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "da",
+   "inicio": 15.648,
+   "fin": 15.789,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "servicio",
+   "inicio": 15.802,
+   "fin": 16.331,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 16.344,
+   "fin": 16.37,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 16.383,
+   "fin": 16.576,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "vuelos",
+   "inicio": 16.589,
+   "fin": 16.912,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "que",
+   "inicio": 16.925,
+   "fin": 17.041,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "llegan",
+   "inicio": 17.054,
+   "fin": 17.415,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 17.428,
+   "fin": 17.479,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "salen",
+   "inicio": 17.492,
+   "fin": 17.918,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "visuales",
+   "inicio": 18.228,
+   "fin": 18.756,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "e",
+   "inicio": 18.769,
+   "fin": 18.808,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "instrumentales",
+   "inicio": 18.821,
+   "fin": 19.737,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 20.008,
+   "fin": 20.124,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 20.137,
+   "fin": 20.201,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "veces",
+   "inicio": 20.214,
+   "fin": 20.601,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "también",
+   "inicio": 20.614,
+   "fin": 21.027,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 21.04,
+   "fin": 21.078,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "vuelos",
+   "inicio": 21.091,
+   "fin": 21.478,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 21.491,
+   "fin": 21.607,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 21.62,
+   "fin": 22.007,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "Y",
+   "inicio": 22.897,
+   "fin": 23.078,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 23.091,
+   "fin": 23.207,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "aeropuertos",
+   "inicio": 23.22,
+   "fin": 23.916,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 23.929,
+   "fin": 24.136,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "pistas",
+   "inicio": 24.149,
+   "fin": 24.574,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "paralelas",
+   "inicio": 24.587,
+   "fin": 25.168,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 25.181,
+   "fin": 25.335,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "aproximaciones",
+   "inicio": 25.348,
+   "fin": 26.303,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "i",
+   "inicio": 26.316,
+   "fin": 26.496,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "ele",
+   "inicio": 26.509,
+   "fin": 26.741,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "ese",
+   "inicio": 26.754,
+   "fin": 27.064,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "o",
+   "inicio": 27.077,
+   "fin": 27.257,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "ele",
+   "inicio": 27.27,
+   "fin": 27.477,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 27.49,
+   "fin": 27.644,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 27.657,
+   "fin": 27.825,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "además",
+   "inicio": 28.122,
+   "fin": 28.599,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "vigila",
+   "inicio": 28.612,
+   "fin": 29.102,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "esas",
+   "inicio": 29.115,
+   "fin": 29.438,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "aproximaciones",
+   "inicio": 29.45,
+   "fin": 30.495,
+   "escena": "aproximacion"
+  },
+  {
+   "texto": "Para",
+   "inicio": 31.385,
+   "fin": 31.695,
+   "escena": "prm"
+  },
+  {
+   "texto": "eso",
+   "inicio": 31.708,
+   "fin": 31.914,
+   "escena": "prm"
+  },
+  {
+   "texto": "existe",
+   "inicio": 31.927,
+   "fin": 32.366,
+   "escena": "prm"
+  },
+  {
+   "texto": "el",
+   "inicio": 32.379,
+   "fin": 32.495,
+   "escena": "prm"
+  },
+  {
+   "texto": "pe",
+   "inicio": 32.508,
+   "fin": 32.701,
+   "escena": "prm"
+  },
+  {
+   "texto": "erre",
+   "inicio": 32.714,
+   "fin": 33.024,
+   "escena": "prm"
+  },
+  {
+   "texto": "eme",
+   "inicio": 33.037,
+   "fin": 33.308,
+   "escena": "prm"
+  },
+  {
+   "texto": "el",
+   "inicio": 33.617,
+   "fin": 33.772,
+   "escena": "prm"
+  },
+  {
+   "texto": "monitor",
+   "inicio": 33.785,
+   "fin": 34.236,
+   "escena": "prm"
+  },
+  {
+   "texto": "de",
+   "inicio": 34.249,
+   "fin": 34.365,
+   "escena": "prm"
+  },
+  {
+   "texto": "precisión",
+   "inicio": 34.378,
+   "fin": 34.92,
+   "escena": "prm"
+  },
+  {
+   "texto": "de",
+   "inicio": 34.933,
+   "fin": 35.023,
+   "escena": "prm"
+  },
+  {
+   "texto": "pistas",
+   "inicio": 35.036,
+   "fin": 35.63,
+   "escena": "prm"
+  },
+  {
+   "texto": "Permite",
+   "inicio": 36.52,
+   "fin": 36.945,
+   "escena": "prm"
+  },
+  {
+   "texto": "usar",
+   "inicio": 36.958,
+   "fin": 37.294,
+   "escena": "prm"
+  },
+  {
+   "texto": "pistas",
+   "inicio": 37.306,
+   "fin": 37.732,
+   "escena": "prm"
+  },
+  {
+   "texto": "paralelas",
+   "inicio": 37.745,
+   "fin": 38.364,
+   "escena": "prm"
+  },
+  {
+   "texto": "más",
+   "inicio": 38.377,
+   "fin": 38.571,
+   "escena": "prm"
+  },
+  {
+   "texto": "cerca",
+   "inicio": 38.584,
+   "fin": 38.945,
+   "escena": "prm"
+  },
+  {
+   "texto": "una",
+   "inicio": 38.958,
+   "fin": 39.151,
+   "escena": "prm"
+  },
+  {
+   "texto": "de",
+   "inicio": 39.164,
+   "fin": 39.293,
+   "escena": "prm"
+  },
+  {
+   "texto": "otra",
+   "inicio": 39.306,
+   "fin": 39.68,
+   "escena": "prm"
+  },
+  {
+   "texto": "y",
+   "inicio": 39.964,
+   "fin": 40.08,
+   "escena": "prm"
+  },
+  {
+   "texto": "tiene",
+   "inicio": 40.093,
+   "fin": 40.39,
+   "escena": "prm"
+  },
+  {
+   "texto": "tres",
+   "inicio": 40.402,
+   "fin": 40.686,
+   "escena": "prm"
+  },
+  {
+   "texto": "partes",
+   "inicio": 40.699,
+   "fin": 41.176,
+   "escena": "prm"
+  },
+  {
+   "texto": "un",
+   "inicio": 41.512,
+   "fin": 41.615,
+   "escena": "prm"
+  },
+  {
+   "texto": "radar",
+   "inicio": 41.628,
+   "fin": 41.938,
+   "escena": "prm"
+  },
+  {
+   "texto": "de",
+   "inicio": 41.95,
+   "fin": 42.015,
+   "escena": "prm"
+  },
+  {
+   "texto": "actualización",
+   "inicio": 42.028,
+   "fin": 42.75,
+   "escena": "prm"
+  },
+  {
+   "texto": "rápida",
+   "inicio": 42.763,
+   "fin": 43.215,
+   "escena": "prm"
+  },
+  {
+   "texto": "pantallas",
+   "inicio": 43.511,
+   "fin": 44.066,
+   "escena": "prm"
+  },
+  {
+   "texto": "de",
+   "inicio": 44.079,
+   "fin": 44.195,
+   "escena": "prm"
+  },
+  {
+   "texto": "alta",
+   "inicio": 44.208,
+   "fin": 44.492,
+   "escena": "prm"
+  },
+  {
+   "texto": "resolución",
+   "inicio": 44.505,
+   "fin": 45.137,
+   "escena": "prm"
+  },
+  {
+   "texto": "y",
+   "inicio": 45.15,
+   "fin": 45.214,
+   "escena": "prm"
+  },
+  {
+   "texto": "controladores",
+   "inicio": 45.227,
+   "fin": 45.937,
+   "escena": "prm"
+  },
+  {
+   "texto": "certificados",
+   "inicio": 45.949,
+   "fin": 46.775,
+   "escena": "prm"
+  },
+  {
+   "texto": "en",
+   "inicio": 46.788,
+   "fin": 46.968,
+   "escena": "prm"
+  },
+  {
+   "texto": "pe",
+   "inicio": 46.981,
+   "fin": 47.175,
+   "escena": "prm"
+  },
+  {
+   "texto": "erre",
+   "inicio": 47.188,
+   "fin": 47.51,
+   "escena": "prm"
+  },
+  {
+   "texto": "eme",
+   "inicio": 47.523,
+   "fin": 47.846,
+   "escena": "prm"
+  },
+  {
+   "texto": "Su",
+   "inicio": 48.736,
+   "fin": 48.981,
+   "escena": "radar"
+  },
+  {
+   "texto": "radar",
+   "inicio": 48.994,
+   "fin": 49.368,
+   "escena": "radar"
+  },
+  {
+   "texto": "es",
+   "inicio": 49.381,
+   "fin": 49.51,
+   "escena": "radar"
+  },
+  {
+   "texto": "un",
+   "inicio": 49.523,
+   "fin": 49.639,
+   "escena": "radar"
+  },
+  {
+   "texto": "radar",
+   "inicio": 49.652,
+   "fin": 49.961,
+   "escena": "radar"
+  },
+  {
+   "texto": "secundario",
+   "inicio": 49.974,
+   "fin": 50.58,
+   "escena": "radar"
+  },
+  {
+   "texto": "monopulso",
+   "inicio": 50.593,
+   "fin": 51.303,
+   "escena": "radar"
+  },
+  {
+   "texto": "con",
+   "inicio": 51.548,
+   "fin": 51.729,
+   "escena": "radar"
+  },
+  {
+   "texto": "antenas",
+   "inicio": 51.742,
+   "fin": 52.232,
+   "escena": "radar"
+  },
+  {
+   "texto": "de",
+   "inicio": 52.245,
+   "fin": 52.322,
+   "escena": "radar"
+  },
+  {
+   "texto": "barrido",
+   "inicio": 52.335,
+   "fin": 52.735,
+   "escena": "radar"
+  },
+  {
+   "texto": "electrónico",
+   "inicio": 52.748,
+   "fin": 53.509,
+   "escena": "radar"
+  },
+  {
+   "texto": "Como",
+   "inicio": 54.399,
+   "fin": 54.67,
+   "escena": "radar"
+  },
+  {
+   "texto": "no",
+   "inicio": 54.683,
+   "fin": 54.825,
+   "escena": "radar"
+  },
+  {
+   "texto": "depende",
+   "inicio": 54.837,
+   "fin": 55.263,
+   "escena": "radar"
+  },
+  {
+   "texto": "de",
+   "inicio": 55.276,
+   "fin": 55.392,
+   "escena": "radar"
+  },
+  {
+   "texto": "una",
+   "inicio": 55.405,
+   "fin": 55.599,
+   "escena": "radar"
+  },
+  {
+   "texto": "antena",
+   "inicio": 55.611,
+   "fin": 55.998,
+   "escena": "radar"
+  },
+  {
+   "texto": "que",
+   "inicio": 56.011,
+   "fin": 56.153,
+   "escena": "radar"
+  },
+  {
+   "texto": "gira",
+   "inicio": 56.166,
+   "fin": 56.527,
+   "escena": "radar"
+  },
+  {
+   "texto": "actualiza",
+   "inicio": 56.824,
+   "fin": 57.417,
+   "escena": "radar"
+  },
+  {
+   "texto": "la",
+   "inicio": 57.43,
+   "fin": 57.534,
+   "escena": "radar"
+  },
+  {
+   "texto": "posición",
+   "inicio": 57.546,
+   "fin": 58.062,
+   "escena": "radar"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 58.075,
+   "fin": 58.295,
+   "escena": "radar"
+  },
+  {
+   "texto": "cada",
+   "inicio": 58.308,
+   "fin": 58.591,
+   "escena": "radar"
+  },
+  {
+   "texto": "un",
+   "inicio": 58.604,
+   "fin": 58.72,
+   "escena": "radar"
+  },
+  {
+   "texto": "segundo",
+   "inicio": 58.733,
+   "fin": 59.236,
+   "escena": "radar"
+  },
+  {
+   "texto": "mucho",
+   "inicio": 59.572,
+   "fin": 59.843,
+   "escena": "radar"
+  },
+  {
+   "texto": "más",
+   "inicio": 59.856,
+   "fin": 60.101,
+   "escena": "radar"
+  },
+  {
+   "texto": "rápido",
+   "inicio": 60.114,
+   "fin": 60.513,
+   "escena": "radar"
+  },
+  {
+   "texto": "que",
+   "inicio": 60.526,
+   "fin": 60.655,
+   "escena": "radar"
+  },
+  {
+   "texto": "un",
+   "inicio": 60.668,
+   "fin": 60.836,
+   "escena": "radar"
+  },
+  {
+   "texto": "radar",
+   "inicio": 60.849,
+   "fin": 61.158,
+   "escena": "radar"
+  },
+  {
+   "texto": "convencional",
+   "inicio": 61.171,
+   "fin": 61.958,
+   "escena": "radar"
+  },
+  {
+   "texto": "Así",
+   "inicio": 62.848,
+   "fin": 63.145,
+   "escena": "radar"
+  },
+  {
+   "texto": "muestra",
+   "inicio": 63.158,
+   "fin": 63.545,
+   "escena": "radar"
+  },
+  {
+   "texto": "mejor",
+   "inicio": 63.558,
+   "fin": 63.906,
+   "escena": "radar"
+  },
+  {
+   "texto": "dónde",
+   "inicio": 63.919,
+   "fin": 64.164,
+   "escena": "radar"
+  },
+  {
+   "texto": "está",
+   "inicio": 64.177,
+   "fin": 64.422,
+   "escena": "radar"
+  },
+  {
+   "texto": "cada",
+   "inicio": 64.435,
+   "fin": 64.719,
+   "escena": "radar"
+  },
+  {
+   "texto": "avión",
+   "inicio": 64.732,
+   "fin": 65.041,
+   "escena": "radar"
+  },
+  {
+   "texto": "y",
+   "inicio": 65.054,
+   "fin": 65.157,
+   "escena": "radar"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 65.17,
+   "fin": 65.402,
+   "escena": "radar"
+  },
+  {
+   "texto": "dónde",
+   "inicio": 65.415,
+   "fin": 65.673,
+   "escena": "radar"
+  },
+  {
+   "texto": "va",
+   "inicio": 65.686,
+   "fin": 65.97,
+   "escena": "radar"
+  },
+  {
+   "texto": "Sigue",
+   "inicio": 66.86,
+   "fin": 67.247,
+   "escena": "radar"
+  },
+  {
+   "texto": "a",
+   "inicio": 67.26,
+   "fin": 67.286,
+   "escena": "radar"
+  },
+  {
+   "texto": "los",
+   "inicio": 67.299,
+   "fin": 67.479,
+   "escena": "radar"
+  },
+  {
+   "texto": "aviones",
+   "inicio": 67.492,
+   "fin": 67.931,
+   "escena": "radar"
+  },
+  {
+   "texto": "con",
+   "inicio": 67.944,
+   "fin": 68.111,
+   "escena": "radar"
+  },
+  {
+   "texto": "transpondedor",
+   "inicio": 68.124,
+   "fin": 68.834,
+   "escena": "radar"
+  },
+  {
+   "texto": "en",
+   "inicio": 68.847,
+   "fin": 68.95,
+   "escena": "radar"
+  },
+  {
+   "texto": "más",
+   "inicio": 68.963,
+   "fin": 69.182,
+   "escena": "radar"
+  },
+  {
+   "texto": "de",
+   "inicio": 69.195,
+   "fin": 69.298,
+   "escena": "radar"
+  },
+  {
+   "texto": "treinta",
+   "inicio": 69.311,
+   "fin": 69.685,
+   "escena": "radar"
+  },
+  {
+   "texto": "millas",
+   "inicio": 69.698,
+   "fin": 70.059,
+   "escena": "radar"
+  },
+  {
+   "texto": "de",
+   "inicio": 70.072,
+   "fin": 70.137,
+   "escena": "radar"
+  },
+  {
+   "texto": "alcance",
+   "inicio": 70.15,
+   "fin": 70.653,
+   "escena": "radar"
+  },
+  {
+   "texto": "y",
+   "inicio": 70.666,
+   "fin": 70.769,
+   "escena": "radar"
+  },
+  {
+   "texto": "más",
+   "inicio": 70.782,
+   "fin": 71.053,
+   "escena": "radar"
+  },
+  {
+   "texto": "de",
+   "inicio": 71.066,
+   "fin": 71.156,
+   "escena": "radar"
+  },
+  {
+   "texto": "quince",
+   "inicio": 71.169,
+   "fin": 71.517,
+   "escena": "radar"
+  },
+  {
+   "texto": "mil",
+   "inicio": 71.53,
+   "fin": 71.775,
+   "escena": "radar"
+  },
+  {
+   "texto": "pies",
+   "inicio": 71.788,
+   "fin": 72.046,
+   "escena": "radar"
+  },
+  {
+   "texto": "de",
+   "inicio": 72.059,
+   "fin": 72.123,
+   "escena": "radar"
+  },
+  {
+   "texto": "altura",
+   "inicio": 72.136,
+   "fin": 72.588,
+   "escena": "radar"
+  },
+  {
+   "texto": "y",
+   "inicio": 72.871,
+   "fin": 72.962,
+   "escena": "radar"
+  },
+  {
+   "texto": "genera",
+   "inicio": 72.975,
+   "fin": 73.413,
+   "escena": "radar"
+  },
+  {
+   "texto": "alertas",
+   "inicio": 73.426,
+   "fin": 73.903,
+   "escena": "radar"
+  },
+  {
+   "texto": "visuales",
+   "inicio": 73.916,
+   "fin": 74.445,
+   "escena": "radar"
+  },
+  {
+   "texto": "y",
+   "inicio": 74.458,
+   "fin": 74.51,
+   "escena": "radar"
+  },
+  {
+   "texto": "sonoras",
+   "inicio": 74.523,
+   "fin": 75.052,
+   "escena": "radar"
+  },
+  {
+   "texto": "para",
+   "inicio": 75.064,
+   "fin": 75.271,
+   "escena": "radar"
+  },
+  {
+   "texto": "el",
+   "inicio": 75.284,
+   "fin": 75.374,
+   "escena": "radar"
+  },
+  {
+   "texto": "controlador",
+   "inicio": 75.387,
+   "fin": 76.135,
+   "escena": "radar"
+  },
+  {
+   "texto": "Se",
+   "inicio": 77.025,
+   "fin": 77.27,
+   "escena": "ntz"
+  },
+  {
+   "texto": "usa",
+   "inicio": 77.283,
+   "fin": 77.554,
+   "escena": "ntz"
+  },
+  {
+   "texto": "en",
+   "inicio": 77.567,
+   "fin": 77.657,
+   "escena": "ntz"
+  },
+  {
+   "texto": "aproximaciones",
+   "inicio": 77.67,
+   "fin": 78.509,
+   "escena": "ntz"
+  },
+  {
+   "texto": "dobles",
+   "inicio": 78.522,
+   "fin": 78.87,
+   "escena": "ntz"
+  },
+  {
+   "texto": "con",
+   "inicio": 78.883,
+   "fin": 79.063,
+   "escena": "ntz"
+  },
+  {
+   "texto": "ejes",
+   "inicio": 79.076,
+   "fin": 79.334,
+   "escena": "ntz"
+  },
+  {
+   "texto": "separados",
+   "inicio": 79.347,
+   "fin": 79.928,
+   "escena": "ntz"
+  },
+  {
+   "texto": "menos",
+   "inicio": 79.941,
+   "fin": 80.263,
+   "escena": "ntz"
+  },
+  {
+   "texto": "de",
+   "inicio": 80.276,
+   "fin": 80.366,
+   "escena": "ntz"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 80.379,
+   "fin": 80.689,
+   "escena": "ntz"
+  },
+  {
+   "texto": "mil",
+   "inicio": 80.702,
+   "fin": 80.908,
+   "escena": "ntz"
+  },
+  {
+   "texto": "trescientos",
+   "inicio": 80.921,
+   "fin": 81.527,
+   "escena": "ntz"
+  },
+  {
+   "texto": "pies",
+   "inicio": 81.54,
+   "fin": 81.901,
+   "escena": "ntz"
+  },
+  {
+   "texto": "pero",
+   "inicio": 82.172,
+   "fin": 82.379,
+   "escena": "ntz"
+  },
+  {
+   "texto": "no",
+   "inicio": 82.392,
+   "fin": 82.572,
+   "escena": "ntz"
+  },
+  {
+   "texto": "menos",
+   "inicio": 82.585,
+   "fin": 82.933,
+   "escena": "ntz"
+  },
+  {
+   "texto": "de",
+   "inicio": 82.946,
+   "fin": 83.05,
+   "escena": "ntz"
+  },
+  {
+   "texto": "tres",
+   "inicio": 83.062,
+   "fin": 83.32,
+   "escena": "ntz"
+  },
+  {
+   "texto": "mil",
+   "inicio": 83.333,
+   "fin": 83.604,
+   "escena": "ntz"
+  },
+  {
+   "texto": "Entre",
+   "inicio": 84.494,
+   "fin": 84.868,
+   "escena": "ntz"
+  },
+  {
+   "texto": "los",
+   "inicio": 84.881,
+   "fin": 85.049,
+   "escena": "ntz"
+  },
+  {
+   "texto": "dos",
+   "inicio": 85.062,
+   "fin": 85.268,
+   "escena": "ntz"
+  },
+  {
+   "texto": "cursos",
+   "inicio": 85.281,
+   "fin": 85.681,
+   "escena": "ntz"
+  },
+  {
+   "texto": "finales",
+   "inicio": 85.694,
+   "fin": 86.223,
+   "escena": "ntz"
+  },
+  {
+   "texto": "hay",
+   "inicio": 86.236,
+   "fin": 86.391,
+   "escena": "ntz"
+  },
+  {
+   "texto": "una",
+   "inicio": 86.403,
+   "fin": 86.571,
+   "escena": "ntz"
+  },
+  {
+   "texto": "zona",
+   "inicio": 86.584,
+   "fin": 86.881,
+   "escena": "ntz"
+  },
+  {
+   "texto": "de",
+   "inicio": 86.894,
+   "fin": 87.01,
+   "escena": "ntz"
+  },
+  {
+   "texto": "no",
+   "inicio": 87.023,
+   "fin": 87.19,
+   "escena": "ntz"
+  },
+  {
+   "texto": "transgresión",
+   "inicio": 87.203,
+   "fin": 87.926,
+   "escena": "ntz"
+  },
+  {
+   "texto": "la",
+   "inicio": 88.248,
+   "fin": 88.416,
+   "escena": "ntz"
+  },
+  {
+   "texto": "ene",
+   "inicio": 88.429,
+   "fin": 88.648,
+   "escena": "ntz"
+  },
+  {
+   "texto": "te",
+   "inicio": 88.661,
+   "fin": 88.777,
+   "escena": "ntz"
+  },
+  {
+   "texto": "zeta",
+   "inicio": 88.79,
+   "fin": 89.19,
+   "escena": "ntz"
+  },
+  {
+   "texto": "vigilada",
+   "inicio": 89.525,
+   "fin": 90.08,
+   "escena": "ntz"
+  },
+  {
+   "texto": "por",
+   "inicio": 90.093,
+   "fin": 90.299,
+   "escena": "ntz"
+  },
+  {
+   "texto": "dos",
+   "inicio": 90.312,
+   "fin": 90.531,
+   "escena": "ntz"
+  },
+  {
+   "texto": "controladores",
+   "inicio": 90.544,
+   "fin": 91.37,
+   "escena": "ntz"
+  },
+  {
+   "texto": "uno",
+   "inicio": 91.705,
+   "fin": 91.899,
+   "escena": "ntz"
+  },
+  {
+   "texto": "para",
+   "inicio": 91.912,
+   "fin": 92.144,
+   "escena": "ntz"
+  },
+  {
+   "texto": "cada",
+   "inicio": 92.157,
+   "fin": 92.428,
+   "escena": "ntz"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 92.441,
+   "fin": 93.279,
+   "escena": "ntz"
+  },
+  {
+   "texto": "Su",
+   "inicio": 94.169,
+   "fin": 94.401,
+   "escena": "ntz"
+  },
+  {
+   "texto": "pantalla",
+   "inicio": 94.414,
+   "fin": 94.917,
+   "escena": "ntz"
+  },
+  {
+   "texto": "les",
+   "inicio": 94.93,
+   "fin": 95.137,
+   "escena": "ntz"
+  },
+  {
+   "texto": "da",
+   "inicio": 95.15,
+   "fin": 95.253,
+   "escena": "ntz"
+  },
+  {
+   "texto": "la",
+   "inicio": 95.266,
+   "fin": 95.369,
+   "escena": "ntz"
+  },
+  {
+   "texto": "identificación",
+   "inicio": 95.382,
+   "fin": 96.298,
+   "escena": "ntz"
+  },
+  {
+   "texto": "la",
+   "inicio": 96.62,
+   "fin": 96.71,
+   "escena": "ntz"
+  },
+  {
+   "texto": "posición",
+   "inicio": 96.723,
+   "fin": 97.304,
+   "escena": "ntz"
+  },
+  {
+   "texto": "la",
+   "inicio": 97.639,
+   "fin": 97.717,
+   "escena": "ntz"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 97.73,
+   "fin": 98.336,
+   "escena": "ntz"
+  },
+  {
+   "texto": "y",
+   "inicio": 98.349,
+   "fin": 98.4,
+   "escena": "ntz"
+  },
+  {
+   "texto": "la",
+   "inicio": 98.413,
+   "fin": 98.529,
+   "escena": "ntz"
+  },
+  {
+   "texto": "posición",
+   "inicio": 98.542,
+   "fin": 99.045,
+   "escena": "ntz"
+  },
+  {
+   "texto": "proyectada",
+   "inicio": 99.058,
+   "fin": 99.639,
+   "escena": "ntz"
+  },
+  {
+   "texto": "de",
+   "inicio": 99.652,
+   "fin": 99.781,
+   "escena": "ntz"
+  },
+  {
+   "texto": "cada",
+   "inicio": 99.794,
+   "fin": 100.09,
+   "escena": "ntz"
+  },
+  {
+   "texto": "avión",
+   "inicio": 100.103,
+   "fin": 100.477,
+   "escena": "ntz"
+  },
+  {
+   "texto": "con",
+   "inicio": 100.71,
+   "fin": 100.89,
+   "escena": "ntz"
+  },
+  {
+   "texto": "alertas",
+   "inicio": 100.903,
+   "fin": 101.561,
+   "escena": "ntz"
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 102.451,
+   "fin": 102.761,
+   "escena": "hoy"
+  },
+  {
+   "texto": "según",
+   "inicio": 103.057,
+   "fin": 103.418,
+   "escena": "hoy"
+  },
+  {
+   "texto": "el",
+   "inicio": 103.431,
+   "fin": 103.586,
+   "escena": "hoy"
+  },
+  {
+   "texto": "AIM",
+   "inicio": 103.599,
+   "fin": 104.128,
+   "escena": "hoy"
+  },
+  {
+   "texto": "estas",
+   "inicio": 104.463,
+   "fin": 104.837,
+   "escena": "hoy"
+  },
+  {
+   "texto": "aproximaciones",
+   "inicio": 104.85,
+   "fin": 105.728,
+   "escena": "hoy"
+  },
+  {
+   "texto": "llevan",
+   "inicio": 105.74,
+   "fin": 106.076,
+   "escena": "hoy"
+  },
+  {
+   "texto": "pe",
+   "inicio": 106.089,
+   "fin": 106.269,
+   "escena": "hoy"
+  },
+  {
+   "texto": "erre",
+   "inicio": 106.282,
+   "fin": 106.592,
+   "escena": "hoy"
+  },
+  {
+   "texto": "eme",
+   "inicio": 106.605,
+   "fin": 106.811,
+   "escena": "hoy"
+  },
+  {
+   "texto": "en",
+   "inicio": 106.824,
+   "fin": 106.927,
+   "escena": "hoy"
+  },
+  {
+   "texto": "el",
+   "inicio": 106.94,
+   "fin": 107.082,
+   "escena": "hoy"
+  },
+  {
+   "texto": "título",
+   "inicio": 107.095,
+   "fin": 107.495,
+   "escena": "hoy"
+  },
+  {
+   "texto": "de",
+   "inicio": 107.508,
+   "fin": 107.611,
+   "escena": "hoy"
+  },
+  {
+   "texto": "la",
+   "inicio": 107.624,
+   "fin": 107.727,
+   "escena": "hoy"
+  },
+  {
+   "texto": "carta",
+   "inicio": 107.74,
+   "fin": 108.191,
+   "escena": "hoy"
+  },
+  {
+   "texto": "exigen",
+   "inicio": 108.501,
+   "fin": 109.043,
+   "escena": "hoy"
+  },
+  {
+   "texto": "entrenamiento",
+   "inicio": 109.056,
+   "fin": 109.804,
+   "escena": "hoy"
+  },
+  {
+   "texto": "del",
+   "inicio": 109.817,
+   "fin": 109.985,
+   "escena": "hoy"
+  },
+  {
+   "texto": "piloto",
+   "inicio": 109.997,
+   "fin": 110.488,
+   "escena": "hoy"
+  },
+  {
+   "texto": "una",
+   "inicio": 110.733,
+   "fin": 110.965,
+   "escena": "hoy"
+  },
+  {
+   "texto": "página",
+   "inicio": 110.978,
+   "fin": 111.391,
+   "escena": "hoy"
+  },
+  {
+   "texto": "de",
+   "inicio": 111.403,
+   "fin": 111.494,
+   "escena": "hoy"
+  },
+  {
+   "texto": "atención",
+   "inicio": 111.507,
+   "fin": 111.984,
+   "escena": "hoy"
+  },
+  {
+   "texto": "a",
+   "inicio": 111.997,
+   "fin": 112.061,
+   "escena": "hoy"
+  },
+  {
+   "texto": "todos",
+   "inicio": 112.074,
+   "fin": 112.461,
+   "escena": "hoy"
+  },
+  {
+   "texto": "los",
+   "inicio": 112.474,
+   "fin": 112.603,
+   "escena": "hoy"
+  },
+  {
+   "texto": "usuarios",
+   "inicio": 112.616,
+   "fin": 113.209,
+   "escena": "hoy"
+  },
+  {
+   "texto": "y",
+   "inicio": 113.222,
+   "fin": 113.3,
+   "escena": "hoy"
+  },
+  {
+   "texto": "escuchar",
+   "inicio": 113.313,
+   "fin": 113.79,
+   "escena": "hoy"
+  },
+  {
+   "texto": "una",
+   "inicio": 113.803,
+   "fin": 113.958,
+   "escena": "hoy"
+  },
+  {
+   "texto": "segunda",
+   "inicio": 113.971,
+   "fin": 114.396,
+   "escena": "hoy"
+  },
+  {
+   "texto": "frecuencia",
+   "inicio": 114.409,
+   "fin": 114.951,
+   "escena": "hoy"
+  },
+  {
+   "texto": "del",
+   "inicio": 114.964,
+   "fin": 115.119,
+   "escena": "hoy"
+  },
+  {
+   "texto": "controlador",
+   "inicio": 115.132,
+   "fin": 115.751,
+   "escena": "hoy"
+  },
+  {
+   "texto": "monitor",
+   "inicio": 115.764,
+   "fin": 116.357,
+   "escena": "hoy"
+  },
+  {
+   "texto": "Si",
+   "inicio": 117.247,
+   "fin": 117.505,
+   "escena": "hoy"
+  },
+  {
+   "texto": "otro",
+   "inicio": 117.518,
+   "fin": 117.75,
+   "escena": "hoy"
+  },
+  {
+   "texto": "avión",
+   "inicio": 117.763,
+   "fin": 118.034,
+   "escena": "hoy"
+  },
+  {
+   "texto": "entra",
+   "inicio": 118.047,
+   "fin": 118.331,
+   "escena": "hoy"
+  },
+  {
+   "texto": "en",
+   "inicio": 118.344,
+   "fin": 118.434,
+   "escena": "hoy"
+  },
+  {
+   "texto": "la",
+   "inicio": 118.447,
+   "fin": 118.602,
+   "escena": "hoy"
+  },
+  {
+   "texto": "ene",
+   "inicio": 118.615,
+   "fin": 118.834,
+   "escena": "hoy"
+  },
+  {
+   "texto": "te",
+   "inicio": 118.847,
+   "fin": 118.963,
+   "escena": "hoy"
+  },
+  {
+   "texto": "zeta",
+   "inicio": 118.976,
+   "fin": 119.414,
+   "escena": "hoy"
+  },
+  {
+   "texto": "el",
+   "inicio": 119.685,
+   "fin": 119.853,
+   "escena": "hoy"
+  },
+  {
+   "texto": "controlador",
+   "inicio": 119.866,
+   "fin": 120.511,
+   "escena": "hoy"
+  },
+  {
+   "texto": "te",
+   "inicio": 120.524,
+   "fin": 120.64,
+   "escena": "hoy"
+  },
+  {
+   "texto": "saca",
+   "inicio": 120.653,
+   "fin": 120.975,
+   "escena": "hoy"
+  },
+  {
+   "texto": "del",
+   "inicio": 120.988,
+   "fin": 121.156,
+   "escena": "hoy"
+  },
+  {
+   "texto": "final",
+   "inicio": 121.169,
+   "fin": 121.53,
+   "escena": "hoy"
+  },
+  {
+   "texto": "con",
+   "inicio": 121.543,
+   "fin": 121.736,
+   "escena": "hoy"
+  },
+  {
+   "texto": "un",
+   "inicio": 121.749,
+   "fin": 121.891,
+   "escena": "hoy"
+  },
+  {
+   "texto": "rumbo",
+   "inicio": 121.904,
+   "fin": 122.278,
+   "escena": "hoy"
+  },
+  {
+   "texto": "eso",
+   "inicio": 122.562,
+   "fin": 122.833,
+   "escena": "hoy"
+  },
+  {
+   "texto": "se",
+   "inicio": 122.846,
+   "fin": 122.988,
+   "escena": "hoy"
+  },
+  {
+   "texto": "llama",
+   "inicio": 123.001,
+   "fin": 123.31,
+   "escena": "hoy"
+  },
+  {
+   "texto": "breakout",
+   "inicio": 123.323,
+   "fin": 123.878,
+   "escena": "hoy"
+  },
+  {
+   "texto": "Recuerda",
+   "inicio": 124.781,
+   "fin": 125.374,
+   "escena": "repaso"
+  },
+  {
+   "texto": "en",
+   "inicio": 125.645,
+   "fin": 125.8,
+   "escena": "repaso"
+  },
+  {
+   "texto": "una",
+   "inicio": 125.813,
+   "fin": 125.967,
+   "escena": "repaso"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 125.98,
+   "fin": 126.767,
+   "escena": "repaso"
+  },
+  {
+   "texto": "pe",
+   "inicio": 126.78,
+   "fin": 126.961,
+   "escena": "repaso"
+  },
+  {
+   "texto": "erre",
+   "inicio": 126.974,
+   "fin": 127.283,
+   "escena": "repaso"
+  },
+  {
+   "texto": "eme",
+   "inicio": 127.296,
+   "fin": 127.503,
+   "escena": "repaso"
+  },
+  {
+   "texto": "sigue",
+   "inicio": 127.516,
+   "fin": 127.851,
+   "escena": "repaso"
+  },
+  {
+   "texto": "el",
+   "inicio": 127.864,
+   "fin": 127.967,
+   "escena": "repaso"
+  },
+  {
+   "texto": "curso",
+   "inicio": 127.98,
+   "fin": 128.367,
+   "escena": "repaso"
+  },
+  {
+   "texto": "con",
+   "inicio": 128.38,
+   "fin": 128.547,
+   "escena": "repaso"
+  },
+  {
+   "texto": "precisión",
+   "inicio": 128.56,
+   "fin": 129.102,
+   "escena": "repaso"
+  },
+  {
+   "texto": "y",
+   "inicio": 129.115,
+   "fin": 129.192,
+   "escena": "repaso"
+  },
+  {
+   "texto": "escucha",
+   "inicio": 129.205,
+   "fin": 129.657,
+   "escena": "repaso"
+  },
+  {
+   "texto": "las",
+   "inicio": 129.67,
+   "fin": 129.889,
+   "escena": "repaso"
+  },
+  {
+   "texto": "dos",
+   "inicio": 129.902,
+   "fin": 130.095,
+   "escena": "repaso"
+  },
+  {
+   "texto": "frecuencias",
+   "inicio": 130.108,
+   "fin": 130.895,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Información",
+   "inicio": 131.785,
+   "fin": 132.521,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 132.534,
+   "fin": 132.933,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 132.946,
+   "fin": 133.037,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 133.05,
+   "fin": 133.166,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 133.179,
+   "fin": 133.514,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 133.527,
+   "fin": 134.004,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 134.017,
+   "fin": 134.34,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 134.352,
+   "fin": 134.804,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 134.817,
+   "fin": 134.933,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 134.946,
+   "fin": 135.139,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 135.152,
+   "fin": 135.449,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 135.462,
+   "fin": 135.591,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 135.604,
+   "fin": 135.642,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 135.655,
+   "fin": 135.771,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 135.784,
+   "fin": 136.275,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 136.287,
+   "fin": 136.842,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 137.732,
+   "fin": 138.184,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 138.197,
+   "fin": 138.777,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 139.113,
+   "fin": 139.203,
+   "escena": "cierre"
+  },
+  {
+   "texto": "secuencia",
+   "inicio": 139.216,
+   "fin": 139.732,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 139.745,
+   "fin": 139.848,
+   "escena": "cierre"
+  },
+  {
+   "texto": "control",
+   "inicio": 139.861,
+   "fin": 140.299,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 140.312,
+   "fin": 140.402,
+   "escena": "cierre"
+  },
+  {
+   "texto": "un",
+   "inicio": 140.415,
+   "fin": 140.583,
+   "escena": "cierre"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 140.596,
+   "fin": 140.957,
+   "escena": "cierre"
+  },
+  {
+   "texto": "i",
+   "inicio": 140.97,
+   "fin": 141.125,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 141.138,
+   "fin": 141.409,
+   "escena": "cierre"
+  },
+  {
+   "texto": "erre",
+   "inicio": 141.422,
+   "fin": 141.718,
+   "escena": "cierre"
+  },
+  {
+   "texto": "y",
+   "inicio": 142.015,
+   "fin": 142.079,
+   "escena": "cierre"
+  },
+  {
+   "texto": "cerramos",
+   "inicio": 142.092,
+   "fin": 142.647,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 142.66,
+   "fin": 142.763,
+   "escena": "cierre"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 142.776,
+   "fin": 143.344,
+   "escena": "cierre"
+  },
+  {
+   "texto": "dos",
+   "inicio": 143.357,
+   "fin": 143.782,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 144.672,
+   "fin": 145.279,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 145.292,
+   "fin": 145.485,
+   "escena": "cta"
+  },
+  {
+   "texto": "más",
+   "inicio": 145.498,
+   "fin": 145.846,
+   "escena": "cta"
+  },
+  {
+   "texto": "muy",
+   "inicio": 146.13,
+   "fin": 146.336,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto",
+   "inicio": 146.349,
+   "fin": 146.723,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 146.736,
+   "fin": 147.072,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 147.085,
+   "fin": 147.433,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 147.446,
+   "fin": 147.91,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 147.923,
+   "fin": 148.039,
+   "escena": "cta"
+  },
+  {
+   "texto": "Vuelo",
+   "inicio": 148.052,
+   "fin": 148.375,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 148.387,
+   "fin": 148.568,
+   "escena": "cta"
+  },
+  {
+   "texto": "Instrumentos",
+   "inicio": 148.581,
+   "fin": 149.278,
+   "escena": "cta"
+  },
+  {
+   "texto": "Avanzados",
+   "inicio": 149.291,
+   "fin": 150.039,
+   "escena": "cta"
+  }
+ ]
+}

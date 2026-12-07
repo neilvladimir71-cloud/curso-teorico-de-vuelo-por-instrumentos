@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--amber); } #k-c1 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">REPASO</div>
+      <div id="k-tit" class="k-tit">Recuerda</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <rect x="430" y="101" width="190" height="18" fill="#3b4652" /><rect x="430" y="221" width="190" height="18" fill="#3b4652" /><line x1="440" y1="110" x2="610" y2="110" stroke="#ffffff" stroke-width="2" stroke-dasharray="12 10" /><line x1="440" y1="230" x2="610" y2="230" stroke="#ffffff" stroke-width="2" stroke-dasharray="12 10" />
+          <path d="M20 110 L430 110 M20 230 L430 230" stroke="var(--magenta)" stroke-width="4" />
+          <rect x="20" y="150" width="410" height="40" fill="var(--red)" fill-opacity="0.4" />
+          <text x="40" y="180" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">NTZ</text>
+          <g id="k-av"><g transform="translate(160 110) rotate(0) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+          <g id="k-f"><text x="40" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">TOWER + PRM MONITOR</text></g>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">APROXIMACIÓN PRM</span>Curso <b>preciso</b> y escucha <b>las dos frecuencias</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "cur": "curso-0.1", "esc": "escucha-0.1"};
+    const T = {"ini": 0.0, "cur": 3.1, "esc": 4.325, "dur": 7.0, "fin": 6.67};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#k-f"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.fromTo("#k-av", { x: 0, y: 0 }, { ...{x: 200}, duration: 3.0, ease: "power1.inOut" }, T.cur);
+    tl.to("#k-f", { opacity: 1, duration: 0.35 }, T.esc);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

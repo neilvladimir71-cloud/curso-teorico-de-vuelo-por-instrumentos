@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-p1 { top: 568px; height: 340px; }
+    #a-c1 { top: 928px; border-color: var(--magenta); } #a-c1 .k-k { color: var(--magenta); }
+    #a-c2 { top: 928px; border-color: var(--cyan); } #a-c2 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="aproximacion" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip" class="k-chip">APPROACH CONTROL FACILITY</div>
+      <div id="a-tit" class="k-tit">Aproximación</div>
+      <div id="a-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="a-t"><circle cx="200" cy="170" r="150" fill="var(--magenta)" fill-opacity="0.1" stroke="var(--magenta)" stroke-width="3" />
+            <text x="380" y="214" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">TRACON</text>
+            <rect x="170" y="166" width="60" height="10" fill="#3b4652" />
+            <g id="a-in"><g id="a-l1"><g transform="translate(80 110) rotate(30) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g><g id="a-l2"><g transform="translate(330 250) rotate(-150) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+              <text x="20" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">LLEGADAS</text></g>
+            <g id="a-out"><g id="a-s1"><g transform="translate(300 90) rotate(-40) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--green)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--green)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--green)" /></g></g>
+              <text x="290" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">SALIDAS</text></g>
+            <g id="a-vi"><text x="380" y="160" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">VFR + IFR</text></g>
+            <g id="a-en"><g id="a-e1"><g transform="translate(560 260) rotate(0) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--cyan)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--cyan)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--cyan)" /></g></g><text x="420" y="320" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">EN RUTA</text></g></g>
+          <g id="a-p"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+            <rect x="380" y="101" width="230" height="18" fill="#3b4652" /><rect x="380" y="221" width="230" height="18" fill="#3b4652" /><line x1="390" y1="110" x2="600" y2="110" stroke="#ffffff" stroke-width="2" stroke-dasharray="12 10" /><line x1="390" y1="230" x2="600" y2="230" stroke="#ffffff" stroke-width="2" stroke-dasharray="12 10" />
+            <path d="M20 110 L380 110 M20 230 L380 230" stroke="var(--magenta)" stroke-width="3" stroke-dasharray="12 8" />
+            <text x="40" y="90" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">ILS / LDA</text>
+            <g id="a-ojo"><rect x="40" y="148" width="320" height="44" rx="8" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-width="3" />
+              <text x="56" y="180" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">MONITOREO</text></g></g>
+        </svg>
+      </div>
+      <div id="a-c1" class="k-card"><span class="k-k">DEPENDENCIA TERMINAL</span>Llegadas y salidas <b>VFR e IFR</b>; a veces vuelos en ruta.</div>
+      <div id="a-c2" class="k-card"><span class="k-k">PISTAS PARALELAS</span>Con ILS o LDA, además <b>vigila</b> esas aproximaciones.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "dependencia-0.1", "lle": "llegan-0.1", "sal": "salen-0.1", "vis": "visuales-0.1", "rut": "ruta-0.1", "par": "paralelas-0.1", "ils": "i-0.1", "vig": "vigila-0.1"};
+    const T = {"ini": 1.637, "lle": 4.424, "sal": 4.862, "vis": 5.598, "rut": 8.99, "par": 11.957, "ils": 13.686, "vig": 15.982, "dur": 18.86, "fin": 18.53};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#a-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#a-in", "#a-out", "#a-vi", "#a-en", "#a-p", "#a-ojo"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#a-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#a-c1", { opacity: 0, duration: 0.25 }, T.par - 0.3);
+    tl.fromTo("#a-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.par);
+    tl.to("#a-in", { opacity: 1, duration: 0.35 }, T.lle);
+    tl.to("#a-out", { opacity: 1, duration: 0.35 }, T.sal);
+    tl.to("#a-vi", { opacity: 1, duration: 0.35 }, T.vis);
+    tl.to("#a-en", { opacity: 1, duration: 0.35 }, T.rut);
+    tl.to("#a-p", { opacity: 1, duration: 0.35 }, T.par);
+    tl.to("#a-t", { opacity: 0, duration: 0.3 }, T.par+0.4);
+    tl.to("#a-ojo", { opacity: 1, duration: 0.35 }, T.vig);
+    tl.fromTo("#a-ojo", { scale: 1 }, { scale: 1.12, svgOrigin: "200 170", duration: 0.25, yoyo: true, repeat: 1 }, T.vig+0.4);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["aproximacion"] = tl;
+  </script>
+</template>
