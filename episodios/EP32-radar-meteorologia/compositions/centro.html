@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-p1 { top: 568px; height: 340px; }
+    #c-c1 { top: 928px; border-color: var(--red); } #c-c1 .k-k { color: var(--red); }
+    #c-c2 { top: 928px; border-color: var(--amber); } #c-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="centro" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip" class="k-chip">EN LA FRECUENCIA</div>
+      <div id="c-tit" class="k-tit">Lo que escucharás</div>
+      <div id="c-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#05080b" />
+          <g id="c-a"><circle cx="170" cy="170" r="150" fill="#071a12" stroke="var(--green)" stroke-opacity="0.55" stroke-width="3" /><circle cx="170" cy="170" r="100" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><circle cx="170" cy="170" r="50" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><line id="c-sw" x1="170" y1="170" x2="170" y2="20" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+            <ellipse cx="220.0" cy="130" rx="48.0" ry="32.0" fill="var(--amber)" fill-opacity="0.45" /><ellipse cx="222.4" cy="130" rx="36.800000000000004" ry="24.0" fill="var(--coral)" fill-opacity="0.6" /><ellipse cx="224.8" cy="130" rx="25.6" ry="16.0" fill="var(--red)" fill-opacity="0.75" />
+            <text x="350" y="80" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">CENTER</text>
+            <g id="c-l"><text x="350" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--green)">LIGHT</text>
+              <line x1="344" y1="140" x2="460" y2="140" stroke="var(--red)" stroke-width="5" /></g>
+            <text x="350" y="210" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">MODERATE</text>
+            <text x="350" y="250" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--coral)">HEAVY</text>
+            <text x="350" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">EXTREME</text></g>
+          <g id="c-b"><rect x="0" y="0" width="640" height="340" fill="#05080b" />
+            <circle cx="170" cy="170" r="150" fill="#071a12" stroke="var(--green)" stroke-opacity="0.55" stroke-width="3" /><circle cx="170" cy="170" r="100" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><circle cx="170" cy="170" r="50" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><line id="c2-sw" x1="170" y1="170" x2="170" y2="20" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+            <ellipse cx="230" cy="110" rx="60" ry="38" fill="var(--ink-dim)" fill-opacity="0.5" stroke="var(--ink)" stroke-width="2" stroke-dasharray="8 6" />
+            <g id="c-av"><g transform="translate(120 240) rotate(-50) scale(1.0)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--magenta)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--magenta)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--magenta)" /></g></g>
+            <text x="340" y="110" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">12 o’clock</text>
+            <text x="340" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">15 miles</text>
+            <g id="c-iu"><rect x="330" y="190" width="290" height="96" rx="10" fill="var(--panel)" stroke="var(--amber)" stroke-width="4" />
+              <text x="475" y="232" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">“INTENSITY</text>
+              <text x="475" y="270" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">UNKNOWN”</text></g></g>
+        </svg>
+      </div>
+      <div id="c-c1" class="k-card"><span class="k-k">CENTER</span>No usa <b>“light”</b>: el WARP no la muestra.</div>
+      <div id="c-c2" class="k-card"><span class="k-k">SIN MEDIR INTENSIDAD</span>Da la <b>posición</b> y dice <b>“intensity unknown”</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "centro-0.1", "lig": "ligera-0.1", "pro": "procesador-0.1", "equ": "equipo-0.1", "pos": "posición-0.1", "des": "intensidad@3-0.1"};
+    const T = {"ini": 0.205, "lig": 2.14, "pro": 3.314, "equ": 7.042, "pos": 10.499, "des": 12.834, "dur": 15.36, "fin": 15.03};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#c-l", "#c-b", "#c-iu"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#c-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lig);
+    tl.to("#c-c1", { opacity: 0, duration: 0.25 }, T.equ - 0.3);
+    tl.fromTo("#c-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.equ);
+    tl.fromTo("#c-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "170 170", duration: 40, ease: "none" }, 0);
+    tl.fromTo("#c2-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "170 170", duration: 40, ease: "none" }, 0);
+    tl.to("#c-l", { opacity: 1, duration: 0.35 }, T.lig);
+    tl.fromTo("#c-l", { scale: 1 }, { scale: 1.12, svgOrigin: "400 140", duration: 0.25, yoyo: true, repeat: 1 }, T.pro);
+    tl.to("#c-b", { opacity: 1, duration: 0.35 }, T.equ);
+    tl.to("#c-a", { opacity: 0, duration: 0.3 }, T.equ+0.4);
+    tl.to("#c-iu", { opacity: 1, duration: 0.35 }, T.des);
+    tl.fromTo("#c-iu", { scale: 1 }, { scale: 1.12, svgOrigin: "475 238", duration: 0.25, yoyo: true, repeat: 1 }, T.des+0.4);
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["centro"] = tl;
+  </script>
+</template>

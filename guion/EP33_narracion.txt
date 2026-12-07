@@ -1,0 +1,45 @@
+# Guion EP33 · Cap. 2 · Ayuda de ATC para evitar el mal tiempo
+# FAA-H-8083-15B, Cap. 2, Weather Avoidance Assistance, págs. 2-11 a 2-12
+# (desde "ATC's first duty priority is to separate aircraft…" hasta la lista de datos para un PIREP).
+# Verificado 2026-12-07 contra el AIM vigente 7-1-12 (faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html):
+#   prioridades, los 6 datos del desvío, en ruta vs. terminal y autoridad de emergencia coinciden con el manual.
+# ACTUALIZACIÓN: el AIM añade una cuarta opción a las tres del manual: pedir vectores radar alrededor del área; y aclara
+#   que al aprobar un desvío lateral la navegación queda a criterio del piloto, pero mantiene la altitud asignada y los
+#   límites laterales que dé el ATC ("twenty degrees right"…).
+# Gráficos: escalera de prioridades (separación + alertas de seguridad arriba; meteorología "si se puede" abajo, con
+#   radar, tráfico, frecuencia y carga de trabajo); aviso meteorológico → acuse + petición; las 3 opciones del manual
+#   + la 4.ª del AIM (desvío en grados/millas, altitud, ruta/vectores); "sin autorización no te desvías"; nube que
+#   crece > 6,000 fpm vs. imagen de 6 min; 91.3 autoridad de emergencia; checklist de 6 datos animada sobre una
+#   planta con el punto de inicio, la ruta del desvío y el punto de regreso; ruta vs. terminal; PIREP con 4 datos.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Tienes una tormenta en tu ruta y estás en vuelo i efe erre? Episodio treinta y tres: cómo pedirle ayuda al control para evitar el mal tiempo.
+
+## prioridad
+Primero entiende al controlador: su prioridad número uno es separar aviones y emitir alertas de seguridad. Todo lo demás lo da si puede, según su radar, el tráfico, la frecuencia y la carga de trabajo. Dentro de eso, te informa del mal tiempo y, si se lo pides, te ayuda a evitar las zonas de precipitación.
+
+## opciones
+Cuando recibes un aviso meteorológico, acusas recibo y, si quieres, pides algo concreto: desviarte del curso diciendo hacia qué lado y cuántos grados o millas, cambiar de altitud, o una ruta que evite la zona. El AIM vigente agrega pedir vectores radar. Y como el radar no ve nubes ni turbulencia, esa ayuda no garantiza nada: si quieres pasar a cierta distancia, dilo claramente, y avisa cuando puedas volver a tu navegación normal.
+
+## autorizacion
+En vuelo i efe erre no te desvías de tu curso ni de tu altitud sin autorización. Planifica con tiempo: la imagen del centro puede tener seis minutos y una tormenta puede crecer a más de seis mil pies por minuto. Si el peligro es inmediato y no hay tiempo, usas tu autoridad de emergencia de la parte noventa y uno punto tres.
+
+## datos
+Para pedir un desvío, da seis datos: el punto donde empieza, la ruta y la extensión del desvío con dirección y distancia, el punto donde vuelves a tu ruta, si estás en condiciones instrumentales o visuales, si tienes radar meteorológico a bordo funcionando, y cualquier otro desvío que puedas necesitar.
+
+## terminal
+En ruta, lejos de los aeropuertos, suele ser más fácil, porque hay menos tráfico. En el área terminal es más difícil, por la densidad de tráfico y las rutas de llegada y salida. Aun así, no dudes en avisar lo que ves.
+
+## pirep
+Y tus reportes de piloto ayudan a todos: informa la turbulencia, la visibilidad, las bases y topes de las nubes, y peligros como hielo, granizo o rayos.
+
+## repaso
+Recuerda: pide con tiempo, sé específico, y sin autorización no te desvías salvo emergencia.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el control de aproximación y el monitor de pistas paralelas.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

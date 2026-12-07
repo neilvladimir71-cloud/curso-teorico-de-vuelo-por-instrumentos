@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #w-wrap { position: absolute; inset: 0; }
+    #w-p1 { top: 568px; height: 340px; }
+    #w-c1 { top: 928px; border-color: var(--cyan); } #w-c1 .k-k { color: var(--cyan); }
+    #w-c2 { top: 928px; border-color: var(--amber); } #w-c2 .k-k { color: var(--amber); }
+    #w-c3 { top: 928px; border-color: var(--red); } #w-c3 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="warp" data-width="1080" data-height="1920">
+    <div id="w-wrap">
+      <div id="w-chip" class="k-chip">ARTCC · WARP</div>
+      <div id="w-tit" class="k-tit">Hasta 6 minutos</div>
+      <div id="w-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="w-a">
+            <g id="w-nx"><g><g transform="translate(70 120)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--cyan)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--cyan)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--cyan)" stroke-width="3" /></g><circle cx="70" cy="90" r="70" fill="var(--cyan)" fill-opacity="0.08" stroke="var(--cyan)" stroke-width="2" stroke-dasharray="6 6" /></g><g><g transform="translate(70 300)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--cyan)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--cyan)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--cyan)" stroke-width="3" /></g><circle cx="70" cy="270" r="70" fill="var(--cyan)" fill-opacity="0.08" stroke="var(--cyan)" stroke-width="2" stroke-dasharray="6 6" /></g><g><g transform="translate(210 220)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--cyan)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--cyan)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--cyan)" stroke-width="3" /></g><circle cx="210" cy="190" r="70" fill="var(--cyan)" fill-opacity="0.08" stroke="var(--cyan)" stroke-width="2" stroke-dasharray="6 6" /></g>
+              <text x="150" y="326" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">NEXRAD</text></g>
+            <g id="w-ar"><path d="M290 180 L350 180" stroke="var(--green)" stroke-width="5" /><path d="M350 166 L374 180 L350 194 Z" fill="var(--green)" />
+              <rect x="390" y="60" width="230" height="240" rx="12" fill="#071a12" stroke="var(--green)" stroke-width="3" />
+              <text x="505" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">WARP</text>
+              <ellipse cx="500.0" cy="190" rx="54.0" ry="36.0" fill="var(--amber)" fill-opacity="0.45" /><ellipse cx="502.7" cy="190" rx="41.4" ry="27.0" fill="var(--coral)" fill-opacity="0.6" /><ellipse cx="505.4" cy="190" rx="28.8" ry="18.0" fill="var(--red)" fill-opacity="0.75" /></g>
+            <g id="w-t"><circle cx="560" cy="270" r="36" fill="var(--panel)" stroke="var(--amber)" stroke-width="4" />
+              <line x1="560" y1="270" x2="560" y2="246" stroke="var(--amber)" stroke-width="4" />
+              <line x1="560" y1="270" x2="578" y2="278" stroke="var(--amber)" stroke-width="4" />
+              <text x="380" y="330" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">≤ 6 min</text></g></g>
+          <g id="w-b"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+            <text x="30" y="56" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">RESPALDO: ARSR</text>
+            <text x="30" y="94" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">banda estrecha · 2 niveles</text>
+            <g id="w-m"><rect x="30" y="130" width="580" height="70" rx="10" fill="var(--amber)" fill-opacity="0.85" />
+              <text x="50" y="176" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#05080b">MODERATE · 30–40 dBZ</text></g>
+            <g id="w-h"><rect x="30" y="220" width="580" height="70" rx="10" fill="var(--red)" fill-opacity="0.85" />
+              <text x="50" y="266" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">HEAVY TO EXTREME · &gt; 40</text></g></g>
+        </svg>
+      </div>
+      <div id="w-c1" class="k-card"><span class="k-k">WARP · SOLO ARTCC</span>Mosaico de <b>varios NEXRAD</b>.</div>
+      <div id="w-c2" class="k-card"><span class="k-k">RETRASO</span>Lo que ve el controlador puede tener <b>hasta 6 minutos</b>.</div>
+      <div id="w-c3" class="k-card"><span class="k-k">SIN WARP</span>ARSR: solo <b>moderate</b> y <b>heavy to extreme</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "centros-0.1", "war": "warp@1-0.1", "mos": "mosaico-0.1", "nex": "nexrad-0.1", "ret": "retraso-0.1", "sei": "seis-0.1", "res": "respaldo-0.1", "ban": "banda-0.1", "dos": "dos-0.1", "mod": "moderada-0.1", "fue": "fuerte-0.1"};
+    const T = {"ini": 0.106, "war": 1.589, "mos": 2.918, "nex": 4.969, "ret": 6.917, "sei": 9.858, "res": 14.67, "ban": 16.553, "dos": 18.54, "mod": 19.559, "fue": 20.488, "dur": 22.5, "fin": 22.17};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#w-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#w-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#w-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#w-nx", "#w-ar", "#w-t", "#w-b", "#w-m", "#w-h"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#w-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#w-c1", { opacity: 0, duration: 0.25 }, T.ret - 0.3);
+    tl.fromTo("#w-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ret);
+    tl.to("#w-c2", { opacity: 0, duration: 0.25 }, T.res - 0.3);
+    tl.fromTo("#w-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.res);
+    tl.to("#w-ar", { opacity: 1, duration: 0.35 }, T.war);
+    tl.to("#w-nx", { opacity: 1, duration: 0.35 }, T.nex-0.6);
+    tl.to("#w-t", { opacity: 1, duration: 0.35 }, T.ret);
+    tl.fromTo("#w-t", { scale: 1 }, { scale: 1.12, svgOrigin: "560 270", duration: 0.25, yoyo: true, repeat: 1 }, T.sei);
+    tl.to("#w-b", { opacity: 1, duration: 0.35 }, T.res);
+    tl.to("#w-a", { opacity: 0, duration: 0.3 }, T.res+0.4);
+    tl.to("#w-m", { opacity: 1, duration: 0.35 }, T.mod);
+    tl.to("#w-h", { opacity: 1, duration: 0.35 }, T.fue);
+    tl.to("#w-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["warp"] = tl;
+  </script>
+</template>

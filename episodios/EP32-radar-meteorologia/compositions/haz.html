@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-p1 { top: 568px; height: 340px; }
+    #h-c1 { top: 928px; border-color: var(--cyan); } #h-c1 .k-k { color: var(--cyan); }
+    #h-c2 { top: 928px; border-color: var(--amber); } #h-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="haz" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">ATC RADAR WEATHER DISPLAYS</div>
+      <div id="h-tit" class="k-tit">Haz y eco</div>
+      <div id="h-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g transform="translate(60 300)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--green)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--green)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--green)" stroke-width="3" /></g>
+          <g id="h-haz"><path d="M76 246 L600 120 L600 300 Z" fill="var(--green)" fill-opacity="0.12" />
+            <line x1="76" y1="246" x2="600" y2="210" stroke="var(--green)" stroke-width="3" stroke-dasharray="12 8" /></g>
+          <g id="h-got"><circle cx="300" cy="200" r="6" fill="var(--cyan)" /><circle cx="320" cy="226" r="6" fill="var(--cyan)" /><circle cx="340" cy="190" r="6" fill="var(--cyan)" /><circle cx="312" cy="250" r="6" fill="var(--cyan)" />
+            <text x="280" y="160" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LLUVIA</text></g>
+          <g id="h-gra"><circle cx="430" cy="190" r="13" fill="#ffffff" /><circle cx="460" cy="226" r="13" fill="#ffffff" /><circle cx="440" cy="256" r="13" fill="#ffffff" />
+            <text x="400" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">GRANIZO</text></g>
+          <g id="h-nie"><text x="540" y="196" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">✱</text><text x="566" y="232" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">✱</text><text x="536" y="270" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">✱</text>
+            <text x="520" y="130" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">NIEVE</text></g>
+          <g id="h-eco"><path d="M420 290 L110 300" stroke="var(--amber)" stroke-width="10" stroke-linecap="round" />
+            <path d="M300 316 L110 318" stroke="var(--amber)" stroke-width="3" stroke-linecap="round" />
+            <text x="130" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">ECO FUERTE</text></g>
+          <g id="h-dbz"><rect x="440" y="18" width="180" height="60" rx="10" fill="var(--amber)" />
+            <text x="530" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#05080b">dBZ</text></g>
+        </svg>
+      </div>
+      <div id="h-c1" class="k-card"><span class="k-k">EL HAZ</span>Rebota en <b>gotas</b>, <b>granizo</b> o <b>nieve</b>.</div>
+      <div id="h-c2" class="k-card"><span class="k-k">MÁS GRANDE O DENSO</span><b>Eco más fuerte</b>. Se mide en <b>dBZ</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "radar-0.1", "env": "envía-0.1", "got": "gotas-0.1", "gra": "granizo-0.1", "nie": "nieve-0.1", "mie": "mientras-0.1", "eco": "eco-0.1", "dec": "decibelios-0.1"};
+    const T = {"ini": 0.106, "env": 0.97, "got": 5.975, "gra": 7.175, "nie": 7.82, "mie": 9.135, "eco": 13.16, "dec": 15.818, "dur": 19.26, "fin": 18.93};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#h-haz", "#h-got", "#h-gra", "#h-nie", "#h-eco", "#h-dbz"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#h-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.env);
+    tl.to("#h-c1", { opacity: 0, duration: 0.25 }, T.mie - 0.3);
+    tl.fromTo("#h-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.mie);
+    tl.to("#h-haz", { opacity: 1, duration: 0.35 }, T.env);
+    tl.to("#h-got", { opacity: 1, duration: 0.35 }, T.got);
+    tl.to("#h-gra", { opacity: 1, duration: 0.35 }, T.gra);
+    tl.to("#h-nie", { opacity: 1, duration: 0.35 }, T.nie);
+    tl.to("#h-eco", { opacity: 1, duration: 0.35 }, T.eco);
+    tl.to("#h-dbz", { opacity: 1, duration: 0.35 }, T.dec);
+    tl.fromTo("#h-dbz", { scale: 1 }, { scale: 1.12, svgOrigin: "530 48", duration: 0.25, yoyo: true, repeat: 1 }, T.dec+0.4);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["haz"] = tl;
+  </script>
+</template>

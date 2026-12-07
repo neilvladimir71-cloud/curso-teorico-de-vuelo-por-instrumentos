@@ -1,0 +1,13 @@
+Lluvia en el radar de ATC: qué ve el controlador | EP32
+
+Qué detecta realmente el radar del control de tránsito aéreo: precipitación en dBZ (light, moderate, heavy, extreme), por qué no ve nubes ni turbulencia, el retraso de hasta 6 minutos del WARP y la precaución a 20 millas de las tormentas. ACTUALIZACIÓN: el AIM vigente define "light" por debajo de 26 dBZ y "moderate" de 26 a 40 dBZ (el manual de 2012 decía 30).
+
+Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
+
+Material de apoyo teórico con fines educativos. No sustituye la instrucción de un instructor de vuelo certificado.
+
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
+
+flyhnd / FlyWithMe · @flyhnd
+
+#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #RadarMeteorologico #ControlAereo

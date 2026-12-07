@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-p1 { top: 568px; height: 340px; }
+    #v-c1 { top: 928px; border-color: var(--cyan); } #v-c1 .k-k { color: var(--cyan); }
+    #v-c2 { top: 928px; border-color: var(--amber); } #v-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="niveles" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">INTENSIDAD · dBZ</div>
+      <div id="v-tit" class="k-tit">Cuatro palabras</div>
+      <div id="v-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <line x1="10" y1="300" x2="630" y2="300" stroke="var(--ink-dim)" stroke-width="2" />
+          <g id="v-b1"><rect x="20" y="220" width="140" height="80" rx="8" fill="var(--green)" fill-opacity="0.8" /><text x="90" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">LIGHT</text><text id="v-r1" x="90" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">&lt; 26</text></g><g id="v-b2"><rect x="175" y="170" width="140" height="130" rx="8" fill="var(--amber)" fill-opacity="0.8" /><text x="245" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">MODERATE</text><text id="v-r2" x="245" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">26–40</text></g><g id="v-b3"><rect x="330" y="120" width="140" height="180" rx="8" fill="var(--coral)" fill-opacity="0.8" /><text x="400" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--coral)">HEAVY</text><text id="v-r3" x="400" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">&gt;40–50</text></g><g id="v-b4"><rect x="485" y="70" width="140" height="230" rx="8" fill="var(--red)" fill-opacity="0.8" /><text x="555" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">EXTREME</text><text id="v-r4" x="555" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">&gt; 50</text></g>
+          <g id="v-old"><text x="90" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">2012: &lt; 30</text>
+            <line x1="12" y1="50" x2="168" y2="50" stroke="var(--red)" stroke-width="4" /></g>
+        </svg>
+      </div>
+      <div id="v-c1" class="k-card"><span class="k-k">4 NIVELES</span>Ligera · moderada · fuerte · extrema.</div>
+      <div id="v-c2" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>Manual 2012: &lt; 30 y 30–40. Hoy, en el AIM: <b>&lt; 26</b> y <b>26–40 dBZ</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "dependencias-0.1", "lig": "ligera-0.1", "mod": "moderada-0.1", "fue": "fuerte-0.1", "ext": "extrema-0.1", "man": "manual-0.1", "aim": "vigente-0.1"};
+    const T = {"ini": 0.127, "lig": 5.248, "mod": 9.079, "fue": 12.214, "ext": 15.684, "man": 19.038, "aim": 22.276, "dur": 24.87, "fin": 24.54};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#v-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#v-b1", "#v-b2", "#v-b3", "#v-b4", "#v-old"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#v-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#v-c1", { opacity: 0, duration: 0.25 }, T.man - 0.3);
+    tl.fromTo("#v-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.man);
+    tl.to("#v-b1", { opacity: 1, duration: 0.35 }, T.lig);
+    tl.to("#v-b2", { opacity: 1, duration: 0.35 }, T.mod);
+    tl.to("#v-b3", { opacity: 1, duration: 0.35 }, T.fue);
+    tl.to("#v-b4", { opacity: 1, duration: 0.35 }, T.ext);
+    tl.to("#v-old", { opacity: 1, duration: 0.35 }, T.man);
+    tl.fromTo("#v-b1", { scale: 1 }, { scale: 1.12, svgOrigin: "90 270", duration: 0.25, yoyo: true, repeat: 1 }, T.aim);
+    tl.fromTo("#v-b2", { scale: 1 }, { scale: 1.12, svgOrigin: "245 245", duration: 0.25, yoyo: true, repeat: 1 }, T.aim+0.3);
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["niveles"] = tl;
+  </script>
+</template>

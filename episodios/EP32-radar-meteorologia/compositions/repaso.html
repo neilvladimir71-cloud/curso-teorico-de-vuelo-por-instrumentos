@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--cyan); } #r-c1 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">REPASO</div>
+      <div id="r-tit" class="k-tit">Recuerda</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="r-1"><text x="40" y="80" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--green)">✓ AGUA</text></g>
+          <g id="r-2"><text x="40" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--red)">✗ NUBES</text></g>
+          <g id="r-3"><text x="40" y="220" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--red)">✗ TURBULENCIA</text></g>
+          <g id="r-4"><text x="40" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">≤ 6 min de retraso</text></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">RADAR DE ATC</span>Ve <b>agua</b>: no nubes ni turbulencia.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "agu": "agua-0.1", "nub": "nubes-0.1", "tur": "turbulencia-0.1", "sei": "seis-0.1"};
+    const T = {"ini": 0.0, "agu": 1.98, "nub": 2.754, "tur": 3.296, "sei": 5.682, "dur": 7.64, "fin": 7.31};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#r-1", "#r-2", "#r-3", "#r-4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#r-1", { opacity: 1, duration: 0.35 }, T.agu);
+    tl.to("#r-2", { opacity: 1, duration: 0.35 }, T.nub);
+    tl.to("#r-3", { opacity: 1, duration: 0.35 }, T.tur);
+    tl.to("#r-4", { opacity: 1, duration: 0.35 }, T.sei);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>
