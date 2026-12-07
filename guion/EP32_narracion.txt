@@ -1,0 +1,44 @@
+# Guion EP32 · Cap. 2 · Meteorología en el radar de ATC
+# FAA-H-8083-15B, Cap. 2, ATC Inflight Weather Avoidance Assistance → ATC Radar Weather Displays, pág. 2-11
+# (desde "ATC radar systems are able to display areas of precipitation…" hasta "…than the precipitation intensity might indicate").
+# ACTUALIZACIÓN (verificada 2026-12-07 en el AIM vigente, 7-1-12 ATC Inflight Weather Avoidance Assistance,
+#   faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html): LIGHT < 26 dBZ y MODERATE 26 a 40 dBZ
+#   (el manual 2012 dice < 30 y 30 a 40). HEAVY > 40 a 50 y EXTREME > 50 sin cambios. El respaldo ARSR sigue con
+#   MODERATE (30 a 40) y HEAVY TO EXTREME (> 40). WARP sigue siendo solo de los ARTCC, datos de hasta 6 minutos.
+# Gráficos: haz del radar que rebota en gotas, granizo y nieve (eco más fuerte con objetos más grandes/densos);
+#   nube "invisible" para el radar; todo se llama "PRECIPITATION"; escala de 4 niveles dBZ en colores
+#   (verde/amarillo/rojo/magenta… con tokens) con la ACTUALIZACIÓN 26 dBZ; pantalla del Centro sin LIGHT;
+#   "INTENSITY UNKNOWN"; mosaico WARP de varios NEXRAD con reloj "hasta 6 min"; respaldo ARSR con 2 niveles;
+#   turbulencia que crece con la lluvia, convección en aire claro, tormenta con círculo de 20 millas.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Qué ve realmente el controlador cuando te dice que tienes lluvia adelante? Episodio treinta y dos: la meteorología en el radar de control.
+
+## haz
+El radar de control envía un haz de energía de radio que rebota al chocar con un objeto o con humedad, como gotas de lluvia, granizo o nieve. Mientras más grande o más denso es lo que encuentra, más fuerte vuelve el eco. Esa intensidad se mide en decibelios, en unidades de bé zeta.
+
+## nubes
+Ojo con esto: el radar de control no detecta las nubes. Puede saber qué tan intensa es una zona, pero no si es lluvia, nieve, granizo o virga. Por eso el controlador llama a todo lo que ve en su pantalla, simplemente, precipitación.
+
+## niveles
+Las dependencias que pueden medir la intensidad la describen con cuatro palabras. Ligera, por debajo de veintiséis bé zeta. Moderada, de veintiséis a cuarenta. Fuerte, de más de cuarenta a cincuenta. Y extrema, por encima de cincuenta. El manual de dos mil doce decía treinta, pero el AIM vigente usa veintiséis.
+
+## centro
+En el centro no vas a escuchar la palabra ligera, porque su procesador no muestra esa intensidad. Y si un equipo no puede medir la intensidad, el controlador te da la posición de la precipitación y te dice: intensidad desconocida.
+
+## warp
+Los centros usan el procesador warp, que arma un mosaico con datos de varios radares nexrad. Pero hay un retraso: lo que ve el controlador puede tener hasta seis minutos de antigüedad. Si el warp no está disponible, el respaldo es el a erre ese erre de banda estrecha, que solo muestra dos niveles: moderada, y fuerte a extrema.
+
+## turbulencia
+Y algo clave: el radar de control tampoco detecta la turbulencia. En general, mientras más fuerte es la lluvia, más fuerte es la turbulencia. Espérala cerca de la actividad convectiva, incluso en aire claro. Una tormenta eléctrica implica turbulencia severa o mayor, así que acércate con mucha precaución a menos de veinte millas, porque la turbulencia puede ser mucho peor de lo que sugiere la lluvia.
+
+## repaso
+Recuerda: el radar de control ve agua, no nubes ni turbulencia, y su imagen puede tener seis minutos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: cómo pedirle al control que te ayude a evitar el mal tiempo.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

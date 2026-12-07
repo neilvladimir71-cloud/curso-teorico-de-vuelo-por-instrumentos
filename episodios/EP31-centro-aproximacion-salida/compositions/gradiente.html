@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #g-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="gradiente" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip" class="k-chip">TAKEOFF MINIMUMS · SE-3</div>
+      <div id="g-tit" class="k-tit">¿Cuánto subir?</div>
+      <div id="g-visor">
+      <div id="g-pg-se3to-inf" class="cz-pg"><div id="g-cam-se3to-inf" class="cz-cam"><img src="assets/cartas/se3to-inf.png" width="2324" height="3564" alt="Carta FAA se3to-inf" /><div id="g-mk1" class="cz-mk" style="left: 174.0px; top: 540.0px; width: 534.0px; height: 60.0px; border: 7.85px solid var(--amber); border-radius: 11.78px; box-shadow: 0 0 31.4px var(--amber);"></div><div id="g-mk2" class="cz-mk" style="left: 186.0px; top: 666.0px; width: 1056.0px; height: 66.0px; border: 7.85px solid var(--red); border-radius: 11.78px; box-shadow: 0 0 31.4px var(--red);"></div><div id="g-mk3" class="cz-mk" style="left: 774.0px; top: 492.0px; width: 336.0px; height: 66.0px; border: 7.85px solid var(--cyan); border-radius: 11.78px; box-shadow: 0 0 31.4px var(--cyan);"></div></div></div>
+        <div id="g-capa" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <defs><linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="420" fill="url(#g-sky)" />
+          <rect x="0" y="370" width="640" height="50" fill="var(--earth)" />
+          <rect x="20" y="364" width="150" height="8" fill="#3b4652" />
+          <text x="30" y="406" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">DER</text>
+          <g id="g-std"><path d="M170 366 L620 276" stroke="var(--cyan)" stroke-width="4" stroke-dasharray="12 8" />
+            <text x="420" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">200 ft/NM</text></g>
+          <g id="g-obs"><g transform="translate(330 370)"><rect x="-3" y="-14" width="6" height="14" fill="var(--chart-brown)" /><path d="M-12 -12 L0 -44 L12 -12 Z" fill="var(--chart-green)" /></g><g transform="translate(352 370)"><rect x="-3" y="-14" width="6" height="14" fill="var(--chart-brown)" /><path d="M-12 -12 L0 -44 L12 -12 Z" fill="var(--chart-green)" /></g><g transform="translate(374 370)"><rect x="-3" y="-14" width="6" height="14" fill="var(--chart-brown)" /><path d="M-12 -12 L0 -44 L12 -12 Z" fill="var(--chart-green)" /></g><g transform="translate(396 370)"><rect x="-3" y="-14" width="6" height="14" fill="var(--chart-brown)" /><path d="M-12 -12 L0 -44 L12 -12 Z" fill="var(--chart-green)" /></g></g>
+          <g id="g-emp"><path d="M170 366 L560 120" stroke="var(--amber)" stroke-width="5" />
+            <text x="250" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">&gt; 200 ft/NM</text></g>
+        </svg></div>
+        <div id="g-fuente">INF · Takeoff Mins SE-3 · d-TPP 2612</div>
+      </div>
+      <div id="g-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">200 ft/NM</span>Gradiente de ascenso <b>estándar</b>.</div>
+      <div id="g-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">MÁS EMPINADO</span>Si los obstáculos lo exigen, el <b>controlador te avisa</b>.</div>
+      <div id="g-n3" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">ÁRBOLES Y CABLES</span>Revisarlos <b>te toca a ti</b>.</div>
+      <div id="g-n4" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">ACTUALIZACIÓN</span>Manual: A/FD. Hoy: <b>Takeoff Obstacle Notes</b> del d-TPP.</div>
+      <div id="g-n5" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">INVERNESS (INF) · RWY 1</span>Exige <b>420 ft/NM</b> hasta 500 ft. Si dudas, <b>pregunta</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "obstáculos@1-0.1", "emp": "empinado-0.1", "dos": "doscientos-0.1", "avi": "avisa-0.1", "rev": "revisar-0.1", "arb": "árboles-0.1", "hoy": "hoy-0.1", "not": "notas-0.1", "dud": "dudas-0.1", "gra": "gradiente-0.1"};
+    const T = {"ini": 0.368, "emp": 2.342, "dos": 3.748, "avi": 6.895, "rev": 8.482, "arb": 9.282, "hoy": 12.739, "not": 13.926, "dud": 16.841, "gra": 19.008, "dur": 21.36, "fin": 21.03};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#g-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#g-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#g-cam-se3to-inf", { transformOrigin: "0px 0px", ...{"x": 188.53, "y": 8.4, "rotation": 0, "scale": 0.11313} }, 0);
+    tl.set("#g-pg-se3to-inf", { opacity: 1 }, 0);
+    tl.to("#g-cam-se3to-inf", { ...{"x": -29.99, "y": -37.59, "rotation": 0, "scale": 0.50945}, duration: 1.0, ease: "power2.inOut" }, T.hoy-0.2);
+    tl.fromTo("#g-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.not);
+    tl.to("#g-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#g-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.not+0.4);
+    tl.to("#g-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#g-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.gra);
+    tl.to("#g-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#g-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#g-n1", { opacity: 0, duration: 0.2 }, T.emp-0.25);
+    tl.fromTo("#g-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.emp);
+    tl.to("#g-n2", { opacity: 0, duration: 0.2 }, T.rev-0.25);
+    tl.fromTo("#g-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rev);
+    tl.to("#g-n3", { opacity: 0, duration: 0.2 }, T.hoy-0.25);
+    tl.fromTo("#g-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.hoy);
+    tl.to("#g-n4", { opacity: 0, duration: 0.2 }, T.dud-0.25);
+    tl.fromTo("#g-n5", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dud);
+    tl.to("#g-capa", { opacity: 0, duration: 0.5 }, T.rev);
+    tl.to("#g-fuente", { opacity: 0, duration: 0.3 }, T.hoy-0.2);
+    tl.fromTo(["#g-std", "#g-obs", "#g-emp"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.to("#g-obs", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.to("#g-emp", { opacity: 1, duration: 0.35 }, T.emp);
+    tl.to("#g-std", { opacity: 1, duration: 0.35 }, T.dos);
+    tl.fromTo("#g-fuente", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.rev + 0.4);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gradiente"] = tl;
+  </script>
+</template>

@@ -1,0 +1,49 @@
+# Guion EP31 · Cap. 2 · El Centro como control de aproximación y salida
+# FAA-H-8083-15B, Cap. 2, Center Approach/Departure Control, págs. 2-7 y 2-10
+# (desde "The majority of airports with instrument approaches…" hasta "expect a minimum of vectoring").
+# ACTUALIZACIÓN (verificada 2026-12-07): el manual manda revisar árboles y cables en el A/FD; hoy los obstáculos
+#   cercanos a la salida se publican como "Takeoff Obstacle Notes" en la sección Takeoff Minimums and (Obstacle)
+#   Departure Procedures del d-TPP (ej. faa.gov/aero_docs/dtpp/2612/SE3TO.PDF). Carta original disponible:
+#   referencias/cartas-2612/KORL-se3to.pdf (regla 4A: carta completa → zoom → resaltar la nota al nombrarla).
+# Gráficos: mapa con aeropuerto sin TRACON bajo el Centro; torre → "contact Center" / sin torre → texto de la
+#   autorización "Upon entering controlled airspace, contact Houston Center on 126.5"; perfil de ascenso:
+#   terreno y obstáculos, línea MVA, avión responsable "PILOTO" hasta la MVA, globo "RADAR CONTACT" sin cambio;
+#   gradiente 200 ft/NM → 400 ft AGL a 2 NM del DER; carta SE3TO original con zoom a una nota de obstáculos;
+#   "WHEN ABLE, DIRECT AST" con navegación disponible; rumbo/directo → responsabilidad pasa al ATC;
+#   "LEAVING (ALT) FLY (HDG)" → sigue en cabina hasta la altitud mínima IFR; pantalla del Centro con escala
+#   1 NM ≈ 1/28 in y alcance ≤ 125 NM.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Y si tu aeropuerto no tiene radar terminal? Episodio treinta y uno: el centro como control de aproximación y de salida.
+
+## directo
+La mayoría de los aeropuertos con aproximaciones por instrumentos no están dentro de un espacio de radar terminal, así que ahí hablas directamente con el centro. Si sales de un aeropuerto con torre, la torre te dice cómo contactarlo. Si no hay torre operando, lo trae tu autorización, por ejemplo: al entrar en espacio aéreo controlado, contacte al centro Houston en uno dos seis punto cinco.
+
+## terreno
+Ojo: tú eres responsable de separarte del terreno hasta alcanzar la altitud mínima de vectoreo del controlador, la eme uve a. Escuchar contacto radar no te quita esa responsabilidad.
+
+## gradiente
+Si los obstáculos exigen un ascenso más empinado que el estándar de doscientos pies por milla náutica, el controlador te avisa. Pero revisar si hay árboles o cables en tu salida te toca a ti. Hoy se publican en las notas de obstáculos de despegue. Si dudas, pregúntale al controlador qué gradiente necesitas.
+
+## cuando
+Una autorización común es: cuando pueda, proceda directo al vor de Astoria. Cuando pueda significa que vas directo en cuanto puedas navegar hacia ese punto con tus equipos y una señal utilizable. Si vuelas visual con esa guía, el terreno sigue siendo tu responsabilidad.
+
+## viraje
+Con el gradiente estándar, un avión está a dos millas del final de la pista, a cuatrocientos pies sobre el terreno, antes de que sea seguro virar. Cuando el centro te da un rumbo, una ruta directa o directo cuando pueda, el controlador pasa a ser responsable del terreno y de los obstáculos.
+
+## dejando
+En cambio, si te dice dejando tal altitud, vuele tal rumbo, la responsabilidad sigue en la cabina hasta pasar la altitud mínima i efe erre. Y el controlador no puede darte una autorización i efe erre por debajo de esa altitud, salvo que puedas ascender en condiciones visuales.
+
+## pantalla
+En la pantalla del centro, una milla náutica mide apenas un veintiochoavo de pulgada. Por eso, para darte vectores al final, el controlador pone el alcance en ciento veinticinco millas o menos. Lejos de la antena, espera pocos vectores.
+
+## repaso
+Recuerda: hasta la eme uve a el terreno es tuyo, y contacto radar no cambia eso.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la lluvia en el radar de control.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

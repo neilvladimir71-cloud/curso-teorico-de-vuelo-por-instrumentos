@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--amber); } #r-c1 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">REPASO</div>
+      <div id="r-tit" class="k-tit">Recuerda</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="r-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="340" fill="url(#r-sky)" />
+          <rect x="0" y="130" width="640" height="210" fill="var(--amber)" fill-opacity="0.18" />
+          <line x1="0" y1="130" x2="640" y2="130" stroke="var(--cyan)" stroke-width="4" stroke-dasharray="14 8" />
+          <text x="520" y="118" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">MVA</text>
+          <path d="M0 340 L0 300 L200 300 L300 220 L400 300 L640 290 L640 340 Z" fill="var(--earth)" />
+          <text x="400" y="200" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">TUYO</text>
+          <g id="r-av"><g transform="translate(180 220) rotate(-30) scale(1.4)"><path d="M-26 0 L18 -4 L28 0 L18 4 Z" fill="var(--amber)" /><path d="M-4 0 L-12 -15 L-6 -15 L8 0 Z" fill="var(--amber)" /><path d="M-24 0 L-30 -11 L-25 -11 L-17 0 Z" fill="var(--amber)" /></g></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">HASTA LA MVA</span>El terreno es <b>tuyo</b>: “radar contact” no lo cambia.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "mva": "eme-0.1", "rad": "contacto-0.1"};
+    const T = {"ini": 0.0, "mva": 1.269, "rad": 3.255, "dur": 6.17, "fin": 5.84};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.fromTo("#r-av", { scale: 1 }, { scale: 1.12, svgOrigin: "180 220", duration: 0.25, yoyo: true, repeat: 1 }, T.rad);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #w-wrap { position: absolute; inset: 0; }
+    #w-p1 { top: 568px; height: 340px; }
+    #w-c1 { top: 928px; border-color: var(--cyan); } #w-c1 .k-k { color: var(--cyan); }
+    #w-c2 { top: 928px; border-color: var(--green); } #w-c2 .k-k { color: var(--green); }
+    #w-c3 { top: 928px; border-color: var(--amber); } #w-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="cuando" data-width="1080" data-height="1920">
+    <div id="w-wrap">
+      <div id="w-chip" class="k-chip">“WHEN ABLE”</div>
+      <div id="w-tit" class="k-tit">Cuando pueda</div>
+      <div id="w-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="w-tx"><rect x="20" y="16" width="600" height="56" rx="8" fill="var(--chart-paper)" />
+            <text x="36" y="54" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">WHEN ABLE, PROCEED DIRECT AST</text></g>
+          <g id="w-vor"><path d="M520 140 l14 -24 h28 l14 24 l-14 24 h-28 Z" transform="translate(-28 0)" fill="none" stroke="var(--chart-blue)" stroke-width="4" />
+            <circle cx="520" cy="140" r="4" fill="var(--chart-blue)" />
+            <text x="480" y="200" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--class-d)">AST VOR</text></g>
+          <path id="w-dir" d="M120 260 L520 140" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="12 8" />
+          <g id="w-av"><g transform="translate(120 260) rotate(-17) scale(1.3)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+          <g id="w-ok"><rect x="20" y="276" width="270" height="50" rx="8" fill="var(--green)" fill-opacity="0.15" stroke="var(--green)" stroke-width="3" />
+            <text x="34" y="311" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">NAV ✓  SEÑAL ✓</text></g>
+          <g id="w-vfr"><path d="M300 340 L360 270 L420 340 Z M380 340 L450 250 L520 340 Z" fill="var(--earth)" />
+            <text x="340" y="236" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">VFR: TERRENO</text></g>
+        </svg>
+      </div>
+      <div id="w-c1" class="k-card"><span class="k-k">“WHEN ABLE”</span>“Cuando pueda, proceda directo al <b>VOR de Astoria</b>”.</div>
+      <div id="w-c2" class="k-card"><span class="k-k">CUANDO PUEDAS NAVEGAR</span>Con tus <b>equipos</b> y una <b>señal utilizable</b>.</div>
+      <div id="w-c3" class="k-card"><span class="k-k">VUELO VISUAL</span>El <b>terreno</b> sigue siendo <b>tu responsabilidad</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "común-0.1", "pro": "proceda-0.1", "ast": "astoria-0.1", "sig": "significa-0.1", "nav": "navegar-0.1", "equ": "equipos-0.1", "sen": "señal-0.1", "vis": "visual-0.1", "ter": "terreno-0.1"};
+    const T = {"ini": 0.825, "pro": 2.605, "ast": 3.869, "sig": 5.881, "nav": 8.1, "equ": 9.777, "sen": 10.667, "vis": 13.299, "ter": 14.924, "dur": 18.31, "fin": 17.98};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#w-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#w-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#w-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#w-dir", "#w-ok", "#w-vfr"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#w-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#w-c1", { opacity: 0, duration: 0.25 }, T.sig - 0.3);
+    tl.fromTo("#w-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sig);
+    tl.to("#w-c2", { opacity: 0, duration: 0.25 }, T.vis - 0.3);
+    tl.fromTo("#w-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vis);
+    tl.fromTo("#w-vor", { scale: 1 }, { scale: 1.12, svgOrigin: "520 140", duration: 0.25, yoyo: true, repeat: 1 }, T.ast);
+    tl.to("#w-ok", { opacity: 1, duration: 0.35 }, T.equ);
+    tl.to("#w-dir", { opacity: 1, duration: 0.35 }, T.sen+0.4);
+    tl.fromTo("#w-av", { x: 0, y: 0 }, { ...{x: 300, y: -90}, duration: 3.0, ease: "power1.inOut" }, T.sen+0.6);
+    tl.to("#w-vfr", { opacity: 1, duration: 0.35 }, T.vis);
+    tl.to("#w-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["cuando"] = tl;
+  </script>
+</template>

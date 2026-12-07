@@ -1,0 +1,70 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-p1 { top: 568px; height: 340px; }
+    #v-c1 { top: 928px; border-color: var(--amber); } #v-c1 .k-k { color: var(--amber); }
+    #v-c2 { top: 928px; border-color: var(--green); } #v-c2 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="viraje" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">TERRENO Y OBSTÁCULOS</div>
+      <div id="v-tit" class="k-tit">¿Quién responde?</div>
+      <div id="v-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="v-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="340" fill="url(#v-sky)" />
+          <g id="v-p"><rect x="0" y="300" width="640" height="40" fill="var(--earth)" />
+            <rect x="20" y="294" width="120" height="8" fill="#3b4652" />
+            <text x="40" y="332" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">DER</text>
+            <path d="M140 296 L520 136" stroke="var(--cyan)" stroke-width="4" />
+            <g id="v-2"><line x1="140" y1="316" x2="520" y2="316" stroke="var(--amber)" stroke-width="3" />
+              <text x="300" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">2 NM</text></g>
+            <g id="v-4"><line x1="540" y1="136" x2="540" y2="300" stroke="var(--amber)" stroke-width="3" />
+              <text x="460" y="110" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">400 ft AGL</text></g>
+            <g id="v-t"><path d="M520 136 Q600 110 600 50" fill="none" stroke="var(--green)" stroke-width="5" />
+              <text x="380" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">VIRAJE</text></g>
+            <g id="v-av"><g transform="translate(520 136) rotate(-23) scale(1.4)"><path d="M-26 0 L18 -4 L28 0 L18 4 Z" fill="var(--amber)" /><path d="M-4 0 L-12 -15 L-6 -15 L8 0 Z" fill="var(--amber)" /><path d="M-24 0 L-30 -11 L-25 -11 L-17 0 Z" fill="var(--amber)" /></g></g></g>
+          <g id="v-r"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+            <g id="v-k1"><rect x="30" y="40" width="250" height="56" rx="10" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-width="3" />
+              <text x="50" y="78" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">RUMBO</text></g>
+            <g id="v-k2"><rect x="30" y="120" width="250" height="56" rx="10" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-width="3" />
+              <text x="50" y="158" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">RUTA DIRECTA</text></g>
+            <g id="v-k3"><rect x="30" y="200" width="250" height="90" rx="10" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-width="3" />
+              <text x="50" y="238" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">DIRECTO</text>
+              <text x="50" y="274" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">WHEN ABLE</text></g>
+            <g id="v-atc"><path d="M300 170 L380 170" stroke="var(--green)" stroke-width="5" /><path d="M380 156 L404 170 L380 184 Z" fill="var(--green)" />
+              <rect x="420" y="110" width="200" height="120" rx="12" fill="var(--green)" fill-opacity="0.15" stroke="var(--green)" stroke-width="3" />
+              <text x="520" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">ATC</text>
+              <text x="520" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">TERRENO</text></g></g>
+        </svg>
+      </div>
+      <div id="v-c1" class="k-card"><span class="k-k">200 ft/NM × 2 NM</span>= <b>400 ft AGL</b> antes de virar con seguridad.</div>
+      <div id="v-c2" class="k-card"><span class="k-k">RUMBO · DIRECTO</span>El controlador pasa a ser <b>responsable del terreno</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "gradiente-0.1", "dos": "dos-0.1", "cua": "cuatrocientos-0.1", "vir": "virar-0.1", "cen": "centro-0.1", "rum": "rumbo-0.1", "dir": "directa-0.1", "dcp": "directo-0.1", "res": "responsable-0.1"};
+    const T = {"ini": 0.21, "dos": 2.3, "cua": 4.39, "vir": 7.912, "cen": 9.653, "rum": 10.453, "dir": 11.691, "dcp": 12.22, "res": 15.161, "dur": 18.69, "fin": 18.36};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#v-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#v-2", "#v-4", "#v-t", "#v-r", "#v-k1", "#v-k2", "#v-k3", "#v-atc"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#v-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dos);
+    tl.to("#v-c1", { opacity: 0, duration: 0.25 }, T.rum - 0.3);
+    tl.fromTo("#v-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.rum);
+    tl.to("#v-2", { opacity: 1, duration: 0.35 }, T.dos);
+    tl.to("#v-4", { opacity: 1, duration: 0.35 }, T.cua);
+    tl.to("#v-t", { opacity: 1, duration: 0.35 }, T.vir);
+    tl.to("#v-r", { opacity: 1, duration: 0.35 }, T.cen-0.3);
+    tl.to("#v-k1", { opacity: 1, duration: 0.35 }, T.rum);
+    tl.to("#v-k2", { opacity: 1, duration: 0.35 }, T.dir);
+    tl.to("#v-k3", { opacity: 1, duration: 0.35 }, T.dcp);
+    tl.to("#v-atc", { opacity: 1, duration: 0.35 }, T.res);
+    tl.fromTo("#v-atc", { scale: 1 }, { scale: 1.12, svgOrigin: "520 170", duration: 0.25, yoyo: true, repeat: 1 }, T.res+0.4);
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["viraje"] = tl;
+  </script>
+</template>

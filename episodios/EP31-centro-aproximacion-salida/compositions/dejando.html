@@ -1,0 +1,56 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #j-wrap { position: absolute; inset: 0; }
+    #j-p1 { top: 568px; height: 340px; }
+    #j-c1 { top: 928px; border-color: var(--amber); } #j-c1 .k-k { color: var(--amber); }
+    #j-c2 { top: 928px; border-color: var(--red); } #j-c2 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="dejando" data-width="1080" data-height="1920">
+    <div id="j-wrap">
+      <div id="j-chip" class="k-chip">“LEAVING… FLY…”</div>
+      <div id="j-tit" class="k-tit">Sigue en la cabina</div>
+      <div id="j-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="j-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="340" fill="url(#j-sky)" />
+          <g id="j-tx"><rect x="20" y="16" width="600" height="56" rx="8" fill="var(--chart-paper)" />
+            <text x="36" y="54" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">LEAVING (ALT), FLY (HDG)</text></g>
+          <g id="j-cab"><rect x="0" y="150" width="640" height="190" fill="var(--amber)" fill-opacity="0.18" />
+            <text x="420" y="250" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">CABINA</text></g>
+          <path d="M0 340 L0 300 L200 300 L300 230 L380 300 L640 290 L640 340 Z" fill="var(--earth)" />
+          <g id="j-min"><line x1="0" y1="150" x2="640" y2="150" stroke="var(--cyan)" stroke-width="4" stroke-dasharray="14 8" />
+            <text x="20" y="138" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ALT. MÍNIMA IFR</text></g>
+          <g id="j-av"><g transform="translate(150 230) rotate(-30) scale(1.4)"><path d="M-26 0 L18 -4 L28 0 L18 4 Z" fill="var(--amber)" /><path d="M-4 0 L-12 -15 L-6 -15 L8 0 Z" fill="var(--amber)" /><path d="M-24 0 L-30 -11 L-25 -11 L-17 0 Z" fill="var(--amber)" /></g></g>
+          <g id="j-no"><rect x="380" y="86" width="240" height="52" rx="8" fill="var(--red)" fill-opacity="0.85" />
+            <text x="500" y="122" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">SIN IFR DEBAJO</text></g>
+          <g id="j-vmc"><rect x="380" y="86" width="240" height="52" rx="8" fill="var(--green)" fill-opacity="0.85" />
+            <text x="500" y="122" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">SALVO VMC</text></g>
+        </svg>
+      </div>
+      <div id="j-c1" class="k-card"><span class="k-k">“LEAVING… FLY…”</span>La responsabilidad sigue <b>en la cabina</b> hasta la altitud mínima IFR.</div>
+      <div id="j-c2" class="k-card"><span class="k-k">SIN AUTORIZACIÓN IFR DEBAJO</span>Salvo que puedas <b>ascender en condiciones visuales</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "dejando-0.1", "vue": "vuele-0.1", "cab": "cabina-0.1", "min": "mínima-0.1", "no": "darte-0.1", "sal": "salvo-0.1", "vis": "visuales-0.1"};
+    const T = {"ini": 1.464, "vue": 2.986, "cab": 5.798, "min": 7.501, "no": 11.216, "sal": 14.944, "vis": 17.111, "dur": 18.8, "fin": 18.47};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#j-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#j-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#j-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#j-cab", "#j-min", "#j-no", "#j-vmc"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#j-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#j-c1", { opacity: 0, duration: 0.25 }, T.no - 0.3);
+    tl.fromTo("#j-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.no);
+    tl.to("#j-cab", { opacity: 1, duration: 0.35 }, T.cab);
+    tl.to("#j-min", { opacity: 1, duration: 0.35 }, T.min);
+    tl.to("#j-no", { opacity: 1, duration: 0.35 }, T.no);
+    tl.to("#j-no", { opacity: 0, duration: 0.3 }, T.sal);
+    tl.to("#j-vmc", { opacity: 1, duration: 0.35 }, T.sal);
+    tl.fromTo("#j-av", { x: 0, y: 0 }, { ...{x: 120, y: -70}, duration: 6.0, ease: "power1.inOut" }, T.ini);
+    tl.to("#j-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["dejando"] = tl;
+  </script>
+</template>

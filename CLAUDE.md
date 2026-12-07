@@ -300,4 +300,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP30 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`). El resto del Cap. 2 se divide en EP30–EP35 (aprobado 2026-12-07) y se produce **uno por uno**: guion → aprobación → producción → aprobación → render. Siguiente: EP31 (el Centro como control de aproximación y salida, págs. 2-7 y 2-10) según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP31 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`). El resto del Cap. 2 se divide en EP30–EP35 (aprobado 2026-12-07) y se produce **uno por uno**: guion → aprobación → producción → aprobación → render. Siguiente: EP32 (meteorología en el radar de ATC, pág. 2-11) según [EPISODIOS.md](EPISODIOS.md).
