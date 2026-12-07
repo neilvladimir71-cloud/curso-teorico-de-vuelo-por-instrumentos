@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-p1 { top: 568px; height: 340px; }
+    #p-c1 { top: 928px; border-color: var(--cyan); } #p-c1 .k-k { color: var(--cyan); }
+    #p-c2 { top: 928px; border-color: var(--amber); } #p-c2 .k-k { color: var(--amber); }
+    #p-c3 { top: 928px; border-color: var(--green); } #p-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="pedido" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">CLEARANCE ON REQUEST</div>
+      <div id="p-tit" class="k-tit">Aún sin ficha</div>
+      <div id="p-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g transform="translate(540 320) scale(1.1)"><rect x="-10" y="-120" width="20" height="120" fill="#2a3946" stroke="var(--ink)" stroke-width="2" /><path d="M-34 -150 L34 -150 L26 -120 L-26 -120 Z" fill="#11181f" stroke="var(--ink)" stroke-width="3" /><rect x="-28" y="-146" width="56" height="18" fill="var(--cyan)" fill-opacity="0.45" /><rect x="-38" y="-158" width="76" height="8" fill="var(--ink)" /></g>
+          <g id="p-b1"><rect x="20" y="24" width="400" height="60" rx="12" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-width="3" />
+            <text x="40" y="64" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">“READY TO COPY”</text></g>
+          <g id="p-b2"><rect x="20" y="104" width="440" height="60" rx="12" fill="var(--amber)" fill-opacity="0.15" stroke="var(--amber)" stroke-width="3" />
+            <text x="40" y="144" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">“CLEARANCE ON REQUEST”</text></g>
+          <g id="p-strip"><rect x="20" y="190" width="300" height="56" rx="4" fill="#f6f3ea" stroke="var(--chart-frame)" stroke-width="2" />
+            <text x="34" y="226" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#1d1d1b">FICHA · CENTER</text></g>
+          <text id="p-x" x="336" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--red)">✕</text>
+          <g id="p-taxi"><rect x="20" y="268" width="380" height="52" rx="10" fill="var(--green)" fill-opacity="0.15" stroke="var(--green)" stroke-width="3" />
+            <text x="36" y="304" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">RODAJE + CHEQUEOS</text></g>
+        </svg>
+      </div>
+      <div id="p-c1" class="k-card"><span class="k-k">“LISTO PARA COPIAR”</span>Lo pides <b>antes</b> de que llegue tu ficha del Center.</div>
+      <div id="p-c2" class="k-card"><span class="k-k">CLEARANCE ON REQUEST</span>Autorización <b>en trámite</b>: te llaman al recibirla.</div>
+      <div id="p-c3" class="k-card"><span class="k-k">APROVECHA EL TIEMPO</span><b>Rodaje</b> y comprobaciones antes del despegue.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "listo-0.1", "fic": "ficha-0.1", "tra": "autorización-0.1", "lla": "llamarán-0.1", "apr": "aprovechas-0.1", "rod": "rodaje-0.1"};
+    const T = {"ini": 0.542, "fic": 2.567, "tra": 4.205, "lla": 6.682, "apr": 9.223, "rod": 10.165, "dur": 12.92, "fin": 12.59};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#p-b1", "#p-b2", "#p-strip", "#p-x", "#p-taxi"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#p-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#p-c1", { opacity: 0, duration: 0.25 }, T.tra - 0.3);
+    tl.fromTo("#p-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tra);
+    tl.to("#p-c2", { opacity: 0, duration: 0.25 }, T.apr - 0.3);
+    tl.fromTo("#p-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.apr);
+    tl.to("#p-b1", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.to("#p-strip", { opacity: 1, duration: 0.35 }, T.fic);
+    tl.to("#p-x", { opacity: 1, duration: 0.35 }, T.fic+0.4);
+    tl.to("#p-b2", { opacity: 1, duration: 0.35 }, T.tra);
+    tl.to("#p-x", { opacity: 0, duration: 0.3 }, T.lla);
+    tl.fromTo("#p-strip", { scale: 1 }, { scale: 1.12, svgOrigin: "170 218", duration: 0.25, yoyo: true, repeat: 1 }, T.lla);
+    tl.to("#p-taxi", { opacity: 1, duration: 0.35 }, T.rod);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["pedido"] = tl;
+  </script>
+</template>

@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #l-wrap { position: absolute; inset: 0; }
+    #l-p1 { top: 568px; height: 340px; }
+    #l-c1 { top: 928px; border-color: var(--green); } #l-c1 .k-k { color: var(--green); }
+    #l-c2 { top: 928px; border-color: var(--cyan); } #l-c2 .k-k { color: var(--cyan); }
+    #l-c3 { top: 928px; border-color: var(--amber); } #l-c3 .k-k { color: var(--amber); }
+    #l-c4 { top: 928px; border-color: var(--magenta); } #l-c4 .k-k { color: var(--magenta); }
+  </style>
+
+  <div id="root" data-composition-id="local" data-width="1080" data-height="1920">
+    <div id="l-wrap">
+      <div id="l-chip" class="k-chip">CONTROLADOR LOCAL</div>
+      <div id="l-tit" class="k-tit">La torre</div>
+      <div id="l-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="l-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a4a" /><stop offset="1" stop-color="#123c5e" /></linearGradient></defs>
+          <rect x="0" y="0" width="640" height="340" fill="url(#l-sky)" />
+          <rect x="0" y="300" width="640" height="40" fill="#1d3a22" />
+          <rect x="250" y="300" width="230" height="8" fill="#3b4652" />
+          <g id="l-d"><rect x="150" y="90" width="430" height="210" fill="var(--class-d)" fill-opacity="0.22" stroke="var(--class-d)" stroke-width="4" stroke-dasharray="14 8" />
+            <text x="166" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--class-d)">CLASE D</text></g>
+          <g id="l-top"><rect x="150" y="90" width="430" height="42" fill="var(--cyan)" fill-opacity="0.35" />
+            <text x="232" y="121" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">500 ft → RADAR</text></g>
+          <g id="l-esc"><line x1="120" y1="90" x2="120" y2="300" stroke="var(--amber)" stroke-width="3" />
+            <line x1="110" y1="90" x2="130" y2="90" stroke="var(--amber)" stroke-width="3" />
+            <text x="10" y="80" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">2,500 ft</text>
+            <text x="38" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">AGL</text></g>
+          <g id="l-pis"><rect x="250" y="296" width="230" height="16" fill="var(--green)" fill-opacity="0.6" /></g>
+          <g transform="translate(530 300) scale(0.9)"><rect x="-10" y="-120" width="20" height="120" fill="#2a3946" stroke="var(--ink)" stroke-width="2" /><path d="M-34 -150 L34 -150 L26 -120 L-26 -120 Z" fill="#11181f" stroke="var(--ink)" stroke-width="3" /><rect x="-28" y="-146" width="56" height="18" fill="var(--cyan)" fill-opacity="0.45" /><rect x="-38" y="-158" width="76" height="8" fill="var(--ink)" /></g>
+          <path id="l-ruta" d="M10 112 L630 112" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="12 8" />
+          <g id="l-h"><g transform="translate(40 112)"><ellipse cx="0" cy="0" rx="22" ry="12" fill="var(--amber)" /><rect x="18" y="-4" width="34" height="6" fill="var(--amber)" /><rect x="48" y="-12" width="5" height="14" fill="var(--amber)" /><line x1="-30" y1="-16" x2="30" y2="-16" stroke="var(--amber)" stroke-width="4" /><line x1="0" y1="-16" x2="0" y2="-10" stroke="var(--amber)" stroke-width="4" /><line x1="-16" y1="15" x2="14" y2="15" stroke="var(--amber)" stroke-width="3" /></g></g>
+        </svg>
+      </div>
+      <div id="l-c1" class="k-card"><span class="k-k">CONTROLADOR LOCAL</span>Se encarga de la <b>Clase D</b> y de las <b>pistas activas</b>.</div>
+      <div id="l-c2" class="k-card"><span class="k-k">TORRE IFR · TORRE VFR</span>IFR: <b>puede dar vectores</b>. VFR: solo recibe del radar, <b>sin vectores</b>.</div>
+      <div id="l-c3" class="k-card"><span class="k-k">2,500 ft SOBRE EL CAMPO</span>La torre suele ceder los <b>500 ft superiores</b> al radar.</div>
+      <div id="l-c4" class="k-card"><span class="k-k">SOBREVUELO VECTOREADO</span><b>No llamas a la torre</b>: el ATC coordina todo.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "controlador-0.1", "ifr": "torres@1-0.1", "vis": "visual-0.3", "dos": "dos-0.1", "ced": "ceder-0.1", "vec": "vectorean-0.1", "coo": "coordina-0.1"};
+    const T = {"ini": 0.109, "ifr": 5.23, "vis": 8.616, "dos": 16.182, "ced": 19.82, "vec": 23.38, "coo": 27.405, "dur": 29.32, "fin": 28.99};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#l-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#l-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#l-d", "#l-top", "#l-esc", "#l-ruta", "#l-h", "#l-pis"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#l-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#l-c1", { opacity: 0, duration: 0.25 }, T.ifr - 0.3);
+    tl.fromTo("#l-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ifr);
+    tl.to("#l-c2", { opacity: 0, duration: 0.25 }, T.dos - 0.3);
+    tl.fromTo("#l-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dos);
+    tl.to("#l-c3", { opacity: 0, duration: 0.25 }, T.vec - 0.3);
+    tl.fromTo("#l-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vec);
+    tl.to("#l-d", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.to("#l-pis", { opacity: 1, duration: 0.35 }, T.ini+0.8);
+    tl.to("#l-esc", { opacity: 1, duration: 0.35 }, T.dos);
+    tl.to("#l-top", { opacity: 1, duration: 0.35 }, T.ced);
+    tl.fromTo("#l-top", { scale: 1 }, { scale: 1.12, svgOrigin: "365 111", duration: 0.25, yoyo: true, repeat: 1 }, T.ced+0.4);
+    tl.to("#l-ruta", { opacity: 1, duration: 0.35 }, T.vec);
+    tl.to("#l-h", { opacity: 1, duration: 0.35 }, T.vec);
+    tl.fromTo("#l-h", { x: 0, y: 0 }, { ...{x: 520}, duration: 5.0, ease: "power1.inOut" }, T.vec);
+    tl.to("#l-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["local"] = tl;
+  </script>
+</template>

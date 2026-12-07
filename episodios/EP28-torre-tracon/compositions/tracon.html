@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-p1 { top: 568px; height: 340px; }
+    #t-c1 { top: 928px; border-color: var(--magenta); } #t-c1 .k-k { color: var(--magenta); }
+    #t-c2 { top: 928px; border-color: var(--amber); } #t-c2 .k-k { color: var(--amber); }
+    #t-c3 { top: 928px; border-color: var(--cyan); } #t-c3 .k-k { color: var(--cyan); }
+    #t-c4 { top: 928px; border-color: var(--green); } #t-c4 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="tracon" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">TERMINAL RADAR APPROACH CONTROL</div>
+      <div id="t-tit" class="k-tit">El TRACON</div>
+      <div id="t-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <circle cx="200" cy="170" r="150" fill="#0f2740" stroke="var(--magenta)" stroke-width="4" />
+          <g id="t-sec"><path id="t-s0" d="M200 170 L200.0 20.0 A150 150 0 0 1 350.0 170.0 Z" fill="var(--cyan)" fill-opacity="0.22" stroke="var(--cyan)" stroke-width="3" /><path id="t-s1" d="M200 170 L350.0 170.0 A150 150 0 0 1 200.0 320.0 Z" fill="var(--magenta)" fill-opacity="0.22" stroke="var(--magenta)" stroke-width="3" /><path id="t-s2" d="M200 170 L200.0 320.0 A150 150 0 0 1 50.0 170.0 Z" fill="var(--green)" fill-opacity="0.22" stroke="var(--green)" stroke-width="3" /><path id="t-s3" d="M200 170 L50.0 170.0 A150 150 0 0 1 200.0 20.0 Z" fill="var(--violet)" fill-opacity="0.22" stroke="var(--violet)" stroke-width="3" /></g>
+          <g id="t-ruta"><line x1="200" y1="170" x2="390" y2="40" stroke="var(--ink-dim)" stroke-width="3" stroke-dasharray="10 8" />
+            <text x="392" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">EN RUTA</text></g>
+          <g id="t-r"><line x1="200" y1="170" x2="350" y2="170" stroke="var(--amber)" stroke-width="4" />
+            <text x="236" y="206" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">30 NM</text></g>
+          <rect x="190" y="160" width="20" height="20" fill="#ffffff" />
+          <g id="t-alt"><rect x="420" y="90" width="40" height="140" fill="var(--magenta)" fill-opacity="0.25" stroke="var(--magenta)" stroke-width="3" />
+            <text x="470" y="100" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">10,000</text><text x="470" y="134" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">ft</text></g>
+          <g id="t-f"><rect x="410" y="250" width="216" height="56" rx="8" fill="var(--magenta)" fill-opacity="0.2" stroke="var(--magenta)" stroke-width="3" />
+            <text x="424" y="288" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">DEP 120.4</text></g>
+        </svg>
+      </div>
+      <div id="t-c1" class="k-card"><span class="k-k">TRACON</span>Enlace entre el aeropuerto y la <b>estructura en ruta</b>.</div>
+      <div id="t-c2" class="k-card"><span class="k-k">30 NM · 10,000 ft</span>Dimensiones <b>típicas</b>; varían mucho.</div>
+      <div id="t-c3" class="k-card"><span class="k-k">SECTORES</span>Cada sector con su <b>propia frecuencia</b>.</div>
+      <div id="t-c4" class="k-card"><span class="k-k">“APPROACH”</span>Salvo otra indicación: “Contact departure on <b>120.4</b>”.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "tracon-0.1", "une": "une-0.1", "tre": "treinta-0.1", "diez": "diez-0.1", "sec": "sectores-0.1", "apr": "aproximación@2-0.1", "sal": "contacte-0.1", "f": "cuatro-0.5"};
+    const T = {"ini": 0.143, "une": 3.548, "tre": 8.67, "diez": 10.114, "sec": 13.855, "apr": 17.08, "sal": 20.28, "f": 22.085, "dur": 23.93, "fin": 23.6};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#t-sec", "#t-ruta", "#t-r", "#t-alt", "#t-f"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#t-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#t-c1", { opacity: 0, duration: 0.25 }, T.tre - 0.3);
+    tl.fromTo("#t-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tre);
+    tl.to("#t-c2", { opacity: 0, duration: 0.25 }, T.sec - 0.3);
+    tl.fromTo("#t-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sec);
+    tl.to("#t-c3", { opacity: 0, duration: 0.25 }, T.apr - 0.3);
+    tl.fromTo("#t-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.apr);
+    tl.to("#t-ruta", { opacity: 1, duration: 0.35 }, T.une);
+    tl.to("#t-r", { opacity: 1, duration: 0.35 }, T.tre);
+    tl.to("#t-alt", { opacity: 1, duration: 0.35 }, T.diez);
+    tl.to("#t-sec", { opacity: 1, duration: 0.35 }, T.sec);
+    tl.fromTo("#t-s1", { scale: 1 }, { scale: 1.12, svgOrigin: "200 170", duration: 0.25, yoyo: true, repeat: 1 }, T.sec+0.8);
+    tl.to("#t-f", { opacity: 1, duration: 0.35 }, T.sal);
+    tl.fromTo("#t-f", { scale: 1 }, { scale: 1.12, svgOrigin: "518 278", duration: 0.25, yoyo: true, repeat: 1 }, T.f);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["tracon"] = tl;
+  </script>
+</template>

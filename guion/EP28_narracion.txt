@@ -1,0 +1,47 @@
+# Guion EP28 · Cap. 2 · La torre y el TRACON
+# FAA-H-8083-15B, Cap. 2, ATC Towers (cont.) y Terminal Radar Approach Control (TRACON), págs. 2-6 a 2-7
+# (hasta el bloque de datos; ASR/ARTS y meteorología, TEC y MSAW quedan para EP29).
+# ACTUALIZACIÓN: el manual (2012) dice transpondedor en STBY hasta la autorización de despegue;
+#   AIM 4-1-20 vigente (verificado 2026-12-06 en faa.gov): transpondedor en modo altitud y ADS-B Out
+#   activos en todo el área de movimiento, desde el pushback o el inicio del rodaje.
+# Gráficos: torre con posiciones (entrega / tierra / local), perfil Clase D 2,500 ft con los 500 ft
+#   superiores cedidos al radar, cadena torre → TRACON "release", planta del TRACON 30 NM / 10,000 ft
+#   en sectores con frecuencias, Fig. 2-8 (carta MVA) original, pantalla radar con bloque de datos,
+#   transpondedor STBY → ALT con etiqueta ACTUALIZACIÓN.
+# FOTO REAL (regla de fotos de cabina, fuente 1 = propia): media/fotos/flyhnd-panel-radios.jpg, tomada por
+#   flyhnd en el helicóptero que vuela (2026-12-06): PMA7000B, GNS 530, Garmin GTX 330 en ALT, código 2536 (1.ª foto FL019; en pantalla la 2.ª foto, FL028).
+#   Recortes: flyhnd-panel-sin-boligrafo.jpg (sin el bolígrafo publicitario de abajo) y flyhnd-transpondedor.jpg.
+#   Uso en la escena "transpondedor": panel completo → zoom al GTX 330 → recuadro ámbar en STBY (manual 2012)
+#   y luego en ALT + lectura "ALT 2536 · FL028" (ACTUALIZACIÓN AIM 4-1-20). Sin EXIF de GPS.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Quién te autoriza a despegar y quién te espera allá arriba cuando sales en i efe erre? Episodio veintiocho: la torre y el tracon.
+
+## pedido
+Si dices listo para copiar antes de que llegue tu ficha del centro, te dirán autorización en trámite. Te llamarán cuando la reciban, y ese tiempo lo aprovechas para el rodaje y las comprobaciones.
+
+## local
+El controlador local se encarga de la clase de y de las pistas activas. En las torres i efe erre puede darte vectores; en las torres de vuelo visual no, solo recibe los vuelos i efe erre que le entrega el radar terminal. La clase de llega normalmente a dos mil quinientos pies sobre el aeródromo, pero la torre suele ceder los quinientos superiores al radar. Si te vectorean sobre el aeropuerto, no llamas a la torre: el control coordina todo.
+
+## liberacion
+Cuando reportas listo para despegar, la torre le pide tu liberación al tracon, y no te autoriza hasta que el controlador de salida pueda meterte en el flujo. A veces tendrás que esperar.
+
+## tracon
+El tracon, el control de aproximación radar terminal, une el aeropuerto de salida con la estructura en ruta. Su espacio suele llegar a treinta millas náuticas y diez mil pies, aunque varía mucho. Se divide en sectores con su propia frecuencia, y a todos se les llama aproximación, salvo que te digan otra cosa, como contacte salida en uno dos cero punto cuatro.
+
+## mva
+Pueden asignarte altitudes mínimas de vectoreo, las eme uve a, más bajas que las publicadas. Tú no las ves, solo el controlador. Aun así, si una altitud te parece demasiado baja, pregunta antes de descender.
+
+## contacto
+Con la autorización de despegue, el controlador de salida ya te espera y tiene todos tus datos, así que no repitas la autorización: solo llama cuando la torre te lo indique. En su pantalla apareces con un bloque de datos: identificación, tipo, altitud y velocidad.
+
+## transpondedor
+El manual pedía el transpondedor en espera hasta el despegue, porque el computador te sigue en cuanto detecta tu código. Hoy el a i eme pide el transpondedor en modo altitud y el a de ese be out activos en toda el área de movimiento, desde que empiezas el rodaje.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el radar del tracon, las rutas de torre en ruta y las alertas de altitud mínima.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

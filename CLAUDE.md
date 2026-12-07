@@ -150,6 +150,24 @@ ejemplos y perspectivas de **helicóptero y de avión** según el manual de la F
 de instrumentos, actitud, potencia, velocidades y técnicas que el manual señale para cada
 tipo). Cuando el manual no distinga, decirlo y no inventar diferencias.
 
+**D) Episodios prácticos de procedimiento sobre carta original (pedido del usuario 2026-12-06)**: los temas
+"más prácticos que teóricos" (interceptar radiales inbound/outbound, interceptar y volar arcos DME, entradas
+al patrón de espera, procedure turn / inversión de rumbo, incorporarse al curso de aproximación final desde
+otro ángulo, descensos, y temas similares) se explican **siempre sobre una carta original FAA**:
+1. se muestra la **carta completa** (d-TPP: aproximación, espera, en ruta; rotulada con aeropuerto,
+   procedimiento y ciclo, o "ejemplo" si no está vigente);
+2. **acercamiento** al elemento del que se habla (patrón de espera, radial, arco, FAF…);
+3. ya ahí, se **dibuja encima de la carta** (capa SVG animada alineada con la carta): la aeronave, su rumbo
+   actual, el radial o curso que debe interceptar, el ángulo de intercepción, el viraje y la trayectoria
+   resultante, paso a paso y sincronizado con la voz;
+4. se explica con **un ejemplo concreto y numérico** ("vienes con rumbo 090 y debes interceptar el radial
+   180 inbound…"), en lenguaje **tan claro que lo entienda un niño de escuela**: pocas ideas por escena,
+   una acción a la vez, repetir la idea clave al final;
+5. cuando ayude, se suma el instrumento (CDI/HSI, RMI, DME) reaccionando a la misma trayectoria (regla B),
+   para que el espectador vea la aguja moverse mientras el avión o helicóptero intercepta.
+El objetivo es que el espectador **se familiarice y se ubique dentro de las cartas originales**. Se mantiene
+la regla de material libre (solo publicaciones FAA, nada de Jeppesen) y el tope de 180 s (si no cabe, se divide).
+
 ## 5. Narración y audio
 
 - Voz en off generada con **Python + edge-tts** usando `tools/narracion.py`
@@ -270,4 +288,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP27 renderizados y entregados, todos con portada (EP23 abre el Cap. 2). Siguiente: EP28 (torre y TRACON, Cap. 2 págs. 2-6 a 2-7; ACTUALIZACIÓN AIM 4-1-20: transpondedor en ALT y ADS-B en el área de movimiento, no standby) según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP28 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`). Siguiente: EP29 (radar del TRACON ASR/ARTS y meteorología, rutas TEC y MSAW, Cap. 2 pág. 2-7; ACTUALIZACIÓN A/FD → Chart Supplement) según [EPISODIOS.md](EPISODIOS.md).

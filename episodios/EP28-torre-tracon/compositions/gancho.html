@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 2 · EP 28</div>
+      <div id="g-tit">Torre y TRACON</div>
+      <div id="g-sub">Local · Salida · MVA</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <rect x="0" y="290" width="640" height="50" fill="#16261b" />
+          <rect x="40" y="296" width="300" height="12" fill="#3b4652" />
+          <g transform="translate(150 296) scale(1.2)"><rect x="-10" y="-120" width="20" height="120" fill="#2a3946" stroke="var(--ink)" stroke-width="2" /><path d="M-34 -150 L34 -150 L26 -120 L-26 -120 Z" fill="#11181f" stroke="var(--ink)" stroke-width="3" /><rect x="-28" y="-146" width="56" height="18" fill="var(--cyan)" fill-opacity="0.45" /><rect x="-38" y="-158" width="76" height="8" fill="var(--ink)" /></g>
+          <circle cx="470" cy="150" r="120" fill="#071a12" stroke="var(--green)" stroke-opacity="0.6" stroke-width="3" />
+          <circle cx="470" cy="150" r="80" fill="none" stroke="var(--green)" stroke-opacity="0.3" stroke-width="2" />
+          <circle cx="470" cy="150" r="40" fill="none" stroke="var(--green)" stroke-opacity="0.3" stroke-width="2" />
+          <line id="g-sw" x1="470" y1="150" x2="470" y2="30" stroke="var(--green)" stroke-width="4" />
+          <circle id="g-pt" cx="520" cy="110" r="8" fill="var(--amber)" />
+          <path d="M210 120 Q330 40 450 105" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 8" />
+          <text x="236" y="70" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">RELEASE</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 2 · ATC Towers · TRACON · págs. 2-6 a 2-7</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "tracon-0.1", "pun": "arriba-0.1"};
+    const T = {"ep": 5.561, "sub": 7.833, "pun": 2.556, "dur": 9.33, "fin": 9.0};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-pt", { scale: 1 }, { scale: 1.15, svgOrigin: "520 110", duration: 0.25, yoyo: true, repeat: 1 }, T.pun);
+    tl.fromTo("#g-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "470 150", duration: 40, ease: "none" }, 0);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

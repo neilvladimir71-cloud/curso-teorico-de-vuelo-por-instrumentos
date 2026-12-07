@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-p1 { top: 568px; height: 340px; }
+    #b-c1 { top: 928px; border-color: var(--cyan); } #b-c1 .k-k { color: var(--cyan); }
+    #b-c2 { top: 928px; border-color: var(--amber); } #b-c2 .k-k { color: var(--amber); }
+    #b-c3 { top: 928px; border-color: var(--green); } #b-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="liberacion" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">RELEASE</div>
+      <div id="b-tit" class="k-tit">La liberación</div>
+      <div id="b-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="var(--panel)" />
+          <g transform="translate(110 250) scale(1.0)"><rect x="-10" y="-120" width="20" height="120" fill="#2a3946" stroke="var(--ink)" stroke-width="2" /><path d="M-34 -150 L34 -150 L26 -120 L-26 -120 Z" fill="#11181f" stroke="var(--ink)" stroke-width="3" /><rect x="-28" y="-146" width="56" height="18" fill="var(--cyan)" fill-opacity="0.45" /><rect x="-38" y="-158" width="76" height="8" fill="var(--ink)" /></g>
+          <text x="50" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">TORRE</text>
+          <g><rect x="440" y="120" width="170" height="130" rx="8" fill="#11181f" stroke="var(--magenta)" stroke-width="3" />
+            <circle cx="525" cy="185" r="44" fill="#071a12" stroke="var(--green)" stroke-width="3" />
+            <line id="b-sw" x1="525" y1="185" x2="525" y2="141" stroke="var(--green)" stroke-width="3" />
+            <text x="452" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">TRACON</text></g>
+          <g id="b-pide"><path d="M160 110 L430 150" stroke="var(--amber)" stroke-width="4" marker-end="url(#b-ar)" />
+            <text x="200" y="98" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">¿RELEASE?</text></g>
+          <defs><marker id="b-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="var(--amber)" /></marker>
+            <marker id="b-ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="var(--green)" /></marker></defs>
+          <g id="b-ok"><path d="M430 210 L160 190" stroke="var(--green)" stroke-width="4" marker-end="url(#b-ag)" />
+            <text x="220" y="240" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">RELEASED</text></g>
+          <g id="b-hold"><rect x="170" y="20" width="250" height="52" rx="8" fill="var(--red)" fill-opacity="0.15" stroke="var(--red)" stroke-width="3" />
+            <text x="186" y="56" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">HOLD FOR RELEASE</text></g>
+        </svg>
+      </div>
+      <div id="b-c1" class="k-card"><span class="k-k">LISTO PARA DESPEGAR</span>Desde el <b>punto de espera</b>.</div>
+      <div id="b-c2" class="k-card"><span class="k-k">LIBERACIÓN</span>La torre se la pide al <b>TRACON</b>.</div>
+      <div id="b-c3" class="k-card"><span class="k-k">FLUJO DE SALIDAS</span>Sin hueco en el flujo <b>no hay despegue</b>: quizá esperes.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "reportas-0.1", "lib": "liberación-0.1", "flu": "flujo-0.1", "esp": "esperar-0.2"};
+    const T = {"ini": 0.2, "lib": 3.193, "flu": 8.366, "esp": 10.743, "dur": 12.38, "fin": 12.05};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#b-pide", "#b-ok", "#b-hold"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#b-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#b-c1", { opacity: 0, duration: 0.25 }, T.lib - 0.3);
+    tl.fromTo("#b-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lib);
+    tl.to("#b-c2", { opacity: 0, duration: 0.25 }, T.flu - 0.3);
+    tl.fromTo("#b-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.flu);
+    tl.to("#b-pide", { opacity: 1, duration: 0.35 }, T.lib);
+    tl.to("#b-hold", { opacity: 1, duration: 0.35 }, T.flu);
+    tl.to("#b-hold", { opacity: 0, duration: 0.3 }, T.esp-0.7);
+    tl.to("#b-ok", { opacity: 1, duration: 0.35 }, T.esp-0.6);
+    tl.fromTo("#b-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "525 185", duration: 40, ease: "none" }, 0);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["liberacion"] = tl;
+  </script>
+</template>
