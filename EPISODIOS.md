@@ -40,7 +40,13 @@ Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
 | 26 | FSS: plan de vuelo y fichas + Torres ATC (2-5) | Fichas 30 min, caducidad 2 h, clase G: hora límite/liberación (ACTUALIZACIÓN AIM 30 min), entrega de autorizaciones, rodaje ≤ 10 min | N: Fig. 2-6 original + línea de tiempo |
 | 27 | Copia de autorizaciones C-R-A-F-T (2-5 a 2-6) | Colación, formato CRAFT, ejemplo SEA→SAC V23, cambios, DP, última autorización prevalece | N: libreta CRAFT animada |
 | 28 | Torre y TRACON (2-6 a 2-7) | Clearance on request, controlador local (torres IFR/VFR, 500 ft cedidos), release, TRACON 30 NM/10,000 ft, sectores, "Approach", MVA, bloque de datos; ACTUALIZACIÓN AIM 4-1-20 (ALT + ADS-B en área de movimiento) | N: SVG + Fig. 2-8 original + foto real flyhnd del GTX 327 |
-| 29 | Radar del TRACON, TEC y MSAW (2-7) | ASR/ARTS, meteorología ASR-3/ASR-9 (6 niveles, hielo −20 a +5 °C, evitar nivel 3+), rutas TEC (<10,000 ft, A/FD → Chart Supplement), MSAW 2 min | Propuesto |
+| 29 | Radar del TRACON, TEC y MSAW (2-7) | ASR/ARTS, meteorología ASR-3/ASR-9 (6 niveles, hielo −20 a +5 °C, evitar nivel 3+), rutas TEC (<10,000 ft, A/FD → Chart Supplement), MSAW 2 min; ACTUALIZACIÓN ARTS → STARS | N: radar por capas + Fig. 2-9 y Fig. 2-10 originales |
+| 30 | El Centro, ARTCC (2-7, 2-10) | Radar ARSR, lluvia en barras y "H", tres niveles de azul, sectores altos y bajos, frecuencias (Fig. 2-11 a 2-13) | Propuesto |
+| 31 | Centro como aproximación y salida (2-7, 2-10) | Responsabilidad del piloto sobre el terreno hasta la MVA, "radar contact" no la libera, 200 ft/NM, "when able", 400 ft AGL a 2 NM, alcance ≤ 125 NM | Propuesto |
+| 32 | Meteorología en el radar de ATC (2-11) | dBZ: LIGHT/MODERATE/HEAVY/EXTREME, WARP/NEXRAD hasta 6 min de retraso, ARSR 2 niveles, turbulencia, 20 NM de tormentas | Propuesto |
+| 33 | Ayuda para evitar el mal tiempo (2-11 a 2-12) | Prioridades de ATC, las 3 solicitudes, autoridad 91.3, los 6 datos para pedir un desvío, PIREPs | Propuesto |
+| 34 | Control de aproximación y PRM (2-12 a 2-13) | MSSR 1 s, paralelas 3,000–4,300 ft, NTZ (Fig. 2-15); verificar vigencia del PRM | Propuesto |
+| 35 | La secuencia de control y las LOA (2-13 a 2-15) | Vuelo IFR con torre y sin torre (Fig. 2-16), LOA; ACTUALIZACIÓN EFAS/HIWAS. Cierra el Cap. 2 | Propuesto |
 
 Notas:
 - Las Clases de espacio aéreo y el Espacio de uso especial se dividen en dos episodios cada

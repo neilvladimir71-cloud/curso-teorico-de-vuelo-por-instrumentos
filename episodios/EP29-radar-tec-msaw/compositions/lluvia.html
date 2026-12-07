@@ -1,0 +1,67 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #l-wrap { position: absolute; inset: 0; }
+    #l-p1 { top: 568px; height: 340px; }
+    #l-c1 { top: 928px; border-color: var(--ink-dim); } #l-c1 .k-k { color: var(--ink-dim); }
+    #l-c2 { top: 928px; border-color: var(--cyan); } #l-c2 .k-k { color: var(--cyan); }
+    #l-c3 { top: 928px; border-color: var(--green); } #l-c3 .k-k { color: var(--green); }
+    #l-c4 { top: 928px; border-color: var(--amber); } #l-c4 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="lluvia" data-width="1080" data-height="1920">
+    <div id="l-wrap">
+      <div id="l-chip" class="k-chip">PRECIPITACIÓN</div>
+      <div id="l-tit" class="k-tit">Lluvia en radar</div>
+      <div id="l-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#05080b" />
+          <g id="l-a3"><circle cx="170" cy="170" r="140" fill="#071a12" stroke="var(--green)" stroke-opacity="0.55" stroke-width="3" /><circle cx="170" cy="170" r="93" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><circle cx="170" cy="170" r="46" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><line id="l-sw" x1="170" y1="170" x2="170" y2="30" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+            <ellipse cx="200" cy="130" rx="70" ry="44" fill="var(--ink-dim)" fill-opacity="0.55" />
+            <text x="340" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">ASR-3</text>
+            <text x="340" y="104" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">SIN NIVELES</text>
+            <g id="l-pirep"><rect x="340" y="190" width="270" height="96" rx="14" fill="var(--cyan)" fill-opacity="0.15" stroke="var(--cyan)" stroke-width="3" />
+              <text x="360" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">PIREP +</text>
+              <text x="360" y="268" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">EXPERIENCIA</text></g></g>
+          <g id="l-a9"><g id="l-b1"><rect x="60" y="270" width="70" height="30" rx="6" fill="var(--green)" fill-opacity="0.75" stroke="var(--green)" stroke-width="3" /><text x="95.0" y="258" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">1</text></g><g id="l-b2"><rect x="150" y="234" width="70" height="66" rx="6" fill="var(--amber)" fill-opacity="0.75" stroke="var(--amber)" stroke-width="3" /><text x="185.0" y="222" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">2</text></g><g id="l-b3"><rect x="240" y="198" width="70" height="102" rx="6" fill="var(--coral)" fill-opacity="0.75" stroke="var(--coral)" stroke-width="3" /><text x="275.0" y="186" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--coral)">3</text></g><g id="l-b4"><rect x="330" y="162" width="70" height="138" rx="6" fill="var(--coral)" fill-opacity="0.75" stroke="var(--coral)" stroke-width="3" /><text x="365.0" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--coral)">4</text></g><g id="l-b5"><rect x="420" y="126" width="70" height="174" rx="6" fill="var(--red)" fill-opacity="0.75" stroke="var(--red)" stroke-width="3" /><text x="455.0" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--red)">5</text></g><g id="l-b6"><rect x="510" y="90" width="70" height="210" rx="6" fill="var(--red)" fill-opacity="0.75" stroke="var(--red)" stroke-width="3" /><text x="545.0" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--red)">6</text></g>
+            <text x="40" y="330" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">ASR-9 · 6 NIVELES</text>
+            <g id="l-k"><path d="M150 54 L150 40 L580 40 L580 54" fill="none" stroke="var(--amber)" stroke-width="4" /><text x="365.0" y="30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">PLANEA DESVÍO</text></g>
+            <text id="l-ok" x="95" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--green)">✓</text></g>
+        </svg>
+      </div>
+      <div id="l-c1" class="k-card"><span class="k-k">ASR-3</span>Sin intensidades: el controlador usa <b>PIREP</b> y experiencia.</div>
+      <div id="l-c2" class="k-card"><span class="k-k">ASR-9</span>El controlador elige <b>hasta 6 niveles</b>.</div>
+      <div id="l-c3" class="k-card"><span class="k-k">LIGERA</span>No exige <b>evitarla</b>.</div>
+      <div id="l-c4" class="k-card"><span class="k-k">MODERADA · FUERTE · EXTREMA</span>Deben hacerte <b>planear un desvío</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "lluvia@1-0.1", "a3": "tres-0.1", "rep": "reportes-0.1", "a9": "nueve-0.1", "seis": "seis-0.1", "lig": "ligera-0.1", "mod": "moderada-0.1", "des": "desvío-0.1"};
+    const T = {"ini": 1.164, "a3": 3.576, "rep": 8.917, "a9": 13.302, "seis": 14.58, "lig": 16.914, "mod": 19.107, "des": 22.397, "dur": 23.94, "fin": 23.61};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#l-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#l-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#l-a3", "#l-pirep", "#l-a9", "#l-k", "#l-ok"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#l-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.a3);
+    tl.to("#l-c1", { opacity: 0, duration: 0.25 }, T.a9 - 0.3);
+    tl.fromTo("#l-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.a9);
+    tl.to("#l-c2", { opacity: 0, duration: 0.25 }, T.lig - 0.3);
+    tl.fromTo("#l-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lig);
+    tl.to("#l-c3", { opacity: 0, duration: 0.25 }, T.mod - 0.3);
+    tl.fromTo("#l-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.mod);
+    tl.fromTo("#l-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "170 170", duration: 40, ease: "none" }, 0);
+    tl.to("#l-a3", { opacity: 1, duration: 0.35 }, T.a3);
+    tl.to("#l-pirep", { opacity: 1, duration: 0.35 }, T.rep);
+    tl.to("#l-a3", { opacity: 0, duration: 0.3 }, T.a9-0.3);
+    tl.to("#l-a9", { opacity: 1, duration: 0.35 }, T.a9);
+    tl.fromTo("#l-b6", { scale: 1 }, { scale: 1.12, svgOrigin: "545 300", duration: 0.25, yoyo: true, repeat: 1 }, T.seis);
+    tl.to("#l-ok", { opacity: 1, duration: 0.35 }, T.lig);
+    tl.fromTo("#l-b1", { scale: 1 }, { scale: 1.12, svgOrigin: "95 300", duration: 0.25, yoyo: true, repeat: 1 }, T.lig);
+    tl.to("#l-k", { opacity: 1, duration: 0.35 }, T.mod);
+    tl.fromTo("#l-k", { scale: 1 }, { scale: 1.12, svgOrigin: "365 40", duration: 0.25, yoyo: true, repeat: 1 }, T.des);
+    tl.to("#l-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["lluvia"] = tl;
+  </script>
+</template>

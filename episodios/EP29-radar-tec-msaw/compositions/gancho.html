@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 2 · EP 29</div>
+      <div id="g-tit">Radar del TRACON</div>
+      <div id="g-sub">ASR · TEC · MSAW</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <circle cx="160" cy="170" r="140" fill="#071a12" stroke="var(--green)" stroke-opacity="0.55" stroke-width="3" /><circle cx="160" cy="170" r="93" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><circle cx="160" cy="170" r="46" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><line id="g-sw" x1="160" y1="170" x2="160" y2="30" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+          <ellipse cx="200" cy="120" rx="54" ry="34" fill="var(--green)" fill-opacity="0.35" />
+          <ellipse cx="208" cy="118" rx="30" ry="18" fill="var(--amber)" fill-opacity="0.6" />
+          <ellipse cx="212" cy="116" rx="12" ry="8" fill="var(--red)" fill-opacity="0.8" />
+          <rect x="104" y="196" width="14" height="14" fill="none" stroke="var(--green)" stroke-width="3" />
+          <text x="126" y="236" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">040</text>
+          <path d="M330 340 L330 300 L470 300 L560 150 L640 230 L640 340 Z" fill="var(--earth)" />
+          <line x1="330" y1="300" x2="640" y2="300" stroke="var(--chart-green)" stroke-width="3" />
+          <path d="M350 90 L520 182" stroke="var(--amber)" stroke-width="4" stroke-dasharray="12 8" />
+          <g id="g-av"><g transform="translate(350 90) rotate(28) scale(1.4)"><path d="M-26 0 L18 -4 L28 0 L18 4 Z" fill="var(--amber)" /><path d="M-4 0 L-12 -15 L-6 -15 L8 0 Z" fill="var(--amber)" /><path d="M-24 0 L-30 -11 L-25 -11 L-17 0 Z" fill="var(--amber)" /></g></g>
+          <circle id="g-hit" cx="532" cy="196" r="16" fill="none" stroke="var(--red)" stroke-width="5" />
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 2 · TRACON · pág. 2-7</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "tracon-0.1", "pun": "cerro-0.1"};
+    const T = {"ep": 5.665, "sub": 7.885, "pun": 4.297, "dur": 9.39, "fin": 9.06};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-hit", { scale: 1 }, { scale: 1.15, svgOrigin: "532 196", duration: 0.25, yoyo: true, repeat: 1 }, T.pun);
+    tl.fromTo("#g-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "160 170", duration: 40, ease: "none" }, 0);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

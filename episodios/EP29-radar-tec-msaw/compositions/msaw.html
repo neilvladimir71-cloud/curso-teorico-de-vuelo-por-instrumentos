@@ -1,0 +1,75 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #m-wrap { position: absolute; inset: 0; }
+    #m-p1 { top: 568px; height: 340px; }
+    #m-c1 { top: 928px; border-color: var(--red); } #m-c1 .k-k { color: var(--red); }
+    #m-c2 { top: 928px; border-color: var(--amber); } #m-c2 .k-k { color: var(--amber); }
+    #m-c3 { top: 928px; border-color: var(--red); } #m-c3 .k-k { color: var(--red); }
+    #m-c4 { top: 928px; border-color: var(--magenta); } #m-c4 .k-k { color: var(--magenta); }
+  </style>
+
+  <div id="root" data-composition-id="msaw" data-width="1080" data-height="1920">
+    <div id="m-wrap">
+      <div id="m-chip" class="k-chip">MSAW</div>
+      <div id="m-tit" class="k-tit">Alerta MSAW</div>
+      <div id="m-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs>
+          <rect x="0" y="0" width="640" height="340" fill="url(#m-sky)" />
+          <g id="m-g1"><path d="M0 340 L0 300 L300 300 L420 150 L520 230 L640 250 L640 340 Z" fill="var(--earth)" />
+            <path d="M60 95 L200 140" stroke="var(--amber)" stroke-width="4" />
+            <g id="m-pro"><path d="M200 140 L393 184" stroke="var(--amber)" stroke-width="4" stroke-dasharray="12 8" />
+              <text x="250" y="140" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">2 MIN</text></g>
+            <circle id="m-hit" cx="393" cy="161" r="16" fill="none" stroke="var(--red)" stroke-width="5" />
+            <g id="m-av"><g transform="translate(60 95) rotate(18) scale(1.4)"><path d="M-26 0 L18 -4 L28 0 L18 4 Z" fill="var(--amber)" /><path d="M-4 0 L-12 -15 L-6 -15 L8 0 Z" fill="var(--amber)" /><path d="M-24 0 L-30 -11 L-25 -11 L-17 0 Z" fill="var(--amber)" /></g></g></g>
+          <g id="m-g2"><path d="M0 340 L0 300 L280 300 Q360 200 440 300 L640 300 L640 340 Z" fill="var(--earth)" />
+            <rect x="500" y="294" width="130" height="10" fill="#3b4652" />
+            <path d="M100 110 L560 296" stroke="var(--green)" stroke-width="3" stroke-dasharray="6 10" stroke-opacity="0.8" />
+            <g id="m-pro2"><path d="M100 110 L350 252" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="12 8" />
+              <text x="20" y="262" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">NO PRECISIÓN</text></g>
+            <circle id="m-hit2" cx="350" cy="252" r="16" fill="none" stroke="var(--red)" stroke-width="5" />
+            <g id="m-av2"><g transform="translate(100 110) rotate(30) scale(1.4)"><path d="M-26 0 L18 -4 L28 0 L18 4 Z" fill="var(--magenta)" /><path d="M-4 0 L-12 -15 L-6 -15 L8 0 Z" fill="var(--magenta)" /><path d="M-24 0 L-30 -11 L-25 -11 L-17 0 Z" fill="var(--magenta)" /></g></g></g>
+          <g id="m-al"><rect x="150" y="16" width="340" height="52" rx="8" fill="var(--red)" fill-opacity="0.9" />
+            <text x="320" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">LOW ALTITUDE ALERT</text></g>
+        </svg>
+      </div>
+      <div id="m-c1" class="k-card"><span class="k-k">MSAW</span>Alerta de <b>altitud mínima segura</b> del radar terminal.</div>
+      <div id="m-c2" class="k-card"><span class="k-k">PROYECCIÓN 2 MIN</span>Según tu <b>trayectoria actual</b>.</div>
+      <div id="m-c3" class="k-card"><span class="k-k">ALERTA DE SEGURIDAD</span>Si choca con el <b>terreno</b> o un <b>obstáculo</b>.</div>
+      <div id="m-c4" class="k-card"><span class="k-k">DESCENSO RÁPIDO</span>En una <b>aproximación de no precisión</b> puede activarla.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "alerta@1-0.1", "pro": "proyecta-0.1", "dos": "dos-0.1", "cho": "choca-0.1", "ter": "terreno-0.1", "ale": "alerta@2-0.1", "des": "descenso-0.1", "rap": "rápido-0.1", "pre": "precisión-0.1"};
+    const T = {"ini": 0.967, "pro": 6.346, "dos": 8.023, "cho": 12.293, "ter": 12.951, "ale": 16.318, "des": 18.665, "rap": 19.736, "pre": 21.878, "dur": 24.35, "fin": 24.02};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#m-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#m-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#m-pro", "#m-hit", "#m-g2", "#m-pro2", "#m-hit2", "#m-al"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#m-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#m-c1", { opacity: 0, duration: 0.25 }, T.pro - 0.3);
+    tl.fromTo("#m-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.pro);
+    tl.to("#m-c2", { opacity: 0, duration: 0.25 }, T.cho - 0.3);
+    tl.fromTo("#m-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cho);
+    tl.to("#m-c3", { opacity: 0, duration: 0.25 }, T.des - 0.3);
+    tl.fromTo("#m-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.des);
+    tl.fromTo("#m-av", { x: 0, y: 0 }, { ...{x: 140, y: 45}, duration: 4.5, ease: "power1.inOut" }, T.ini);
+    tl.to("#m-pro", { opacity: 1, duration: 0.35 }, T.pro+0.6);
+    tl.to("#m-hit", { opacity: 1, duration: 0.35 }, T.cho);
+    tl.fromTo("#m-hit", { scale: 1 }, { scale: 1.12, svgOrigin: "393 161", duration: 0.25, yoyo: true, repeat: 1 }, T.ter);
+    tl.to("#m-al", { opacity: 1, duration: 0.35 }, T.ale);
+    tl.fromTo("#m-al", { scale: 1 }, { scale: 1.12, svgOrigin: "320 42", duration: 0.25, yoyo: true, repeat: 1 }, T.ale+0.4);
+    tl.to("#m-al", { opacity: 0, duration: 0.3 }, T.des-0.4);
+    tl.to("#m-g1", { opacity: 0, duration: 0.3 }, T.des-0.3);
+    tl.to("#m-g2", { opacity: 1, duration: 0.35 }, T.des);
+    tl.to("#m-pro2", { opacity: 1, duration: 0.35 }, T.rap);
+    tl.to("#m-hit2", { opacity: 1, duration: 0.35 }, T.pre-0.4);
+    tl.to("#m-al", { opacity: 1, duration: 0.35 }, T.pre);
+    tl.fromTo("#m-hit2", { scale: 1 }, { scale: 1.12, svgOrigin: "350 252", duration: 0.25, yoyo: true, repeat: 1 }, T.pre);
+    tl.to("#m-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["msaw"] = tl;
+  </script>
+</template>

@@ -1,0 +1,47 @@
+# Guion EP29 · Cap. 2 · El radar del TRACON, TEC y MSAW
+# FAA-H-8083-15B, Cap. 2, Terminal Radar Approach Control (cont.), Tower En Route Control (TEC), pág. 2-7
+# (desde "A TRACON controller uses ASR…" hasta MSAW; ARTCC queda para EP30).
+# ACTUALIZACIONES (verificadas 2026-12-07):
+#   - A/FD -> Chart Supplement (las rutas TEC se publican hoy en el Chart Supplement; AIM 4-1-19).
+#   - ARTS -> STARS: el programa TAMR de la FAA sustituyó ARTS por STARS en los TRACON (grandes TRACON
+#     completados en 2017; faa.gov/air_traffic/technology/tamr).
+#   - Los "seis niveles" del ASR-9 se describen hoy al piloto con cuatro términos (LIGHT/MODERATE/HEAVY/EXTREME,
+#     en dBZ): se explica en EP32 con la pág. 2-11; aquí se mantiene lo que dice la pág. 2-7.
+# Gráficos: pantalla del controlador por capas (eco primario ASR + señal ARTS -> blanco con bloque de datos),
+#   Fig. 2-9 original (ARTS III / DBRITE) con zoom a "Tracked target" y al bloque de datos;
+#   escala de 6 niveles de precipitación (1–2 verdes, 3+ en rojo "EVITAR"), termómetro −20 °C a +5 °C con hielo;
+#   bloque de datos tapado por eco intenso; Fig. 2-10 original (lista TEC Nueva York, del A/FD) con zoom a
+#   NYC -> BDL, mapa NYC / BDL / HFD con círculo de ≈30 mi; perfil lateral MSAW: trayectoria actual proyectada
+#   2 min, choque con el terreno -> alerta roja "LOW ALTITUDE ALERT".
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Cómo sabe el controlador dónde estás, por dónde llueve y si vas directo hacia un cerro? Episodio veintinueve: el radar del tracon.
+
+## radar
+En el tracon el controlador usa dos sistemas a la vez. El radar de vigilancia de aeropuerto, el a ese erre, detecta los ecos primarios, es decir, lo que rebota en tu aeronave. Y el sistema automatizado de radar terminal, el a erre te ese, recibe la señal de tu transpondedor. Las dos imágenes se combinan en una sola pantalla. Hoy el a erre te ese lo reemplazó el estars.
+
+## lluvia
+El radar también ve la lluvia. Con el a ese erre tres, la precipitación no se muestra por intensidades, y el controlador depende de los reportes de los pilotos y de su experiencia. Con el a ese erre nueve puede elegir hasta seis niveles. La lluvia ligera no exige evitarla, pero la moderada, la fuerte o la extrema deben hacerte planear un desvío.
+
+## hielo
+Ojo con la temperatura: entre menos veinte y más cinco grados Celsius, hasta una lluvia ligera te puede formar hielo.
+
+## pedir
+Los niveles más altos pueden tapar los bloques de datos de los aviones, por eso el controlador solo los muestra si tú se lo pides. Si dudas del tiempo adelante, pregunta si la dependencia puede mostrar intensidades. En una aeronave pequeña, evita el nivel tres o superior.
+
+## tec
+En muchos lugares puedes hacer un vuelo i efe erre completo sin salir del espacio terminal. Son las rutas de torre en ruta, te e ce, en general por debajo de diez mil pies. Hoy se publican en el Chart Supplement. Para usarlas, escribe te e ce en las observaciones del plan de vuelo. Y no estás limitado a los grandes aeropuertos: un vuelo desde Nueva York puede terminar en cualquier aeropuerto a unas treinta millas de Bradley, como Hartford.
+
+## msaw
+Por último, la alerta de altitud mínima segura, la eme ese a uve doble. El computador proyecta dónde estarás dentro de dos minutos según tu trayectoria actual. Si esa proyección choca con el terreno o con un obstáculo, el controlador te da una alerta de seguridad. Un descenso demasiado rápido en una aproximación que no es de precisión puede activarla.
+
+## repaso
+Recuerda: el nivel tres o más se evita, y la alerta mira dos minutos adelante contra el terreno.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el centro de control de rutas aéreas.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

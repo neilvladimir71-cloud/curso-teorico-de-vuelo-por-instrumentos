@@ -1,0 +1,91 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #r-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="radar" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">ASR · ARTS</div>
+      <div id="r-tit" class="k-tit">Radar del TRACON</div>
+      <div id="r-visor">
+      <div id="r-pg-fig2-9" class="cz-pg"><div id="r-cam-fig2-9" class="cz-cam"><img src="assets/cartas/fig2-9.png" width="3564" height="4644" alt="Carta FAA fig2-9" /><div id="r-mk1" class="cz-mk" style="left: 2004.0px; top: 1056.0px; width: 168.0px; height: 120.0px; border: 10.55px solid var(--green); border-radius: 15.82px; box-shadow: 0 0 42.2px var(--green);"></div><div id="r-mk2" class="cz-mk" style="left: 1296.0px; top: 1566.0px; width: 180.0px; height: 132.0px; border: 10.55px solid var(--green); border-radius: 15.82px; box-shadow: 0 0 42.2px var(--green);"></div></div></div>
+        <div id="r-capa" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#05080b" />
+          <circle cx="320" cy="262" r="150" fill="#071a12" stroke="var(--green)" stroke-opacity="0.55" stroke-width="3" /><circle cx="320" cy="262" r="100" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><circle cx="320" cy="262" r="50" fill="none" stroke="var(--green)" stroke-opacity="0.25" stroke-width="2" /><line id="r-sw" x1="320" y1="262" x2="320" y2="112" stroke="var(--green)" stroke-width="4" stroke-opacity="0.8" />
+          <g id="r-l1"><text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">ASR · ECO PRIMARIO</text></g>
+          <g id="r-l2"><text x="20" y="84" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ARTS · TRANSPONDEDOR</text></g>
+          <g id="r-eco"><path d="M392 156 L408 156 M400 148 L400 164" stroke="var(--amber)" stroke-width="5" /></g>
+          <g id="r-reb"><path d="M380 150 Q350 205 326 254" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="6 6" />
+            <path d="M386 170 Q362 215 334 258" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="6 6" /></g>
+          <g id="r-xp"><path d="M414 140 A22 22 0 0 1 414 172" fill="none" stroke="var(--cyan)" stroke-width="4" />
+            <path d="M424 130 A36 36 0 0 1 424 182" fill="none" stroke="var(--cyan)" stroke-width="4" />
+            <text x="440" y="132" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">4521</text></g>
+          <g id="r-blk"><line x1="406" y1="148" x2="394" y2="164" stroke="var(--green)" stroke-width="4" />
+            <line x1="410" y1="150" x2="446" y2="114" stroke="var(--green)" stroke-width="2" />
+            <text x="450" y="100" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">N123 C172</text>
+            <text x="450" y="132" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">040 12</text></g>
+        </svg></div>
+        <div id="r-fuente">FAA-H-8083-15B · Fig. 2-9</div>
+      </div>
+      <div id="r-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">DOS SISTEMAS</span>En el TRACON, <b>ASR</b> y <b>ARTS</b> en la misma pantalla.</div>
+      <div id="r-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">ASR · RADAR PRIMARIO</span>Detecta el <b>eco</b> que rebota en la aeronave.</div>
+      <div id="r-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">ARTS · TRANSPONDEDOR</span>Recibe la <b>señal</b> de tu transpondedor.</div>
+      <div id="r-n4" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">FIG. 2-9 · ARTS III</span>Blancos seguidos con su <b>bloque de datos</b>.</div>
+      <div id="r-n5" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">ACTUALIZACIÓN</span>Hoy los TRACON usan <b>STARS</b> en lugar de ARTS.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "dos-0.1", "asr": "vigilancia-0.1", "eco": "ecos-0.1", "reb": "rebota-0.1", "arts": "automatizado-0.1", "sen": "señal-0.1", "com": "combinan-0.1", "pan": "pantalla-0.1", "hoy": "hoy-0.1", "sta": "estars-0.1"};
+    const T = {"ini": 1.565, "asr": 4.468, "eco": 8.131, "reb": 10.531, "arts": 13.472, "sen": 17.587, "com": 21.121, "pan": 22.36, "hoy": 23.856, "sta": 25.933, "dur": 27.53, "fin": 27.2};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#r-cam-fig2-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#r-pg-fig2-9", { opacity: 1 }, 0);
+    tl.to("#r-cam-fig2-9", { ...{"x": -328.53, "y": -279.24, "rotation": 0, "scale": 0.37926}, duration: 1.0, ease: "power2.inOut" }, T.hoy-0.2);
+    tl.fromTo("#r-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.hoy+0.5);
+    tl.to("#r-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.hoy+0.9);
+    tl.to("#r-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#r-n1", { opacity: 0, duration: 0.2 }, T.asr-0.25);
+    tl.fromTo("#r-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.asr);
+    tl.to("#r-n2", { opacity: 0, duration: 0.2 }, T.arts-0.25);
+    tl.fromTo("#r-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.arts);
+    tl.to("#r-n3", { opacity: 0, duration: 0.2 }, T.com-0.25);
+    tl.fromTo("#r-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.com);
+    tl.to("#r-n4", { opacity: 0, duration: 0.2 }, T.hoy-0.25);
+    tl.fromTo("#r-n5", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.hoy);
+    tl.to("#r-capa", { opacity: 0, duration: 0.5 }, T.com);
+    tl.to("#r-fuente", { opacity: 0, duration: 0.3 }, T.hoy-0.2);
+    tl.fromTo(["#r-l1", "#r-l2", "#r-eco", "#r-reb", "#r-xp", "#r-blk"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-sw", { rotation: 0 }, { rotation: 3600, svgOrigin: "320 262", duration: 40, ease: "none" }, 0);
+    tl.to("#r-l1", { opacity: 1, duration: 0.35 }, T.asr);
+    tl.to("#r-eco", { opacity: 1, duration: 0.35 }, T.eco);
+    tl.to("#r-reb", { opacity: 1, duration: 0.35 }, T.reb);
+    tl.to("#r-l2", { opacity: 1, duration: 0.35 }, T.arts);
+    tl.to("#r-xp", { opacity: 1, duration: 0.35 }, T.sen);
+    tl.to(["#r-reb", "#r-xp"], { opacity: 0, duration: 0.3 }, T.com - 0.9);
+    tl.to("#r-blk", { opacity: 1, duration: 0.35 }, T.com - 0.9);
+    tl.fromTo("#r-fuente", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.com + 0.5);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["radar"] = tl;
+  </script>
+</template>

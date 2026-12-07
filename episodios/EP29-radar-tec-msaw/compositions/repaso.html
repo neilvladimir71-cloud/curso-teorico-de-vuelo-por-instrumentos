@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #z-wrap { position: absolute; inset: 0; }
+    #z-p1 { top: 568px; height: 340px; }
+    #z-c1 { top: 928px; border-color: var(--red); } #z-c1 .k-k { color: var(--red); }
+    #z-c2 { top: 928px; border-color: var(--amber); } #z-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="z-wrap">
+      <div id="z-chip" class="k-chip">REPASO</div>
+      <div id="z-tit" class="k-tit">Recuerda</div>
+      <div id="z-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#05080b" />
+          <g id="z-a"><g id="z-b1"><rect x="20" y="270" width="34" height="30" rx="6" fill="var(--green)" fill-opacity="0.75" stroke="var(--green)" stroke-width="3" /><text x="37.0" y="258" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">1</text></g><g id="z-b2"><rect x="66" y="234" width="34" height="66" rx="6" fill="var(--amber)" fill-opacity="0.75" stroke="var(--amber)" stroke-width="3" /><text x="83.0" y="222" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">2</text></g><g id="z-b3"><rect x="112" y="198" width="34" height="102" rx="6" fill="var(--coral)" fill-opacity="0.75" stroke="var(--coral)" stroke-width="3" /><text x="129.0" y="186" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--coral)">3</text></g><g id="z-b4"><rect x="158" y="162" width="34" height="138" rx="6" fill="var(--coral)" fill-opacity="0.75" stroke="var(--coral)" stroke-width="3" /><text x="175.0" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--coral)">4</text></g><g id="z-b5"><rect x="204" y="126" width="34" height="174" rx="6" fill="var(--red)" fill-opacity="0.75" stroke="var(--red)" stroke-width="3" /><text x="221.0" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--red)">5</text></g><g id="z-b6"><rect x="250" y="90" width="34" height="210" rx="6" fill="var(--red)" fill-opacity="0.75" stroke="var(--red)" stroke-width="3" /><text x="267.0" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--red)">6</text></g><g id="z-k"><path d="M112 54 L112 40 L284 40 L284 54" fill="none" stroke="var(--red)" stroke-width="4" /><text x="198.0" y="30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">NIVEL 3+</text></g></g>
+          <g id="z-b"><path d="M330 340 L330 300 L470 300 L560 160 L640 240 L640 340 Z" fill="var(--earth)" />
+            <path d="M350 120 L540 190" stroke="var(--amber)" stroke-width="4" stroke-dasharray="12 8" />
+            <g id="z-av"><g transform="translate(350 120) rotate(20) scale(1.4)"><path d="M-26 0 L18 -4 L28 0 L18 4 Z" fill="var(--amber)" /><path d="M-4 0 L-12 -15 L-6 -15 L8 0 Z" fill="var(--amber)" /><path d="M-24 0 L-30 -11 L-25 -11 L-17 0 Z" fill="var(--amber)" /></g></g>
+            <text x="400" y="120" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">2 MIN</text></g>
+        </svg>
+      </div>
+      <div id="z-c1" class="k-card"><span class="k-k">NIVEL 3 O MÁS</span>Se <b>evita</b>.</div>
+      <div id="z-c2" class="k-card"><span class="k-k">MSAW · 2 MIN</span>Mira <b>2 minutos adelante</b> contra el terreno.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "tres": "tres-0.1", "dos": "dos-0.1"};
+    const T = {"ini": 0.0, "tres": 1.307, "dos": 3.72, "dur": 6.94, "fin": 6.61};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#z-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#z-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#z-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#z-a", "#z-b"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#z-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tres);
+    tl.to("#z-c1", { opacity: 0, duration: 0.25 }, T.dos - 0.3);
+    tl.fromTo("#z-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dos);
+    tl.to("#z-a", { opacity: 1, duration: 0.35 }, T.tres);
+    tl.to("#z-b", { opacity: 1, duration: 0.35 }, T.dos);
+    tl.to("#z-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

@@ -1,0 +1,76 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #t-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="tec" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">TOWER EN ROUTE CONTROL</div>
+      <div id="t-tit" class="k-tit">Rutas TEC</div>
+      <div id="t-visor">
+      <div id="t-pg-fig2-10" class="cz-pg"><div id="t-cam-fig2-10" class="cz-cam"><img src="assets/cartas/fig2-10.png" width="3564" height="4644" alt="Carta FAA fig2-10" /><div id="t-mk1" class="cz-mk" style="left: 2520.0px; top: 2790.0px; width: 192.0px; height: 750.0px; border: 17.42px solid var(--amber); border-radius: 26.13px; box-shadow: 0 0 69.7px var(--amber);"></div><div id="t-mk2" class="cz-mk" style="left: 2538.0px; top: 3456.0px; width: 162.0px; height: 72.0px; border: 17.42px solid var(--red); border-radius: 26.13px; box-shadow: 0 0 69.7px var(--red);"></div><div id="t-mk3" class="cz-mk" style="left: 2010.0px; top: 3672.0px; width: 156.0px; height: 96.0px; border: 18.75px solid var(--amber); border-radius: 28.13px; box-shadow: 0 0 75.0px var(--amber);"></div><div id="t-mk4" class="cz-mk" style="left: 2088.0px; top: 2532.0px; width: 144.0px; height: 132.0px; border: 8.21px solid var(--magenta); border-radius: 12.32px; box-shadow: 0 0 32.9px var(--magenta);"></div><div id="t-mk5" class="cz-mk" style="left: 2298.0px; top: 2094.0px; width: 138.0px; height: 138.0px; border: 8.21px solid var(--cyan); border-radius: 12.32px; box-shadow: 0 0 32.9px var(--cyan);"></div><div id="t-mk6" class="cz-mk" style="left: 2376.0px; top: 2208.0px; width: 150.0px; height: 126.0px; border: 8.21px solid var(--green); border-radius: 12.32px; box-shadow: 0 0 32.9px var(--green);"></div></div></div>
+
+        <div id="t-fuente">FAA-H-8083-15B · Fig. 2-10</div>
+      </div>
+      <div id="t-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">IFR SIN SALIR DEL TERMINAL</span>Un vuelo completo entre <b>TRACON vecinos</b>.</div>
+      <div id="t-n2" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">TEC</span>Rutas en general <b>por debajo de 10,000 ft</b>.</div>
+      <div id="t-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">ACTUALIZACIÓN</span>El manual cita el <b>A/FD</b>: hoy están en el <b>Chart Supplement</b>.</div>
+      <div id="t-n4" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">PLAN DE VUELO</span>Escribe <b>TEC</b> en <b>observaciones</b> (remarks).</div>
+      <div id="t-n5" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">NO SOLO GRANDES AEROPUERTOS</span>Desde Nueva York a cualquiera a <b>≈30 mi de Bradley</b>, como <b>Hartford</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "lugares-0.1", "rut": "rutas-0.1", "tec": "te@1-0.1", "diez": "diez-0.1", "hoy": "hoy-0.1", "usa": "usarlas-0.1", "obs": "observaciones-0.1", "lim": "limitado-0.1", "ny": "nueva-0.1", "tre": "treinta-0.1", "bra": "bradley-0.1", "har": "hartford-0.1"};
+    const T = {"ini": 0.481, "rut": 6.518, "tec": 8.092, "diez": 10.427, "hoy": 12.284, "usa": 15.471, "obs": 17.805, "lim": 21.095, "ny": 23.985, "tre": 26.874, "bra": 27.7, "har": 28.628, "dur": 30.19, "fin": 29.86};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#t-cam-fig2-10", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#t-pg-fig2-10", { opacity: 1 }, 0);
+    tl.to("#t-cam-fig2-10", { ...{"x": -108.43, "y": -515.98, "rotation": 0, "scale": 0.2296}, duration: 1.0, ease: "power2.inOut" }, T.rut-0.2);
+    tl.fromTo("#t-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tec);
+    tl.to("#t-mk1", { opacity: 0, duration: 0.25 }, T.hoy-0.3);
+    tl.fromTo("#t-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.diez);
+    tl.to("#t-mk2", { opacity: 0, duration: 0.25 }, T.hoy-0.3);
+    tl.to("#t-cam-fig2-10", { ...{"x": -64.0, "y": -552.88, "rotation": 0, "scale": 0.21333}, duration: 1.0, ease: "power2.inOut" }, T.hoy-0.2);
+    tl.fromTo("#t-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.hoy+0.4);
+    tl.to("#t-mk3", { opacity: 0, duration: 0.25 }, T.lim-1.2);
+    tl.to("#t-cam-fig2-10", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.lim-1.15);
+    tl.to("#t-cam-fig2-10", { ...{"x": -842.85, "y": -920.71, "rotation": 0, "scale": 0.48696}, duration: 0.95, ease: "power2.inOut" }, T.lim-0.25);
+    tl.fromTo("#t-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ny);
+    tl.to("#t-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.bra);
+    tl.to("#t-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.har);
+    tl.to("#t-mk6", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#t-n1", { opacity: 0, duration: 0.2 }, T.rut-0.25);
+    tl.fromTo("#t-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rut);
+    tl.to("#t-n2", { opacity: 0, duration: 0.2 }, T.hoy-0.25);
+    tl.fromTo("#t-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.hoy);
+    tl.to("#t-n3", { opacity: 0, duration: 0.2 }, T.obs-0.25);
+    tl.fromTo("#t-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.obs);
+    tl.to("#t-n4", { opacity: 0, duration: 0.2 }, T.lim-0.25);
+    tl.fromTo("#t-n5", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.lim);
+    tl.to("#t-fuente", { opacity: 0, duration: 0.3 }, T.rut-0.2);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["tec"] = tl;
+  </script>
+</template>

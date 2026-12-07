@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-p1 { top: 568px; height: 340px; }
+    #h-c1 { top: 928px; border-color: var(--amber); } #h-c1 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="hielo" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">PRECIPITACIÓN + FRÍO</div>
+      <div id="h-tit" class="k-tit">Riesgo de hielo</div>
+      <div id="h-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="h-ice"><rect x="227" y="60" width="233" height="190" fill="var(--cyan)" fill-opacity="0.22" stroke="var(--cyan)" stroke-width="3" />
+            <text x="343" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--cyan)">HIELO</text></g>
+          <g id="h-gotas"><path d="M260 140 q-8 14 0 20 q8 -6 0 -20 Z" fill="var(--chart-blue)" /><path d="M310 170 q-8 14 0 20 q8 -6 0 -20 Z" fill="var(--chart-blue)" /><path d="M360 135 q-8 14 0 20 q8 -6 0 -20 Z" fill="var(--chart-blue)" /><path d="M410 175 q-8 14 0 20 q8 -6 0 -20 Z" fill="var(--chart-blue)" /><path d="M290 205 q-8 14 0 20 q8 -6 0 -20 Z" fill="var(--chart-blue)" /><path d="M390 210 q-8 14 0 20 q8 -6 0 -20 Z" fill="var(--chart-blue)" /></g>
+          <g id="h-cris"><text x="260" y="158" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">✱</text><text x="310" y="188" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">✱</text><text x="360" y="153" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">✱</text><text x="410" y="193" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">✱</text><text x="290" y="223" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">✱</text><text x="390" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">✱</text></g>
+          <line x1="40" y1="270" x2="600" y2="270" stroke="var(--ink)" stroke-width="3" />
+          <line x1="40" y1="262" x2="40" y2="278" stroke="var(--ink-dim)" stroke-width="3" /><line x1="133" y1="262" x2="133" y2="278" stroke="var(--ink-dim)" stroke-width="3" /><line x1="227" y1="262" x2="227" y2="278" stroke="var(--ink-dim)" stroke-width="3" /><line x1="320" y1="262" x2="320" y2="278" stroke="var(--ink-dim)" stroke-width="3" /><line x1="413" y1="262" x2="413" y2="278" stroke="var(--ink-dim)" stroke-width="3" /><line x1="507" y1="262" x2="507" y2="278" stroke="var(--ink-dim)" stroke-width="3" /><line x1="600" y1="262" x2="600" y2="278" stroke="var(--ink-dim)" stroke-width="3" />
+          <g id="h-m20"><line x1="227" y1="50" x2="227" y2="282" stroke="var(--amber)" stroke-width="4" />
+            <text x="227" y="314" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">−20 °C</text></g>
+          <g id="h-p5"><line x1="460" y1="50" x2="460" y2="282" stroke="var(--amber)" stroke-width="4" />
+            <text x="468" y="314" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">+5 °C</text></g>
+        </svg>
+      </div>
+      <div id="h-c1" class="k-card"><span class="k-k">−20 °C A +5 °C</span>Hasta la lluvia <b>ligera</b> puede formar <b>hielo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "temperatura-0.1", "m20": "menos-0.1", "p5": "más-0.1", "hie": "hielo-0.1"};
+    const T = {"ini": 0.469, "m20": 1.759, "p5": 2.572, "hie": 6.352, "dur": 7.73, "fin": 7.4};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#h-ice", "#h-gotas", "#h-cris", "#h-m20", "#h-p5"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#h-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.m20);
+    tl.to("#h-gotas", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.to("#h-m20", { opacity: 1, duration: 0.35 }, T.m20);
+    tl.to("#h-p5", { opacity: 1, duration: 0.35 }, T.p5);
+    tl.to("#h-ice", { opacity: 1, duration: 0.35 }, T.p5+0.4);
+    tl.to("#h-gotas", { opacity: 0, duration: 0.3 }, T.hie-0.2);
+    tl.to("#h-cris", { opacity: 1, duration: 0.35 }, T.hie-0.2);
+    tl.fromTo("#h-ice", { scale: 1 }, { scale: 1.12, svgOrigin: "320 155", duration: 0.25, yoyo: true, repeat: 1 }, T.hie);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["hielo"] = tl;
+  </script>
+</template>
