@@ -1,0 +1,43 @@
+# Guion EP34 · Cap. 2 · Control de aproximación y PRM
+# FAA-H-8083-15B, Cap. 2, Approach Control Facility + Approach Control Advances: Precision Runway Monitor (PRM),
+#   PRM Radar y PRM Benefits, págs. 2-12 y 2-13, Fig. 2-14 y Fig. 2-15 (originales, dominio público, con zoom).
+# ACTUALIZACIÓN (verificada 2026-12-07 en el AIM vigente 5-4-16 "Simultaneous Close Parallel PRM Approaches and SOIA",
+#   faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html): "PRM" va en el título de la carta
+#   (ej. ILS PRM Rwy 33L); exige entrenamiento del piloto, la página AAUP (Attention All Users Page) y una segunda
+#   frecuencia del controlador monitor; el monitor muestra la posición proyectada a 10 segundos; un "breakout" es el
+#   vector que saca del final a un avión amenazado cuando otro entra en la NTZ; el sensor de alta actualización solo
+#   se exige para ciertas separaciones de pista. Las cifras del manual (1 s, 30 NM, 15,000 ft, 3,000–4,300 ft) se
+#   mantienen como del manual.
+# Gráficos: TRACON con llegadas y salidas VFR/IFR; dos pistas paralelas con ILS/LDA; Fig. 2-14 original (pantallas
+#   PRM) con zoom; antena MSSR con actualización de hasta 1 s frente a un radar convencional que gira; Fig. 2-15 original con zoom a la NTZ y a las
+#   dos aproximaciones; dos controladores monitor; carta "ILS PRM" rotulada como ejemplo + AAUP + 2.ª frecuencia +
+#   breakout.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Cómo aterrizan dos aviones al mismo tiempo en pistas paralelas muy cercanas, sin ver nada? Episodio treinta y cuatro: el control de aproximación y el monitor de pistas paralelas.
+
+## aproximacion
+El control de aproximación es una dependencia terminal que da servicio a los vuelos que llegan y salen, visuales e instrumentales, y a veces también a vuelos en ruta. Y en aeropuertos con pistas paralelas con aproximaciones i ele ese o ele de a, además vigila esas aproximaciones.
+
+## prm
+Para eso existe el pe erre eme, el monitor de precisión de pistas. Permite usar pistas paralelas más cerca una de otra, y tiene tres partes: un radar de actualización rápida, pantallas de alta resolución y controladores certificados en pe erre eme.
+
+## radar
+Su radar es un radar secundario monopulso, con antenas de barrido electrónico. Como no depende de una antena que gira, actualiza la posición hasta cada un segundo, mucho más rápido que un radar convencional. Así muestra mejor dónde está cada avión y hacia dónde va. Sigue a los aviones con transpondedor en más de treinta millas de alcance y más de quince mil pies de altura, y genera alertas visuales y sonoras para el controlador.
+
+## ntz
+Se usa en aproximaciones dobles con ejes separados menos de cuatro mil trescientos pies, pero no menos de tres mil. Entre los dos cursos finales hay una zona de no transgresión, la ene te zeta, vigilada por dos controladores, uno para cada aproximación. Su pantalla les da la identificación, la posición, la velocidad y la posición proyectada de cada avión, con alertas.
+
+## hoy
+Hoy, según el AIM, estas aproximaciones llevan pe erre eme en el título de la carta, exigen entrenamiento del piloto, una página de atención a todos los usuarios y escuchar una segunda frecuencia del controlador monitor. Si otro avión entra en la ene te zeta, el controlador te saca del final con un rumbo: eso se llama breakout.
+
+## repaso
+Recuerda: en una aproximación pe erre eme sigue el curso con precisión y escucha las dos frecuencias.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la secuencia de control de un vuelo i efe erre, y cerramos el capítulo dos.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

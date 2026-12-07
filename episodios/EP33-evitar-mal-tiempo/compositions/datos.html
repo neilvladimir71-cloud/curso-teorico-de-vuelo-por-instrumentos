@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #d-wrap { position: absolute; inset: 0; }
+    #d-p1 { top: 568px; height: 340px; }
+    #d-c1 { top: 928px; border-color: var(--amber); } #d-c1 .k-k { color: var(--amber); }
+    #d-c2 { top: 928px; border-color: var(--cyan); } #d-c2 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="datos" data-width="1080" data-height="1920">
+    <div id="d-wrap">
+      <div id="d-chip" class="k-chip">PEDIR UN DESVÍO</div>
+      <div id="d-tit" class="k-tit">Los 6 datos</div>
+      <div id="d-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <path d="M20 110 L620 110" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="14 8" />
+          <ellipse cx="320.0" cy="110" rx="60.0" ry="44.0" fill="var(--amber)" fill-opacity="0.45" /><ellipse cx="323.0" cy="110" rx="44.0" ry="32.0" fill="var(--coral)" fill-opacity="0.63" /><ellipse cx="326.0" cy="110" rx="28.0" ry="20.0" fill="var(--red)" fill-opacity="0.81" />
+          <g id="d-r"><path d="M150 110 Q320 -10 490 110" fill="none" stroke="var(--green)" stroke-width="5" /></g>
+          <g id="d-1"><circle cx="150" cy="110" r="20" fill="var(--amber)" /><text x="150" y="120" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">1</text></g>
+          <g id="d-2"><circle cx="320" cy="50" r="20" fill="var(--amber)" /><text x="320" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">2</text></g>
+          <g id="d-3"><circle cx="490" cy="110" r="20" fill="var(--amber)" /><text x="490" y="120" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b">3</text></g>
+          <g id="d-4"><text x="30" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">4  IMC / VMC</text></g>
+          <g id="d-5"><text x="30" y="272" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">5  RADAR A BORDO</text></g>
+          <g id="d-6"><text x="30" y="314" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">6  OTRO DESVÍO</text></g>
+          <g id="d-l"><text x="60" y="176" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">INICIO</text>
+            <text x="270" y="176" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">DIR + NM</text>
+            <text x="450" y="176" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">REGRESO</text></g>
+        </svg>
+      </div>
+      <div id="d-c1" class="k-card"><span class="k-k">PARA PEDIR UN DESVÍO</span>Punto de inicio · ruta y extensión · punto de regreso.</div>
+      <div id="d-c2" class="k-card"><span class="k-k">Y ADEMÁS</span>IMC o VMC · radar a bordo · otro desvío posible.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "desvío@1-0.1", "emp": "empieza-0.1", "ext": "extensión-0.1", "vue": "vuelves-0.1", "con": "condiciones-0.1", "rad": "radar-0.1", "otr": "cualquier-0.1"};
+    const T = {"ini": 0.562, "emp": 3.284, "ext": 4.78, "vue": 8.367, "con": 10.289, "rad": 13.449, "otr": 16.055, "dur": 19.51, "fin": 19.18};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#d-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#d-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#d-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#d-r", "#d-1", "#d-2", "#d-3", "#d-4", "#d-5", "#d-6", "#d-l"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#d-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.emp);
+    tl.to("#d-c1", { opacity: 0, duration: 0.25 }, T.con - 0.3);
+    tl.fromTo("#d-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.con);
+    tl.to("#d-1", { opacity: 1, duration: 0.35 }, T.emp);
+    tl.to("#d-l", { opacity: 1, duration: 0.35 }, T.emp);
+    tl.to("#d-r", { opacity: 1, duration: 0.35 }, T.ext);
+    tl.to("#d-2", { opacity: 1, duration: 0.35 }, T.ext);
+    tl.to("#d-3", { opacity: 1, duration: 0.35 }, T.vue);
+    tl.to("#d-4", { opacity: 1, duration: 0.35 }, T.con);
+    tl.to("#d-5", { opacity: 1, duration: 0.35 }, T.rad);
+    tl.to("#d-6", { opacity: 1, duration: 0.35 }, T.otr);
+    tl.to("#d-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["datos"] = tl;
+  </script>
+</template>

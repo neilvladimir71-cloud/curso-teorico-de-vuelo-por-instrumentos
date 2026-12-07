@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #q-wrap { position: absolute; inset: 0; }
+    #q-p1 { top: 568px; height: 340px; }
+    #q-c1 { top: 928px; border-color: var(--cyan); } #q-c1 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="pirep" data-width="1080" data-height="1920">
+    <div id="q-wrap">
+      <div id="q-chip" class="k-chip">PIREP</div>
+      <div id="q-tit" class="k-tit">Tus reportes</div>
+      <div id="q-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="q-1"><path d="M30 60 q 10 -8 20 0 q 10 8 20 0 q 10 -8 20 0" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round" /><text x="110" y="70" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">TURBULENCIA</text></g>
+          <g id="q-2"><circle cx="58" cy="140" r="20" fill="none" stroke="var(--cyan)" stroke-width="4" /><circle cx="58" cy="140" r="7" fill="var(--cyan)" />
+            <text x="110" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">VISIBILIDAD</text></g>
+          <g id="q-3"><path d="M30 230 L86 230 M30 200 L86 200" stroke="#c9d4dc" stroke-width="6" />
+            <text x="110" y="226" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">BASES Y TOPES</text></g>
+          <g id="q-4"><path d="M58 270 L44 300 L60 300 L48 326" fill="none" stroke="var(--amber)" stroke-width="5" />
+            <text x="110" y="306" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">HIELO · GRANIZO · RAYOS</text></g>
+        </svg>
+      </div>
+      <div id="q-c1" class="k-card"><span class="k-k">PIREP</span>Tus reportes <b>ayudan a todos</b> los pilotos.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "reportes-0.1", "tur": "turbulencia-0.1", "vis": "visibilidad-0.1", "bas": "bases-0.1", "hie": "hielo-0.1"};
+    const T = {"ini": 0.275, "tur": 3.074, "vis": 4.145, "bas": 5.357, "hie": 8.027, "dur": 10.93, "fin": 10.6};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#q-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#q-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#q-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#q-1", "#q-2", "#q-3", "#q-4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#q-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#q-1", { opacity: 1, duration: 0.35 }, T.tur);
+    tl.to("#q-2", { opacity: 1, duration: 0.35 }, T.vis);
+    tl.to("#q-3", { opacity: 1, duration: 0.35 }, T.bas);
+    tl.to("#q-4", { opacity: 1, duration: 0.35 }, T.hie);
+    tl.to("#q-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["pirep"] = tl;
+  </script>
+</template>

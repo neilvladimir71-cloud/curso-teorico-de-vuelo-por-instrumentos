@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-p1 { top: 568px; height: 340px; }
+    #t-c1 { top: 928px; border-color: var(--green); } #t-c1 .k-k { color: var(--green); }
+    #t-c2 { top: 928px; border-color: var(--red); } #t-c2 .k-k { color: var(--red); }
+    #t-c3 { top: 928px; border-color: var(--amber); } #t-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="terminal" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">DÓNDE ES MÁS FÁCIL</div>
+      <div id="t-tit" class="k-tit">Ruta vs. terminal</div>
+      <div id="t-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <line x1="320" y1="20" x2="320" y2="320" stroke="var(--ink-dim)" stroke-width="2" />
+          <g id="t-r"><text x="30" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">EN RUTA</text>
+            <g id="t-a1"><g transform="translate(100 140) rotate(20) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g><g id="t-a2"><g transform="translate(220 230) rotate(-30) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+            <text x="30" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">MÁS FÁCIL</text></g>
+          <g id="t-t"><text x="340" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">TERMINAL</text>
+            <rect x="460" y="160" width="60" height="10" fill="#3b4652" />
+            <path d="M340 80 Q490 120 490 165" fill="none" stroke="var(--magenta)" stroke-width="2" stroke-dasharray="6 6" /><path d="M620 90 Q490 130 490 165" fill="none" stroke="var(--magenta)" stroke-width="2" stroke-dasharray="6 6" /><path d="M350 250 Q490 290 490 165" fill="none" stroke="var(--magenta)" stroke-width="2" stroke-dasharray="6 6" /><path d="M620 240 Q490 280 490 165" fill="none" stroke="var(--magenta)" stroke-width="2" stroke-dasharray="6 6" />
+            <g id="t-b1"><g transform="translate(380 100) rotate(30) scale(0.9)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g><g id="t-b2"><g transform="translate(590 110) rotate(150) scale(0.9)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+            <g id="t-b3"><g transform="translate(380 230) rotate(-30) scale(0.9)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g><g id="t-b4"><g transform="translate(590 220) rotate(-150) scale(0.9)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+            <g id="t-b5"><g transform="translate(430 140) rotate(40) scale(0.9)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+            <text x="340" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">MÁS DIFÍCIL</text></g>
+        </svg>
+      </div>
+      <div id="t-c1" class="k-card"><span class="k-k">EN RUTA</span>Menos tráfico: <b>más libertad</b> para desviarte.</div>
+      <div id="t-c2" class="k-card"><span class="k-k">ÁREA TERMINAL</span>Densidad de tráfico y rutas de llegada y salida.</div>
+      <div id="t-c3" class="k-card"><span class="k-k">AUN ASÍ</span><b>Avisa</b> el mal tiempo que veas.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "ruta-0.1", "fac": "fácil-0.1", "ter": "terminal-0.1", "dif": "difícil-0.1", "den": "densidad-0.1", "dud": "dudes-0.1"};
+    const T = {"ini": 0.118, "fac": 3.317, "ter": 6.955, "dif": 7.871, "den": 8.993, "dud": 13.921, "dur": 16.42, "fin": 16.09};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#t-r", "#t-t"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#t-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.fac);
+    tl.to("#t-c1", { opacity: 0, duration: 0.25 }, T.dif - 0.3);
+    tl.fromTo("#t-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dif);
+    tl.to("#t-c2", { opacity: 0, duration: 0.25 }, T.dud - 0.3);
+    tl.fromTo("#t-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dud);
+    tl.to("#t-r", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.to("#t-t", { opacity: 1, duration: 0.35 }, T.ter);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["terminal"] = tl;
+  </script>
+</template>

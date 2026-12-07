@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-p1 { top: 568px; height: 340px; }
+    #p-c1 { top: 928px; border-color: var(--green); } #p-c1 .k-k { color: var(--green); }
+    #p-c2 { top: 928px; border-color: var(--amber); } #p-c2 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="prioridad" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">WEATHER AVOIDANCE</div>
+      <div id="p-tit" class="k-tit">Primero, separar</div>
+      <div id="p-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="p-1"><rect x="20" y="20" width="600" height="90" rx="12" fill="var(--green)" fill-opacity="0.18" stroke="var(--green)" stroke-width="4" />
+            <text x="40" y="58" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">1 · SEPARAR AVIONES</text>
+            <text x="40" y="96" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">+ ALERTAS DE SEGURIDAD</text></g>
+          <g id="p-2"><rect x="20" y="130" width="600" height="64" rx="12" fill="var(--amber)" fill-opacity="0.14" stroke="var(--amber)" stroke-width="3" stroke-dasharray="10 6" />
+            <text x="40" y="172" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">SI PUEDE: METEOROLOGÍA</text></g>
+          <g id="p-r"><rect x="20" y="214" width="140" height="46" rx="8" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="3" /><text x="34" y="247" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">RADAR</text></g>
+          <g id="p-t"><rect x="172" y="214" width="170" height="46" rx="8" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="3" /><text x="186" y="247" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">TRÁFICO</text></g>
+          <g id="p-f"><rect x="354" y="214" width="266" height="46" rx="8" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="3" /><text x="368" y="247" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">FRECUENCIA</text></g>
+          <g id="p-c"><rect x="20" y="274" width="600" height="46" rx="8" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="3" /><text x="34" y="307" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">CARGA DE TRABAJO</text></g>
+        </svg>
+      </div>
+      <div id="p-c1" class="k-card"><span class="k-k">PRIORIDAD N.º 1</span><b>Separar aviones</b> y emitir <b>alertas de seguridad</b>.</div>
+      <div id="p-c2" class="k-card"><span class="k-k">SI SE LO PIDES</span>Te informa del mal tiempo y te <b>ayuda a evitarlo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "prioridad-0.1", "sep": "separar-0.1", "ale": "alertas-0.1", "pue": "puede-0.1", "rad": "radar-0.1", "tra": "tráfico-0.1", "fre": "frecuencia-0.1", "car": "carga-0.1", "inf": "informa-0.1", "ayu": "ayuda-0.1"};
+    const T = {"ini": 1.921, "sep": 3.289, "ale": 4.746, "pue": 8.1, "rad": 9.197, "tra": 9.984, "fre": 10.926, "car": 11.712, "inf": 14.963, "ayu": 17.969, "dur": 21.39, "fin": 21.06};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#p-1", "#p-2", "#p-r", "#p-t", "#p-f", "#p-c"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#p-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#p-c1", { opacity: 0, duration: 0.25 }, T.inf - 0.3);
+    tl.fromTo("#p-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.inf);
+    tl.to("#p-1", { opacity: 1, duration: 0.35 }, T.sep);
+    tl.fromTo("#p-1", { scale: 1 }, { scale: 1.12, svgOrigin: "320 65", duration: 0.25, yoyo: true, repeat: 1 }, T.ale);
+    tl.to("#p-2", { opacity: 1, duration: 0.35 }, T.pue);
+    tl.to("#p-r", { opacity: 1, duration: 0.35 }, T.rad);
+    tl.to("#p-t", { opacity: 1, duration: 0.35 }, T.tra);
+    tl.to("#p-f", { opacity: 1, duration: 0.35 }, T.fre);
+    tl.to("#p-c", { opacity: 1, duration: 0.35 }, T.car);
+    tl.fromTo("#p-2", { scale: 1 }, { scale: 1.12, svgOrigin: "320 162", duration: 0.25, yoyo: true, repeat: 1 }, T.ayu);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["prioridad"] = tl;
+  </script>
+</template>

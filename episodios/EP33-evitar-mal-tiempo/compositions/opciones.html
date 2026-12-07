@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #o-wrap { position: absolute; inset: 0; }
+    #o-p1 { top: 568px; height: 340px; }
+    #o-c1 { top: 928px; border-color: var(--cyan); } #o-c1 .k-k { color: var(--cyan); }
+    #o-c2 { top: 928px; border-color: var(--amber); } #o-c2 .k-k { color: var(--amber); }
+    #o-c3 { top: 928px; border-color: var(--red); } #o-c3 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="opciones" data-width="1080" data-height="1920">
+    <div id="o-wrap">
+      <div id="o-chip" class="k-chip">AVISO METEOROLÓGICO</div>
+      <div id="o-tit" class="k-tit">Qué pedir</div>
+      <div id="o-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <path d="M20 210 L390 210" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="14 8" />
+          <ellipse cx="200.0" cy="210" rx="66.0" ry="48.400000000000006" fill="var(--amber)" fill-opacity="0.45" /><ellipse cx="203.3" cy="210" rx="48.400000000000006" ry="35.2" fill="var(--coral)" fill-opacity="0.63" /><ellipse cx="206.6" cy="210" rx="30.800000000000004" ry="22.0" fill="var(--red)" fill-opacity="0.81" />
+          <g id="o-d"><path d="M40 210 L90 210 Q200 70 310 210 L390 210" fill="none" stroke="var(--green)" stroke-width="5" />
+            <text x="140" y="104" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">20° RIGHT</text></g>
+          <g id="o-ds"><circle cx="200" cy="210" r="96" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 6" />
+            <text x="210" y="330" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">X NM</text></g>
+          <g id="o-v"><text x="300" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">RESUME</text></g>
+          <g id="o-av"><g transform="translate(40 210) rotate(0) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+          <g id="o-1"><rect x="410" y="20" width="220" height="46" rx="8" fill="var(--green)" fill-opacity="0.16" stroke="var(--green)" stroke-width="3" /><text x="424" y="53" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">1 DESVÍO</text></g>
+          <g id="o-2"><rect x="410" y="78" width="220" height="46" rx="8" fill="var(--green)" fill-opacity="0.16" stroke="var(--green)" stroke-width="3" /><text x="424" y="111" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">2 ALTITUD</text></g>
+          <g id="o-3"><rect x="410" y="136" width="220" height="46" rx="8" fill="var(--green)" fill-opacity="0.16" stroke="var(--green)" stroke-width="3" /><text x="424" y="169" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">3 RUTA</text></g>
+          <g id="o-4"><rect x="410" y="194" width="220" height="46" rx="8" fill="var(--cyan)" fill-opacity="0.16" stroke="var(--cyan)" stroke-width="3" /><text x="424" y="227" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">4 VECTORES</text></g>
+          <g id="o-x"><rect x="410" y="262" width="220" height="56" rx="8" fill="var(--red)" fill-opacity="0.85" />
+            <text x="520" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">SIN GARANTÍA</text></g>
+        </svg>
+      </div>
+      <div id="o-c1" class="k-card"><span class="k-k">ACUSA Y PIDE</span>Lado y <b>grados o millas</b>, altitud o ruta.</div>
+      <div id="o-c2" class="k-card"><span class="k-k">ACTUALIZACIÓN</span>El AIM 7-1-12 agrega <b>pedir vectores radar</b>.</div>
+      <div id="o-c3" class="k-card"><span class="k-k">EL RADAR NO VE NUBES</span>Di a qué <b>distancia</b> pasar y avisa al <b>volver</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "aviso-0.1", "acu": "acusas-0.1", "des": "desviarte-0.1", "alt": "altitud-0.1", "rut": "ruta-0.1", "vec": "vectores-0.1", "gar": "garantiza-0.1", "dis": "distancia-0.1", "vol": "volver-0.1"};
+    const T = {"ini": 0.872, "acu": 2.304, "des": 6.135, "alt": 10.598, "rut": 11.656, "vec": 15.5, "gar": 20.866, "dis": 23.446, "vol": 26.788, "dur": 29.41, "fin": 29.08};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#o-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#o-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#o-d", "#o-ds", "#o-v", "#o-1", "#o-2", "#o-3", "#o-4", "#o-x"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#o-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.acu);
+    tl.to("#o-c1", { opacity: 0, duration: 0.25 }, T.vec - 0.3);
+    tl.fromTo("#o-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vec);
+    tl.to("#o-c2", { opacity: 0, duration: 0.25 }, T.gar - 0.3);
+    tl.fromTo("#o-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.gar);
+    tl.to("#o-1", { opacity: 1, duration: 0.35 }, T.des);
+    tl.to("#o-d", { opacity: 1, duration: 0.35 }, T.des+0.3);
+    tl.to("#o-2", { opacity: 1, duration: 0.35 }, T.alt);
+    tl.to("#o-3", { opacity: 1, duration: 0.35 }, T.rut);
+    tl.to("#o-4", { opacity: 1, duration: 0.35 }, T.vec);
+    tl.to("#o-x", { opacity: 1, duration: 0.35 }, T.gar);
+    tl.to("#o-ds", { opacity: 1, duration: 0.35 }, T.dis);
+    tl.to("#o-v", { opacity: 1, duration: 0.35 }, T.vol);
+    tl.to("#o-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["opciones"] = tl;
+  </script>
+</template>
