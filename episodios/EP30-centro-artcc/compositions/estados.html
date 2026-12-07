@@ -1,0 +1,70 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #e-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="estados" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">VARIOS ESTADOS</div>
+      <div id="e-tit" class="k-tit">Un solo Centro</div>
+      <div id="e-visor">
+      <div id="e-pg-cug-enroute" class="cz-pg"><div id="e-cam-cug-enroute" class="cz-cam"><img src="assets/cartas/cug-enroute.png" width="3672" height="4752" alt="Carta FAA cug-enroute" /><div id="e-mk1" class="cz-mk" style="left: 2754.0px; top: 1722.0px; width: 276.0px; height: 168.0px; border: 4.88px solid var(--magenta); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--magenta);"></div><div id="e-mk2" class="cz-mk" style="left: 2772.0px; top: 1734.0px; width: 246.0px; height: 54.0px; border: 4.88px solid var(--green); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--green);"></div><div id="e-mk3" class="cz-mk" style="left: 2790.0px; top: 1824.0px; width: 198.0px; height: 60.0px; border: 4.88px solid var(--amber); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--amber);"></div></div></div>
+        <div id="e-mapa" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <path d="M20 40 L220 30 L230 200 L30 210 Z M220 30 L420 40 L410 190 L230 200 Z M420 40 L620 30 L610 200 L410 190 Z
+                   M30 210 L230 200 L240 390 L20 400 Z M230 200 L410 190 L430 380 L240 390 Z M410 190 L610 200 L620 400 L430 380 Z"
+                fill="var(--chart-green)" fill-opacity="0.18" stroke="var(--ink-dim)" stroke-width="2" />
+          <path id="e-ctr" d="M60 70 L560 60 L580 360 L70 370 Z" fill="var(--cyan)" fill-opacity="0.12" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="16 8" />
+          <text x="320" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--cyan)">1 CENTRO</text>
+          <text x="320" y="272" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">VARIOS ESTADOS</text>
+          <g transform="translate(140 160)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--green)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--green)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--green)" stroke-width="3" /></g><g transform="translate(500 150)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--green)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--green)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--green)" stroke-width="3" /></g><g transform="translate(150 340)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--green)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--green)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--green)" stroke-width="3" /></g><g transform="translate(510 340)"><path d="M-12 0 L0 -44 L12 0" fill="none" stroke="var(--green)" stroke-width="4" /><line x1="-7" y1="-20" x2="7" y2="-20" stroke="var(--green)" stroke-width="3" /><path d="M-16 -52 A20 20 0 0 1 16 -52" fill="none" stroke="var(--green)" stroke-width="3" /></g>
+        </svg></div>
+        
+      </div>
+      <div id="e-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">ÁREA DEL CENTRO</span>Un Centro cubre <b>varios estados</b>.</div>
+      <div id="e-n2" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">FAA CHART USER'S GUIDE</span>Sitio remoto del Centro con <b>su frecuencia</b> en la carta en ruta.</div>
+      <div id="e-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">MISMO CONTROLADOR</span>Otra antena, <b>otra frecuencia</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "área-0.1", "est": "estados-0.1", "por": "eso-0.1", "vol": "volar-0.1", "rem": "remota-0.1", "mis": "mismo-0.1", "con": "controlador-0.1", "fre": "frecuencias-0.1"};
+    const T = {"ini": 0.128, "est": 2.089, "por": 3.817, "vol": 4.604, "rem": 5.868, "mis": 8.5, "con": 8.887, "fre": 9.648, "dur": 11.98, "fin": 11.65};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#e-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#e-cam-cug-enroute", { transformOrigin: "0px 0px", ...{"x": 164.22, "y": 8.4, "rotation": 0, "scale": 0.08485} }, 0);
+    tl.set("#e-pg-cug-enroute", { opacity: 1 }, 0);
+    tl.to("#e-cam-cug-enroute", { ...{"x": -2223.62, "y": -1190.83, "rotation": 0, "scale": 0.8192}, duration: 1.0, ease: "power2.inOut" }, T.por-0.2);
+    tl.fromTo("#e-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rem);
+    tl.to("#e-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.con);
+    tl.to("#e-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fre);
+    tl.to("#e-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#e-n1", { opacity: 0, duration: 0.2 }, T.vol-0.25);
+    tl.fromTo("#e-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.vol);
+    tl.to("#e-n2", { opacity: 0, duration: 0.2 }, T.mis-0.25);
+    tl.fromTo("#e-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.mis);
+    tl.to("#e-mapa", { opacity: 0, duration: 0.5 }, T.por-0.3);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["estados"] = tl;
+  </script>
+</template>

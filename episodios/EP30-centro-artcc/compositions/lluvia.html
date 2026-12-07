@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #l-wrap { position: absolute; inset: 0; }
+    #l-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #l-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="lluvia" data-width="1080" data-height="1920">
+    <div id="l-wrap">
+      <div id="l-chip" class="k-chip">RADAR ANTIGUO DEL CENTRO</div>
+      <div id="l-tit" class="k-tit">Barras y letras H</div>
+      <div id="l-visor">
+      <div id="l-pg-pag2-10" class="cz-pg"><div id="l-cam-pag2-10" class="cz-cam"><img src="assets/cartas/pag2-10.png" width="3564" height="4644" alt="Carta FAA pag2-10" /><div id="l-mk1" class="cz-mk" style="left: 714.0px; top: 2034.0px; width: 186.0px; height: 396.0px; border: 6.85px solid var(--cyan); border-radius: 10.27px; box-shadow: 0 0 27.4px var(--cyan);"></div><div id="l-mk2" class="cz-mk" style="left: 828.0px; top: 2082.0px; width: 150.0px; height: 228.0px; border: 6.85px solid var(--amber); border-radius: 10.27px; box-shadow: 0 0 27.4px var(--amber);"></div><div id="l-mk3" class="cz-mk" style="left: 696.0px; top: 2016.0px; width: 312.0px; height: 432.0px; border: 6.85px solid var(--red); border-radius: 10.27px; box-shadow: 0 0 27.4px var(--red);"></div></div></div>
+
+        <div id="l-fuente">FAA · Fig. 2-11 y 2-12</div>
+      </div>
+      <div id="l-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">FIG. 2-11 · 2-12</span>Pantallas del Centro: el <b>radar antiguo</b>.</div>
+      <div id="l-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">/// = LIGERA</span>Barras inclinadas: precipitación <b>ligera</b>.</div>
+      <div id="l-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">H = MODERADA</span>Letras H: lluvia <b>moderada</b>.</div>
+      <div id="l-n4" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">¡DESCONFÍA DE LA H!</span>No ve niveles más altos: adentro puede haber <b>algo peor</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "lluvia@1-0.1", "ant": "antiguos-0.1", "bar": "barras-0.1", "hac": "hache-0.1", "mod": "moderada@1-0.1", "alt": "altos-0.1", "des": "desconfía-0.1", "mod2": "moderada@2-0.1", "peo": "peor-0.1"};
+    const T = {"ini": 0.193, "ant": 2.257, "bar": 4.23, "hac": 7.61, "mod": 8.642, "alt": 12.615, "des": 13.325, "mod2": 15.492, "peo": 17.853, "dur": 19.3, "fin": 18.97};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#l-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#l-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#l-cam-pag2-10", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#l-pg-pag2-10", { opacity: 1 }, 0);
+    tl.to("#l-cam-pag2-10", { ...{"x": -179.62, "y": -1096.02, "rotation": 0, "scale": 0.58435}, duration: 1.0, ease: "power2.inOut" }, T.ant+0.4-0.2);
+    tl.fromTo("#l-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.bar);
+    tl.to("#l-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#l-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.hac);
+    tl.to("#l-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#l-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.mod2);
+    tl.to("#l-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#l-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#l-n1", { opacity: 0, duration: 0.2 }, T.bar-0.25);
+    tl.fromTo("#l-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.bar);
+    tl.to("#l-n2", { opacity: 0, duration: 0.2 }, T.hac-0.25);
+    tl.fromTo("#l-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.hac);
+    tl.to("#l-n3", { opacity: 0, duration: 0.2 }, T.des-0.25);
+    tl.fromTo("#l-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.des);
+    tl.to("#l-fuente", { opacity: 0, duration: 0.3 }, T.ant+0.4-0.2);
+    tl.to("#l-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["lluvia"] = tl;
+  </script>
+</template>

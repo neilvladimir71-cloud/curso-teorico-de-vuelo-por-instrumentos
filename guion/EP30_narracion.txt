@@ -1,0 +1,44 @@
+# Guion EP30 · Cap. 2 · El Centro (ARTCC)
+# FAA-H-8083-15B, Cap. 2, Air Route Traffic Control Center (ARTCC), pág. 2-7 + Fig. 2-11 a 2-13 (pág. 2-10)
+# (hasta "expect to hear the same controller on different frequencies"; Center Approach/Departure queda para EP31).
+# ACTUALIZACIONES (verificadas 2026-12-07):
+#   - A/FD -> Chart Supplement (frecuencias del Centro).
+#   - Automatización en ruta: ERAM sustituyó al sistema HOST en los 20 centros (operativo en 2014–2015;
+#     faa.gov / storyboard.faa.gov/detailedwebpages/eram.html).
+# Gráficos: mapa de EE. UU. con áreas de varios centros (esquemático) y un vuelo saliendo del TRACON hacia la ruta;
+#   Fig. 2-11 original (pantallas del Centro) y Fig. 2-12 original (barras "/" = ligera, "H" = moderada) con zoom
+#   y resaltado; tres tonos de azul (esquema); corte vertical con sector BAJO / sector ALTO; red de antenas RCAG
+#   remotas unidas al Centro; Fig. 2-13 original (listado de frecuencias del A/FD) con zoom + etiqueta ACTUALIZACIÓN
+#   Chart Supplement; si hay en referencias/, recuadro de frecuencias ARTCC en una carta IFR Enroute Low real.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Quién te vigila cuando ya saliste del espacio del tracon y vas en plena ruta? Episodio treinta: el centro de control de rutas aéreas.
+
+## artcc
+El centro de control de rutas aéreas, el a erre te ce ce, mantiene separados a los vuelos i efe erre en la estructura en ruta. Sus radares de largo alcance, los a erre ese erre, detectan y siguen la señal de tu transpondedor con la misma tecnología básica que el radar terminal. Hoy los centros trabajan con un sistema llamado eram, que reemplazó al anterior hacia el año dos mil quince.
+
+## lluvia
+¿Y la lluvia? Los radares antiguos del centro la mostraban con barras inclinadas para la precipitación ligera y con letras hache para la lluvia moderada. Como el controlador no podía ver niveles más altos, desconfía de cualquier zona marcada como moderada, porque adentro puede haber algo peor.
+
+## azul
+Las pantallas más nuevas muestran la lluvia en tres tonos de azul, y el controlador elige qué nivel quiere ver. Pero como el mal tiempo intenso puede tapar los bloques de datos de los aviones, no esperes que lo tenga siempre en pantalla.
+
+## sectores
+El espacio del centro se divide en sectores, igual que el terminal, y además casi todo se separa por altitud en sectores altos y sectores bajos. Cada sector tiene su propio equipo de controladores y varias frecuencias, porque el centro usa una red de antenas remotas de transmisión y recepción.
+
+## frecuencias
+¿Dónde encuentras esas frecuencias? El manual dice que al final del directorio de aeropuertos, que hoy se llama Chart Supplement, y también en las cartas en ruta.
+
+## estados
+El área de un solo centro cubre varios estados. Por eso, al volar desde una antena remota hacia otra, es normal escuchar al mismo controlador en frecuencias distintas.
+
+## repaso
+Recuerda: el centro te separa en ruta, la lluvia moderada en su pantalla puede esconder algo peor, y sus frecuencias están en el Chart Supplement y en las cartas en ruta.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el centro como control de aproximación y de salida.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

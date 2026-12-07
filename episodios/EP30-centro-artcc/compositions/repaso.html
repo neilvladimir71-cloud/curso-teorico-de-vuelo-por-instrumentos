@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--cyan); } #r-c1 .k-k { color: var(--cyan); }
+    #r-c2 { top: 928px; border-color: var(--red); } #r-c2 .k-k { color: var(--red); }
+    #r-c3 { top: 928px; border-color: var(--green); } #r-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">REPASO</div>
+      <div id="r-tit" class="k-tit">Recuerda</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g transform="translate(0 60)"><g id="r-a"><line x1="20" y1="120" x2="200" y2="80" stroke="var(--magenta)" stroke-width="4" />
+            <g id="r-av"><g transform="translate(110 100) rotate(-13) scale(1.3)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+            <text x="30" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">EN RUTA</text></g>
+          <g id="r-b"><ellipse cx="320" cy="110" rx="70" ry="50" fill="var(--ink-dim)" fill-opacity="0.3" />
+            <text x="290" y="124" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--amber)">H</text>
+            <text x="268" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">¿PEOR?</text></g>
+          <g id="r-c"><rect x="450" y="60" width="150" height="100" rx="6" fill="none" stroke="var(--chart-blue)" stroke-width="3" stroke-dasharray="4 3" />
+            <text x="525" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--class-d)">CENTER</text>
+            <text x="525" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">132.15</text>
+            <text x="440" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">FRECUENCIAS</text></g></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">EN RUTA</span>El Centro te <b>separa</b>.</div>
+      <div id="r-c2" class="k-card"><span class="k-k">H = MODERADA</span>Puede esconder <b>algo peor</b>.</div>
+      <div id="r-c3" class="k-card"><span class="k-k">FRECUENCIAS</span><b>Chart Supplement</b> y cartas en ruta.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "sep": "separa-0.1", "llu": "lluvia-0.1", "fre": "frecuencias-0.1"};
+    const T = {"ini": 0.0, "sep": 1.435, "llu": 2.712, "fre": 6.208, "dur": 10.67, "fin": 10.34};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#r-a", "#r-b", "#r-c"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#r-c1", { opacity: 0, duration: 0.25 }, T.llu - 0.3);
+    tl.fromTo("#r-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.llu);
+    tl.to("#r-c2", { opacity: 0, duration: 0.25 }, T.fre - 0.3);
+    tl.fromTo("#r-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.fre);
+    tl.to("#r-a", { opacity: 1, duration: 0.35 }, T.sep);
+    tl.to("#r-b", { opacity: 1, duration: 0.35 }, T.llu);
+    tl.to("#r-c", { opacity: 1, duration: 0.35 }, T.fre);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

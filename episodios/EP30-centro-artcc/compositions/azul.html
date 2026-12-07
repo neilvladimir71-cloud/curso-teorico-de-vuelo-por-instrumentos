@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #z-wrap { position: absolute; inset: 0; }
+    #z-p1 { top: 568px; height: 340px; }
+    #z-c1 { top: 928px; border-color: var(--cyan); } #z-c1 .k-k { color: var(--cyan); }
+    #z-c2 { top: 928px; border-color: var(--green); } #z-c2 .k-k { color: var(--green); }
+    #z-c3 { top: 928px; border-color: var(--red); } #z-c3 .k-k { color: var(--red); }
+    #z-c4 { top: 928px; border-color: var(--amber); } #z-c4 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="azul" data-width="1080" data-height="1920">
+    <div id="z-wrap">
+      <div id="z-chip" class="k-chip">PANTALLA NUEVA</div>
+      <div id="z-tit" class="k-tit">Tres tonos de azul</div>
+      <div id="z-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#05080b" />
+          <rect x="10" y="10" width="620" height="320" fill="none" stroke="var(--panel-edge)" stroke-width="3" />
+          <g id="z-dat"><rect x="404" y="146" width="14" height="14" fill="none" stroke="var(--green)" stroke-width="3" />
+            <line x1="418" y1="146" x2="440" y2="124" stroke="var(--green)" stroke-width="2" />
+            <text x="444" y="104" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">AAL12</text>
+            <text x="444" y="134" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">350 45</text></g>
+          <g id="z-wx">
+            <g id="z-b1"><ellipse cx="190" cy="170" rx="150" ry="110" fill="var(--class-d)" fill-opacity="0.35" /></g>
+            <g id="z-b2"><ellipse cx="200" cy="170" rx="100" ry="72" fill="var(--sky)" fill-opacity="0.75" /></g>
+            <g id="z-b3"><ellipse cx="210" cy="168" rx="52" ry="38" fill="var(--chart-blue)" /></g>
+            <g id="z-big"><ellipse cx="440" cy="130" rx="110" ry="70" fill="var(--chart-blue)" fill-opacity="0.95" /></g></g>
+          <g id="z-sel"><rect x="24" y="270" width="250" height="48" rx="8" fill="var(--panel)" stroke="var(--green)" stroke-width="3" />
+            <text x="40" y="304" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">WX · NIVEL</text></g>
+          <g id="z-off"><rect x="400" y="250" width="214" height="60" rx="8" fill="var(--amber)" fill-opacity="0.15" stroke="var(--amber)" stroke-width="3" />
+            <text x="507" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">WX OFF</text></g>
+        </svg>
+      </div>
+      <div id="z-c1" class="k-card"><span class="k-k">3 TONOS DE AZUL</span>Así muestran la lluvia las <b>pantallas nuevas</b>.</div>
+      <div id="z-c2" class="k-card"><span class="k-k">EL CONTROLADOR ELIGE</span>Qué <b>nivel</b> quiere ver.</div>
+      <div id="z-c3" class="k-card"><span class="k-k">TAPA LOS DATOS</span>Oculta los <b>bloques de datos</b>.</div>
+      <div id="z-c4" class="k-card"><span class="k-k">NO SIEMPRE EN PANTALLA</span>No esperes ver la lluvia <b>todo el tiempo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "pantallas-0.1", "tres": "tres-0.1", "azu": "azul-0.1", "eli": "elige-0.1", "tap": "tapar-0.1", "esp": "esperes-0.1", "pan": "pantalla-0.1"};
+    const T = {"ini": 0.137, "tres": 2.342, "azu": 3.052, "eli": 4.561, "tap": 8.896, "esp": 11.476, "pan": 13.049, "dur": 14.62, "fin": 14.29};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#z-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#z-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#z-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#z-b1", "#z-b2", "#z-b3", "#z-big", "#z-sel", "#z-off"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#z-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tres);
+    tl.to("#z-c1", { opacity: 0, duration: 0.25 }, T.eli - 0.3);
+    tl.fromTo("#z-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.eli);
+    tl.to("#z-c2", { opacity: 0, duration: 0.25 }, T.tap - 0.3);
+    tl.fromTo("#z-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tap);
+    tl.to("#z-c3", { opacity: 0, duration: 0.25 }, T.esp - 0.3);
+    tl.fromTo("#z-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.esp);
+    tl.to("#z-b1", { opacity: 1, duration: 0.35 }, T.tres);
+    tl.to("#z-b2", { opacity: 1, duration: 0.35 }, T.tres+0.3);
+    tl.to("#z-b3", { opacity: 1, duration: 0.35 }, T.tres+0.6);
+    tl.to("#z-sel", { opacity: 1, duration: 0.35 }, T.eli);
+    tl.to("#z-b3", { opacity: 0, duration: 0.3 }, T.eli+0.4);
+    tl.to("#z-b2", { opacity: 0, duration: 0.3 }, T.eli+0.8);
+    tl.to("#z-b2", { opacity: 1, duration: 0.35 }, T.eli+1.4);
+    tl.to("#z-b3", { opacity: 1, duration: 0.35 }, T.eli+1.8);
+    tl.to("#z-big", { opacity: 1, duration: 0.35 }, T.tap);
+    tl.to("#z-wx", { opacity: 0, duration: 0.3 }, T.esp);
+    tl.to("#z-off", { opacity: 1, duration: 0.35 }, T.esp);
+    tl.to("#z-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["azul"] = tl;
+  </script>
+</template>
