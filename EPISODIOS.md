@@ -1,6 +1,8 @@
 # Índice de episodios (aprobado) — Introducción y Capítulo 1
 
 Fuente: FAA-H-8083-15B *Instrument Flying Handbook*. Orden idéntico al índice del manual.
+Alcance de esta serie (Básicos): **Cap. 1 a Cap. 8**. Desde el Cap. 9 (Navigation Systems) empieza la serie
+Vuelo por Instrumentos Avanzados (decisión del 2026-12-06, ver CLAUDE.md §0).
 Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
 
 | EP | Sección del manual (pág.) | Contenido clave | Gráfico |

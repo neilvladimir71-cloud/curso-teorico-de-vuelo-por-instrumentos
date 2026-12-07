@@ -7,6 +7,17 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
 > Reglas técnicas de HyperFrames (contrato de render, CLI, lint): ver [AGENTS.md](AGENTS.md)
 > y cargar siempre el skill `/hyperframes` antes de crear o editar composiciones.
 
+## 0. Alcance: Básicos vs. Avanzados (decidido por el usuario el 2026-12-06)
+
+- **Vuelo por Instrumentos Básicos** (esta serie, este repo): **Cap. 1 a Cap. 8** del manual — sistema del
+  espacio aéreo, ATC, factores humanos, aerodinámica, instrumentos de vuelo y vuelo por actitud / maniobras
+  básicas de avión (Cap. 6–7) y helicóptero (Cap. 8). La serie termina al cerrar el Cap. 8.
+- **Vuelo por Instrumentos Avanzados** (otra serie, carpeta `../instrumentos-avanzados`): **desde el Cap. 9**
+  (Navigation Systems: VOR/NDB/DME/GPS/ILS, interceptación de radiales, arcos), Cap. 10 (IFR Flight: salidas,
+  esperas, aproximaciones) y Cap. 11 (emergencias) + apéndices. Sus temas prácticos siguen la regla 4D
+  (explicación dibujada sobre carta FAA original).
+- No se adelantan temas del Cap. 9+ en Básicos salvo como anuncio de los "3 temas avanzados".
+
 ## 1. Orden y fidelidad al manual
 
 - Seguir **el orden exacto** de capítulos y subtemas del índice del manual. Un episodio = un
@@ -44,7 +55,8 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   **No se menciona Hotmart** ni ninguna otra plataforma de venta, ni en el video ni en el `.txt`.
   Durante ese bloque no se muestran subtítulos (el texto ya está en pantalla).
   En el **episodio inicial de cada capítulo nuevo**, antes del llamado, se enumeran brevemente
-  **3 temas avanzados** de ese capítulo que formarán parte del programa completo.
+  **3 temas avanzados** de ese capítulo que formarán parte del programa completo (en los Cap. 3–8:
+  temas de la serie Avanzados que se apoyan en ese capítulo, p. ej. Cap. 5 → el HSI para interceptar radiales).
 - **Zona segura**: todo texto e información clave dentro de y 288–1248 px, x 120–888 px
   (x ≤ 780 px por debajo de y 840 por el riel de botones de TikTok). Fuera de ella solo
   textura/decoración. `npx hyperframes check` lo valida (`outside_safe_zone`).
