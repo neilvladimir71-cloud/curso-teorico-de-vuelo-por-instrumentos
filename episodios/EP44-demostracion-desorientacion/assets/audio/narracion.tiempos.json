@@ -1,0 +1,2421 @@
+{
+ "duracion": 157.824,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 9.572,
+   "texto": "¿Te atreverías a volar con los ojos cerrados para comprobar que tu cuerpo te engaña? Episodio cuarenta y cuatro: la demostración de la desorientación espacial."
+  },
+  {
+   "id": "objetivos",
+   "inicio": 10.462,
+   "fin": 39.435,
+   "texto": "Hay maniobras controladas que un instructor puede hacer en vuelo para que vivas la desorientación. Tienen cuatro objetivos: entender lo vulnerable que es el cuerpo humano, comprobar que las sensaciones del cuerpo suelen ser falsas, reducir la desorientación al entender cómo se relacionan el movimiento de la aeronave y los movimientos de la cabeza, y ganar confianza en los instrumentos. Y si no sientes nada, también sirve, porque demuestra que no puedes detectar el alabeo."
+  },
+  {
+   "id": "seguridad",
+   "inicio": 40.325,
+   "fin": 45.756,
+   "texto": "Eso sí, nunca se hacen a baja altitud ni sin un instructor o un piloto de seguridad a bordo."
+  },
+  {
+   "id": "acelerar",
+   "inicio": 46.646,
+   "fin": 57.714,
+   "texto": "Primera maniobra: con tus ojos cerrados, el instructor vuela recto y nivelado a velocidad de aproximación y luego acelera sin cambiar la actitud. Sientes que estás ascendiendo."
+  },
+  {
+   "id": "viraje",
+   "inicio": 58.604,
+   "fin": 87.694,
+   "texto": "Segunda: con los ojos cerrados, el instructor entra despacio en un viraje coordinado de unos cincuenta grados de alabeo, cerca de uno coma cinco G, durante noventa grados de giro. Otra vez sientes que asciendes. Al notarlo abres los ojos y descubres que un viraje suave y coordinado se siente igual que un ascenso. Tercera: se repite, pero mantienes los ojos cerrados hasta la mitad de la salida del viraje, y ahora sientes que vas en picada."
+  },
+  {
+   "id": "derrape",
+   "inicio": 88.584,
+   "fin": 95.924,
+   "texto": "Cuarta: con las alas niveladas, un derrape suave hacia la izquierda te hace sentir inclinado hacia la derecha, y al revés."
+  },
+  {
+   "id": "inversion",
+   "inicio": 96.814,
+   "fin": 107.392,
+   "texto": "Quinta: el instructor alabea con firmeza hasta unos cuarenta y cinco grados y sientes un giro fuerte hacia el lado contrario. Al abrir los ojos ves que estás inclinado."
+  },
+  {
+   "id": "vertical",
+   "inicio": 108.282,
+   "fin": 123.646,
+   "texto": "Sexta, la más intensa: mientras el instructor alabea hacia treinta o cuarenta grados, inclinas la cabeza hacia adelante, miras a un lado y la vuelves a enderezar justo cuando el alabeo se detiene. Sientes que caes hacia el lado del alabeo."
+  },
+  {
+   "id": "alumno",
+   "inicio": 124.536,
+   "fin": 133.772,
+   "texto": "También puedes volar tú: con los ojos cerrados y la cabeza inclinada sigues las órdenes del instructor, hasta que te desorientas y te dice que mires y recuperes."
+  },
+  {
+   "id": "repaso",
+   "inicio": 134.662,
+   "fin": 140.286,
+   "texto": "Recuerda: estas maniobras no buscan asustarte, buscan que confíes en tus instrumentos."
+  },
+  {
+   "id": "cierre",
+   "inicio": 141.176,
+   "fin": 150.709,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: cómo enfrentar la desorientación espacial."
+  },
+  {
+   "id": "cta",
+   "inicio": 151.6,
+   "fin": 156.966,
+   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Te",
+   "inicio": 0.102,
+   "fin": 0.205,
+   "escena": "gancho"
+  },
+  {
+   "texto": "atreverías",
+   "inicio": 0.218,
+   "fin": 0.85,
+   "escena": "gancho"
+  },
+  {
+   "texto": "a",
+   "inicio": 0.863,
+   "fin": 0.901,
+   "escena": "gancho"
+  },
+  {
+   "texto": "volar",
+   "inicio": 0.914,
+   "fin": 1.263,
+   "escena": "gancho"
+  },
+  {
+   "texto": "con",
+   "inicio": 1.276,
+   "fin": 1.43,
+   "escena": "gancho"
+  },
+  {
+   "texto": "los",
+   "inicio": 1.443,
+   "fin": 1.624,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 1.637,
+   "fin": 1.895,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cerrados",
+   "inicio": 1.908,
+   "fin": 2.398,
+   "escena": "gancho"
+  },
+  {
+   "texto": "para",
+   "inicio": 2.411,
+   "fin": 2.617,
+   "escena": "gancho"
+  },
+  {
+   "texto": "comprobar",
+   "inicio": 2.63,
+   "fin": 3.185,
+   "escena": "gancho"
+  },
+  {
+   "texto": "que",
+   "inicio": 3.198,
+   "fin": 3.339,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tu",
+   "inicio": 3.352,
+   "fin": 3.481,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 3.494,
+   "fin": 3.855,
+   "escena": "gancho"
+  },
+  {
+   "texto": "te",
+   "inicio": 3.868,
+   "fin": 3.959,
+   "escena": "gancho"
+  },
+  {
+   "texto": "engaña",
+   "inicio": 3.972,
+   "fin": 4.475,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 5.366,
+   "fin": 5.986,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuarenta",
+   "inicio": 5.998,
+   "fin": 6.373,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 6.385,
+   "fin": 6.424,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 6.437,
+   "fin": 6.85,
+   "escena": "gancho"
+  },
+  {
+   "texto": "la",
+   "inicio": 7.172,
+   "fin": 7.237,
+   "escena": "gancho"
+  },
+  {
+   "texto": "demostración",
+   "inicio": 7.25,
+   "fin": 7.933,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 7.946,
+   "fin": 8.05,
+   "escena": "gancho"
+  },
+  {
+   "texto": "la",
+   "inicio": 8.062,
+   "fin": 8.14,
+   "escena": "gancho"
+  },
+  {
+   "texto": "desorientación",
+   "inicio": 8.153,
+   "fin": 8.953,
+   "escena": "gancho"
+  },
+  {
+   "texto": "espacial",
+   "inicio": 8.965,
+   "fin": 9.572,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Hay",
+   "inicio": 10.462,
+   "fin": 10.642,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "maniobras",
+   "inicio": 10.655,
+   "fin": 11.146,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "controladas",
+   "inicio": 11.158,
+   "fin": 11.829,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "que",
+   "inicio": 11.842,
+   "fin": 11.971,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "un",
+   "inicio": 11.984,
+   "fin": 12.113,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "instructor",
+   "inicio": 12.126,
+   "fin": 12.719,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "puede",
+   "inicio": 12.732,
+   "fin": 12.977,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "hacer",
+   "inicio": 12.99,
+   "fin": 13.248,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "en",
+   "inicio": 13.261,
+   "fin": 13.377,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 13.39,
+   "fin": 13.7,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "para",
+   "inicio": 13.713,
+   "fin": 13.958,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "que",
+   "inicio": 13.971,
+   "fin": 14.112,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "vivas",
+   "inicio": 14.125,
+   "fin": 14.499,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "la",
+   "inicio": 14.512,
+   "fin": 14.577,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "desorientación",
+   "inicio": 14.59,
+   "fin": 15.544,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "Tienen",
+   "inicio": 16.434,
+   "fin": 16.783,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 16.796,
+   "fin": 17.105,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "objetivos",
+   "inicio": 17.118,
+   "fin": 17.815,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "entender",
+   "inicio": 18.073,
+   "fin": 18.627,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "lo",
+   "inicio": 18.64,
+   "fin": 18.731,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "vulnerable",
+   "inicio": 18.744,
+   "fin": 19.363,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "que",
+   "inicio": 19.376,
+   "fin": 19.556,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "es",
+   "inicio": 19.569,
+   "fin": 19.724,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "el",
+   "inicio": 19.737,
+   "fin": 19.853,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 19.866,
+   "fin": 20.201,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "humano",
+   "inicio": 20.214,
+   "fin": 20.679,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "comprobar",
+   "inicio": 20.962,
+   "fin": 21.504,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "que",
+   "inicio": 21.517,
+   "fin": 21.646,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "las",
+   "inicio": 21.659,
+   "fin": 21.775,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "sensaciones",
+   "inicio": 21.788,
+   "fin": 22.446,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "del",
+   "inicio": 22.459,
+   "fin": 22.588,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 22.601,
+   "fin": 22.962,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "suelen",
+   "inicio": 22.975,
+   "fin": 23.349,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "ser",
+   "inicio": 23.362,
+   "fin": 23.581,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "falsas",
+   "inicio": 23.594,
+   "fin": 24.149,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "reducir",
+   "inicio": 24.381,
+   "fin": 24.923,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "la",
+   "inicio": 24.936,
+   "fin": 25.013,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "desorientación",
+   "inicio": 25.026,
+   "fin": 25.864,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "al",
+   "inicio": 25.877,
+   "fin": 25.993,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "entender",
+   "inicio": 26.006,
+   "fin": 26.522,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 26.535,
+   "fin": 26.767,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "se",
+   "inicio": 26.78,
+   "fin": 26.922,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "relacionan",
+   "inicio": 26.935,
+   "fin": 27.58,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "el",
+   "inicio": 27.593,
+   "fin": 27.709,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "movimiento",
+   "inicio": 27.722,
+   "fin": 28.315,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "de",
+   "inicio": 28.328,
+   "fin": 28.444,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "la",
+   "inicio": 28.457,
+   "fin": 28.56,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "aeronave",
+   "inicio": 28.573,
+   "fin": 29.154,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "y",
+   "inicio": 29.167,
+   "fin": 29.257,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "los",
+   "inicio": 29.27,
+   "fin": 29.476,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "movimientos",
+   "inicio": 29.489,
+   "fin": 30.095,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "de",
+   "inicio": 30.108,
+   "fin": 30.186,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "la",
+   "inicio": 30.199,
+   "fin": 30.302,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "cabeza",
+   "inicio": 30.315,
+   "fin": 30.831,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "y",
+   "inicio": 31.115,
+   "fin": 31.205,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "ganar",
+   "inicio": 31.218,
+   "fin": 31.566,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "confianza",
+   "inicio": 31.579,
+   "fin": 32.147,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "en",
+   "inicio": 32.159,
+   "fin": 32.211,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "los",
+   "inicio": 32.224,
+   "fin": 32.379,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 32.392,
+   "fin": 33.256,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "Y",
+   "inicio": 34.146,
+   "fin": 34.275,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "si",
+   "inicio": 34.288,
+   "fin": 34.456,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "no",
+   "inicio": 34.469,
+   "fin": 34.61,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 34.623,
+   "fin": 35.062,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "nada",
+   "inicio": 35.075,
+   "fin": 35.41,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "también",
+   "inicio": 35.681,
+   "fin": 36.094,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "sirve",
+   "inicio": 36.107,
+   "fin": 36.52,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "porque",
+   "inicio": 36.791,
+   "fin": 37.074,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "demuestra",
+   "inicio": 37.087,
+   "fin": 37.59,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "que",
+   "inicio": 37.603,
+   "fin": 37.745,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "no",
+   "inicio": 37.758,
+   "fin": 37.939,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 37.952,
+   "fin": 38.287,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "detectar",
+   "inicio": 38.3,
+   "fin": 38.79,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "el",
+   "inicio": 38.803,
+   "fin": 38.919,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "alabeo",
+   "inicio": 38.932,
+   "fin": 39.435,
+   "escena": "objetivos"
+  },
+  {
+   "texto": "Eso",
+   "inicio": 40.325,
+   "fin": 40.622,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "sí",
+   "inicio": 40.635,
+   "fin": 40.867,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "nunca",
+   "inicio": 41.202,
+   "fin": 41.525,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "se",
+   "inicio": 41.538,
+   "fin": 41.718,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "hacen",
+   "inicio": 41.731,
+   "fin": 42.002,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "a",
+   "inicio": 42.015,
+   "fin": 42.054,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "baja",
+   "inicio": 42.067,
+   "fin": 42.337,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 42.35,
+   "fin": 42.828,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "ni",
+   "inicio": 42.841,
+   "fin": 42.97,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "sin",
+   "inicio": 42.982,
+   "fin": 43.202,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "un",
+   "inicio": 43.215,
+   "fin": 43.318,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "instructor",
+   "inicio": 43.331,
+   "fin": 43.898,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "o",
+   "inicio": 43.911,
+   "fin": 43.95,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "un",
+   "inicio": 43.963,
+   "fin": 44.105,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "piloto",
+   "inicio": 44.118,
+   "fin": 44.543,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "de",
+   "inicio": 44.556,
+   "fin": 44.659,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "seguridad",
+   "inicio": 44.672,
+   "fin": 45.266,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "a",
+   "inicio": 45.279,
+   "fin": 45.304,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "bordo",
+   "inicio": 45.317,
+   "fin": 45.756,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "Primera",
+   "inicio": 46.646,
+   "fin": 47.02,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "maniobra",
+   "inicio": 47.033,
+   "fin": 47.575,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "con",
+   "inicio": 47.82,
+   "fin": 48.013,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "tus",
+   "inicio": 48.026,
+   "fin": 48.233,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 48.246,
+   "fin": 48.504,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "cerrados",
+   "inicio": 48.517,
+   "fin": 49.071,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "el",
+   "inicio": 49.355,
+   "fin": 49.51,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "instructor",
+   "inicio": 49.523,
+   "fin": 50.103,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 50.116,
+   "fin": 50.374,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "recto",
+   "inicio": 50.387,
+   "fin": 50.735,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "y",
+   "inicio": 50.748,
+   "fin": 50.787,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "nivelado",
+   "inicio": 50.8,
+   "fin": 51.29,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "a",
+   "inicio": 51.303,
+   "fin": 51.316,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 51.329,
+   "fin": 51.896,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "de",
+   "inicio": 51.909,
+   "fin": 51.974,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "aproximación",
+   "inicio": 51.987,
+   "fin": 52.709,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "y",
+   "inicio": 52.722,
+   "fin": 52.773,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "luego",
+   "inicio": 52.786,
+   "fin": 53.109,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "acelera",
+   "inicio": 53.122,
+   "fin": 53.612,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "sin",
+   "inicio": 53.625,
+   "fin": 53.87,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 53.883,
+   "fin": 54.347,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "la",
+   "inicio": 54.36,
+   "fin": 54.438,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 54.45,
+   "fin": 55.044,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "Sientes",
+   "inicio": 55.947,
+   "fin": 56.502,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "que",
+   "inicio": 56.514,
+   "fin": 56.631,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "estás",
+   "inicio": 56.643,
+   "fin": 57.005,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "ascendiendo",
+   "inicio": 57.018,
+   "fin": 57.714,
+   "escena": "acelerar"
+  },
+  {
+   "texto": "Segunda",
+   "inicio": 58.604,
+   "fin": 59.236,
+   "escena": "viraje"
+  },
+  {
+   "texto": "con",
+   "inicio": 59.469,
+   "fin": 59.636,
+   "escena": "viraje"
+  },
+  {
+   "texto": "los",
+   "inicio": 59.649,
+   "fin": 59.83,
+   "escena": "viraje"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 59.843,
+   "fin": 60.088,
+   "escena": "viraje"
+  },
+  {
+   "texto": "cerrados",
+   "inicio": 60.101,
+   "fin": 60.655,
+   "escena": "viraje"
+  },
+  {
+   "texto": "el",
+   "inicio": 60.939,
+   "fin": 61.094,
+   "escena": "viraje"
+  },
+  {
+   "texto": "instructor",
+   "inicio": 61.107,
+   "fin": 61.661,
+   "escena": "viraje"
+  },
+  {
+   "texto": "entra",
+   "inicio": 61.674,
+   "fin": 61.881,
+   "escena": "viraje"
+  },
+  {
+   "texto": "despacio",
+   "inicio": 61.894,
+   "fin": 62.423,
+   "escena": "viraje"
+  },
+  {
+   "texto": "en",
+   "inicio": 62.435,
+   "fin": 62.513,
+   "escena": "viraje"
+  },
+  {
+   "texto": "un",
+   "inicio": 62.526,
+   "fin": 62.629,
+   "escena": "viraje"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 62.642,
+   "fin": 63.055,
+   "escena": "viraje"
+  },
+  {
+   "texto": "coordinado",
+   "inicio": 63.068,
+   "fin": 63.674,
+   "escena": "viraje"
+  },
+  {
+   "texto": "de",
+   "inicio": 63.687,
+   "fin": 63.79,
+   "escena": "viraje"
+  },
+  {
+   "texto": "unos",
+   "inicio": 63.803,
+   "fin": 64.061,
+   "escena": "viraje"
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 64.074,
+   "fin": 64.551,
+   "escena": "viraje"
+  },
+  {
+   "texto": "grados",
+   "inicio": 64.564,
+   "fin": 64.951,
+   "escena": "viraje"
+  },
+  {
+   "texto": "de",
+   "inicio": 64.964,
+   "fin": 65.041,
+   "escena": "viraje"
+  },
+  {
+   "texto": "alabeo",
+   "inicio": 65.054,
+   "fin": 65.506,
+   "escena": "viraje"
+  },
+  {
+   "texto": "cerca",
+   "inicio": 65.828,
+   "fin": 66.176,
+   "escena": "viraje"
+  },
+  {
+   "texto": "de",
+   "inicio": 66.189,
+   "fin": 66.318,
+   "escena": "viraje"
+  },
+  {
+   "texto": "uno",
+   "inicio": 66.331,
+   "fin": 66.602,
+   "escena": "viraje"
+  },
+  {
+   "texto": "coma",
+   "inicio": 66.615,
+   "fin": 66.86,
+   "escena": "viraje"
+  },
+  {
+   "texto": "cinco",
+   "inicio": 66.873,
+   "fin": 67.273,
+   "escena": "viraje"
+  },
+  {
+   "texto": "G",
+   "inicio": 67.286,
+   "fin": 67.518,
+   "escena": "viraje"
+  },
+  {
+   "texto": "durante",
+   "inicio": 67.815,
+   "fin": 68.176,
+   "escena": "viraje"
+  },
+  {
+   "texto": "noventa",
+   "inicio": 68.189,
+   "fin": 68.64,
+   "escena": "viraje"
+  },
+  {
+   "texto": "grados",
+   "inicio": 68.653,
+   "fin": 69.04,
+   "escena": "viraje"
+  },
+  {
+   "texto": "de",
+   "inicio": 69.053,
+   "fin": 69.131,
+   "escena": "viraje"
+  },
+  {
+   "texto": "giro",
+   "inicio": 69.143,
+   "fin": 69.556,
+   "escena": "viraje"
+  },
+  {
+   "texto": "Otra",
+   "inicio": 70.446,
+   "fin": 70.73,
+   "escena": "viraje"
+  },
+  {
+   "texto": "vez",
+   "inicio": 70.743,
+   "fin": 70.937,
+   "escena": "viraje"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 70.949,
+   "fin": 71.388,
+   "escena": "viraje"
+  },
+  {
+   "texto": "que",
+   "inicio": 71.401,
+   "fin": 71.504,
+   "escena": "viraje"
+  },
+  {
+   "texto": "asciendes",
+   "inicio": 71.517,
+   "fin": 72.188,
+   "escena": "viraje"
+  },
+  {
+   "texto": "Al",
+   "inicio": 73.078,
+   "fin": 73.284,
+   "escena": "viraje"
+  },
+  {
+   "texto": "notarlo",
+   "inicio": 73.297,
+   "fin": 73.8,
+   "escena": "viraje"
+  },
+  {
+   "texto": "abres",
+   "inicio": 73.813,
+   "fin": 74.123,
+   "escena": "viraje"
+  },
+  {
+   "texto": "los",
+   "inicio": 74.136,
+   "fin": 74.303,
+   "escena": "viraje"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 74.316,
+   "fin": 74.639,
+   "escena": "viraje"
+  },
+  {
+   "texto": "y",
+   "inicio": 74.652,
+   "fin": 74.703,
+   "escena": "viraje"
+  },
+  {
+   "texto": "descubres",
+   "inicio": 74.716,
+   "fin": 75.297,
+   "escena": "viraje"
+  },
+  {
+   "texto": "que",
+   "inicio": 75.31,
+   "fin": 75.439,
+   "escena": "viraje"
+  },
+  {
+   "texto": "un",
+   "inicio": 75.451,
+   "fin": 75.581,
+   "escena": "viraje"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 75.593,
+   "fin": 75.993,
+   "escena": "viraje"
+  },
+  {
+   "texto": "suave",
+   "inicio": 76.006,
+   "fin": 76.354,
+   "escena": "viraje"
+  },
+  {
+   "texto": "y",
+   "inicio": 76.367,
+   "fin": 76.458,
+   "escena": "viraje"
+  },
+  {
+   "texto": "coordinado",
+   "inicio": 76.471,
+   "fin": 77.077,
+   "escena": "viraje"
+  },
+  {
+   "texto": "se",
+   "inicio": 77.09,
+   "fin": 77.245,
+   "escena": "viraje"
+  },
+  {
+   "texto": "siente",
+   "inicio": 77.257,
+   "fin": 77.644,
+   "escena": "viraje"
+  },
+  {
+   "texto": "igual",
+   "inicio": 77.657,
+   "fin": 78.006,
+   "escena": "viraje"
+  },
+  {
+   "texto": "que",
+   "inicio": 78.019,
+   "fin": 78.16,
+   "escena": "viraje"
+  },
+  {
+   "texto": "un",
+   "inicio": 78.173,
+   "fin": 78.341,
+   "escena": "viraje"
+  },
+  {
+   "texto": "ascenso",
+   "inicio": 78.354,
+   "fin": 78.896,
+   "escena": "viraje"
+  },
+  {
+   "texto": "Tercera",
+   "inicio": 79.786,
+   "fin": 80.353,
+   "escena": "viraje"
+  },
+  {
+   "texto": "se",
+   "inicio": 80.65,
+   "fin": 80.792,
+   "escena": "viraje"
+  },
+  {
+   "texto": "repite",
+   "inicio": 80.805,
+   "fin": 81.321,
+   "escena": "viraje"
+  },
+  {
+   "texto": "pero",
+   "inicio": 81.631,
+   "fin": 81.837,
+   "escena": "viraje"
+  },
+  {
+   "texto": "mantienes",
+   "inicio": 81.85,
+   "fin": 82.417,
+   "escena": "viraje"
+  },
+  {
+   "texto": "los",
+   "inicio": 82.43,
+   "fin": 82.611,
+   "escena": "viraje"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 82.624,
+   "fin": 82.869,
+   "escena": "viraje"
+  },
+  {
+   "texto": "cerrados",
+   "inicio": 82.882,
+   "fin": 83.372,
+   "escena": "viraje"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 83.385,
+   "fin": 83.617,
+   "escena": "viraje"
+  },
+  {
+   "texto": "la",
+   "inicio": 83.63,
+   "fin": 83.72,
+   "escena": "viraje"
+  },
+  {
+   "texto": "mitad",
+   "inicio": 83.733,
+   "fin": 84.043,
+   "escena": "viraje"
+  },
+  {
+   "texto": "de",
+   "inicio": 84.056,
+   "fin": 84.146,
+   "escena": "viraje"
+  },
+  {
+   "texto": "la",
+   "inicio": 84.159,
+   "fin": 84.249,
+   "escena": "viraje"
+  },
+  {
+   "texto": "salida",
+   "inicio": 84.262,
+   "fin": 84.662,
+   "escena": "viraje"
+  },
+  {
+   "texto": "del",
+   "inicio": 84.675,
+   "fin": 84.855,
+   "escena": "viraje"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 84.868,
+   "fin": 85.359,
+   "escena": "viraje"
+  },
+  {
+   "texto": "y",
+   "inicio": 85.642,
+   "fin": 85.758,
+   "escena": "viraje"
+  },
+  {
+   "texto": "ahora",
+   "inicio": 85.771,
+   "fin": 86.094,
+   "escena": "viraje"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 86.107,
+   "fin": 86.597,
+   "escena": "viraje"
+  },
+  {
+   "texto": "que",
+   "inicio": 86.61,
+   "fin": 86.752,
+   "escena": "viraje"
+  },
+  {
+   "texto": "vas",
+   "inicio": 86.765,
+   "fin": 87.023,
+   "escena": "viraje"
+  },
+  {
+   "texto": "en",
+   "inicio": 87.036,
+   "fin": 87.152,
+   "escena": "viraje"
+  },
+  {
+   "texto": "picada",
+   "inicio": 87.165,
+   "fin": 87.694,
+   "escena": "viraje"
+  },
+  {
+   "texto": "Cuarta",
+   "inicio": 88.584,
+   "fin": 89.048,
+   "escena": "derrape"
+  },
+  {
+   "texto": "con",
+   "inicio": 89.306,
+   "fin": 89.474,
+   "escena": "derrape"
+  },
+  {
+   "texto": "las",
+   "inicio": 89.487,
+   "fin": 89.654,
+   "escena": "derrape"
+  },
+  {
+   "texto": "alas",
+   "inicio": 89.667,
+   "fin": 89.938,
+   "escena": "derrape"
+  },
+  {
+   "texto": "niveladas",
+   "inicio": 89.951,
+   "fin": 90.557,
+   "escena": "derrape"
+  },
+  {
+   "texto": "un",
+   "inicio": 90.906,
+   "fin": 90.983,
+   "escena": "derrape"
+  },
+  {
+   "texto": "derrape",
+   "inicio": 90.996,
+   "fin": 91.396,
+   "escena": "derrape"
+  },
+  {
+   "texto": "suave",
+   "inicio": 91.409,
+   "fin": 91.731,
+   "escena": "derrape"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 91.744,
+   "fin": 91.963,
+   "escena": "derrape"
+  },
+  {
+   "texto": "la",
+   "inicio": 91.976,
+   "fin": 92.067,
+   "escena": "derrape"
+  },
+  {
+   "texto": "izquierda",
+   "inicio": 92.079,
+   "fin": 92.608,
+   "escena": "derrape"
+  },
+  {
+   "texto": "te",
+   "inicio": 92.621,
+   "fin": 92.789,
+   "escena": "derrape"
+  },
+  {
+   "texto": "hace",
+   "inicio": 92.802,
+   "fin": 93.021,
+   "escena": "derrape"
+  },
+  {
+   "texto": "sentir",
+   "inicio": 93.034,
+   "fin": 93.46,
+   "escena": "derrape"
+  },
+  {
+   "texto": "inclinado",
+   "inicio": 93.473,
+   "fin": 94.027,
+   "escena": "derrape"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 94.04,
+   "fin": 94.272,
+   "escena": "derrape"
+  },
+  {
+   "texto": "la",
+   "inicio": 94.285,
+   "fin": 94.363,
+   "escena": "derrape"
+  },
+  {
+   "texto": "derecha",
+   "inicio": 94.376,
+   "fin": 94.879,
+   "escena": "derrape"
+  },
+  {
+   "texto": "y",
+   "inicio": 95.137,
+   "fin": 95.24,
+   "escena": "derrape"
+  },
+  {
+   "texto": "al",
+   "inicio": 95.253,
+   "fin": 95.369,
+   "escena": "derrape"
+  },
+  {
+   "texto": "revés",
+   "inicio": 95.382,
+   "fin": 95.924,
+   "escena": "derrape"
+  },
+  {
+   "texto": "Quinta",
+   "inicio": 96.814,
+   "fin": 97.252,
+   "escena": "inversion"
+  },
+  {
+   "texto": "el",
+   "inicio": 97.523,
+   "fin": 97.691,
+   "escena": "inversion"
+  },
+  {
+   "texto": "instructor",
+   "inicio": 97.704,
+   "fin": 98.259,
+   "escena": "inversion"
+  },
+  {
+   "texto": "alabea",
+   "inicio": 98.271,
+   "fin": 98.658,
+   "escena": "inversion"
+  },
+  {
+   "texto": "con",
+   "inicio": 98.671,
+   "fin": 98.865,
+   "escena": "inversion"
+  },
+  {
+   "texto": "firmeza",
+   "inicio": 98.878,
+   "fin": 99.432,
+   "escena": "inversion"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 99.445,
+   "fin": 99.69,
+   "escena": "inversion"
+  },
+  {
+   "texto": "unos",
+   "inicio": 99.703,
+   "fin": 100.0,
+   "escena": "inversion"
+  },
+  {
+   "texto": "cuarenta",
+   "inicio": 100.013,
+   "fin": 100.361,
+   "escena": "inversion"
+  },
+  {
+   "texto": "y",
+   "inicio": 100.374,
+   "fin": 100.426,
+   "escena": "inversion"
+  },
+  {
+   "texto": "cinco",
+   "inicio": 100.439,
+   "fin": 100.8,
+   "escena": "inversion"
+  },
+  {
+   "texto": "grados",
+   "inicio": 100.813,
+   "fin": 101.251,
+   "escena": "inversion"
+  },
+  {
+   "texto": "y",
+   "inicio": 101.264,
+   "fin": 101.329,
+   "escena": "inversion"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 101.342,
+   "fin": 101.832,
+   "escena": "inversion"
+  },
+  {
+   "texto": "un",
+   "inicio": 101.845,
+   "fin": 101.987,
+   "escena": "inversion"
+  },
+  {
+   "texto": "giro",
+   "inicio": 101.999,
+   "fin": 102.309,
+   "escena": "inversion"
+  },
+  {
+   "texto": "fuerte",
+   "inicio": 102.322,
+   "fin": 102.722,
+   "escena": "inversion"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 102.735,
+   "fin": 102.98,
+   "escena": "inversion"
+  },
+  {
+   "texto": "el",
+   "inicio": 102.993,
+   "fin": 103.083,
+   "escena": "inversion"
+  },
+  {
+   "texto": "lado",
+   "inicio": 103.096,
+   "fin": 103.354,
+   "escena": "inversion"
+  },
+  {
+   "texto": "contrario",
+   "inicio": 103.367,
+   "fin": 103.999,
+   "escena": "inversion"
+  },
+  {
+   "texto": "Al",
+   "inicio": 104.889,
+   "fin": 105.095,
+   "escena": "inversion"
+  },
+  {
+   "texto": "abrir",
+   "inicio": 105.108,
+   "fin": 105.431,
+   "escena": "inversion"
+  },
+  {
+   "texto": "los",
+   "inicio": 105.444,
+   "fin": 105.637,
+   "escena": "inversion"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 105.65,
+   "fin": 105.973,
+   "escena": "inversion"
+  },
+  {
+   "texto": "ves",
+   "inicio": 105.986,
+   "fin": 106.205,
+   "escena": "inversion"
+  },
+  {
+   "texto": "que",
+   "inicio": 106.218,
+   "fin": 106.334,
+   "escena": "inversion"
+  },
+  {
+   "texto": "estás",
+   "inicio": 106.347,
+   "fin": 106.708,
+   "escena": "inversion"
+  },
+  {
+   "texto": "inclinado",
+   "inicio": 106.721,
+   "fin": 107.392,
+   "escena": "inversion"
+  },
+  {
+   "texto": "Sexta",
+   "inicio": 108.282,
+   "fin": 108.862,
+   "escena": "vertical"
+  },
+  {
+   "texto": "la",
+   "inicio": 109.185,
+   "fin": 109.275,
+   "escena": "vertical"
+  },
+  {
+   "texto": "más",
+   "inicio": 109.288,
+   "fin": 109.546,
+   "escena": "vertical"
+  },
+  {
+   "texto": "intensa",
+   "inicio": 109.559,
+   "fin": 110.101,
+   "escena": "vertical"
+  },
+  {
+   "texto": "mientras",
+   "inicio": 110.41,
+   "fin": 110.81,
+   "escena": "vertical"
+  },
+  {
+   "texto": "el",
+   "inicio": 110.823,
+   "fin": 110.926,
+   "escena": "vertical"
+  },
+  {
+   "texto": "instructor",
+   "inicio": 110.939,
+   "fin": 111.494,
+   "escena": "vertical"
+  },
+  {
+   "texto": "alabea",
+   "inicio": 111.507,
+   "fin": 111.958,
+   "escena": "vertical"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 111.971,
+   "fin": 112.242,
+   "escena": "vertical"
+  },
+  {
+   "texto": "treinta",
+   "inicio": 112.255,
+   "fin": 112.655,
+   "escena": "vertical"
+  },
+  {
+   "texto": "o",
+   "inicio": 112.668,
+   "fin": 112.732,
+   "escena": "vertical"
+  },
+  {
+   "texto": "cuarenta",
+   "inicio": 112.745,
+   "fin": 113.171,
+   "escena": "vertical"
+  },
+  {
+   "texto": "grados",
+   "inicio": 113.184,
+   "fin": 113.661,
+   "escena": "vertical"
+  },
+  {
+   "texto": "inclinas",
+   "inicio": 113.932,
+   "fin": 114.487,
+   "escena": "vertical"
+  },
+  {
+   "texto": "la",
+   "inicio": 114.499,
+   "fin": 114.59,
+   "escena": "vertical"
+  },
+  {
+   "texto": "cabeza",
+   "inicio": 114.603,
+   "fin": 115.093,
+   "escena": "vertical"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 115.106,
+   "fin": 115.338,
+   "escena": "vertical"
+  },
+  {
+   "texto": "adelante",
+   "inicio": 115.351,
+   "fin": 115.893,
+   "escena": "vertical"
+  },
+  {
+   "texto": "miras",
+   "inicio": 116.241,
+   "fin": 116.576,
+   "escena": "vertical"
+  },
+  {
+   "texto": "a",
+   "inicio": 116.589,
+   "fin": 116.641,
+   "escena": "vertical"
+  },
+  {
+   "texto": "un",
+   "inicio": 116.654,
+   "fin": 116.796,
+   "escena": "vertical"
+  },
+  {
+   "texto": "lado",
+   "inicio": 116.809,
+   "fin": 117.092,
+   "escena": "vertical"
+  },
+  {
+   "texto": "y",
+   "inicio": 117.105,
+   "fin": 117.157,
+   "escena": "vertical"
+  },
+  {
+   "texto": "la",
+   "inicio": 117.17,
+   "fin": 117.273,
+   "escena": "vertical"
+  },
+  {
+   "texto": "vuelves",
+   "inicio": 117.286,
+   "fin": 117.724,
+   "escena": "vertical"
+  },
+  {
+   "texto": "a",
+   "inicio": 117.737,
+   "fin": 117.789,
+   "escena": "vertical"
+  },
+  {
+   "texto": "enderezar",
+   "inicio": 117.802,
+   "fin": 118.318,
+   "escena": "vertical"
+  },
+  {
+   "texto": "justo",
+   "inicio": 118.331,
+   "fin": 118.756,
+   "escena": "vertical"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 118.769,
+   "fin": 119.04,
+   "escena": "vertical"
+  },
+  {
+   "texto": "el",
+   "inicio": 119.053,
+   "fin": 119.143,
+   "escena": "vertical"
+  },
+  {
+   "texto": "alabeo",
+   "inicio": 119.156,
+   "fin": 119.582,
+   "escena": "vertical"
+  },
+  {
+   "texto": "se",
+   "inicio": 119.595,
+   "fin": 119.75,
+   "escena": "vertical"
+  },
+  {
+   "texto": "detiene",
+   "inicio": 119.763,
+   "fin": 120.279,
+   "escena": "vertical"
+  },
+  {
+   "texto": "Sientes",
+   "inicio": 121.169,
+   "fin": 121.723,
+   "escena": "vertical"
+  },
+  {
+   "texto": "que",
+   "inicio": 121.736,
+   "fin": 121.865,
+   "escena": "vertical"
+  },
+  {
+   "texto": "caes",
+   "inicio": 121.878,
+   "fin": 122.304,
+   "escena": "vertical"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 122.317,
+   "fin": 122.588,
+   "escena": "vertical"
+  },
+  {
+   "texto": "el",
+   "inicio": 122.601,
+   "fin": 122.691,
+   "escena": "vertical"
+  },
+  {
+   "texto": "lado",
+   "inicio": 122.704,
+   "fin": 122.949,
+   "escena": "vertical"
+  },
+  {
+   "texto": "del",
+   "inicio": 122.962,
+   "fin": 123.142,
+   "escena": "vertical"
+  },
+  {
+   "texto": "alabeo",
+   "inicio": 123.155,
+   "fin": 123.646,
+   "escena": "vertical"
+  },
+  {
+   "texto": "También",
+   "inicio": 124.536,
+   "fin": 124.948,
+   "escena": "alumno"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 124.961,
+   "fin": 125.284,
+   "escena": "alumno"
+  },
+  {
+   "texto": "volar",
+   "inicio": 125.297,
+   "fin": 125.619,
+   "escena": "alumno"
+  },
+  {
+   "texto": "tú",
+   "inicio": 125.632,
+   "fin": 125.864,
+   "escena": "alumno"
+  },
+  {
+   "texto": "con",
+   "inicio": 126.135,
+   "fin": 126.29,
+   "escena": "alumno"
+  },
+  {
+   "texto": "los",
+   "inicio": 126.303,
+   "fin": 126.471,
+   "escena": "alumno"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 126.484,
+   "fin": 126.716,
+   "escena": "alumno"
+  },
+  {
+   "texto": "cerrados",
+   "inicio": 126.729,
+   "fin": 127.27,
+   "escena": "alumno"
+  },
+  {
+   "texto": "y",
+   "inicio": 127.283,
+   "fin": 127.335,
+   "escena": "alumno"
+  },
+  {
+   "texto": "la",
+   "inicio": 127.348,
+   "fin": 127.451,
+   "escena": "alumno"
+  },
+  {
+   "texto": "cabeza",
+   "inicio": 127.464,
+   "fin": 127.864,
+   "escena": "alumno"
+  },
+  {
+   "texto": "inclinada",
+   "inicio": 127.877,
+   "fin": 128.406,
+   "escena": "alumno"
+  },
+  {
+   "texto": "sigues",
+   "inicio": 128.418,
+   "fin": 128.844,
+   "escena": "alumno"
+  },
+  {
+   "texto": "las",
+   "inicio": 128.857,
+   "fin": 129.038,
+   "escena": "alumno"
+  },
+  {
+   "texto": "órdenes",
+   "inicio": 129.051,
+   "fin": 129.463,
+   "escena": "alumno"
+  },
+  {
+   "texto": "del",
+   "inicio": 129.476,
+   "fin": 129.605,
+   "escena": "alumno"
+  },
+  {
+   "texto": "instructor",
+   "inicio": 129.618,
+   "fin": 130.186,
+   "escena": "alumno"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 130.495,
+   "fin": 130.74,
+   "escena": "alumno"
+  },
+  {
+   "texto": "que",
+   "inicio": 130.753,
+   "fin": 130.895,
+   "escena": "alumno"
+  },
+  {
+   "texto": "te",
+   "inicio": 130.908,
+   "fin": 131.011,
+   "escena": "alumno"
+  },
+  {
+   "texto": "desorientas",
+   "inicio": 131.024,
+   "fin": 131.785,
+   "escena": "alumno"
+  },
+  {
+   "texto": "y",
+   "inicio": 131.798,
+   "fin": 131.876,
+   "escena": "alumno"
+  },
+  {
+   "texto": "te",
+   "inicio": 131.889,
+   "fin": 131.992,
+   "escena": "alumno"
+  },
+  {
+   "texto": "dice",
+   "inicio": 132.005,
+   "fin": 132.327,
+   "escena": "alumno"
+  },
+  {
+   "texto": "que",
+   "inicio": 132.34,
+   "fin": 132.482,
+   "escena": "alumno"
+  },
+  {
+   "texto": "mires",
+   "inicio": 132.495,
+   "fin": 132.933,
+   "escena": "alumno"
+  },
+  {
+   "texto": "y",
+   "inicio": 132.946,
+   "fin": 133.011,
+   "escena": "alumno"
+  },
+  {
+   "texto": "recuperes",
+   "inicio": 133.024,
+   "fin": 133.772,
+   "escena": "alumno"
+  },
+  {
+   "texto": "Recuerda",
+   "inicio": 134.662,
+   "fin": 135.255,
+   "escena": "repaso"
+  },
+  {
+   "texto": "estas",
+   "inicio": 135.539,
+   "fin": 135.9,
+   "escena": "repaso"
+  },
+  {
+   "texto": "maniobras",
+   "inicio": 135.913,
+   "fin": 136.468,
+   "escena": "repaso"
+  },
+  {
+   "texto": "no",
+   "inicio": 136.481,
+   "fin": 136.661,
+   "escena": "repaso"
+  },
+  {
+   "texto": "buscan",
+   "inicio": 136.674,
+   "fin": 137.048,
+   "escena": "repaso"
+  },
+  {
+   "texto": "asustarte",
+   "inicio": 137.061,
+   "fin": 137.706,
+   "escena": "repaso"
+  },
+  {
+   "texto": "buscan",
+   "inicio": 138.055,
+   "fin": 138.429,
+   "escena": "repaso"
+  },
+  {
+   "texto": "que",
+   "inicio": 138.442,
+   "fin": 138.558,
+   "escena": "repaso"
+  },
+  {
+   "texto": "confíes",
+   "inicio": 138.571,
+   "fin": 139.1,
+   "escena": "repaso"
+  },
+  {
+   "texto": "en",
+   "inicio": 139.113,
+   "fin": 139.229,
+   "escena": "repaso"
+  },
+  {
+   "texto": "tus",
+   "inicio": 139.242,
+   "fin": 139.422,
+   "escena": "repaso"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 139.435,
+   "fin": 140.286,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Información",
+   "inicio": 141.176,
+   "fin": 141.912,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 141.925,
+   "fin": 142.325,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 142.337,
+   "fin": 142.428,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 142.441,
+   "fin": 142.557,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 142.57,
+   "fin": 142.905,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 142.918,
+   "fin": 143.395,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 143.408,
+   "fin": 143.731,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 143.744,
+   "fin": 144.195,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 144.208,
+   "fin": 144.324,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 144.337,
+   "fin": 144.53,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 144.543,
+   "fin": 144.84,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 144.853,
+   "fin": 144.982,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 144.995,
+   "fin": 145.034,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 145.046,
+   "fin": 145.163,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 145.175,
+   "fin": 145.666,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 145.679,
+   "fin": 146.233,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 147.123,
+   "fin": 147.549,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 147.562,
+   "fin": 148.155,
+   "escena": "cierre"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 148.413,
+   "fin": 148.633,
+   "escena": "cierre"
+  },
+  {
+   "texto": "enfrentar",
+   "inicio": 148.645,
+   "fin": 149.187,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 149.2,
+   "fin": 149.278,
+   "escena": "cierre"
+  },
+  {
+   "texto": "desorientación",
+   "inicio": 149.291,
+   "fin": 150.09,
+   "escena": "cierre"
+  },
+  {
+   "texto": "espacial",
+   "inicio": 150.103,
+   "fin": 150.709,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 151.6,
+   "fin": 152.206,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 152.219,
+   "fin": 152.412,
+   "escena": "cta"
+  },
+  {
+   "texto": "más",
+   "inicio": 152.425,
+   "fin": 152.773,
+   "escena": "cta"
+  },
+  {
+   "texto": "muy",
+   "inicio": 153.057,
+   "fin": 153.264,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto",
+   "inicio": 153.277,
+   "fin": 153.651,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 153.664,
+   "fin": 153.999,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 154.012,
+   "fin": 154.36,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 154.373,
+   "fin": 154.837,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 154.85,
+   "fin": 154.966,
+   "escena": "cta"
+  },
+  {
+   "texto": "Vuelo",
+   "inicio": 154.979,
+   "fin": 155.302,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 155.315,
+   "fin": 155.495,
+   "escena": "cta"
+  },
+  {
+   "texto": "Instrumentos",
+   "inicio": 155.508,
+   "fin": 156.205,
+   "escena": "cta"
+  },
+  {
+   "texto": "Avanzados",
+   "inicio": 156.218,
+   "fin": 156.966,
+   "escena": "cta"
+  }
+ ]
+}

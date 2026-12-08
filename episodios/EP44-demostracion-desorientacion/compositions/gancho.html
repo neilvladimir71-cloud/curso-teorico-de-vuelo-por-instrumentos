@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 44</div>
+      <div id="g-tit">Demostración</div>
+      <div id="g-sub">Desorientación espacial</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="g-cielo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs>
+          <rect x="0" y="0" width="640" height="340" fill="url(#g-cielo)" />
+          <rect x="0" y="250" width="640" height="90" fill="var(--earth)" />
+          <g transform="rotate(30 320 170)"><g id="g-av"><g transform="translate(320 170) scale(0.5)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="var(--ink)" /><circle cx="0" cy="0" r="30" fill="var(--ink)" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="var(--ink)" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="var(--ink)" /></g></g></g>
+          <g id="g-fan"><g id="g-fx"><g transform="translate(320 170) scale(0.5)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /><circle cx="0" cy="0" r="30" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /></g></g></g>
+          <path d="M30 70 Q70 96 110 70" fill="none" stroke="var(--ink)" stroke-width="5" />
+          <path d="M130 70 Q170 96 210 70" fill="none" stroke="var(--ink)" stroke-width="5" />
+          <text x="240" y="82" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">OJOS CERRADOS</text>
+          <text x="20" y="312" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">¿NIVELADO?</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Demonstration of Spatial Disorientation · págs. 3-7 y 3-8</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "demostración-0.1", "cer": "cerrados-0.1", "eng": "engaña-0.1"};
+    const T = {"ep": 5.316, "sub": 7.15, "cer": 1.808, "eng": 3.872, "dur": 10.46, "fin": 10.13};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-fan", { scale: 1 }, { scale: 1.15, svgOrigin: "320 170", duration: 0.25, yoyo: true, repeat: 1 }, T.eng);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

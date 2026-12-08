@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #x-wrap { position: absolute; inset: 0; }
+    #x-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #x-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="vertical" data-width="1080" data-height="1920">
+    <div id="x-wrap">
+      <div id="x-chip" class="k-chip">PÁG. 3-8 · MANIOBRA 6</div>
+      <div id="x-tit" class="k-tit">La más intensa</div>
+      <div id="x-visor">
+      <div id="x-pg-pag3-8" class="cz-pg"><div id="x-cam-pag3-8" class="cz-cam"><img src="assets/cartas/pag3-8.png" width="3564" height="4644" alt="Carta FAA pag3-8" /><div id="x-mk1" class="cz-mk" style="left: 206.4px; top: 3706.3px; width: 1252.9px; height: 98.3px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="x-mk2" class="cz-mk" style="left: 911.1px; top: 3791.2px; width: 558.7px; height: 88.0px; border: 9.69px solid var(--red); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--red);"></div><div id="x-mk3" class="cz-mk" style="left: 206.4px; top: 4091.2px; width: 278.9px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div></div></div>
+        <div id="x-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <defs><linearGradient id="x-cielo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs>
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <rect x="0" y="0" width="318" height="250" fill="url(#x-cielo)" />
+          <rect x="322" y="0" width="318" height="420" fill="#050d16" />
+          <line x1="320" y1="0" x2="320" y2="420" stroke="var(--ink-dim)" stroke-width="2" />
+          <text x="14" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">LO QUE PASA</text>
+          <text x="336" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">LO QUE SIENTES</text>
+          <g id="x-ca"><path d="M560 120 Q600 200 560 270" fill="none" stroke="var(--magenta)" stroke-width="5" /><path d="M546 262 L560 286 L574 260 Z" fill="var(--magenta)" /></g>
+          <g id="x-av"><g transform="translate(158 150) scale(0.5)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="var(--ink)" /><circle cx="0" cy="0" r="30" fill="var(--ink)" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="var(--ink)" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="var(--ink)" /></g></g>
+          <defs><clipPath id="x-clip"><circle cx="158" cy="320" r="80" /></clipPath></defs><g clip-path="url(#x-clip)"><g id="x-hz"><rect x="-2" y="160" width="320" height="160" fill="var(--sky)" /><rect x="-2" y="320" width="320" height="160" fill="var(--earth)" /><line x1="-2" y1="320" x2="318" y2="320" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="158" cy="320" r="80" fill="none" stroke="#3b4652" stroke-width="6" /><line x1="158" y1="244" x2="158" y2="256" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 158 320)" /><line x1="158" y1="244" x2="158" y2="256" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 158 320)" /><line x1="158" y1="244" x2="158" y2="250" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 158 320)" /><line x1="158" y1="244" x2="158" y2="250" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 158 320)" /><line x1="158" y1="244" x2="158" y2="250" stroke="var(--ink)" stroke-width="4" transform="rotate(10 158 320)" /><line x1="158" y1="244" x2="158" y2="250" stroke="var(--ink)" stroke-width="4" transform="rotate(20 158 320)" /><line x1="158" y1="244" x2="158" y2="256" stroke="var(--ink)" stroke-width="4" transform="rotate(30 158 320)" /><line x1="158" y1="244" x2="158" y2="256" stroke="var(--ink)" stroke-width="4" transform="rotate(60 158 320)" /><path d="M158 246 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M110 320 L138 320 L158 336 L178 320 L206 320" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="158" cy="320" r="5" fill="var(--amber)" />
+          <g id="x-fan"><g id="x-fx"><path d="M412 250 Q416 190 482 184 Q548 190 552 250 Z" fill="#1a2c3e" stroke="var(--magenta)" stroke-width="4" /><circle cx="482" cy="138" r="40" fill="#1a2c3e" stroke="var(--magenta)" stroke-width="4" /><line x1="482" y1="60" x2="482" y2="250" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" opacity="0.6" /></g></g>
+          <text id="x-s1" x="481" y="320" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)"></text>
+          <text id="x-s2" x="481" y="358" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)"></text>
+          <text id="x-ok" x="481" y="404" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)"></text>
+        </svg></div>
+        <div id="x-fuente">FAA-H-8083-15B · pág. 3-8</div>
+      </div>
+      <div id="x-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">6 · LA MÁS INTENSA</span>Alabeo hacia <b>30–40°</b> mientras mueves la cabeza.</div>
+      <div id="x-n2" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">LO QUE SIENTES</span>Que <b>caes hacia el lado del alabeo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "sexta-0.1", "int": "intensa-0.1", "ala": "alabea-0.1", "cab": "cabeza-0.1", "mir": "miras-0.1", "end": "enderezar-0.1", "det": "detiene-0.1", "sie": "sientes-0.1", "cae": "caes-0.1"};
+    const T = {"ini": 0.0, "int": 1.179, "ala": 3.127, "cab": 6.223, "mir": 7.861, "end": 9.422, "det": 11.383, "sie": 12.789, "cae": 13.498, "dur": 16.25, "fin": 15.92};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#x-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#x-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#x-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#x-cam-pag3-8", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#x-pg-pag3-8", { opacity: 1 }, 0);
+    tl.to("#x-cam-pag3-8", { ...{"x": -66.48, "y": -1431.29, "rotation": 0, "scale": 0.4129}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#x-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#x-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.int);
+    tl.to("#x-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ala);
+    tl.to("#x-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#x-n1", { opacity: 0, duration: 0.2 }, T.sie-0.25);
+    tl.fromTo("#x-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sie);
+    tl.fromTo("#x-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.ala-0.2);
+    tl.to("#x-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#x-fan", "#x-ca"], { opacity: 0 }, 0);
+    tl.to("#x-fan", { opacity: 1, duration: 0.4 }, T.ala);
+    tl.to("#x-av", { rotation: 35, svgOrigin: "158 150", duration: 4.0, ease: "power1.inOut" }, T.ala+0.2);
+    tl.to("#x-hz", { rotation: -35, svgOrigin: "158 320", duration: 4.0, ease: "power1.inOut" }, T.ala+0.2);
+    tl.to("#x-fx", { y: 18, duration: 0.5 }, T.cab);
+    tl.to("#x-fx", { rotation: 22, svgOrigin: "482 250", duration: 0.5 }, T.mir);
+    tl.to("#x-fx", { y: 0, rotation: 0, svgOrigin: "482 250", duration: 0.5 }, T.end);
+    tl.set("#x-s1", { textContent: "CABEZA ADELANTE" }, T.cab);
+    tl.set("#x-s2", { textContent: "Y A UN LADO" }, T.cab);
+    tl.fromTo(["#x-s1", "#x-s2"], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, T.cab);
+    tl.to("#x-ca", { opacity: 1, duration: 0.3 }, T.cae-0.2);
+    tl.to("#x-fx", { rotation: 40, y: 24, svgOrigin: "482 250", duration: 0.8, ease: "power2.in" }, T.cae-0.2);
+    tl.set("#x-s1", { textContent: "CAES HACIA" }, T.cae);
+    tl.set("#x-s2", { textContent: "EL ALABEO" }, T.cae);
+    tl.fromTo(["#x-s1", "#x-s2"], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, T.cae);
+    tl.to("#x-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["vertical"] = tl;
+  </script>
+</template>

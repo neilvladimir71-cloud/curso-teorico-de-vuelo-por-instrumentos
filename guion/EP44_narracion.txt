@@ -1,0 +1,46 @@
+# Guion EP44 · Cap. 3 · Demostración de la desorientación espacial
+# FAA-H-8083-15B, Cap. 3, Demonstration of Spatial Disorientation, págs. 3-7 y 3-8
+#   (texto original con zoom: objetivos 1-4, advertencia de seguridad y las 6 maniobras).
+# Términos en español: derrape (skid), alabeo (bank/roll), piloto de seguridad (safety pilot).
+# Gráficos: cada maniobra con dos columnas "LO QUE SIENTES" (ojos cerrados, silueta/ghost) vs.
+#   "LO QUE PASA" (aeronave real + indicador de actitud), pantalla dividida (regla 4B):
+#   lateral para acelerar/ascenso; trasera para viraje, derrape, inversión y caída hacia el alabeo.
+# Avión y helicóptero (regla 4C): el manual habla de "aircraft" sin distinguir; no se inventan diferencias.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las formas reales.
+
+## gancho
+¿Te atreverías a volar con los ojos cerrados para comprobar que tu cuerpo te engaña? Episodio cuarenta y cuatro: la demostración de la desorientación espacial.
+
+## objetivos
+Hay maniobras controladas que un instructor puede hacer en vuelo para que vivas la desorientación. Tienen cuatro objetivos: entender lo vulnerable que es el cuerpo humano, comprobar que las sensaciones del cuerpo suelen ser falsas, reducir la desorientación al entender cómo se relacionan el movimiento de la aeronave y los movimientos de la cabeza, y ganar confianza en los instrumentos. Y si no sientes nada, también sirve, porque demuestra que no puedes detectar el alabeo.
+
+## seguridad
+Eso sí, nunca se hacen a baja altitud ni sin un instructor o un piloto de seguridad a bordo.
+
+## acelerar
+Primera maniobra: con tus ojos cerrados, el instructor vuela recto y nivelado a velocidad de aproximación y luego acelera sin cambiar la actitud. Sientes que estás ascendiendo.
+
+## viraje
+Segunda: con los ojos cerrados, el instructor entra despacio en un viraje coordinado de unos cincuenta grados de alabeo, cerca de uno coma cinco G, durante noventa grados de giro. Otra vez sientes que asciendes. Al notarlo abres los ojos y descubres que un viraje suave y coordinado se siente igual que un ascenso. Tercera: se repite, pero mantienes los ojos cerrados hasta la mitad de la salida del viraje, y ahora sientes que vas en picada.
+
+## derrape
+Cuarta: con las alas niveladas, un derrape suave hacia la izquierda te hace sentir inclinado hacia la derecha, y al revés.
+
+## inversion
+Quinta: el instructor alabea con firmeza hasta unos cuarenta y cinco grados y sientes un giro fuerte hacia el lado contrario. Al abrir los ojos ves que estás inclinado.
+
+## vertical
+Sexta, la más intensa: mientras el instructor alabea hacia treinta o cuarenta grados, inclinas la cabeza hacia adelante, miras a un lado y la vuelves a enderezar justo cuando el alabeo se detiene. Sientes que caes hacia el lado del alabeo.
+
+## alumno
+También puedes volar tú: con los ojos cerrados y la cabeza inclinada sigues las órdenes del instructor, hasta que te desorientas y te dice que mires y recuperes.
+
+## repaso
+Recuerda: estas maniobras no buscan asustarte, buscan que confíes en tus instrumentos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: cómo enfrentar la desorientación espacial.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
