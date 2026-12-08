@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #i-wrap { position: absolute; inset: 0; }
+    #i-p1 { top: 568px; height: 340px; }
+    #i-c1 { top: 928px; border-color: var(--red); } #i-c1 .k-k { color: var(--red); }
+    #i-c2 { top: 928px; border-color: var(--green); } #i-c2 .k-k { color: var(--green); }
+    #i-c3 { top: 928px; border-color: var(--cyan); } #i-c3 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="imc" data-width="1080" data-height="1920">
+    <div id="i-wrap">
+      <div id="i-chip" class="k-chip">IMC · SENSACIONES ENGAÑOSAS</div>
+      <div id="i-tit" class="k-tit">Sentidos en IMC</div>
+      <div id="i-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#8e9aa6" />
+          <path d="M60 70 Q140 10 240 50 Q330 0 420 50 Q520 20 590 90 Q650 170 580 240 Q600 320 480 310 Q380 340 280 310 Q160 340 90 290 Q0 250 30 170 Q10 110 60 70 Z" fill="#c9d2dc" />
+          <g id="i-a"><g id="i-real"><g transform="translate(320 170) rotate(0) scale(1.4)"><rect x="-44" y="-3" width="88" height="6" rx="3" fill="var(--green)" /><circle cx="0" cy="0" r="9" fill="var(--green)" /><rect x="-2" y="-22" width="4" height="16" fill="var(--green)" /><rect x="-16" y="-14" width="32" height="4" rx="2" fill="var(--green)" /></g></g>
+            <text x="250" y="250" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#0b1a2a">REAL: NIVELADO</text></g>
+          <g id="i-f"><g id="i-sie"><g transform="translate(320 170) rotate(-25) scale(1.4)"><rect x="-44" y="-3" width="88" height="6" rx="3" fill="var(--red)" /><circle cx="0" cy="0" r="9" fill="var(--red)" /><rect x="-2" y="-22" width="4" height="16" fill="var(--red)" /><rect x="-16" y="-14" width="32" height="4" rx="2" fill="var(--red)" /></g></g>
+            <text x="214" y="70" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">SIENTES: ALABEADO</text></g>
+          <g id="i-c"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+            <rect x="40" y="40" width="250" height="110" rx="12" fill="var(--panel)" stroke="var(--cyan)" stroke-width="3" />
+            <text x="165" y="108" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">SENTIDOS</text>
+            <rect x="350" y="40" width="250" height="110" rx="12" fill="var(--panel)" stroke="var(--amber)" stroke-width="3" />
+            <text x="475" y="108" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">ILUSIONES</text>
+            <g id="i-p"><rect x="40" y="190" width="560" height="120" rx="12" fill="var(--chart-paper)" stroke="var(--chart-frame)" stroke-width="2" />
+              <text x="64" y="240" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--chart-ink)">PHAK · FAA-H-8083-25C</text>
+              <text x="64" y="284" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--chart-ink)">ADM · CRM · fisiología</text></g></g>
+        </svg>
+      </div>
+      <div id="i-c1" class="k-card"><span class="k-k">IMC</span>Volar en nubes produce <b>sensaciones engañosas</b>.</div>
+      <div id="i-c2" class="k-card"><span class="k-k">PILOTO SEGURO</span>Las entiende, las <b>contrarresta</b> y usa <b>todos los recursos</b>.</div>
+      <div id="i-c3" class="k-card"><span class="k-k">ESTE CAPÍTULO</span>Sentidos e ilusiones. El resto, en el <b>PHAK</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "nubes-0.1", "eng": "engañan-0.1", "seg": "seguro-0.1", "rec": "recursos-0.1", "cap": "capítulo-0.1", "ilu": "ilusiones-0.1", "dem": "demás-0.1", "man": "manual-0.1"};
+    const T = {"ini": 0.915, "eng": 2.928, "seg": 5.83, "rec": 10.951, "cap": 13.506, "ilu": 16.885, "dem": 19.027, "man": 24.342, "dur": 28.23, "fin": 27.9};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#i-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#i-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#i-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#i-f", "#i-c", "#i-p"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#i-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#i-c1", { opacity: 0, duration: 0.25 }, T.seg - 0.3);
+    tl.fromTo("#i-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.seg);
+    tl.to("#i-c2", { opacity: 0, duration: 0.25 }, T.cap - 0.3);
+    tl.fromTo("#i-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cap);
+    tl.to("#i-f", { opacity: 1, duration: 0.35 }, T.eng);
+    tl.fromTo("#i-f", { scale: 1 }, { scale: 1.12, svgOrigin: "320 140", duration: 0.25, yoyo: true, repeat: 1 }, T.eng+0.5);
+    tl.to("#i-f", { opacity: 0, duration: 0.3 }, T.seg+0.3);
+    tl.fromTo("#i-a", { scale: 1 }, { scale: 1.12, svgOrigin: "320 200", duration: 0.25, yoyo: true, repeat: 1 }, T.seg+0.5);
+    tl.to("#i-c", { opacity: 1, duration: 0.35 }, T.cap);
+    tl.to("#i-a", { opacity: 0, duration: 0.3 }, T.cap+0.4);
+    tl.to("#i-p", { opacity: 1, duration: 0.35 }, T.dem);
+    tl.fromTo("#i-p", { scale: 1 }, { scale: 1.12, svgOrigin: "320 250", duration: 0.25, yoyo: true, repeat: 1 }, T.man);
+    tl.to("#i-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["imc"] = tl;
+  </script>
+</template>

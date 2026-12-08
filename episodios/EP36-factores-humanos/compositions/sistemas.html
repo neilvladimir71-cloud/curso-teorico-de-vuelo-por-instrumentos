@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s-wrap { position: absolute; inset: 0; }
+    #s-p1 { top: 568px; height: 340px; }
+    #s-c1 { top: 928px; border-color: var(--cyan); } #s-c1 .k-k { color: var(--cyan); }
+    #s-c2 { top: 928px; border-color: var(--red); } #s-c2 .k-k { color: var(--red); }
+    #s-c3 { top: 928px; border-color: var(--amber); } #s-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="sistemas" data-width="1080" data-height="1920">
+    <div id="s-wrap">
+      <div id="s-chip" class="k-chip">VISUAL · VESTIBULAR · POSTURAL</div>
+      <div id="s-tit" class="k-tit">3 sistemas</div>
+      <div id="s-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="s-cu"><circle cx="150" cy="90" r="56" fill="#2b3a48" />
+            <path d="M60 330 Q60 170 150 160 Q240 170 240 330 Z" fill="#2b3a48" />
+            <g id="s-ojo"><ellipse cx="180" cy="84" rx="16" ry="10" fill="var(--cyan)" />
+              <text x="270" y="70" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">VISUAL · OJOS</text></g>
+            <g id="s-oi"><path d="M104 98 q-10 -14 2 -22 q14 -6 16 10 q0 14 -14 12" fill="none" stroke="var(--magenta)" stroke-width="5" />
+              <text x="270" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">VESTIBULAR · OÍDO</text></g>
+            <g id="s-ps"><circle cx="90" cy="230" r="9" fill="var(--green)" /><circle cx="210" cy="230" r="9" fill="var(--green)" />
+              <circle cx="150" cy="300" r="9" fill="var(--green)" /><circle cx="110" cy="190" r="9" fill="var(--green)" />
+              <text x="270" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">POSTURAL · PIEL,</text>
+              <text x="270" y="266" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">ARTICULACIONES</text></g>
+            <g id="s-fz"><path d="M636 30 L590 66 M636 170 L590 170 M636 310 L590 274" stroke="var(--red)" stroke-width="6" />
+              <text x="300" y="320" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--red)">INFO FALSA</text></g></g>
+          <g id="s-ah"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+            <path d="M60 70 Q140 10 240 50 Q330 0 420 50 Q520 20 590 90 Q650 170 580 240 Q600 320 480 310 Q380 340 280 310 Q160 340 90 290 Q0 250 30 170 Q10 110 60 70 Z" fill="#c9d2dc" fill-opacity="0.35" />
+            <g id="s-av"><g transform="translate(190 160) rotate(0) scale(1.4)"><rect x="-44" y="-3" width="88" height="6" rx="3" fill="var(--amber)" /><circle cx="0" cy="0" r="9" fill="var(--amber)" /><rect x="-2" y="-22" width="4" height="16" fill="var(--amber)" /><rect x="-16" y="-14" width="32" height="4" rx="2" fill="var(--amber)" /></g></g>
+            <g id="s-he"><g transform="translate(440 165) scale(1.3)"><ellipse cx="0" cy="0" rx="22" ry="13" fill="var(--cyan)" /><rect x="18" y="-4" width="40" height="5" fill="var(--cyan)" /><rect x="54" y="-14" width="4" height="16" fill="var(--cyan)" /><rect x="-36" y="-22" width="72" height="3" fill="var(--cyan)" /><rect x="-2" y="-22" width="4" height="10" fill="var(--cyan)" /><path d="M-18 13 L-18 20 M14 13 L14 20 M-26 20 L24 20" stroke="var(--cyan)" stroke-width="3" /></g></g>
+            <text x="320" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">= LE PASA A CUALQUIER PILOTO</text></g>
+        </svg>
+      </div>
+      <div id="s-c1" class="k-card"><span class="k-k">3 SISTEMAS</span>Visual, <b>vestibular</b> y postural.</div>
+      <div id="s-c2" class="k-card"><span class="k-k">FUERZAS DEL VUELO</span>Dan <b>información falsa</b>: eso desorienta al piloto.</div>
+      <div id="s-c3" class="k-card"><span class="k-k">AVIÓN Y HELICÓPTERO</span>El manual <b>no distingue</b> entre ambos aquí.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "tres-0.1", "vis": "visual-0.1", "ves": "vestibular-0.1", "pos": "postural-0.1", "tie": "tierra-0.1", "fue": "fuerzas-0.1", "fal": "falsa@1-0.1", "des": "desorienta-0.1", "avi": "avión-0.1", "hel": "helicóptero-0.1"};
+    const T = {"ini": 0.722, "vis": 2.747, "ves": 5.431, "pos": 10.075, "tie": 15.751, "fue": 18.06, "fal": 20.382, "des": 23.065, "avi": 26.961, "hel": 27.36, "dur": 31.14, "fin": 30.81};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#s-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#s-ojo", "#s-oi", "#s-ps", "#s-fz", "#s-ah", "#s-he"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#s-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#s-c1", { opacity: 0, duration: 0.25 }, T.fue - 0.3);
+    tl.fromTo("#s-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.fue);
+    tl.to("#s-c2", { opacity: 0, duration: 0.25 }, T.avi - 0.3);
+    tl.fromTo("#s-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.avi);
+    tl.to("#s-ojo", { opacity: 1, duration: 0.35 }, T.vis);
+    tl.to("#s-oi", { opacity: 1, duration: 0.35 }, T.ves);
+    tl.to("#s-ps", { opacity: 1, duration: 0.35 }, T.pos);
+    tl.fromTo("#s-cu", { scale: 1 }, { scale: 1.12, svgOrigin: "150 200", duration: 0.25, yoyo: true, repeat: 1 }, T.tie);
+    tl.to("#s-fz", { opacity: 1, duration: 0.35 }, T.fue);
+    tl.fromTo("#s-fz", { scale: 1 }, { scale: 1.12, svgOrigin: "612 170", duration: 0.25, yoyo: true, repeat: 1 }, T.des);
+    tl.to("#s-ah", { opacity: 1, duration: 0.35 }, T.avi);
+    tl.to("#s-cu", { opacity: 0, duration: 0.3 }, T.avi+0.4);
+    tl.to("#s-he", { opacity: 1, duration: 0.35 }, T.hel);
+    tl.to("#s-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["sistemas"] = tl;
+  </script>
+</template>

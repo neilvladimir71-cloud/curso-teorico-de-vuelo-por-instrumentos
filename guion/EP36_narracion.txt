@@ -1,0 +1,36 @@
+# Guion EP36 · Cap. 3 · Introducción + Sistemas sensoriales para la orientación (abre el Cap. 3)
+# FAA-H-8083-15B, Cap. 3, Introduction + Sensory Systems for Orientation, págs. 3-1 a 3-2.
+# Referencia vigente (verificada 2026-12-07 en faa.gov/regulations_policies/handbooks_manuals/aviation/phak):
+#   el PHAK citado por el manual es hoy FAA-H-8083-25C (2023), que reemplaza al 25B (2016). Se rotula en pantalla
+#   como "PHAK · FAA-H-8083-25C"; no es un cambio del contenido (el manual no da edición).
+# Avión y helicóptero (regla 4C): el manual no distingue entre ambos en este capítulo; se dice en pantalla.
+# Gráficos: portada del Cap. 3 (pág. 3-1 original, dominio público, con zoom al "80 percent"); gráfico de barras
+#   fallas mecánicas frente a factores humanos (solo la cifra del manual: > 80 %); silueta del piloto con los 3
+#   sistemas (ojo = visual, oído interno = vestibular, piel/articulaciones/músculos = postural); avión y helicóptero
+#   entrando en una nube con los sentidos en rojo; 3 temas avanzados.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Qué pasa con tu cuerpo cuando entras en una nube y desaparece el horizonte? Capítulo tres, episodio treinta y seis: los factores humanos.
+
+## factores
+Los factores humanos estudian cómo interactúan las personas, las máquinas y el entorno, para mejorar el rendimiento y reducir los errores. A medida que los aviones se volvieron más confiables, creció la parte de los accidentes ligados a las personas. Hoy algún factor humano está presente en más del ochenta por ciento de todos los accidentes.
+
+## imc
+Volar dentro de las nubes puede producir sensaciones que engañan a tus sentidos. Un piloto seguro las entiende y sabe contrarrestarlas, y toma sus decisiones usando todos los recursos disponibles. Este capítulo trata los sentidos que usamos para orientarnos y las ilusiones en vuelo. Lo demás, como la toma de decisiones y la gestión de recursos de la tripulación, está en el manual del piloto de conocimientos aeronáuticos.
+
+## orientacion
+Orientación es saber dónde está la aeronave, y dónde estás tú, respecto a una referencia. La desorientación espacial es perder esa noción de tu posición en el espacio y respecto a otros objetos.
+
+## sistemas
+Te orientas con tres sistemas. El visual, con los ojos. El vestibular, con el sistema de movimiento del oído interno. Y el postural, con los nervios de la piel, las articulaciones y los músculos. En tierra los tres funcionan bien, pero las fuerzas del vuelo pueden darles información falsa, y esa información falsa es la que desorienta al piloto. El manual no distingue aquí entre avión y helicóptero: le pasa igual a cualquier piloto.
+
+## avanzado
+En el programa completo profundizaremos en tres temas avanzados de este capítulo: el paso de los instrumentos a las referencias visuales en la aproximación, con la altitud de decisión y el punto de descenso visual; las ilusiones en la aproximación final nocturna, con los indicadores visuales de senda; y la entrada inadvertida en nubes.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: los ojos.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

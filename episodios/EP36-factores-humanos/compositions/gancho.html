@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 36</div>
+      <div id="g-tit">Factores humanos</div>
+      <div id="g-sub">Los sentidos en IMC</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="170" fill="var(--sky)" />
+          <rect x="0" y="170" width="640" height="170" fill="var(--earth)" />
+          <line id="g-hz" x1="0" y1="170" x2="640" y2="170" stroke="#ffffff" stroke-width="4" />
+          <path id="g-nb" d="M60 70 Q140 10 240 50 Q330 0 420 50 Q520 20 590 90 Q650 170 580 240 Q600 320 480 310 Q380 340 280 310 Q160 340 90 290 Q0 250 30 170 Q10 110 60 70 Z" fill="#c9d2dc" fill-opacity="0.92" transform="translate(300 0) scale(0.55 1)" />
+          <g id="g-av"><g transform="translate(120 170) rotate(0) scale(1.4)"><rect x="-44" y="-3" width="88" height="6" rx="3" fill="var(--amber)" /><circle cx="0" cy="0" r="9" fill="var(--amber)" /><rect x="-2" y="-22" width="4" height="16" fill="var(--amber)" /><rect x="-16" y="-14" width="32" height="4" rx="2" fill="var(--amber)" /></g></g>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Introduction · Sensory Systems · págs. 3-1 y 3-2</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "capítulo-0.05", "sub": "horizonte-0.1", "pun": "nube-0.3"};
+    const T = {"ep": 4.891, "sub": 3.33, "pun": 1.917, "dur": 9.96, "fin": 9.63};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-hz", { scale: 1 }, { scale: 1.15, svgOrigin: "320 170", duration: 0.25, yoyo: true, repeat: 1 }, T.sub);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

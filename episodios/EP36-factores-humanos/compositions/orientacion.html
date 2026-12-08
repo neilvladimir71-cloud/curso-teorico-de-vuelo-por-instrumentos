@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #o-wrap { position: absolute; inset: 0; }
+    #o-p1 { top: 568px; height: 340px; }
+    #o-c1 { top: 928px; border-color: var(--green); } #o-c1 .k-k { color: var(--green); }
+    #o-c2 { top: 928px; border-color: var(--red); } #o-c2 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="orientacion" data-width="1080" data-height="1920">
+    <div id="o-wrap">
+      <div id="o-chip" class="k-chip">SENSORY SYSTEMS · PÁG. 3-2</div>
+      <div id="o-tit" class="k-tit">Orientación</div>
+      <div id="o-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <rect x="0" y="250" width="640" height="90" fill="var(--earth)" />
+          <g id="o-rf"><rect x="470" y="262" width="150" height="16" fill="#3b4652" />
+            <text x="400" y="320" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">REFERENCIA</text></g>
+          <g id="o-ln"><line x1="160" y1="150" x2="540" y2="268" stroke="var(--cyan)" stroke-width="3" stroke-dasharray="10 8" />
+            <text x="40" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">✓ SÉ DÓNDE ESTOY</text></g>
+          <g id="o-av"><g transform="translate(160 150) rotate(0) scale(1.4)"><rect x="-44" y="-3" width="88" height="6" rx="3" fill="var(--green)" /><circle cx="0" cy="0" r="9" fill="var(--green)" /><rect x="-2" y="-22" width="4" height="16" fill="var(--green)" /><rect x="-16" y="-14" width="32" height="4" rx="2" fill="var(--green)" /></g></g>
+          <g id="o-d"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" fill-opacity="0.85" />
+            <g id="o-av2"><g transform="translate(320 160) rotate(35) scale(1.4)"><rect x="-44" y="-3" width="88" height="6" rx="3" fill="var(--red)" /><circle cx="0" cy="0" r="9" fill="var(--red)" /><rect x="-2" y="-22" width="4" height="16" fill="var(--red)" /><rect x="-16" y="-14" width="32" height="4" rx="2" fill="var(--red)" /></g></g>
+            <text x="200" y="110" font-family="JetBrains Mono, monospace" font-weight="700" font-size="60" fill="var(--red)">?</text>
+            <text x="410" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="60" fill="var(--red)">?</text>
+            <text x="40" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--red)">✗ DESORIENTACIÓN ESPACIAL</text></g>
+        </svg>
+      </div>
+      <div id="o-c1" class="k-card"><span class="k-k">ORIENTACIÓN</span>Saber dónde está la aeronave <b>y dónde estás tú</b>, respecto a una referencia.</div>
+      <div id="o-c2" class="k-card"><span class="k-k">DESORIENTACIÓN ESPACIAL</span>Perder la noción de tu <b>posición en el espacio</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "orientación-0.1", "aer": "aeronave-0.1", "tu": "tú-0.1", "ref": "referencia-0.1", "des": "desorientación-0.1", "esp": "espacio-0.1", "obj": "objetos-0.1"};
+    const T = {"ini": 0.0, "aer": 1.707, "tu": 3.345, "ref": 4.7, "des": 6.441, "esp": 9.886, "obj": 11.589, "dur": 13.24, "fin": 12.91};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#o-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#o-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#o-rf", "#o-ln", "#o-d"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#o-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#o-c1", { opacity: 0, duration: 0.25 }, T.des - 0.3);
+    tl.fromTo("#o-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.des);
+    tl.fromTo("#o-av", { scale: 1 }, { scale: 1.12, svgOrigin: "160 150", duration: 0.25, yoyo: true, repeat: 1 }, T.aer);
+    tl.to("#o-rf", { opacity: 1, duration: 0.35 }, T.ref-0.4);
+    tl.to("#o-ln", { opacity: 1, duration: 0.35 }, T.ref);
+    tl.to("#o-d", { opacity: 1, duration: 0.35 }, T.des);
+    tl.to("#o-ln", { opacity: 0, duration: 0.3 }, T.des+0.4);
+    tl.fromTo("#o-av2", { scale: 1 }, { scale: 1.12, svgOrigin: "320 160", duration: 0.25, yoyo: true, repeat: 1 }, T.esp);
+    tl.to("#o-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["orientacion"] = tl;
+  </script>
+</template>
