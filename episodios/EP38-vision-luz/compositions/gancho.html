@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 38</div>
+      <div id="g-tit">Poca y mucha luz</div>
+      <div id="g-sub">Visión nocturna</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#050d16" />
+          <rect x="60" y="190" width="520" height="130" rx="10" fill="#0f1c28" />
+          <circle cx="120" cy="255" r="34" fill="none" stroke="var(--ink-dim)" stroke-width="4" /><circle cx="220" cy="255" r="34" fill="none" stroke="var(--ink-dim)" stroke-width="4" /><circle cx="320" cy="255" r="34" fill="none" stroke="var(--ink-dim)" stroke-width="4" /><circle cx="420" cy="255" r="34" fill="none" stroke="var(--ink-dim)" stroke-width="4" /><circle cx="520" cy="255" r="34" fill="none" stroke="var(--ink-dim)" stroke-width="4" />
+          <rect id="g-fl" x="0" y="0" width="640" height="340" fill="#ffffff" opacity="0" />
+          <g id="g-sol"><circle cx="560" cy="70" r="22" fill="#ffffff" /><circle cx="560" cy="70" r="46" fill="#ffffff" fill-opacity="0.3" /></g>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Vision Under Dim and Bright Illumination · pág. 3-3</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "nocturna-0.1", "pun": "fuerte-0.1"};
+    const T = {"ep": 5.02, "sub": 3.472, "pun": 1.395, "dur": 9.84, "fin": 9.51};
+    const tl = gsap.timeline({ paused: true });
+    tl.to("#g-fl", { opacity: 0.85, duration: 0.2 }, T.pun);
+    tl.to("#g-fl", { opacity: 0, duration: 1.2 }, T.pun+0.6);
+    tl.fromTo("#g-sol", { scale: 1 }, { scale: 1.15, svgOrigin: "560 70", duration: 0.25, yoyo: true, repeat: 1 }, T.sub);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

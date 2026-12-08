@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #d-wrap { position: absolute; inset: 0; }
+    #d-p1 { top: 568px; height: 340px; }
+    #d-c1 { top: 928px; border-color: var(--red); } #d-c1 .k-k { color: var(--red); }
+    #d-c2 { top: 928px; border-color: var(--amber); } #d-c2 .k-k { color: var(--amber); }
+    #d-c3 { top: 928px; border-color: var(--green); } #d-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="destello" data-width="1080" data-height="1920">
+    <div id="d-wrap">
+      <div id="d-chip" class="k-chip">BRIGHT LIGHT · LIGHTNING</div>
+      <div id="d-tit" class="k-tit">Destellos de luz</div>
+      <div id="d-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#050d16" />
+          <g id="d-a"><circle cx="300" cy="170" r="120" fill="#1b2a38" />
+            <g id="d-oa"><ellipse cx="255" cy="150" rx="24" ry="14" fill="none" stroke="var(--ink)" stroke-width="4" /><circle cx="255" cy="150" r="7" fill="var(--violet)" /></g><g id="d-oc"><line x1="230" y1="150" x2="280" y2="150" stroke="var(--ink)" stroke-width="6" /></g>
+            <ellipse cx="345" cy="150" rx="24" ry="14" fill="none" stroke="var(--ink)" stroke-width="4" />
+            <circle cx="345" cy="150" r="7" fill="var(--violet)" />
+            <g id="d-li"><path d="M560 230 L470 190 L470 210 L560 250 Z" fill="var(--ink-dim)" />
+              <path d="M470 180 L380 150 L380 250 L470 220 Z" fill="#ffffff" fill-opacity="0.35" />
+              <text x="470" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">LINTERNA</text></g>
+            <g id="d-ok"><text x="20" y="320" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">✓ CIERRA UN OJO</text></g></g>
+          <g id="d-b"><rect x="0" y="0" width="640" height="340" fill="#050d16" />
+            <path id="d-ra" d="M400 10 L350 120 L400 120 L330 250 L460 100 L410 100 L460 10 Z" fill="var(--amber)" />
+            <rect x="40" y="190" width="300" height="130" rx="10" fill="#0f1c28" />
+            <g id="d-lu"><rect x="40" y="190" width="300" height="130" rx="10" fill="#ffffff" fill-opacity="0.35" />
+              <circle cx="90" cy="255" r="30" fill="#ffffff" fill-opacity="0.5" /><circle cx="190" cy="255" r="30" fill="#ffffff" fill-opacity="0.5" /><circle cx="290" cy="255" r="30" fill="#ffffff" fill-opacity="0.5" />
+              <text x="40" y="170" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">✓ LUCES ARRIBA</text></g></g>
+        </svg>
+      </div>
+      <div id="d-c1" class="k-card"><span class="k-k">LUZ BRILLANTE</span>Unos segundos bastan para <b>perder la adaptación</b>.</div>
+      <div id="d-c2" class="k-card"><span class="k-k">LINTERNA</span><b>Cierra un ojo</b> para conservar parte de tu visión nocturna.</div>
+      <div id="d-c3" class="k-card"><span class="k-k">RELÁMPAGOS</span><b>Sube las luces</b> de la cabina.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "basta-0.1", "bri": "brillante-0.1", "per": "perder-0.1", "lin": "linterna-0.1", "cie": "cierra-0.1", "con": "conservar-0.1", "rel": "relámpagos-0.1", "sub": "sube-0.1", "des": "destellos-0.1"};
+    const T = {"ini": 0.0, "bri": 1.728, "per": 2.528, "lin": 6.282, "cie": 7.172, "con": 8.191, "rel": 12.796, "sub": 13.789, "des": 16.202, "dur": 18.94, "fin": 18.61};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#d-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#d-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#d-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#d-oc", "#d-li", "#d-ok", "#d-b", "#d-lu"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#d-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#d-c1", { opacity: 0, duration: 0.25 }, T.lin - 0.3);
+    tl.fromTo("#d-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.lin);
+    tl.to("#d-c2", { opacity: 0, duration: 0.25 }, T.rel - 0.3);
+    tl.fromTo("#d-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.rel);
+    tl.to("#d-li", { opacity: 1, duration: 0.35 }, T.lin);
+    tl.to("#d-oa", { opacity: 0, duration: 0.3 }, T.cie);
+    tl.to("#d-oc", { opacity: 1, duration: 0.35 }, T.cie);
+    tl.to("#d-ok", { opacity: 1, duration: 0.35 }, T.con);
+    tl.to("#d-b", { opacity: 1, duration: 0.35 }, T.rel);
+    tl.to("#d-a", { opacity: 0, duration: 0.3 }, T.rel+0.4);
+    tl.fromTo("#d-ra", { scale: 1 }, { scale: 1.12, svgOrigin: "400 130", duration: 0.25, yoyo: true, repeat: 1 }, T.rel+0.2);
+    tl.to("#d-lu", { opacity: 1, duration: 0.35 }, T.sub);
+    tl.fromTo("#d-ra", { scale: 1 }, { scale: 1.12, svgOrigin: "400 130", duration: 0.25, yoyo: true, repeat: 1 }, T.des);
+    tl.to("#d-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["destello"] = tl;
+  </script>
+</template>

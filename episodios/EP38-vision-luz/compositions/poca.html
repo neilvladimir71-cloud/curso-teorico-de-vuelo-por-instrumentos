@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #p-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="poca" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">VISION UNDER DIM ILLUMINATION</div>
+      <div id="p-tit" class="k-tit">Adaptación</div>
+      <div id="p-visor">
+      <div id="p-pg-pag3-3" class="cz-pg"><div id="p-cam-pag3-3" class="cz-cam"><img src="assets/cartas/pag3-3.png" width="3564" height="4644" alt="Carta FAA pag3-3" /><div id="p-mk1" class="cz-mk" style="left: 1467.4px; top: 1688.2px; width: 381.2px; height: 88.0px; border: 9.53px solid var(--cyan); border-radius: 14.30px; box-shadow: 0 0 38.1px var(--cyan);"></div><div id="p-mk2" class="cz-mk" style="left: 1533.7px; top: 1763.2px; width: 278.9px; height: 88.0px; border: 9.53px solid var(--amber); border-radius: 14.30px; box-shadow: 0 0 38.1px var(--amber);"></div><div id="p-mk3" class="cz-mk" style="left: 422.4px; top: 1988.2px; width: 204.2px; height: 88.0px; border: 9.53px solid var(--red); border-radius: 14.30px; box-shadow: 0 0 38.1px var(--red);"></div><div id="p-mk4" class="cz-mk" style="left: 1434.7px; top: 1913.2px; width: 280.8px; height: 88.0px; border: 9.53px solid var(--amber); border-radius: 14.30px; box-shadow: 0 0 38.1px var(--amber);"></div></div></div>
+
+        <div id="p-fuente">FAA-H-8083-15B · pág. 3-3</div>
+      </div>
+      <div id="p-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">POCA LUZ</span>Cartas e instrumentos <b>ilegibles</b> sin buena iluminación.</div>
+      <div id="p-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">30 MIN</span>Adaptación <b>completa</b>: oscuridad total.</div>
+      <div id="p-n3" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">20 MIN CON LUZ ROJA</span>Adaptación <b>moderada</b> con luz roja tenue.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "ilegibles-0.1", "ada": "adaptación@1-0.1", "tre": "treinta-0.1", "roj": "roja-0.1", "vei": "veinte-0.1"};
+    const T = {"ini": 3.115, "ada": 10.764, "tre": 15.524, "roj": 18.569, "vei": 22.09, "dur": 24.02, "fin": 23.69};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#p-cam-pag3-3", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#p-pg-pag3-3", { opacity: 1 }, 0);
+    tl.to("#p-cam-pag3-3", { ...{"x": -163.46, "y": -510.16, "rotation": 0, "scale": 0.41967}, duration: 1.0, ease: "power2.inOut" }, T.ini-0.2);
+    tl.fromTo("#p-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ada);
+    tl.to("#p-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tre);
+    tl.to("#p-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.roj);
+    tl.to("#p-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vei);
+    tl.to("#p-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#p-n1", { opacity: 0, duration: 0.2 }, T.tre-0.25);
+    tl.fromTo("#p-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.tre);
+    tl.to("#p-n2", { opacity: 0, duration: 0.2 }, T.vei-0.25);
+    tl.fromTo("#p-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.vei);
+    tl.to("#p-fuente", { opacity: 0, duration: 0.3 }, T.ini-0.2);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["poca"] = tl;
+  </script>
+</template>

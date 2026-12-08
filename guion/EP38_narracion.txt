@@ -1,0 +1,38 @@
+# Guion EP38 · Cap. 3 · Visión con poca y con mucha luz
+# FAA-H-8083-15B, Cap. 3, Eyes → Vision Under Dim and Bright Illumination, pág. 3-3 (sin figura propia).
+# Gráficos: cabina nocturna en SVG (cartas e instrumentos que se vuelven ilegibles con poca luz); curva de adaptación
+#   a la oscuridad (30 min completa en oscuridad total, 20 min moderada con luz roja tenue); carta que pierde los
+#   colores bajo luz roja frente a luz blanca tenue; piloto que cierra un ojo al encender una luz; relámpago con las
+#   luces de cabina subidas; 4 factores (> 5,000 ft de altitud de cabina, CO del tabaco, falta de vitamina A, sol
+#   intenso); VMC frente a IMC; las 4 acciones (reconocer, ignorar, instrumentos, ojos para la actitud).
+#   Texto de la pág. 3-3 original con zoom a "30 minutes" y "20 minutes".
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Sabías que una sola luz fuerte puede borrar en segundos tu visión nocturna? Episodio treinta y ocho: la visión con poca y con mucha luz.
+
+## poca
+Con poca luz, las cartas y los instrumentos se vuelven ilegibles si la cabina no tiene buena iluminación. En la oscuridad la vista se vuelve más sensible a la luz: eso se llama adaptación a la oscuridad. La adaptación completa necesita al menos treinta minutos de oscuridad total, pero con una luz roja tenue en la cabina logras una adaptación moderada en unos veinte minutos.
+
+## roja
+La luz roja tiene un costo: distorsiona los colores, sobre todo en las cartas, y hace muy difícil enfocar los objetos dentro de la cabina. Úsala solo cuando necesites la mejor visión nocturna hacia afuera. Para leer cartas e instrumentos, sobre todo volando en nubes, conviene tener luz blanca tenue.
+
+## destello
+Basta mirar unos segundos una luz brillante para perder la adaptación. Por eso, cuando uses una linterna, cierra un ojo para conservar parte de tu visión nocturna. Y si vuelas de noche cerca de relámpagos, sube las luces de la cabina, para que los destellos no te dejen ciego.
+
+## factores
+La adaptación a la oscuridad también empeora con una altitud de cabina de más de cinco mil pies, con el monóxido de carbono del tabaco, con la falta de vitamina A y con la exposición prolongada al sol fuerte.
+
+## imc
+En condiciones visuales los ojos son tu fuente principal de orientación y casi siempre ganan a las sensaciones falsas. Pero en las nubes esas referencias desaparecen y te puedes desorientar muy rápido. La solución tiene cuatro pasos: reconoce el problema, ignora las sensaciones falsas, confía en los instrumentos y usa tus ojos para leer la actitud en ellos.
+
+## repaso
+Recuerda: luz roja para mirar afuera, luz blanca tenue para leer, y en las nubes, los instrumentos mandan.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: el oído interno.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

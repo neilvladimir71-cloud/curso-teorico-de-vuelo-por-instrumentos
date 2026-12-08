@@ -43,6 +43,8 @@ SUSTITUCIONES = [
     ("episodio cuarenta y siete", "episodio 47"),
     ("episodio cuarenta", "episodio 40"),
     ("setenta y cinco pies", "75 ft"),
+    ("cinco mil pies", "5,000 ft"),
+    ("veinte minutos", "20 minutos"),
     ("pe erre eme", "PRM"),
     ("ene te zeta", "NTZ"),
     ("cuatro mil trescientos pies", "4,300 ft"),

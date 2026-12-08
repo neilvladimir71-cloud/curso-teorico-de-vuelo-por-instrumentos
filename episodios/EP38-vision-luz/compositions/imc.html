@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #i-wrap { position: absolute; inset: 0; }
+    #i-p1 { top: 568px; height: 340px; }
+    #i-c1 { top: 928px; border-color: var(--green); } #i-c1 .k-k { color: var(--green); }
+    #i-c2 { top: 928px; border-color: var(--red); } #i-c2 .k-k { color: var(--red); }
+    #i-c3 { top: 928px; border-color: var(--cyan); } #i-c3 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="imc" data-width="1080" data-height="1920">
+    <div id="i-wrap">
+      <div id="i-chip" class="k-chip">VMC · IMC</div>
+      <div id="i-tit" class="k-tit">4 pasos en IMC</div>
+      <div id="i-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <g id="i-v"><rect x="0" y="0" width="640" height="170" fill="var(--sky)" />
+          <rect x="0" y="170" width="640" height="170" fill="var(--earth)" />
+          <line x1="0" y1="170" x2="640" y2="170" stroke="#ffffff" stroke-width="4" />
+          <text x="20" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">VMC: LOS OJOS GANAN ✓</text></g>
+          <g id="i-n"><rect x="0" y="0" width="640" height="340" fill="#8e9aa6" />
+            <text x="20" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--red)">IMC: SIN REFERENCIAS</text>
+            <text x="250" y="210" font-family="JetBrains Mono, monospace" font-weight="700" font-size="80" fill="var(--red)">?</text></g>
+          <g id="i-l"><rect x="0" y="0" width="640" height="340" fill="var(--panel)" /><g id="i-s1"><rect x="20" y="12" width="600" height="70" rx="10" fill="var(--ground)" stroke="var(--amber)" stroke-width="3" /><circle cx="60" cy="47" r="22" fill="var(--amber)" /><text x="60" y="57" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">1</text><text x="100" y="57" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">RECONOCE EL PROBLEMA</text></g><g id="i-s2"><rect x="20" y="94" width="600" height="70" rx="10" fill="var(--ground)" stroke="var(--red)" stroke-width="3" /><circle cx="60" cy="129" r="22" fill="var(--red)" /><text x="60" y="139" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">2</text><text x="100" y="139" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">IGNORA LAS SENSACIONES</text></g><g id="i-s3"><rect x="20" y="176" width="600" height="70" rx="10" fill="var(--ground)" stroke="var(--green)" stroke-width="3" /><circle cx="60" cy="211" r="22" fill="var(--green)" /><text x="60" y="221" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">3</text><text x="100" y="221" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">CONFÍA EN INSTRUMENTOS</text></g><g id="i-s4"><rect x="20" y="258" width="600" height="70" rx="10" fill="var(--ground)" stroke="var(--cyan)" stroke-width="3" /><circle cx="60" cy="293" r="22" fill="var(--cyan)" /><text x="60" y="303" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">4</text><text x="100" y="303" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">OJOS → ACTITUD</text></g></g>
+        </svg>
+      </div>
+      <div id="i-c1" class="k-card"><span class="k-k">VMC</span>Los ojos <b>ganan</b> a las sensaciones falsas.</div>
+      <div id="i-c2" class="k-card"><span class="k-k">IMC</span>Sin referencias te <b>desorientas muy rápido</b>.</div>
+      <div id="i-c3" class="k-card"><span class="k-k">LA SOLUCIÓN</span>Reconoce · ignora · <b>instrumentos</b> · ojos en la actitud.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "condiciones-0.1", "gan": "ganan-0.1", "nub": "nubes-0.1", "des": "desorientar-0.1", "sol": "solución-0.1", "rec": "reconoce-0.1", "ign": "ignora-0.1", "con": "confía-0.1", "usa": "usa-0.1"};
+    const T = {"ini": 0.075, "gan": 4.526, "nub": 7.802, "des": 10.395, "sol": 12.923, "rec": 14.807, "ign": 16.264, "con": 18.29, "usa": 19.902, "dur": 23.54, "fin": 23.21};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#i-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#i-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#i-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#i-n", "#i-l", "#i-s1", "#i-s2", "#i-s3", "#i-s4"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#i-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#i-c1", { opacity: 0, duration: 0.25 }, T.nub - 0.3);
+    tl.fromTo("#i-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.nub);
+    tl.to("#i-c2", { opacity: 0, duration: 0.25 }, T.sol - 0.3);
+    tl.fromTo("#i-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sol);
+    tl.to("#i-n", { opacity: 1, duration: 0.35 }, T.nub);
+    tl.to("#i-v", { opacity: 0, duration: 0.3 }, T.nub+0.4);
+    tl.to("#i-l", { opacity: 1, duration: 0.35 }, T.sol);
+    tl.to("#i-n", { opacity: 0, duration: 0.3 }, T.sol+0.4);
+    tl.to("#i-s1", { opacity: 1, duration: 0.35 }, T.rec);
+    tl.to("#i-s2", { opacity: 1, duration: 0.35 }, T.ign);
+    tl.to("#i-s3", { opacity: 1, duration: 0.35 }, T.con);
+    tl.to("#i-s4", { opacity: 1, duration: 0.35 }, T.usa);
+    tl.to("#i-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["imc"] = tl;
+  </script>
+</template>
