@@ -28,14 +28,14 @@
         <div id="c-fuente">FAA-H-8083-15B · Fig. 3-3 y 3-4</div>
       </div>
       <div id="c-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">3 TUBOS EN ÁNGULO RECTO</span><b>Alabeo</b> · <b>cabeceo</b> · <b>guiñada</b>.</div>
-      <div id="c-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">DENTRO DEL TUBO</span>Endolinfa, <b>cúpula</b> y pelos sensoriales sobre el nervio vestibular.</div>
-      <div id="c-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">SENSACIÓN DE MOVIMIENTO</span>La dan los <b>pelos que se doblan</b> en el líquido.</div>
+      <div id="c-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">DENTRO DEL TUBO</span>Endolinfa, <b>cúpula</b> y vellosidades sensoriales sobre el nervio vestibular.</div>
+      <div id="c-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">SENSACIÓN DE MOVIMIENTO</span>La dan los <b>vellos que se doblan</b> en el líquido.</div>
     </div>
   </div>
 
   <script>
-    const ANCLAS = {"ini": "tres-0.1", "alb": "alabeo-0.1", "cab": "cabeceo-0.1", "gui": "guiñada-0.1", "end": "endolinfa-0.1", "cup": "cúpula-0.1", "pel": "pelos@1-0.1", "ner": "nervio-0.1", "mue": "mueven-0.1"};
-    const T = {"ini": 1.651, "alb": 5.676, "cab": 6.476, "gui": 7.147, "end": 10.797, "cup": 12.81, "pel": 14.757, "ner": 16.809, "mue": 19.879, "dur": 23.72, "fin": 23.39};
+    const ANCLAS = {"ini": "tres-0.1", "alb": "alabeo-0.1", "cab": "cabeceo-0.1", "gui": "guiñada-0.1", "end": "endolinfa-0.1", "cup": "cúpula-0.1", "pel": "vellosidades@1-0.1", "ner": "nervio-0.1", "mue": "mueven-0.1"};
+    const T = {"ini": 1.651, "alb": 5.676, "cab": 6.476, "gui": 7.147, "end": 10.797, "cup": 12.81, "pel": 14.745, "ner": 17.157, "mue": 20.601, "dur": 24.48, "fin": 24.15};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
     tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);

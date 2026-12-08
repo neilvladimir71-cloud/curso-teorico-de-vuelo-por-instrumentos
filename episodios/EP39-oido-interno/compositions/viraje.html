@@ -28,16 +28,16 @@
 
         <div id="v-fuente">FAA-H-8083-15B · Fig. 3-5 · pág. 3-4</div>
       </div>
-      <div id="v-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">RECTO Y NIVELADO</span>Pelos derechos: <b>no sientes giro</b>.</div>
+      <div id="v-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">RECTO Y NIVELADO</span>Vellos derechos: <b>no sientes giro</b>.</div>
       <div id="v-n2" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">INICIO DEL VIRAJE</span>El líquido se queda atrás: <b>sientes el giro</b>.</div>
       <div id="v-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">FRICCIÓN</span>El líquido tarda <b>15–20 s</b> en alcanzar al tubo.</div>
-      <div id="v-n4" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">VIRAJE CONSTANTE</span>Pelos derechos otra vez: <b>sensación falsa de «no giro»</b>.</div>
+      <div id="v-n4" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">VIRAJE CONSTANTE</span>Vellos derechos otra vez: <b>sensación falsa de «no giro»</b>.</div>
     </div>
   </div>
 
   <script>
     const ANCLAS = {"ini": "mira-0.1", "rec": "recto-0.1", "ent": "entrar-0.1", "atr": "atrás-0.1", "cor": "correctamente-0.1", "fri": "fricción-0.1", "qui": "quince-0.1", "con": "constante-0.1", "cre": "cree-0.1"};
-    const T = {"ini": 0.0, "rec": 2.996, "ent": 8.104, "atr": 11.535, "cor": 14.593, "fri": 16.94, "qui": 19.03, "con": 24.306, "cre": 27.106, "dur": 29.82, "fin": 29.49};
+    const T = {"ini": 0.0, "rec": 2.997, "ent": 8.079, "atr": 11.472, "cor": 14.542, "fri": 16.89, "qui": 18.98, "con": 24.256, "cre": 27.068, "dur": 29.79, "fin": 29.46};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
     tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);

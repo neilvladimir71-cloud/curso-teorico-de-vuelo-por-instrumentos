@@ -2,8 +2,8 @@
 
 - **Fuente**: FAA-H-8083-15B, Cap. 3, Sensory Systems → Ears, págs. 3-4 y 3-5 (Fig. 3-3, 3-4, 3-5 y 3-6).
 - **Guion**: `guion/EP39_narracion.txt` (≈ 378 palabras), aprobado por el usuario el 2026-12-08.
-- **Voz**: es-US-AlonsoNeural, +2 %, −2 Hz, un solo bloque continuo: 158,38 s.
-- **Duración**: 169,88 s (portada 10 s + voz 158,38 s + cola 1,5 s), por debajo del tope de 180 s.
+- **Voz**: es-US-AlonsoNeural, +2 %, −2 Hz, un solo bloque continuo: 159,48 s.
+- **Duración**: 170,98 s (portada 10 s + voz 159,48 s + cola 1,5 s), por debajo del tope de 180 s.
 - Sin ACTUALIZACIONES: no hay cifras regulatorias (15–20 s es del propio manual). Regla 4C: el manual no distingue
   avión y helicóptero; no se menciona.
 
@@ -29,4 +29,8 @@
 - Subtítulos: "15 a 20 segundos" añadido a la tabla de `tools/subtitulos.py`; "episodio 39" ya existía.
 
 ## Render
-- `renders/EP39-oido-interno.mp4`: 169,90 s · 1080×1920 · 30 fps · h264/aac · 38,2 MB (ffprobe 2026-12-08).
+- `renders/EP39-oido-interno.mp4`: 171,00 s · 1080×1920 · 30 fps · h264/aac · 38,4 MB (ffprobe 2026-12-08).
+
+## Corrección 2026-12-08 (pedido del usuario)
+- "Pelos" → "vellosidades" (sensoriales) o "vellos" (que se doblan / se enderezan) en voz, tarjetas y subtítulos;
+  voz regenerada, re-sincronizada y re-renderizada.

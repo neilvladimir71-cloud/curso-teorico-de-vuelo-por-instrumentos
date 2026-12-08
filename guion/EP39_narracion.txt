@@ -2,7 +2,7 @@
 # FAA-H-8083-15B, Cap. 3, Ears, págs. 3-4 a 3-5 (Fig. 3-3, 3-4, 3-5 y 3-6 originales).
 # Gráficos: Fig. 3-3 original (orientación del oído interno) con zoom a canales semicirculares y otolito;
 #   Fig. 3-4 original (ROLL/PITCH/YAW resaltados al nombrarlos); corte del canal de la Fig. 3-3 (endolinfa, cúpula,
-#   pelos, nervio vestibular); Fig. 3-5 original viñeta por viñeta + texto "15–20 seconds" de la pág. 3-4;
+#   vellosidades, nervio vestibular); Fig. 3-5 original viñeta por viñeta + texto "15–20 seconds" de la pág. 3-4;
 #   viraje visto desde arriba (sensación contraria → reentrada); Fig. 3-6 original + despegue en vista lateral
 #   (lo que sientes frente a la senda real, tendencia a bajar la nariz).
 # Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
@@ -15,16 +15,16 @@
 El oído interno tiene dos partes que trabajan en tu orientación: los canales semicirculares, que detectan la aceleración angular, es decir, los giros, y los órganos otolitos, que detectan la aceleración lineal y la gravedad.
 
 ## canales
-Los canales semicirculares son tres tubos casi en ángulo recto entre sí, uno para cada eje: alabeo, cabeceo y guiñada. Cada tubo está lleno de un líquido llamado endolinfa, y en su centro hay una cúpula gelatinosa apoyada sobre pelos sensoriales, al final del nervio vestibular. Cuando esos pelos se mueven dentro del líquido, sientes el movimiento.
+Los canales semicirculares son tres tubos casi en ángulo recto entre sí, uno para cada eje: alabeo, cabeceo y guiñada. Cada tubo está lleno de un líquido llamado endolinfa, y en su centro hay una cúpula gelatinosa apoyada sobre vellosidades sensoriales, al final del nervio vestibular. Cuando esas vellosidades se mueven dentro del líquido, sientes el movimiento.
 
 ## viraje
-Mira lo que pasa en un viraje. En vuelo recto y nivelado los pelos están derechos y no sientes ningún giro. Al entrar en el viraje, el tubo gira pero el líquido se queda atrás y dobla los pelos: tu cerebro siente el giro correctamente. Pero por la fricción, el líquido tarda unos quince a veinte segundos en alcanzar la velocidad del tubo. Si el viraje sigue constante, los pelos se enderezan y tu cerebro cree que ya dejaste de girar.
+Mira lo que pasa en un viraje. En vuelo recto y nivelado los vellos están derechos y no sientes ningún giro. Al entrar en el viraje, el tubo gira pero el líquido se queda atrás y dobla los vellos: tu cerebro siente el giro correctamente. Pero por la fricción, el líquido tarda unos quince a veinte segundos en alcanzar la velocidad del tubo. Si el viraje sigue constante, los vellos se enderezan y tu cerebro cree que ya dejaste de girar.
 
 ## salida
 Y al volver a vuelo recto, el líquido se mueve un momento hacia el otro lado. Sientes un giro en sentido contrario, aunque vas derecho. Si intentas corregir esa sensación falsa, puedes volver a meterte en el viraje y perder el control de la aeronave.
 
 ## otolitos
-Los otolitos funcionan de forma parecida, pero en lugar de líquido tienen una membrana gelatinosa con cristales parecidos a la tiza sobre los pelos sensoriales. Cuando inclinas la cabeza, el peso de los cristales mueve la membrana y el cerebro ubica la nueva vertical. Acelerar o frenar también la desplaza: al acelerar hacia adelante sientes como si la cabeza se inclinara hacia atrás. Por eso, en el despegue, puedes creer que subes más empinado de lo normal y sentir la tendencia a bajar la nariz.
+Los otolitos funcionan de forma parecida, pero en lugar de líquido tienen una membrana gelatinosa con cristales parecidos a la tiza sobre las vellosidades sensoriales. Cuando inclinas la cabeza, el peso de los cristales mueve la membrana y el cerebro ubica la nueva vertical. Acelerar o frenar también la desplaza: al acelerar hacia adelante sientes como si la cabeza se inclinara hacia atrás. Por eso, en el despegue, puedes creer que subes más empinado de lo normal y sentir la tendencia a bajar la nariz.
 
 ## repaso
 Recuerda: en un viraje largo tu oído te dice que vas derecho, y al salir te dice que giras al revés. Por eso, en las nubes, los instrumentos mandan.

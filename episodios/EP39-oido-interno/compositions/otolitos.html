@@ -39,7 +39,7 @@
         </svg></div>
         <div id="o-fuente">FAA-H-8083-15B · Fig. 3-3 y 3-6</div>
       </div>
-      <div id="o-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">EN LUGAR DE LÍQUIDO</span>Membrana con <b>cristales como de tiza</b> sobre los pelos.</div>
+      <div id="o-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">EN LUGAR DE LÍQUIDO</span>Membrana con <b>cristales como de tiza</b> sobre las vellosidades.</div>
       <div id="o-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">INCLINAS LA CABEZA</span>Los cristales pesan: el cerebro ubica <b>la nueva vertical</b>.</div>
       <div id="o-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">ACELERAS</span>Sientes la <b>cabeza hacia atrás</b>.</div>
       <div id="o-n4" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">EN EL DESPEGUE</span>Crees que <b>subes muy empinado</b> y tiendes a bajar la nariz.</div>
@@ -47,8 +47,8 @@
   </div>
 
   <script>
-    const ANCLAS = {"ini": "otolitos-0.1", "mem": "membrana-0.1", "cri": "cristales@1-0.1", "pel": "pelos-0.1", "inc": "inclinas-0.1", "ver": "vertical-0.1", "ace": "acelerar@1-0.1", "ade": "adelante-0.1", "atr": "atrás-0.1", "des": "despegue-0.1", "emp": "empinado-0.1", "nar": "nariz-0.1"};
-    const T = {"ini": 0.132, "mem": 4.312, "cri": 5.718, "pel": 8.027, "inc": 10.362, "ver": 15.844, "ace": 17.354, "ade": 20.824, "atr": 23.881, "des": 26.345, "emp": 28.667, "nar": 31.621, "dur": 33.15, "fin": 32.82};
+    const ANCLAS = {"ini": "otolitos-0.1", "mem": "membrana-0.1", "cri": "cristales@1-0.1", "pel": "vellosidades-0.1", "inc": "inclinas-0.1", "ver": "vertical-0.1", "ace": "acelerar@1-0.1", "ade": "adelante-0.1", "atr": "atrás-0.1", "des": "despegue-0.1", "emp": "empinado-0.1", "nar": "nariz-0.1"};
+    const T = {"ini": 0.148, "mem": 4.353, "cri": 5.759, "pel": 8.029, "inc": 10.751, "ver": 16.234, "ace": 17.743, "ade": 21.213, "atr": 24.27, "des": 26.734, "emp": 29.056, "nar": 32.01, "dur": 33.54, "fin": 33.21};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#o-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
     tl.fromTo("#o-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);

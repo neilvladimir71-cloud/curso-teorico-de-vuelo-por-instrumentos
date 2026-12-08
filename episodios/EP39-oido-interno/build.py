@@ -16,7 +16,7 @@ P35 = Pagina(EP, "pag3-5", PDF, 71)
 # Regiones en puntos PDF
 FIG33 = (37, 265, 522, 510)
 OIDO = (290, 268, 522, 420)          # oído interno con canales, utrículo, sáculo
-CANAL = (45, 372, 325, 508)          # corte del canal: endolinfa, cúpula, pelos, nervio
+CANAL = (45, 372, 325, 508)          # corte del canal: endolinfa, cúpula, vellosidades, nervio
 OTO = (330, 392, 500, 508)           # órgano otolito
 FIG34 = (37, 533, 522, 700)
 AVION = (37, 536, 300, 700)          # avión con los 3 ejes de la Fig. 3-4
@@ -70,7 +70,7 @@ escenas.append(carta(
 escenas.append(carta(
     "canales", "c", "FIG. 3-4 · 3 EJES", "Tres tubos",
     {"ini": "tres-0.1", "alb": "alabeo-0.1", "cab": "cabeceo-0.1", "gui": "guiñada-0.1", "end": "endolinfa-0.1",
-     "cup": "cúpula-0.1", "pel": "pelos@1-0.1", "ner": "nervio-0.1", "mue": "mueven-0.1"},
+     "cup": "cúpula-0.1", "pel": "vellosidades@1-0.1", "ner": "nervio-0.1", "mue": "mueven-0.1"},
     [Toma("0", P34, AVION, marcas=[("T.alb", P34.caja("ROLL", clip=FIG34)), ("T.cab", P34.caja("PITCH", clip=FIG34)),
                                     ("T.gui", P34.caja("YAW", clip=FIG34))]),
      Toma("T.end-0.3", P34, CANAL, marcas=[("T.end", P34.caja("Endolymph fluid")),
@@ -79,8 +79,8 @@ escenas.append(carta(
                                            ("T.ner", P34.caja("Vestibular nerve", clip=CANAL)),
                                            ("T.mue", P34.caja("Filaments of hair cells"), "green")])],
     notas=[("T.ini", "cyan", "3 TUBOS EN ÁNGULO RECTO", "<b>Alabeo</b> · <b>cabeceo</b> · <b>guiñada</b>."),
-           ("T.end", "amber", "DENTRO DEL TUBO", "Endolinfa, <b>cúpula</b> y pelos sensoriales sobre el nervio vestibular."),
-           ("T.mue", "green", "SENSACIÓN DE MOVIMIENTO", "La dan los <b>pelos que se doblan</b> en el líquido.")],
+           ("T.end", "amber", "DENTRO DEL TUBO", "Endolinfa, <b>cúpula</b> y vellosidades sensoriales sobre el nervio vestibular."),
+           ("T.mue", "green", "SENSACIÓN DE MOVIMIENTO", "La dan los <b>vellos que se doblan</b> en el líquido.")],
     fuente="FAA-H-8083-15B · Fig. 3-3 y 3-4",
 ))
 
@@ -94,10 +94,10 @@ escenas.append(carta(
      Toma("T.ent", P35, P_INI, directo=True, marcas=[("T.atr", P35.caja("Start of turn"), "green")]),
      Toma("T.fri", P34, PARRAFO_15, marcas=[("T.qui", P34.caja("15–20 seconds"))]),
      Toma("T.con", P35, P_CTE, marcas=[("T.cre", P35.caja("Constant rate turn"))])],
-    notas=[("T.rec", "red", "RECTO Y NIVELADO", "Pelos derechos: <b>no sientes giro</b>."),
+    notas=[("T.rec", "red", "RECTO Y NIVELADO", "Vellos derechos: <b>no sientes giro</b>."),
            ("T.ent", "green", "INICIO DEL VIRAJE", "El líquido se queda atrás: <b>sientes el giro</b>."),
            ("T.fri", "amber", "FRICCIÓN", "El líquido tarda <b>15–20 s</b> en alcanzar al tubo."),
-           ("T.con", "red", "VIRAJE CONSTANTE", "Pelos derechos otra vez: <b>sensación falsa de «no giro»</b>.")],
+           ("T.con", "red", "VIRAJE CONSTANTE", "Vellos derechos otra vez: <b>sensación falsa de «no giro»</b>.")],
     fuente="FAA-H-8083-15B · Fig. 3-5 · pág. 3-4",
 ))
 
@@ -141,14 +141,14 @@ DESPEGUE = f"""<svg viewBox="0 0 640 420" width="640" height="420">
         </svg>"""
 escenas.append(carta(
     "otolitos", "o", "FIG. 3-6 · OTOLITOS", "Los otolitos",
-    {"ini": "otolitos-0.1", "mem": "membrana-0.1", "cri": "cristales@1-0.1", "pel": "pelos-0.1", "inc": "inclinas-0.1",
+    {"ini": "otolitos-0.1", "mem": "membrana-0.1", "cri": "cristales@1-0.1", "pel": "vellosidades-0.1", "inc": "inclinas-0.1",
      "ver": "vertical-0.1", "ace": "acelerar@1-0.1", "ade": "adelante-0.1", "atr": "atrás-0.1", "des": "despegue-0.1",
      "emp": "empinado-0.1", "nar": "nariz-0.1"},
     [Toma("0", P34, OTO, marcas=[("T.mem", P34.caja("Otolith organ")), ("T.pel", P34.caja("Sensory hairs"))]),
      Toma("T.inc", P35, FIG36, marcas=[("T.inc", P35.caja("Normal", clip=FIG36), "cyan")]),
      Toma("T.ade", P35, ACELERA, marcas=[("T.ade", P35.caja("Accelerating"))]),
      Toma("T.atr", P35, CABEZA, directo=True, marcas=[("T.atr", P35.caja("Head tilted back"), "magenta")])],
-    notas=[("T.ini", "green", "EN LUGAR DE LÍQUIDO", "Membrana con <b>cristales como de tiza</b> sobre los pelos."),
+    notas=[("T.ini", "green", "EN LUGAR DE LÍQUIDO", "Membrana con <b>cristales como de tiza</b> sobre las vellosidades."),
            ("T.inc", "cyan", "INCLINAS LA CABEZA", "Los cristales pesan: el cerebro ubica <b>la nueva vertical</b>."),
            ("T.ade", "magenta", "ACELERAS", "Sientes la <b>cabeza hacia atrás</b>."),
            ("T.des", "red", "EN EL DESPEGUE", "Crees que <b>subes muy empinado</b> y tiendes a bajar la nariz.")],
