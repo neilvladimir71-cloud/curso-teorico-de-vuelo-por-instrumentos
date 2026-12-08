@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--magenta); } #r-c1 .k-k { color: var(--magenta); }
+    #r-c2 { top: 928px; border-color: var(--cyan); } #r-c2 .k-k { color: var(--cyan); }
+    #r-c3 { top: 928px; border-color: var(--green); } #r-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="ruta" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">CONTROL SEQUENCE · EN RUTA</div>
+      <div id="r-tit" class="k-tit">En ruta y llegada</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <rect x="0" y="0" width="300" height="340" fill="var(--magenta)" fill-opacity="0.12" />
+          <rect x="300" y="0" width="340" height="340" fill="var(--magenta)" fill-opacity="0.06" />
+          <text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">CENTRO 1</text>
+          <text x="320" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">CENTRO 2</text>
+          <line id="r-lim" x1="300" y1="0" x2="300" y2="340" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 8" />
+          <path d="M20 200 L620 200" stroke="var(--magenta)" stroke-width="3" />
+          <g id="r-ap"><circle cx="560" cy="200" r="70" fill="var(--amber)" fill-opacity="0.14" stroke="var(--amber)" stroke-width="3" />
+            <text x="580" y="122" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">APP</text></g>
+          <g id="r-tw"><rect x="545" y="194" width="40" height="12" fill="#3b4652" />
+            <text x="536" y="262" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">TWR</text></g>
+          <g id="r-bu"><rect x="20" y="70" width="440" height="88" rx="12" fill="var(--panel)" stroke="var(--cyan)" stroke-width="3" />
+            <text x="40" y="106" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ATIS · METEOROLOGÍA</text>
+            <g id="r-ok"><text x="40" y="144" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">✓ AVISA A ATC ANTES</text></g></g>
+          <g id="r-ce"><rect x="330" y="70" width="210" height="56" rx="10" fill="var(--green)" fill-opacity="0.85" />
+            <text x="435" y="108" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#ffffff">IFR CERRADO</text></g>
+          <g id="r-av"><g transform="translate(60 200) rotate(0) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">CENTRO (ARTCC)</span>Te lleva en ruta; entre centros <b>coordinan</b> las transferencias.</div>
+      <div id="r-c2" class="k-card"><span class="k-k">ANTES DE DEJAR LA FRECUENCIA</span>Para el ATIS o la meteorología, <b>avisa al controlador</b>.</div>
+      <div id="r-c3" class="k-card"><span class="k-k">APROXIMACIÓN → TORRE</span>La torre <b>cierra tu plan</b> de vuelo al aterrizar.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "centro@1-0.1", "ent": "centros-0.1", "tra": "transferencias-0.1", "ant": "antes-0.1", "ati": "atis-0.1", "met": "meteorología-0.1", "avi": "avísale-0.1", "cen": "centro@2-0.1", "apr": "aproximación-0.1", "tor": "torre-0.1", "cie": "cierra-0.1"};
+    const T = {"ini": 0.943, "ent": 2.852, "tra": 4.374, "ant": 6.206, "ati": 8.566, "met": 9.328, "avi": 10.45, "cen": 12.965, "apr": 14.397, "tor": 15.997, "cie": 16.809, "dur": 19.81, "fin": 19.48};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#r-ap", "#r-tw", "#r-bu", "#r-ok", "#r-ce"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#r-c1", { opacity: 0, duration: 0.25 }, T.ant - 0.3);
+    tl.fromTo("#r-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ant);
+    tl.to("#r-c2", { opacity: 0, duration: 0.25 }, T.cen - 0.3);
+    tl.fromTo("#r-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cen);
+    tl.fromTo("#r-av", { x: 0, y: 0 }, { ...{x: 200}, duration: 3.0, ease: "power1.inOut" }, T.ini);
+    tl.fromTo("#r-lim", { scale: 1 }, { scale: 1.12, svgOrigin: "300 170", duration: 0.25, yoyo: true, repeat: 1 }, T.tra);
+    tl.fromTo("#r-av", { x: 0, y: 0 }, { ...{x: 300}, duration: 1.6, ease: "power1.inOut" }, T.tra);
+    tl.to("#r-bu", { opacity: 1, duration: 0.35 }, T.ati);
+    tl.to("#r-ok", { opacity: 1, duration: 0.35 }, T.avi);
+    tl.to("#r-bu", { opacity: 0, duration: 0.3 }, T.cen-0.2);
+    tl.to("#r-ap", { opacity: 1, duration: 0.35 }, T.apr);
+    tl.fromTo("#r-av", { x: 0, y: 0 }, { ...{x: 470}, duration: 2.0, ease: "power1.inOut" }, T.apr);
+    tl.to("#r-tw", { opacity: 1, duration: 0.35 }, T.tor);
+    tl.fromTo("#r-av", { x: 0, y: 0 }, { ...{x: 500}, duration: 1.2, ease: "power1.inOut" }, T.tor+0.2);
+    tl.to("#r-ce", { opacity: 1, duration: 0.35 }, T.cie);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["ruta"] = tl;
+  </script>
+</template>

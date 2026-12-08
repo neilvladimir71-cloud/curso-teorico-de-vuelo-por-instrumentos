@@ -1,0 +1,42 @@
+# Guion EP35 · Cap. 2 · La secuencia de control y las LOA (cierra el Cap. 2)
+# FAA-H-8083-15B, Cap. 2, Control Sequence + Letters of Agreement (LOA), págs. 2-13 a 2-15, Fig. 2-16 (original, dominio público, con zoom).
+# ACTUALIZACIÓN (verificada 2026-12-07):
+#   - HIWAS: suspendido en los 48 estados contiguos desde el 8 de enero de 2020 (Federal Register 2019-26386; FAA N JO 7110.768).
+#     Alternativas que cita la FAA: FIS-B, especialistas de Flight Service por radio y ATC.
+#   - EFAS / Flight Watch ya no existe (ya señalado en EP25).
+#   - ARTS -> STARS (ya señalado en EP29); 1-800-WX-BRIEF sigue vigente (EP25); A/FD -> Chart Supplement.
+# Gráficos: Fig. 2-16 original con zoom por dependencia en el orden de la voz; línea de tiempo de un vuelo IFR
+#   con torre (11 pasos) y sin torre (5 pasos) en planta; hora límite de autorización (void time) con reloj;
+#   frontera entre dos dependencias con punto de transferencia anotado a mano sobre una carta en ruta (ejemplo).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Con quién hablas, y en qué orden, desde que planeas un vuelo i efe erre hasta que aterrizas? Episodio treinta y cinco: la secuencia de control, y cerramos el capítulo dos.
+
+## tarea
+El sistema i efe erre es flexible si haces tu tarea. Ten anotadas todas las frecuencias antes de necesitarlas, conoce las dependencias de tu ruta y lleva en mente una alternativa. Y sabe siempre dónde está el tiempo visual más cercano, para ir hacia allá si las cosas empeoran.
+
+## torre
+Veamos un vuelo con torre en la salida y en la llegada. Primero, la estación de servicio de vuelo: el pronóstico y el plan de vuelo. Luego el atis, para las condiciones y la aproximación en uso. Antes de rodar, entrega de autorizaciones te da la autorización de salida. Control de tierra te da el rodaje, y la torre el despegue. Cuando tu transpondedor aparece en el radar, pasas a control de salida.
+
+## ruta
+Después, el centro te lleva en ruta, y entre centros ellos coordinan las transferencias. Antes de dejar su frecuencia para escuchar el atis o pedir meteorología, avísale al controlador. El centro te pasa a control de aproximación, y este a la torre, que cierra tu plan de vuelo al aterrizar.
+
+## hoy
+El manual nombra el efas y el jaiwas para la meteorología en vuelo. Los dos ya no existen: hoy la obtienes de Flight Service por radio, del efe i ese be o del propio control.
+
+## sintorre
+¿Y sin torre? Llamas a la estación de servicio de vuelo y das la latitud y longitud del aeródromo. La autorización llega por teléfono o por unicom, con una hora límite: debes estar en el aire antes de esa hora. Después del despegue contactas al centro, luego a aproximación, y si el tiempo es visual, puedes cancelar tu plan i efe erre antes de aterrizar.
+
+## loa
+Nada de esto es casualidad. Dónde y a qué altitud te transfieren entre dependencias lo fijan las cartas de acuerdo entre ellas, las ele o a. Esa información no aparece en ninguna publicación de la efe a a, así que anota en tu carta en ruta dónde ocurren las transferencias.
+
+## repaso
+Recuerda: frecuencias anotadas, una alternativa en mente y el tiempo visual más cercano siempre localizado.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: empezamos el capítulo tres, los factores humanos.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

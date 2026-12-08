@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-p1 { top: 568px; height: 340px; }
+    #a-c1 { top: 928px; border-color: var(--cyan); } #a-c1 .k-k { color: var(--cyan); }
+    #a-c2 { top: 928px; border-color: var(--green); } #a-c2 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="tarea" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip" class="k-chip">CONTROL SEQUENCE</div>
+      <div id="a-tit" class="k-tit">Haz tu tarea</div>
+      <div id="a-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="a-l"><text x="30" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ANTES DEL VUELO</text>
+            <g><rect x="30" y="90" width="40" height="40" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="3" /><g id="a-v1"><path d="M38 110 L47 120 L63 99" fill="none" stroke="var(--green)" stroke-width="6" /></g><text x="88" y="121" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">FRECUENCIAS ANOTADAS</text></g>
+            <g><rect x="30" y="160" width="40" height="40" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="3" /><g id="a-v2"><path d="M38 180 L47 190 L63 169" fill="none" stroke="var(--green)" stroke-width="6" /></g><text x="88" y="191" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">DEPENDENCIAS DE LA RUTA</text></g>
+            <g><rect x="30" y="230" width="40" height="40" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="3" /><g id="a-v3"><path d="M38 250 L47 260 L63 239" fill="none" stroke="var(--green)" stroke-width="6" /></g><text x="88" y="261" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">UNA ALTERNATIVA</text></g></g>
+          <g id="a-m"><rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+            <path d="M40 60 Q120 20 200 60 Q300 30 360 80 Q420 140 360 220 Q300 300 180 280 Q60 300 40 220 Q0 140 40 60 Z"
+              fill="var(--ink-dim)" fill-opacity="0.45" />
+            <text x="120" y="170" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#ffffff">IMC</text>
+            <rect x="440" y="40" width="180" height="260" rx="14" fill="var(--green)" fill-opacity="0.22" stroke="var(--green)" stroke-width="3" />
+            <text x="470" y="90" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">VMC</text>
+            <text x="456" y="280" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">MÁS CERCA</text>
+            <path id="a-fl" d="M250 170 L470 170" stroke="var(--amber)" stroke-width="4" stroke-dasharray="10 8" />
+            <g id="a-av"><g transform="translate(230 170) rotate(0) scale(1.2)"><path d="M-18 -2 L16 -2 L22 0 L16 2 L-18 2 Z" fill="var(--amber)" /><path d="M2 -2 L-6 -20 L-1 -20 L8 -2 Z M2 2 L-6 20 L-1 20 L8 2 Z" fill="var(--amber)" /><path d="M-14 -2 L-20 -9 L-16 -9 L-10 -2 Z M-14 2 L-20 9 L-16 9 L-10 2 Z" fill="var(--amber)" /></g></g></g>
+        </svg>
+      </div>
+      <div id="a-c1" class="k-card"><span class="k-k">EL SISTEMA ES FLEXIBLE</span>Si haces tu tarea: <b>frecuencias</b>, dependencias y <b>alternativa</b>.</div>
+      <div id="a-c2" class="k-card"><span class="k-k">TIEMPO VISUAL MÁS CERCANO</span>Sabe dónde está la <b>VMC</b> para ir allá si todo empeora.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "flexible-0.1", "fre": "frecuencias-0.1", "dep": "dependencias-0.1", "alt": "alternativa-0.1", "vis": "visual-0.1", "emp": "empeoran-0.1"};
+    const T = {"ini": 1.511, "fre": 5.445, "dep": 8.283, "alt": 10.799, "vis": 14.359, "emp": 17.481, "dur": 19.03, "fin": 18.7};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#a-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#a-v1", "#a-v2", "#a-v3", "#a-m", "#a-fl"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#a-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#a-c1", { opacity: 0, duration: 0.25 }, T.vis - 0.3);
+    tl.fromTo("#a-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vis);
+    tl.to("#a-v1", { opacity: 1, duration: 0.35 }, T.fre);
+    tl.to("#a-v2", { opacity: 1, duration: 0.35 }, T.dep);
+    tl.to("#a-v3", { opacity: 1, duration: 0.35 }, T.alt);
+    tl.to("#a-m", { opacity: 1, duration: 0.35 }, T.vis);
+    tl.to("#a-l", { opacity: 0, duration: 0.3 }, T.vis+0.4);
+    tl.to("#a-fl", { opacity: 1, duration: 0.35 }, T.emp-1.2);
+    tl.fromTo("#a-av", { x: 0, y: 0 }, { ...{x: 270}, duration: 2.0, ease: "power1.inOut" }, T.emp-1.0);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["tarea"] = tl;
+  </script>
+</template>

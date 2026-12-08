@@ -1,0 +1,13 @@
+Secuencia de control IFR: con quién hablas y en qué orden | EP35
+
+Recorremos las dependencias de un vuelo IFR, de la FSS a la torre, con aeropuertos con torre y sin torre, la hora límite de autorización (void time) y las cartas de acuerdo (LOA) que fijan dónde te transfieren. Cerramos el capítulo 2. ACTUALIZACIÓN: el EFAS (Flight Watch) ya no existe y el HIWAS se suspendió en 2020; hoy la meteorología en vuelo se obtiene de Flight Service por radio, FIS-B o ATC.
+
+Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
+
+Material de apoyo teórico con fines educativos. No sustituye la instrucción de un instructor de vuelo certificado.
+
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
+
+flyhnd / FlyWithMe · @flyhnd
+
+#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #ControlAereo #ATC

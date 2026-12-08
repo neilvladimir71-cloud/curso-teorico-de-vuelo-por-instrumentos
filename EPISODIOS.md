@@ -46,7 +46,7 @@ Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
 | 32 | Meteorología en el radar de ATC (2-11) | dBZ: LIGHT/MODERATE/HEAVY/EXTREME, WARP/NEXRAD hasta 6 min de retraso, ARSR 2 niveles, turbulencia, 20 NM de tormentas; ACTUALIZACIÓN AIM 7-1-12: LIGHT < 26 dBZ, MODERATE 26–40 | N: SVG (haz y eco, escala dBZ, WARP/NEXRAD, ARSR, tormenta 20 millas) |
 | 33 | Ayuda para evitar el mal tiempo (2-11 a 2-12) | Prioridades de ATC, las 3 solicitudes (+ vectores, AIM 7-1-12), autoridad 91.3, los 6 datos para pedir un desvío, PIREPs | N: SVG (prioridades, desvío en planta, 6 datos, ruta vs. terminal, PIREP) |
 | 34 | Control de aproximación y PRM (2-12 a 2-13) | MSSR 1 s, paralelas 3,000–4,300 ft, NTZ (Fig. 2-15); ACTUALIZACIÓN AIM 5-4-16 (PRM en la carta, entrenamiento, AAUP, 2.ª frecuencia, breakout) | N: SVG + Fig. 2-14 y 2-15 originales con zoom |
-| 35 | La secuencia de control y las LOA (2-13 a 2-15) | Vuelo IFR con torre y sin torre (Fig. 2-16), LOA; ACTUALIZACIÓN EFAS/HIWAS. Cierra el Cap. 2 | Propuesto |
+| 35 | La secuencia de control y las LOA (2-13 a 2-15) | Vuelo IFR con torre y sin torre (Fig. 2-16), void time, LOA; ACTUALIZACIÓN EFAS/HIWAS (HIWAS suspendido 2020). Cierra el Cap. 2 | N: SVG + Fig. 2-16 original con zoom fila a fila |
 
 Notas:
 - Las Clases de espacio aéreo y el Espacio de uso especial se dividen en dos episodios cada

@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--amber); } #k-c1 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">REPASO</div>
+      <div id="k-tit" class="k-tit">Recuerda</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g><rect x="40" y="60" width="40" height="40" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="3" /><g id="k-v1"><path d="M48 80 L57 90 L73 69" fill="none" stroke="var(--green)" stroke-width="6" /></g><text x="98" y="91" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">FRECUENCIAS ANOTADAS</text></g>
+          <g><rect x="40" y="140" width="40" height="40" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="3" /><g id="k-v2"><path d="M48 160 L57 170 L73 149" fill="none" stroke="var(--green)" stroke-width="6" /></g><text x="98" y="171" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">UNA ALTERNATIVA</text></g>
+          <g><rect x="40" y="220" width="40" height="40" rx="6" fill="none" stroke="var(--ink-dim)" stroke-width="3" /><g id="k-v3"><path d="M48 240 L57 250 L73 229" fill="none" stroke="var(--green)" stroke-width="6" /></g><text x="98" y="251" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">VMC MÁS CERCANA</text></g>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">SECUENCIA DE CONTROL</span>Frecuencias, alternativa y <b>tiempo visual</b> localizado.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "fre": "frecuencias-0.1", "alt": "alternativa-0.1", "vis": "visual-0.1"};
+    const T = {"ini": 0.0, "fre": 0.774, "alt": 2.425, "vis": 4.231, "dur": 7.53, "fin": 7.2};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#k-v1", "#k-v2", "#k-v3"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#k-v1", { opacity: 1, duration: 0.35 }, T.fre);
+    tl.to("#k-v2", { opacity: 1, duration: 0.35 }, T.alt);
+    tl.to("#k-v3", { opacity: 1, duration: 0.35 }, T.vis);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>
