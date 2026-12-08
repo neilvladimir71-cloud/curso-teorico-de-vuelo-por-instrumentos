@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 40</div>
+      <div id="g-tit">The leans</div>
+      <div id="g-sub">Nervios e inclinación</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <defs><clipPath id="g-clip"><circle cx="170" cy="170" r="120" /></clipPath></defs><g clip-path="url(#g-clip)"><g id="g-hz"><rect x="-70" y="-70" width="480" height="240" fill="var(--sky)" /><rect x="-70" y="170" width="480" height="240" fill="var(--earth)" /><line x1="-70" y1="170" x2="410" y2="170" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="170" cy="170" r="120" fill="none" stroke="#3b4652" stroke-width="10" /><line x1="170" y1="54" x2="170" y2="72" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 170 170)" /><line x1="170" y1="54" x2="170" y2="72" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 170 170)" /><line x1="170" y1="54" x2="170" y2="64" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 170 170)" /><line x1="170" y1="54" x2="170" y2="64" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 170 170)" /><line x1="170" y1="54" x2="170" y2="64" stroke="var(--ink)" stroke-width="4" transform="rotate(10 170 170)" /><line x1="170" y1="54" x2="170" y2="64" stroke="var(--ink)" stroke-width="4" transform="rotate(20 170 170)" /><line x1="170" y1="54" x2="170" y2="72" stroke="var(--ink)" stroke-width="4" transform="rotate(30 170 170)" /><line x1="170" y1="54" x2="170" y2="72" stroke="var(--ink)" stroke-width="4" transform="rotate(60 170 170)" /><path d="M170 56 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M100 170 L148 170 L170 188 L192 170 L240 170" fill="none" stroke="var(--amber)" stroke-width="8" stroke-linejoin="round" /><circle cx="170" cy="170" r="6" fill="var(--amber)" />
+          <g transform="rotate(-14 470 300)"><g id="g-pil"><path d="M400 300 Q404 240 470 234 Q536 240 540 300 Z" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><circle cx="470" cy="188" r="40" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><line x1="470" y1="110" x2="470" y2="300" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" opacity="0.6" /></g></g>
+          <text x="400" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">¿INCLINADO?</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Nerves · Vestibular Illusions · pág. 3-5</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "inclinación-0.1", "ins": "instrumentos-0.1"};
+    const T = {"ep": 9.56, "sub": 12.49, "ins": 3.072, "dur": 14.27, "fin": 13.94};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-hz", { scale: 1 }, { scale: 1.15, svgOrigin: "170 170", duration: 0.25, yoyo: true, repeat: 1 }, T.ins);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

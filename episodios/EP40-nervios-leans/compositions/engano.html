@@ -1,0 +1,56 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-p1 { top: 568px; height: 340px; }
+    #e-c1 { top: 928px; border-color: var(--amber); } #e-c1 .k-k { color: var(--amber); }
+    #e-c2 { top: 928px; border-color: var(--magenta); } #e-c2 .k-k { color: var(--magenta); }
+    #e-c3 { top: 928px; border-color: var(--cyan); } #e-c3 .k-k { color: var(--cyan); }
+    #e-c4 { top: 928px; border-color: var(--violet); } #e-c4 .k-k { color: var(--violet); }
+  </style>
+
+  <div id="root" data-composition-id="engano" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">NERVES · FALSAS SEÑALES</div>
+      <div id="e-tit" class="k-tit">También engañan</div>
+      <div id="e-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="e-vir"><rect x="12" y="14" width="300" height="150" rx="12" fill="var(--ground)" stroke="var(--amber)" stroke-width="3" /><g transform="translate(170 64) rotate(-25)"><rect x="-70" y="-3" width="140" height="6" fill="var(--ink)" /><circle cx="0" cy="0" r="10" fill="var(--ink)" /></g><path d="M170 72 L170 112" stroke="var(--red)" stroke-width="5" /><path d="M162 104 L170 118 L178 104 Z" fill="var(--red)" /><path d="M170 72 L190 112" stroke="var(--amber)" stroke-width="5" stroke-dasharray="6 4" /><text x="162" y="152" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">FUERZAS EN VIRAJE</text></g>
+          <g id="e-des"><rect x="328" y="14" width="300" height="150" rx="12" fill="var(--ground)" stroke="var(--magenta)" stroke-width="3" /><path d="M400 60 Q480 96 560 60" fill="none" stroke="var(--ink)" stroke-width="22" stroke-linecap="round" opacity="0.35" /><line x1="462" y1="64" x2="462" y2="98" stroke="var(--ink)" stroke-width="3" /><line x1="498" y1="64" x2="498" y2="98" stroke="var(--ink)" stroke-width="3" /><circle id="e-bola" cx="534" cy="72" r="11" fill="var(--ink)" /><text x="478" y="152" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">DERRAPE · RESBALE</text></g>
+          <g id="e-tur"><rect x="12" y="178" width="300" height="150" rx="12" fill="var(--ground)" stroke="var(--cyan)" stroke-width="3" /><path d="M50 254 Q80 214 110 254 T170 254 T230 254 T290 254" fill="none" stroke="var(--cyan)" stroke-width="5" /><text x="162" y="316" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">TURBULENCIA</text></g>
+          <g id="e-fat"><rect x="328" y="178" width="300" height="150" rx="12" fill="var(--ground)" stroke="var(--violet)" stroke-width="3" /><circle cx="480" cy="242" r="32" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><path d="M462 240 L474 240 M486 240 L498 240" stroke="var(--ink)" stroke-width="4" /><text x="520" y="226" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--violet)">z z</text><text x="478" y="316" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--violet)">FATIGA · ENFERMO</text></g>
+        </svg>
+      </div>
+      <div id="e-c1" class="k-card"><span class="k-k">FUERZAS DEL VIRAJE</span>Idea falsa de <b>dónde está la gravedad</b> y cuál es el lado de arriba.</div>
+      <div id="e-c2" class="k-card"><span class="k-k">VIRAJES DESCOORDINADOS</span>Sobre todo en ascenso: un <b>derrape o resbale</b> se siente como inclinación.</div>
+      <div id="e-c3" class="k-card"><span class="k-k">TURBULENCIA</span>Movimientos que <b>confunden al cerebro</b>.</div>
+      <div id="e-c4" class="k-card"><span class="k-k">FATIGA O ENFERMEDAD</span>Empeoran todo: <b>incapacidad sutil</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "engañan-0.1", "vir": "viraje-0.1", "arr": "arriba-0.1", "des": "descoordinados-0.1", "asc": "ascenso-0.1", "der": "derrape-0.1", "tur": "turbulencia-0.1", "can": "cansado-0.1", "sut": "sutil-0.1"};
+    const T = {"ini": 1.307, "vir": 3.668, "arr": 8.454, "des": 10.492, "asc": 12.285, "der": 15.071, "tur": 18.528, "can": 23.108, "sut": 27.468, "dur": 28.95, "fin": 28.62};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#e-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#e-vir", "#e-des", "#e-tur", "#e-fat"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#e-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vir);
+    tl.to("#e-c1", { opacity: 0, duration: 0.25 }, T.des - 0.3);
+    tl.fromTo("#e-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.des);
+    tl.to("#e-c2", { opacity: 0, duration: 0.25 }, T.tur - 0.3);
+    tl.fromTo("#e-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tur);
+    tl.to("#e-c3", { opacity: 0, duration: 0.25 }, T.can - 0.3);
+    tl.fromTo("#e-c4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.can);
+    tl.to("#e-vir", { opacity: 1, duration: 0.35 }, T.vir);
+    tl.to("#e-des", { opacity: 1, duration: 0.35 }, T.des);
+    tl.fromTo("#e-bola", { x: 0 }, { x: -18, duration: 0.6, yoyo: true, repeat: 3, ease: "sine.inOut" }, T.der);
+    tl.to("#e-tur", { opacity: 1, duration: 0.35 }, T.tur);
+    tl.to("#e-fat", { opacity: 1, duration: 0.35 }, T.can);
+    tl.fromTo("#e-fat", { scale: 1 }, { scale: 1.12, svgOrigin: "478 253", duration: 0.25, yoyo: true, repeat: 1 }, T.sut);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["engano"] = tl;
+  </script>
+</template>

@@ -52,6 +52,7 @@ SUSTITUCIONES = [
     ("cada un segundo", "cada 1 segundo"),
     ("treinta millas", "30 millas"),
     ("quince a veinte segundos", "15 a 20 segundos"),
+    ("di lins", "the leans"),
     ("quince mil pies", "15,000 ft"),
     ("ele de a", "LDA"),
     ("episodio treinta y tres", "episodio 33"),

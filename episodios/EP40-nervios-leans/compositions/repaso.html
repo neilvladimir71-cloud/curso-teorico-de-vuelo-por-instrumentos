@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--amber); } #k-c1 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">REPASO</div>
+      <div id="k-tit" class="k-tit">Recuerda</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <defs><clipPath id="k-clip"><circle cx="170" cy="170" r="130" /></clipPath></defs><g clip-path="url(#k-clip)"><g id="k-hz"><rect x="-90" y="-90" width="520" height="260" fill="var(--sky)" /><rect x="-90" y="170" width="520" height="260" fill="var(--earth)" /><line x1="-90" y1="170" x2="430" y2="170" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="170" cy="170" r="130" fill="none" stroke="#3b4652" stroke-width="10" /><line x1="170" y1="44" x2="170" y2="62" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 170 170)" /><line x1="170" y1="44" x2="170" y2="62" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 170 170)" /><line x1="170" y1="44" x2="170" y2="54" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 170 170)" /><line x1="170" y1="44" x2="170" y2="54" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 170 170)" /><line x1="170" y1="44" x2="170" y2="54" stroke="var(--ink)" stroke-width="4" transform="rotate(10 170 170)" /><line x1="170" y1="44" x2="170" y2="54" stroke="var(--ink)" stroke-width="4" transform="rotate(20 170 170)" /><line x1="170" y1="44" x2="170" y2="62" stroke="var(--ink)" stroke-width="4" transform="rotate(30 170 170)" /><line x1="170" y1="44" x2="170" y2="62" stroke="var(--ink)" stroke-width="4" transform="rotate(60 170 170)" /><path d="M170 46 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M100 170 L148 170 L170 188 L192 170 L240 170" fill="none" stroke="var(--amber)" stroke-width="8" stroke-linejoin="round" /><circle cx="170" cy="170" r="6" fill="var(--amber)" />
+          <g id="k-ok"><text x="360" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">ALAS</text>
+            <text x="360" y="190" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">NIVELADAS</text>
+            <text x="360" y="250" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--green)">✓ CONFÍA</text></g>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">¿TE SIENTES INCLINADO?</span>Mira el <b>indicador de actitud</b> y confía en él, no en tu cuerpo.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "act": "actitud-0.1", "con": "confía-0.1"};
+    const T = {"ini": 0.0, "act": 3.756, "con": 6.994, "dur": 9.86, "fin": 9.53};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#k-ok"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.fromTo("#k-hz", { scale: 1 }, { scale: 1.12, svgOrigin: "170 170", duration: 0.25, yoyo: true, repeat: 1 }, T.act);
+    tl.to("#k-ok", { opacity: 1, duration: 0.35 }, T.con);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>
