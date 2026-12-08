@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s-wrap { position: absolute; inset: 0; }
+    #s-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #s-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="salida" data-width="1080" data-height="1920">
+    <div id="s-wrap">
+      <div id="s-chip" class="k-chip">FIG. 3-5 · SALIDA</div>
+      <div id="s-tit" class="k-tit">Al salir</div>
+      <div id="s-visor">
+      <div id="s-pg-pag3-5" class="cz-pg"><div id="s-cam-pag3-5" class="cz-cam"><img src="assets/cartas/pag3-5.png" width="3564" height="4644" alt="Carta FAA pag3-5" /><div id="s-mk1" class="cz-mk" style="left: 2615.6px; top: 694.9px; width: 353.4px; height: 92.5px; border: 8.04px solid var(--cyan); border-radius: 12.05px; box-shadow: 0 0 32.1px var(--cyan);"></div></div></div>
+        <div id="s-vue" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <text x="24" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">VISTA DESDE ARRIBA</text>
+          <path d="M80 330 Q80 150 260 150 L400 150" fill="none" stroke="var(--green)" stroke-width="6" />
+          <text x="300" y="130" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">VAS RECTO</text>
+          <path id="s-sen" d="M400 150 Q520 150 540 60" fill="none" stroke="var(--magenta)" stroke-width="5" stroke-dasharray="12 8" />
+          <text x="430" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">SIENTES</text>
+          <g id="s-ree"><path d="M400 150 Q560 150 560 270 Q560 380 420 370 Q300 360 320 260" fill="none" stroke="var(--red)" stroke-width="6" />
+            <text x="40" y="400" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">CORRIGES → REENTRAS</text></g>
+          <path d="M392 138 l24 12 l-24 12 Z" fill="var(--ink)" />
+        </svg></div>
+        <div id="s-fuente">FAA-H-8083-15B · Fig. 3-5</div>
+      </div>
+      <div id="s-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">FIN DEL VIRAJE</span>El líquido se mueve <b>hacia el otro lado</b>.</div>
+      <div id="s-n2" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">SENSACIÓN FALSA</span>Sientes un <b>giro contrario</b> aunque vas recto.</div>
+      <div id="s-n3" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">NO LA CORRIJAS</span>Volverías al viraje y podrías <b>perder el control</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "volver-0.1", "otr": "otro-0.1", "con": "contrario-0.1", "cor": "corregir-0.1", "per": "perder-0.1"};
+    const T = {"ini": 0.201, "otr": 3.658, "con": 6.806, "cor": 10.353, "per": 14.417, "dur": 17.29, "fin": 16.96};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#s-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#s-cam-pag3-5", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#s-pg-pag3-5", { opacity: 1 }, 0);
+    tl.to("#s-cam-pag3-5", { ...{"x": -1083.73, "y": -111.07, "rotation": 0, "scale": 0.49778}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#s-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.otr);
+    tl.to("#s-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#s-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#s-n1", { opacity: 0, duration: 0.2 }, T.con-0.25);
+    tl.fromTo("#s-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.con);
+    tl.to("#s-n2", { opacity: 0, duration: 0.2 }, T.cor-0.25);
+    tl.fromTo("#s-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cor);
+    tl.fromTo("#s-vue", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.cor-0.2);
+    tl.to("#s-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set("#s-vue", { opacity: 0 }, 0);
+    tl.set("#s-ree", { opacity: 0 }, 0);
+    tl.to("#s-ree", { opacity: 1, duration: 0.4 }, T.cor+0.6);
+    tl.to("#s-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["salida"] = tl;
+  </script>
+</template>

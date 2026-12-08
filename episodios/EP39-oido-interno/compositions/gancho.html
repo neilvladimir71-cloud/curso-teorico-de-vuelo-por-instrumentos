@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 39</div>
+      <div id="g-tit">El oído interno</div>
+      <div id="g-sub">Canales y otolitos</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <path d="M210 300 L210 240 Q150 220 160 150 Q170 60 270 55 Q360 55 375 135 L395 175 L372 182 Q380 225 345 232 L330 300 Z" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><path d="M335 125 Q350 120 362 126" fill="none" stroke="var(--ink)" stroke-width="5" /><g id="g-oi"><path d="M250 150 q-22 -30 4 -44 q30 -12 34 20 q0 30 -28 26" fill="none" stroke="var(--magenta)" stroke-width="6" /><circle cx="262" cy="160" r="10" fill="var(--magenta)" /></g>
+          <g id="g-gir"><path d="M440 90 A150 60 0 1 1 110 120" fill="none" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="14 8" />
+            <path d="M110 120 l4 -26 l18 20 Z" fill="var(--cyan)" /></g>
+          <text x="430" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">¿GIRAS?</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Sensory Systems · Ears · págs. 3-4 y 3-5</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "oído@2-0.1", "res": "respuesta-0.1"};
+    const T = {"ep": 8.0, "sub": 9.781, "res": 5.15, "dur": 11.62, "fin": 11.29};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-oi", { scale: 1 }, { scale: 1.15, svgOrigin: "262 140", duration: 0.25, yoyo: true, repeat: 1 }, T.res);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>
