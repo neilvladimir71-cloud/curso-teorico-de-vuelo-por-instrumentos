@@ -177,7 +177,7 @@ escenas.append(contenido(
 escenas.append(cierre("40", "Nervios y la ilusión de inclinación",
     f"""        <rect x="20" y="10" width="600" height="120" rx="12" fill="var(--panel)" stroke="var(--amber)" stroke-width="4" />
         <g transform="translate(110 72) rotate(-18)"><path d="M-60 0 L60 0 M0 0 L0 -22" stroke="var(--amber)" stroke-width="6" /></g>
-        <text x="220" y="82" {M} font-size="28" fill="var(--amber)">THE LEANS</text>""", "nervios-0.1"))
+        <text x="220" y="82" {M} font-size="28" fill="var(--amber)">LAS INCLINACIONES</text>""", "nervios-0.1"))
 
 montar(EP, "39", "Factores humanos", escenas)
 print("EP39 escenas:", [e[0] for e in escenas])

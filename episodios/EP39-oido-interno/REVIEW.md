@@ -34,3 +34,4 @@
 ## Corrección 2026-12-08 (pedido del usuario)
 - "Pelos" → "vellosidades" (sensoriales) o "vellos" (que se doblan / se enderezan) en voz, tarjetas y subtítulos;
   voz regenerada, re-sincronizada y re-renderizada.
+- Rótulo del avance del EP40 en el cierre: "THE LEANS" → "LAS INCLINACIONES"; re-render (171,00 s · 38,4 MB).
