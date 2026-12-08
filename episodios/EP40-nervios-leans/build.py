@@ -61,7 +61,7 @@ escenas = []
 
 # 0) Gancho: el instrumento dice alas niveladas, el cuerpo dice inclinado
 escenas.append(gancho(
-    "40", "The leans", "Nervios e inclinación",
+    "40", "Las inclinaciones", "Nervios e ilusión vestibular",
     f"""          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
           {indicador("g", 170, 170, 120)}
           <g transform="rotate(-14 470 300)">{piloto("g-pil", 470, 300)}</g>
@@ -155,7 +155,7 @@ escenas.append(carta(
     fuente="FAA-H-8083-15B · pág. 3-5",
 ))
 
-# 4) The leans (regla 4B): arriba el avión desde atrás, abajo el indicador de actitud y el piloto
+# 4) Las inclinaciones (regla 4B): arriba el avión desde atrás, abajo el indicador de actitud y el piloto
 ARRIBA = f"""          {cielo(640, 250, "l-cielo")}
           <text x="20" y="38" {M} font-size="28" fill="var(--green)">REAL · VISTA DESDE ATRÁS</text>
           {avion_atras("l-av", 320, 160, s=1.0)}
@@ -167,8 +167,8 @@ ABAJO = f"""          <rect x="0" y="0" width="640" height="290" fill="#0b1a2a" 
           <text id="l-s1" x="330" y="40" {M} font-size="28" fill="var(--green)">SIENTES: NADA</text>
           <text id="l-s2" x="330" y="40" {M} font-size="28" fill="var(--magenta)">SIENTES: → DERECHA</text>"""
 escenas.append(contenido(
-    "leans", "l", "THE LEANS · PÁG. 3-5", "The leans",
-    {"ini": "primera-0.1", "lin": "lins-0.1", "ima": "imagina-0.1", "izq": "izquierda-0.1", "des": "despacio-0.1",
+    "leans", "l", "ILUSIÓN VESTIBULAR · PÁG. 3-5", "Las inclinaciones",
+    {"ini": "primera-0.1", "lin": "inclinaciones-0.1", "ima": "imagina-0.1", "izq": "izquierda-0.1", "des": "despacio-0.1",
      "nad": "nada-0.1", "gol": "golpe-0.1", "niv": "nivelas-0.1", "bru": "brusco-0.1", "der": "derecha-0.1"},
     [{"kind": "panel", "svg": ARRIBA, "top": 536, "h": 250},
      {"kind": "panel", "svg": ABAJO, "top": 800, "h": 290, "t": "0.4"}],
@@ -198,7 +198,7 @@ ABAJO2 = f"""          <rect x="0" y="0" width="640" height="290" fill="#0b1a2a"
           <text id="r-s2" x="300" y="40" {M} font-size="28" fill="var(--red)">ERROR 2: INCLINAS</text>
           <text id="r-s3" x="300" y="40" {M} font-size="28" fill="var(--green)">LA ILUSIÓN PASA</text>"""
 escenas.append(contenido(
-    "error", "r", "THE LEANS · EL ERROR", "El peligro",
+    "error", "r", "LAS INCLINACIONES · ERROR", "El peligro",
     {"ini": "peligro-0.1", "izq": "izquierda-0.1", "ant": "antes-0.1", "man": "mantienes-0.1", "cue": "cuerpo-0.1",
      "des": "desaparece-0.1"},
     [{"kind": "panel", "svg": ARRIBA2, "top": 536, "h": 250},

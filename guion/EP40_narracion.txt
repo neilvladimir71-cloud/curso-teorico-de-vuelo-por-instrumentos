@@ -1,15 +1,15 @@
-# Guion EP40 · Cap. 3 · Nervios + Ilusiones vestibulares I: the leans
+# Guion EP40 · Cap. 3 · Nervios + Ilusiones vestibulares I: las inclinaciones
 # FAA-H-8083-15B, Cap. 3, Ears → Nerves → Illusions Leading to Spatial Disorientation → Vestibular Illusions →
-#   The Leans, pág. 3-5 (texto original con zoom; la Fig. 3-5 se cita en "the leans").
+#   The Leans, pág. 3-5 (texto original con zoom; la Fig. 3-5 se cita en "The Leans").
 # Gráficos: SVG de piloto en el asiento con piel, músculos y articulaciones marcados (empuje al acelerar);
 #   viraje con la fuerza resultante que "parece" la gravedad; derrape / resbale con la bola fuera de centro;
 #   turbulencia; fatiga/enfermedad → incapacidad sutil; texto original "vestibular system" con zoom.
-#   The leans (regla 4B): pantalla dividida, arriba avión visto desde atrás alabeando despacio a la izquierda
+#   Las inclinaciones (regla 4B): pantalla dividida, arriba avión visto desde atrás alabeando despacio a la izquierda
 #   (cabeza del piloto: "no siento nada"), abajo indicador de actitud en sincronía; corrección brusca a alas
 #   niveladas → sensación de alabeo a la derecha; error: volver a inclinar a la izquierda, o el piloto que
 #   se inclina en el asiento con las alas niveladas.
 # Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
-# Guion FONÉTICO para edge-tts ("di lins" = the leans); en pantalla y subtítulos van las formas reales.
+# Guion FONÉTICO para edge-tts; "The Leans" se dice en español: "las inclinaciones" (pedido del usuario); en pantalla y subtítulos van las formas reales.
 
 ## gancho
 ¿Alguna vez sentiste que ibas inclinado, aunque los instrumentos decían que tenías las alas niveladas? Esa sensación tiene nombre. Episodio cuarenta: los nervios y la ilusión de inclinación.
@@ -24,7 +24,7 @@ Pero estas señales también engañan. Las fuerzas de un viraje pueden darte una
 ¿Qué sistema causa la mayoría de las ilusiones que llevan a la desorientación espacial? El sistema vestibular, es decir, tu oído interno. Las ilusiones visuales también desorientan, y las veremos más adelante.
 
 ## leans
-La primera ilusión vestibular se llama di lins, la ilusión de inclinación. Imagina que el avión se inclina a la izquierda tan despacio que el líquido de los canales de alabeo no llega a moverse. No sientes nada. Ahora corriges de golpe y nivelas las alas. Ese movimiento brusco sí mueve el líquido, y tu cerebro cree que te estás inclinando a la derecha.
+La primera ilusión vestibular se conoce como las inclinaciones. Imagina que el avión se inclina a la izquierda tan despacio que el líquido de los canales de alabeo no llega a moverse. No sientes nada. Ahora corriges de golpe y nivelas las alas. Ese movimiento brusco sí mueve el líquido, y tu cerebro cree que te estás inclinando a la derecha.
 
 ## error
 Aquí viene el peligro. Puedes cometer el error de volver a inclinar el avión a la izquierda, justo a la actitud de antes. O, si mantienes las alas niveladas, sientes la necesidad de inclinar tu cuerpo hacia la vertical que percibes, hasta que la ilusión desaparece.
