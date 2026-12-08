@@ -1,0 +1,75 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #e-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="entender" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">PÁG. 3-8 · COPING</div>
+      <div id="e-tit" class="k-tit">Entender</div>
+      <div id="e-visor">
+      <div id="e-pg-pag3-8" class="cz-pg"><div id="e-cam-pag3-8" class="cz-cam"><img src="assets/cartas/pag3-8.png" width="3564" height="4644" alt="Carta FAA pag3-8" /><div id="e-mk1" class="cz-mk" style="left: 1700.4px; top: 1751.0px; width: 1184.2px; height: 114.2px; border: 9.65px solid var(--amber); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--amber);"></div><div id="e-mk2" class="cz-mk" style="left: 1862.4px; top: 2042.8px; width: 561.0px; height: 88.0px; border: 9.65px solid var(--amber); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--amber);"></div><div id="e-mk3" class="cz-mk" style="left: 1862.4px; top: 2117.8px; width: 402.2px; height: 88.0px; border: 9.65px solid var(--amber); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--amber);"></div><div id="e-mk4" class="cz-mk" style="left: 2716.2px; top: 2267.8px; width: 355.4px; height: 88.0px; border: 9.65px solid var(--cyan); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--cyan);"></div><div id="e-mk5" class="cz-mk" style="left: 2218.3px; top: 2342.8px; width: 379.5px; height: 88.0px; border: 9.65px solid var(--cyan); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--cyan);"></div></div></div>
+        <div id="e-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <ellipse cx="320" cy="330" rx="180" ry="34" fill="none" stroke="var(--cyan)" stroke-width="3" opacity="0.5" />
+          <line x1="320" y1="330" x2="320" y2="390" stroke="var(--ink-dim)" stroke-width="10" />
+          <rect x="230" y="386" width="180" height="16" rx="6" fill="var(--ink-dim)" />
+          <g id="b-silla"><rect x="250" y="300" width="140" height="30" rx="8" fill="var(--panel)" stroke="var(--ink)" stroke-width="3" />
+            <rect x="370" y="160" width="20" height="150" rx="6" fill="var(--panel)" stroke="var(--ink)" stroke-width="3" />
+            <g id="b-pil"><path d="M250 300 Q254 240 320 234 Q386 240 390 300 Z" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><circle cx="320" cy="188" r="40" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><line x1="320" y1="110" x2="320" y2="300" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" opacity="0.6" /></g></g>
+          <g id="b-fl"><path d="M150 330 A170 34 0 0 0 490 330" fill="none" stroke="var(--magenta)" stroke-width="5" />
+            <path d="M478 318 L500 332 L476 344 Z" fill="var(--magenta)" /></g>
+          <text x="14" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">SILLA DE BÁRANY</text>
+          <text x="14" y="80" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">EN TIERRA, SEGURO</text></svg></div>
+        <div id="e-fuente">FAA-H-8083-15B · pág. 3-8</div>
+      </div>
+      <div id="e-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">8 MEDIDAS · 1 · ENTIENDE</span>Conoce las causas y <b>mantente alerta</b>.</div>
+      <div id="e-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">VÍVELAS EN TIERRA</span>Silla de Bárany o <b>simulador de realidad virtual</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "ocho-0.1", "ent": "entender-0.1", "ale": "alerta-0.1", "tie": "tierra-0.1", "bar": "Bárany-0.1", "vir": "virtual-0.1"};
+    const T = {"ini": 0.969, "ent": 3.511, "ale": 6.581, "tie": 9.651, "bar": 12.27, "vir": 14.218, "dur": 16.69, "fin": 16.36};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#e-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#e-cam-pag3-8", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#e-pg-pag3-8", { opacity: 1 }, 0);
+    tl.to("#e-cam-pag3-8", { ...{"x": -686.17, "y": -670.56, "rotation": 0, "scale": 0.41457}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#e-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#e-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ent);
+    tl.to("#e-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ale);
+    tl.to("#e-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.bar);
+    tl.to("#e-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vir);
+    tl.to("#e-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#e-n1", { opacity: 0, duration: 0.2 }, T.tie-0.25);
+    tl.fromTo("#e-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.tie);
+    tl.fromTo("#e-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.bar-0.3);
+    tl.to("#e-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.fromTo("#b-pil", { scaleX: 1 }, { scaleX: -1, svgOrigin: "320 300", duration: 0.6, yoyo: true, repeat: 7, ease: "sine.inOut", immediateRender: false }, T.bar);
+    tl.fromTo("#b-fl", { opacity: 0.3 }, { opacity: 1, duration: 0.6, yoyo: true, repeat: 7, immediateRender: false }, T.bar);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["entender"] = tl;
+  </script>
+</template>

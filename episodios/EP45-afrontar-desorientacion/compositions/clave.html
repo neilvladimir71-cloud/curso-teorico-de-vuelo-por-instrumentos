@@ -1,0 +1,66 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #k-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="clave" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">PÁG. 3-9 · PUNTO 8</div>
+      <div id="k-tit" class="k-tit">La clave</div>
+      <div id="k-visor">
+      <div id="k-pg-pag3-9" class="cz-pg"><div id="k-cam-pag3-9" class="cz-cam"><img src="assets/cartas/pag3-9.png" width="3564" height="4644" alt="Carta FAA pag3-9" /><div id="k-mk1" class="cz-mk" style="left: 584.4px; top: 425.2px; width: 450.5px; height: 88.0px; border: 9.69px solid var(--green); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--green);"></div><div id="k-mk2" class="cz-mk" style="left: 1611.3px; top: 500.2px; width: 251.3px; height: 88.0px; border: 9.69px solid var(--green); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--green);"></div><div id="k-mk3" class="cz-mk" style="left: 985.1px; top: 575.2px; width: 863.5px; height: 88.0px; border: 9.69px solid var(--red); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--red);"></div></div></div>
+        <div id="k-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <g id="k8-sen"><text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">TU CUERPO: ¡GIRAS!</text>
+            <line x1="14" y1="34" x2="340" y2="34" stroke="var(--red)" stroke-width="5" /></g>
+          <text id="k8-ok" x="20" y="100" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">INSTRUMENTOS: NIVELADO</text>
+          <defs><clipPath id="k8-clip"><circle cx="110" cy="280" r="90" /></clipPath></defs><g clip-path="url(#k8-clip)"><g id="k8-hz"><rect x="-70" y="100" width="360" height="180" fill="var(--sky)" /><rect x="-70" y="280" width="360" height="180" fill="var(--earth)" /><line x1="-70" y1="280" x2="290" y2="280" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="110" cy="280" r="90" fill="none" stroke="#3b4652" stroke-width="7" /><line x1="110" y1="194" x2="110" y2="208" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 110 280)" /><line x1="110" y1="194" x2="110" y2="208" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 110 280)" /><line x1="110" y1="194" x2="110" y2="201" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 110 280)" /><line x1="110" y1="194" x2="110" y2="201" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 110 280)" /><line x1="110" y1="194" x2="110" y2="201" stroke="var(--ink)" stroke-width="4" transform="rotate(10 110 280)" /><line x1="110" y1="194" x2="110" y2="201" stroke="var(--ink)" stroke-width="4" transform="rotate(20 110 280)" /><line x1="110" y1="194" x2="110" y2="208" stroke="var(--ink)" stroke-width="4" transform="rotate(30 110 280)" /><line x1="110" y1="194" x2="110" y2="208" stroke="var(--ink)" stroke-width="4" transform="rotate(60 110 280)" /><path d="M110 196 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M56 280 L90 280 L110 296 L130 280 L164 280" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="110" cy="280" r="5" fill="var(--amber)" />
+          <circle cx="320" cy="280" r="90" fill="#0a0f14" /><circle cx="320" cy="280" r="90" fill="none" stroke="#3b4652" stroke-width="7" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(0 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(36 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(72 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(108 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(144 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(180 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(216 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(252 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(288 320 280)" /><line x1="320" y1="194" x2="320" y2="202" stroke="var(--ink)" stroke-width="3" transform="rotate(324 320 280)" /><text x="320.0" y="229.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">0</text><text x="377.1" y="270.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">2</text><text x="355.3" y="337.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">4</text><text x="284.7" y="337.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">6</text><text x="262.9" y="270.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">8</text><g id="k8a-ag"><path d="M316 290 L320 206 L324 290 Z" fill="var(--ink)" /></g><circle cx="320" cy="280" r="6" fill="var(--ink)" />
+          <circle cx="530" cy="280" r="90" fill="#0a0f14" /><circle cx="530" cy="280" r="90" fill="none" stroke="#3b4652" stroke-width="7" /><text x="470" y="289" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">0</text><text x="522" y="230" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">↑</text><text x="522" y="348" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">↓</text><g id="k8v-ag"><path d="M540 276 L458 280 L540 284 Z" fill="var(--ink)" /></g><circle cx="530" cy="280" r="6" fill="var(--ink)" />
+          <rect id="k8-mar" x="10" y="176" width="620" height="210" rx="14" fill="none" stroke="var(--green)" stroke-width="5" /></svg></div>
+        <div id="k-fuente">FAA-H-8083-15B · pág. 3-9</div>
+      </div>
+      <div id="k-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">8 · LA MÁS IMPORTANTE</span>Domina los instrumentos y <b>confía en ellos</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"oct": "octava-0.1", "imp": "importante-0.1", "dom": "domina-0.1", "con": "confía-0.1", "sen": "sentidos-0.1"};
+    const T = {"oct": 0.172, "imp": 1.32, "dom": 2.339, "con": 4.081, "sen": 5.784, "dur": 8.49, "fin": 8.16};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#k-cam-pag3-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#k-pg-pag3-9", { opacity: 1 }, 0);
+    tl.to("#k-cam-pag3-9", { ...{"x": -155.66, "y": -12.97, "rotation": 0, "scale": 0.4129}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#k-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.imp);
+    tl.to("#k-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#k-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.con);
+    tl.to("#k-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#k-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sen);
+    tl.to("#k-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#k-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.oct);
+    tl.fromTo("#k-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.con-0.2);
+    tl.to("#k-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#k8-sen", "#k8-ok", "#k8-mar"], { opacity: 0 }, 0);
+    tl.to("#k8-sen", { opacity: 1, duration: 0.3 }, T.sen-0.3);
+    tl.to(["#k8-ok", "#k8-mar"], { opacity: 1, duration: 0.4 }, T.sen+0.6);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["clave"] = tl;
+  </script>
+</template>

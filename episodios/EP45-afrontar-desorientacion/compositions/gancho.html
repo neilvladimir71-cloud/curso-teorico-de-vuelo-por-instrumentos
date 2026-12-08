@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 45</div>
+      <div id="g-tit">Afrontar</div>
+      <div id="g-sub">La desorientación espacial</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="g-sen"><text x="30" y="80" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">¿SUBES?</text>
+            <text x="30" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">¿GIRAS?</text>
+            <text x="30" y="220" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">¿CAES?</text></g>
+          <defs><clipPath id="g-clip"><circle cx="430" cy="170" r="120" /></clipPath></defs><g clip-path="url(#g-clip)"><g id="g-hz"><rect x="190" y="-70" width="480" height="240" fill="var(--sky)" /><rect x="190" y="170" width="480" height="240" fill="var(--earth)" /><line x1="190" y1="170" x2="670" y2="170" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="430" cy="170" r="120" fill="none" stroke="#3b4652" stroke-width="10" /><line x1="430" y1="54" x2="430" y2="74" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 430 170)" /><line x1="430" y1="54" x2="430" y2="74" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 430 170)" /><line x1="430" y1="54" x2="430" y2="65" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 430 170)" /><line x1="430" y1="54" x2="430" y2="65" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 430 170)" /><line x1="430" y1="54" x2="430" y2="65" stroke="var(--ink)" stroke-width="4" transform="rotate(10 430 170)" /><line x1="430" y1="54" x2="430" y2="65" stroke="var(--ink)" stroke-width="4" transform="rotate(20 430 170)" /><line x1="430" y1="54" x2="430" y2="74" stroke="var(--ink)" stroke-width="4" transform="rotate(30 430 170)" /><line x1="430" y1="54" x2="430" y2="74" stroke="var(--ink)" stroke-width="4" transform="rotate(60 430 170)" /><path d="M430 56 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M358 170 L410 170 L430 186 L450 170 L502 170" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="430" cy="170" r="5" fill="var(--amber)" />
+          <text x="350" y="330" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">LA VERDAD</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Coping with Spatial Disorientation · págs. 3-8 y 3-9</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "afrontar-0.1", "tra": "trampa-0.1"};
+    const T = {"ep": 4.981, "sub": 6.93, "tra": 3.549, "dur": 9.96, "fin": 9.63};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-sen", { scale: 1 }, { scale: 1.15, svgOrigin: "100 150", duration: 0.25, yoyo: true, repeat: 1 }, T.tra);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

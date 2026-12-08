@@ -320,6 +320,7 @@ SUSTITUCIONES = [
     ("cincuenta grados", "50°"),
     ("uno coma cinco G", "1,5 G"),
     ("noventa grados", "90°"),
+    ("menos de tres millas", "menos de 3 millas"),
     ("efe a a", "FAA"),
     ("a i eme", "AIM"),
     ("erre nav", "RNAV"),

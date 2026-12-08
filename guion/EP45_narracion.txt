@@ -1,0 +1,43 @@
+# Guion EP45 · Cap. 3 · Cómo afrontar la desorientación espacial
+# FAA-H-8083-15B, Cap. 3, Coping with Spatial Disorientation, págs. 3-8 y 3-9
+#   (texto original con zoom a los 8 puntos y al párrafo final).
+# Términos en español: silla de Bárany (Barany chair), vigencia nocturna (night-flight currency),
+#   hipoxia leve (mild hypoxia), referencias fijas (fixed points on the Earth's surface).
+# Gráficos: lista animada de los 8 puntos (cada uno con su icono) sobre la carta del manual; panel con
+#   la "cabina" que pasa de sensaciones (magenta) a instrumentos (verde): indicador de actitud, altímetro y vario.
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las formas reales.
+
+## gancho
+¿Si los sentidos nos engañan tanto, cómo evitamos caer en la trampa? Episodio cuarenta y cinco: cómo afrontar la desorientación espacial.
+
+## entender
+El manual propone ocho medidas. La primera es entender las causas de estas ilusiones y estar siempre alerta. Y si puedes, vívelas en tierra, en un dispositivo como la silla de Bárany o un simulador de realidad virtual de desorientación.
+
+## clima
+La segunda: obtén y entiende siempre el informe meteorológico antes del vuelo. La tercera: antes de volar con visibilidad marginal, de menos de tres millas, o sin un horizonte visible, como sobre el agua de noche, entrénate y mantén tu destreza volando por instrumentos.
+
+## noche
+La cuarta: no sigas volando hacia mal tiempo, el atardecer o la oscuridad si no dominas los instrumentos. Y si piensas volar de noche, mantén tu vigencia y tu práctica nocturna.
+
+## referencias
+La quinta: si usas referencias visuales de afuera, que sean puntos fijos y confiables en la superficie de la Tierra. La sexta: evita los movimientos bruscos de la cabeza, sobre todo en el despegue, los virajes y las aproximaciones.
+
+## cuerpo
+La séptima: prepara tu cuerpo. Descansa bien, come bien y, si vuelas de noche, dale tiempo a tus ojos para adaptarse a la oscuridad. La enfermedad, los medicamentos, el alcohol, la fatiga, la falta de sueño y una hipoxia leve te hacen más vulnerable.
+
+## clave
+Y la octava, la más importante: domina los instrumentos de vuelo y confía en ellos, aunque tus sentidos te digan otra cosa.
+
+## normal
+Estas sensaciones son normales en cualquier piloto y no se pueden evitar del todo. Pero con entrenamiento y atención aprendes a ignorarlas, y cuanto más dominas el vuelo por instrumentos, menos te afectan.
+
+## repaso
+Recuerda: entiende, prepárate y, ante la duda, mira tus instrumentos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las ilusiones ópticas en el aterrizaje.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
