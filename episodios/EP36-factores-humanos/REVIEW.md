@@ -31,3 +31,4 @@
 
 ## Render
 - `renders/EP36-factores-humanos.mp4`: 151,73 s · 1080×1920 · 30 fps · h264/aac · 30,8 MB (ffprobe 2026-12-07).
+- Re-render 2026-12-07: el subtítulo del gancho decía "episodio 30 y 6"; corregido con las sustituciones "episodio 36…47" en `tools/subtitulos.py`.
