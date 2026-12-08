@@ -1,0 +1,38 @@
+# Guion EP37 · Cap. 3 · Los ojos
+# FAA-H-8083-15B, Cap. 3, Sensory Systems for Orientation → Eyes, págs. 3-2 y 3-3, Fig. 3-1 y Fig. 3-2
+#   (originales, dominio público, sin crédito de terceros, con zoom).
+# Gráficos: SVG del ojo en corte (retina, fóvea, nervio óptico) con conos (día) y bastones (noche); rodopsina que se
+#   "lava" con un destello; hipoxia nocturna al subir (escala de visión que baja y no se recupera al bajar); los dos
+#   puntos ciegos; barrido nocturno con la vista desviada (sin cifra de grados: el manual no la da);
+#   Fig. 3-1 con zoom al cuadro naranja y al marrón; Fig. 3-2 con las dos mesas y la regla que las iguala;
+#   pista de 75 ft en llano frente a pista ancha en terreno irregular.
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales.
+
+## gancho
+¿Por qué de noche un objeto desaparece justo cuando lo miras de frente? Episodio treinta y siete: los ojos.
+
+## vision
+De todos los sentidos, la vista es el más importante para volar seguro. El ojo está hecho para el día, pero también ve con muy poca luz. De día usa unas células llamadas conos, y de noche usa los bastones. Cada una sirve para su luz: los conos no funcionan de noche y los bastones no funcionan de día.
+
+## bastones
+Los bastones tienen rodopsina, el púrpura visual, que es muy sensible a la luz. Una luz fuerte la borra, y tu visión nocturna puede desaparecer por completo mientras los bastones se recuperan en la oscuridad. El tabaco, el alcohol, la falta de oxígeno y la edad afectan la vista, sobre todo de noche. Si subes alto de noche, la falta de oxígeno reduce mucho tu visión, y al volver a bajar no la recuperas igual de rápido.
+
+## puntos
+El ojo tiene dos puntos ciegos. El de día está donde el nervio óptico sale de la retina: ahí no hay receptores. El de noche está alrededor de la fóvea, en el centro de la retina, donde se concentran los conos y no hay bastones. Por eso, de noche, lo que miras de frente desaparece. La solución es mirar un poco de lado y barrer con la vista.
+
+## color
+El cerebro también interpreta lo que ves según el entorno. En este cubo, el cuadro naranja de la cara en sombra es del mismo color que el cuadro marrón de arriba. Si lo aíslas de lo que lo rodea, verás que es marrón.
+
+## tamano
+Y el tamaño también engaña: estas dos mesas miden lo mismo. Si estás acostumbrado a una pista de setenta y cinco pies de ancho en terreno llano, una pista más ancha en terreno irregular te va a parecer distinta. Por eso hace falta vigilancia: encontrar un aeropuerto o un avión en la bruma no es tan fácil como parece.
+
+## repaso
+Recuerda: de noche, mira de lado y barre con la vista.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la visión con poca y con mucha luz.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

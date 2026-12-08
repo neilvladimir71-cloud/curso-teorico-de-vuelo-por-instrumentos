@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 37</div>
+      <div id="g-tit">Los ojos</div>
+      <div id="g-sub">De día y de noche</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#050d16" />
+          <circle cx="60" cy="40" r="2" fill="var(--ink)" /><circle cx="180" cy="90" r="2" fill="var(--ink)" /><circle cx="420" cy="30" r="2" fill="var(--ink)" /><circle cx="560" cy="120" r="2" fill="var(--ink)" /><circle cx="300" cy="60" r="2" fill="var(--ink)" /><circle cx="500" cy="250" r="2" fill="var(--ink)" /><circle cx="90" cy="220" r="2" fill="var(--ink)" />
+          <g id="g-luz"><circle cx="400" cy="160" r="12" fill="var(--red)" /><circle cx="400" cy="160" r="26" fill="var(--red)" fill-opacity="0.25" /></g>
+          <g id="g-ojo"><ellipse cx="120" cy="170" rx="40" ry="22" fill="none" stroke="var(--cyan)" stroke-width="4" />
+            <circle cx="132" cy="170" r="10" fill="var(--cyan)" /></g>
+          <line x1="160" y1="170" x2="380" y2="160" stroke="var(--cyan)" stroke-width="3" stroke-dasharray="10 8" />
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Sensory Systems · Eyes · págs. 3-2 y 3-3</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "noche-0.1", "pun": "frente-0.1"};
+    const T = {"ep": 4.697, "sub": 0.44, "pun": 3.278, "dur": 8.09, "fin": 7.76};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-ojo", { scale: 1 }, { scale: 1.15, svgOrigin: "120 170", duration: 0.25, yoyo: true, repeat: 1 }, T.sub);
+    tl.to("#g-luz", { opacity: 0.08, duration: 0.8 }, T.pun);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

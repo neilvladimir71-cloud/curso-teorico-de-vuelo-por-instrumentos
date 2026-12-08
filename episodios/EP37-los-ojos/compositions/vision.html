@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-p1 { top: 568px; height: 340px; }
+    #v-c1 { top: 928px; border-color: var(--amber); } #v-c1 .k-k { color: var(--amber); }
+    #v-c2 { top: 928px; border-color: var(--cyan); } #v-c2 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="vision" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">EYES · PÁG. 3-2</div>
+      <div id="v-tit" class="k-tit">Conos y bastones</div>
+      <div id="v-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g transform="translate(40 0)"><circle cx="300" cy="170" r="130" fill="#13283a" stroke="var(--ink)" stroke-width="4" /><path d="M170 120 Q140 170 170 220" fill="none" stroke="var(--cyan)" stroke-width="5" /><ellipse cx="200" cy="170" rx="16" ry="40" fill="#5b7894" /><path d="M340 48 A130 130 0 0 1 340 292" fill="none" stroke="var(--coral)" stroke-width="8" /><path d="M390 230 L470 300 L490 280 L410 214 Z" fill="var(--ink-dim)" /></g>
+          <g id="v-sd"><circle cx="70" cy="60" r="16" fill="var(--amber)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(0 70 60)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(45 70 60)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(90 70 60)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(135 70 60)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(180 70 60)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(225 70 60)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(270 70 60)" /><line x1="70" y1="26" x2="70" y2="36" stroke="var(--amber)" stroke-width="4" transform="rotate(315 70 60)" /><text x="20" y="130" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">DÍA</text></g>
+          <g id="v-ln"><circle cx="580" cy="60" r="20" fill="var(--ink)" /><circle cx="590" cy="54" r="18" fill="#0b1a2a" /><text x="530" y="130" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">NOCHE</text></g>
+          <g id="v-co"><path d="M480 128 l16 -6 l0 12 Z" fill="var(--cyan)" /><path d="M484 142 l16 -6 l0 12 Z" fill="var(--cyan)" /><path d="M488 156 l16 -6 l0 12 Z" fill="var(--cyan)" /><path d="M492 170 l16 -6 l0 12 Z" fill="var(--cyan)" /><path d="M488 184 l16 -6 l0 12 Z" fill="var(--cyan)" /><path d="M484 198 l16 -6 l0 12 Z" fill="var(--cyan)" /><path d="M480 212 l16 -6 l0 12 Z" fill="var(--cyan)" />
+            <text x="520" y="214" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">CONOS</text></g>
+          <g id="v-ba"><rect x="438" y="62" width="20" height="5" fill="var(--violet)" /><rect x="445" y="80" width="20" height="5" fill="var(--violet)" /><rect x="452" y="98" width="20" height="5" fill="var(--violet)" /><rect x="452" y="242" width="20" height="5" fill="var(--violet)" /><rect x="445" y="260" width="20" height="5" fill="var(--violet)" /><rect x="438" y="278" width="20" height="5" fill="var(--violet)" />
+            <text x="480" y="330" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--violet)">BASTONES</text></g>
+          <g id="v-x1"><text x="14" y="196" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">✗ CONOS</text><text x="14" y="228" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">DE NOCHE</text></g>
+          <g id="v-x2"><text x="14" y="276" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">✗ BASTONES</text><text x="14" y="308" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">DE DÍA</text></g>
+        </svg>
+      </div>
+      <div id="v-c1" class="k-card"><span class="k-k">LA VISTA</span>El sentido <b>más importante</b> para volar seguro.</div>
+      <div id="v-c2" class="k-card"><span class="k-k">DÍA = CONOS · NOCHE = BASTONES</span>Cada uno sirve <b>solo para su luz</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "vista-0.1", "dia": "día@1-0.1", "poc": "poca-0.1", "con": "conos@1-0.1", "bas": "bastones@1-0.1", "cad": "cada-0.1", "nc": "conos@2-0.1", "nb": "bastones@2-0.1"};
+    const T = {"ini": 1.562, "dia": 6.335, "poc": 8.18, "con": 11.766, "bas": 13.533, "cad": 15.12, "nc": 17.145, "nb": 18.951, "dur": 21.75, "fin": 21.42};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#v-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#v-sd", "#v-ln", "#v-co", "#v-ba", "#v-x1", "#v-x2"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#v-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#v-c1", { opacity: 0, duration: 0.25 }, T.con - 0.3);
+    tl.fromTo("#v-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.con);
+    tl.to("#v-sd", { opacity: 1, duration: 0.35 }, T.dia);
+    tl.to("#v-ln", { opacity: 1, duration: 0.35 }, T.poc);
+    tl.to("#v-co", { opacity: 1, duration: 0.35 }, T.con);
+    tl.to("#v-ba", { opacity: 1, duration: 0.35 }, T.bas);
+    tl.to("#v-x1", { opacity: 1, duration: 0.35 }, T.nc);
+    tl.to("#v-x2", { opacity: 1, duration: 0.35 }, T.nb);
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["vision"] = tl;
+  </script>
+</template>

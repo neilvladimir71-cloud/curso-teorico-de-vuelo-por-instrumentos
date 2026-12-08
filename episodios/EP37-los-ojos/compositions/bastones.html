@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-p1 { top: 568px; height: 340px; }
+    #b-c1 { top: 928px; border-color: var(--violet); } #b-c1 .k-k { color: var(--violet); }
+    #b-c2 { top: 928px; border-color: var(--red); } #b-c2 .k-k { color: var(--red); }
+    #b-c3 { top: 928px; border-color: var(--amber); } #b-c3 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="bastones" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">RODOPSINA · PÚRPURA VISUAL</div>
+      <div id="b-tit" class="k-tit">Visión nocturna</div>
+      <div id="b-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="b-a">
+            <g id="b-rod"><rect x="60" y="70" width="26" height="150" rx="6" fill="var(--violet)" /><rect x="106" y="70" width="26" height="150" rx="6" fill="var(--violet)" /><rect x="152" y="70" width="26" height="150" rx="6" fill="var(--violet)" /><rect x="198" y="70" width="26" height="150" rx="6" fill="var(--violet)" /><rect x="244" y="70" width="26" height="150" rx="6" fill="var(--violet)" /><rect x="290" y="70" width="26" height="150" rx="6" fill="var(--violet)" /></g>
+            <text x="60" y="50" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--violet)">BASTONES CON RODOPSINA</text>
+            <rect id="b-fl" x="0" y="0" width="640" height="340" fill="#ffffff" opacity="0" />
+            <g id="b-ch"><rect x="20" y="250" width="130" height="50" rx="8" fill="var(--panel)" stroke="var(--red)" stroke-width="3" />
+              <text x="85" y="285" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">TABACO</text></g>
+            <g id="b-al"><rect x="160" y="250" width="140" height="50" rx="8" fill="var(--panel)" stroke="var(--red)" stroke-width="3" />
+              <text x="230" y="285" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">ALCOHOL</text></g>
+            <g id="b-ox"><rect x="310" y="250" width="160" height="50" rx="8" fill="var(--panel)" stroke="var(--red)" stroke-width="3" />
+              <text x="390" y="285" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">HIPOXIA</text></g>
+            <g id="b-ed"><rect x="480" y="250" width="140" height="50" rx="8" fill="var(--panel)" stroke="var(--red)" stroke-width="3" />
+              <text x="550" y="285" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">EDAD</text></g></g>
+          <g id="b-b"><rect x="0" y="0" width="640" height="340" fill="#050d16" />
+            <text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">ALTITUD</text>
+            <path id="b-alt" d="M40 300 L200 300 L300 90 L400 90 L500 300 L620 300" fill="none" stroke="var(--amber)" stroke-width="5" />
+            <text x="20" y="150" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">VISIÓN</text>
+            <path id="b-vis" d="M40 190 L200 190 L300 250 L400 270 L500 250 L620 225" fill="none" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="12 6" />
+            <g id="b-no"><text x="420" y="200" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">NO VUELVE</text>
+              <text x="420" y="234" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">IGUAL DE RÁPIDO</text></g></g>
+        </svg>
+      </div>
+      <div id="b-c1" class="k-card"><span class="k-k">RODOPSINA</span>Muy sensible: <b>una luz fuerte la borra</b>.</div>
+      <div id="b-c2" class="k-card"><span class="k-k">AFECTAN LA VISTA</span>Tabaco · alcohol · falta de oxígeno · <b>edad</b>.</div>
+      <div id="b-c3" class="k-card"><span class="k-k">DE NOCHE, EN ALTURA</span>La hipoxia <b>reduce mucho</b> la visión; al bajar no vuelve igual de rápido.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "rodopsina-0.1", "fue": "fuerte-0.1", "des": "desaparecer-0.1", "rec": "recuperan-0.1", "tab": "tabaco-0.1", "alc": "alcohol-0.1", "oxi": "oxígeno@1-0.1", "eda": "edad-0.1", "sub": "subes-0.1", "red": "reduce-0.1", "baj": "bajar-0.1", "rap": "rápido-0.1"};
+    const T = {"ini": 0.994, "fue": 6.296, "des": 8.824, "rec": 11.52, "tab": 14.074, "alc": 15.016, "oxi": 16.345, "eda": 17.158, "sub": 20.963, "red": 23.569, "baj": 25.865, "rap": 27.645, "dur": 29.17, "fin": 28.84};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#b-ch", "#b-al", "#b-ox", "#b-ed", "#b-b", "#b-no"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#b-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#b-c1", { opacity: 0, duration: 0.25 }, T.tab - 0.3);
+    tl.fromTo("#b-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.tab);
+    tl.to("#b-c2", { opacity: 0, duration: 0.25 }, T.sub - 0.3);
+    tl.fromTo("#b-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sub);
+    tl.to("#b-fl", { opacity: 0.9, duration: 0.15 }, T.fue);
+    tl.to("#b-fl", { opacity: 0, duration: 0.6 }, T.fue+0.3);
+    tl.to("#b-rod", { opacity: 0.15, duration: 0.5 }, T.fue+0.3);
+    tl.to("#b-rod", { opacity: 1, duration: 2.5 }, T.rec);
+    tl.to("#b-ch", { opacity: 1, duration: 0.35 }, T.tab);
+    tl.to("#b-al", { opacity: 1, duration: 0.35 }, T.alc);
+    tl.to("#b-ox", { opacity: 1, duration: 0.35 }, T.oxi);
+    tl.to("#b-ed", { opacity: 1, duration: 0.35 }, T.eda);
+    tl.to("#b-b", { opacity: 1, duration: 0.35 }, T.sub);
+    tl.to("#b-a", { opacity: 0, duration: 0.3 }, T.sub+0.4);
+    tl.fromTo("#b-vis", { scale: 1 }, { scale: 1.12, svgOrigin: "300 250", duration: 0.25, yoyo: true, repeat: 1 }, T.red);
+    tl.to("#b-no", { opacity: 1, duration: 0.35 }, T.baj);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["bastones"] = tl;
+  </script>
+</template>

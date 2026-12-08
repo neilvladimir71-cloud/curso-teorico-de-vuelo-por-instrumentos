@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #t-wrap { position: absolute; inset: 0; }
+    #t-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #t-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="tamano" data-width="1080" data-height="1920">
+    <div id="t-wrap">
+      <div id="t-chip" class="k-chip">FIG. 3-2 · TAMAÑO</div>
+      <div id="t-tit" class="k-tit">Mismo largo</div>
+      <div id="t-visor">
+      <div id="t-pg-pag3-3" class="cz-pg"><div id="t-cam-pag3-3" class="cz-cam"><img src="assets/cartas/pag3-3.png" width="3564" height="4644" alt="Carta FAA pag3-3" /><div id="t-mk1" class="cz-mk" style="left: 762.0px; top: 2508.0px; width: 834.0px; height: 1200.0px; border: 16.87px solid var(--cyan); border-radius: 25.31px; box-shadow: 0 0 67.5px var(--cyan);"></div><div id="t-mk2" class="cz-mk" style="left: 1812.0px; top: 2796.0px; width: 1314.0px; height: 708.0px; border: 16.87px solid var(--cyan); border-radius: 25.31px; box-shadow: 0 0 67.5px var(--cyan);"></div><div id="t-mk3" class="cz-mk" style="left: 594.0px; top: 2490.0px; width: 2592.0px; height: 1668.0px; border: 16.87px solid var(--amber); border-radius: 25.31px; box-shadow: 0 0 67.5px var(--amber);"></div></div></div>
+        <div id="t-pis" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <rect x="0" y="230" width="320" height="190" fill="var(--earth)" />
+          <path d="M320 260 Q380 210 440 250 Q500 300 560 230 L640 250 L640 420 L320 420 Z" fill="var(--earth)" />
+          <path d="M120 400 L150 250 L170 250 L200 400 Z" fill="#3b4652" />
+          <path d="M400 400 L460 250 L520 250 L600 400 Z" fill="#3b4652" />
+          <text x="40" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">75 ft · LLANO</text>
+          <text x="340" y="60" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">MÁS ANCHA</text>
+          <text x="340" y="100" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">TERRENO IRREGULAR</text>
+          <text x="40" y="160" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">PISTA HABITUAL</text>
+        </svg></div>
+        <div id="t-bru" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#8e9aa6" />
+          <rect x="0" y="300" width="640" height="120" fill="var(--earth)" opacity="0.5" />
+          <rect x="360" y="300" width="160" height="14" fill="#3b4652" opacity="0.45" />
+          <g opacity="0.45"><rect x="120" y="140" width="90" height="6" rx="3" fill="var(--amber)" /><circle cx="165" cy="143" r="8" fill="var(--amber)" /></g>
+          <text x="40" y="70" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#0b1a2a">BRUMA: MÁS VIGILANCIA</text>
+        </svg></div>
+        <div id="t-fuente">FAA-H-8083-15B · Fig. 3-2</div>
+      </div>
+      <div id="t-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">LAS DOS MESAS</span>Miden <b>exactamente lo mismo</b>.</div>
+      <div id="t-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">PISTAS</span>La costumbre cambia cómo ves <b>el ancho y el largo</b>.</div>
+      <div id="t-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">VIGILANCIA</span>Aeropuertos y aviones <b>en la bruma</b> cuestan más de ver.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "tamaño-0.1", "mes": "mesas-0.1", "mid": "miden-0.1", "pis": "pista@1-0.1", "anc": "ancha-0.1", "vig": "vigilancia-0.1", "bru": "bruma-0.1"};
+    const T = {"ini": 0.205, "mes": 2.476, "mid": 2.889, "pis": 6.191, "anc": 10.383, "vig": 15.131, "bru": 18.42, "dur": 21.61, "fin": 21.28};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#t-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#t-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#t-cam-pag3-3", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#t-pg-pag3-3", { opacity: 1 }, 0);
+    tl.to("#t-cam-pag3-3", { ...{"x": -128.0, "y": -577.91, "rotation": 0, "scale": 0.23704}, duration: 1.0, ease: "power2.inOut" }, T.ini-0.2);
+    tl.fromTo("#t-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.mes);
+    tl.to("#t-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.mes+0.5);
+    tl.to("#t-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.mid);
+    tl.to("#t-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#t-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.mes);
+    tl.to("#t-n1", { opacity: 0, duration: 0.2 }, T.pis-0.25);
+    tl.fromTo("#t-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.pis);
+    tl.to("#t-n2", { opacity: 0, duration: 0.2 }, T.vig-0.25);
+    tl.fromTo("#t-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.vig);
+    tl.fromTo("#t-pis", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.pis-0.2);
+    tl.to("#t-pis", { opacity: 0, duration: 0.5 }, T.vig-0.4);
+    tl.fromTo("#t-bru", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.vig-0.2);
+    tl.to("#t-fuente", { opacity: 0, duration: 0.3 }, T.ini-0.2);
+    tl.set("#t-pis", { opacity: 0 }, 0);
+    tl.set("#t-bru", { opacity: 0 }, 0);
+    tl.to("#t-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["tamano"] = tl;
+  </script>
+</template>

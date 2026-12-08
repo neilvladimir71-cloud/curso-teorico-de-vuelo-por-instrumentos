@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-p1 { top: 568px; height: 340px; }
+    #p-c1 { top: 928px; border-color: var(--amber); } #p-c1 .k-k { color: var(--amber); }
+    #p-c2 { top: 928px; border-color: var(--violet); } #p-c2 .k-k { color: var(--violet); }
+    #p-c3 { top: 928px; border-color: var(--green); } #p-c3 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="puntos" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">BLIND SPOTS · PÁG. 3-2</div>
+      <div id="p-tit" class="k-tit">Dos puntos ciegos</div>
+      <div id="p-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="p-a"><circle cx="300" cy="170" r="130" fill="#13283a" stroke="var(--ink)" stroke-width="4" /><path d="M170 120 Q140 170 170 220" fill="none" stroke="var(--cyan)" stroke-width="5" /><ellipse cx="200" cy="170" rx="16" ry="40" fill="#5b7894" /><path d="M340 48 A130 130 0 0 1 340 292" fill="none" stroke="var(--coral)" stroke-width="8" /><path d="M390 230 L470 300 L490 280 L410 214 Z" fill="var(--ink-dim)" />
+            <g id="p-d"><circle cx="420" cy="232" r="22" fill="none" stroke="var(--red)" stroke-width="5" />
+              <text x="20" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">DÍA · NERVIO</text></g>
+            <g id="p-n"><circle cx="430" cy="170" r="22" fill="none" stroke="var(--red)" stroke-width="5" />
+              <text x="470" y="110" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--violet)">NOCHE</text>
+              <text x="470" y="144" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--violet)">FÓVEA</text></g></g>
+          <g id="p-b"><rect x="0" y="0" width="640" height="340" fill="#050d16" />
+            <g id="p-obj"><circle cx="460" cy="170" r="14" fill="var(--green)" /><circle cx="460" cy="170" r="30" fill="var(--green)" fill-opacity="0.25" /></g>
+            <ellipse cx="110" cy="170" rx="40" ry="22" fill="none" stroke="var(--cyan)" stroke-width="4" />
+            <circle cx="122" cy="170" r="10" fill="var(--cyan)" />
+            <line id="p-g1" x1="150" y1="170" x2="440" y2="170" stroke="var(--cyan)" stroke-width="3" stroke-dasharray="10 8" />
+            <g id="p-g2"><line x1="150" y1="166" x2="440" y2="110" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
+              <text x="330" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">✓ MIRA DE LADO</text></g>
+            <g id="p-sc"><path d="M440 90 Q520 70 560 130 Q590 200 520 250 Q460 280 420 240" fill="none" stroke="var(--green)" stroke-width="3" />
+              <text x="20" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">BARRE</text></g></g>
+        </svg>
+      </div>
+      <div id="p-c1" class="k-card"><span class="k-k">PUNTO CIEGO DE DÍA</span>Donde sale el <b>nervio óptico</b>: no hay receptores.</div>
+      <div id="p-c2" class="k-card"><span class="k-k">PUNTO CIEGO DE NOCHE</span>Alrededor de la <b>fóvea</b>: solo conos, sin bastones.</div>
+      <div id="p-c3" class="k-card"><span class="k-k">DE NOCHE</span><b>Mira un poco de lado</b> y barre con la vista.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "dos-0.1", "dia": "día-0.1", "ner": "nervio-0.1", "rec": "receptores-0.1", "noc": "noche@1-0.1", "fov": "fóvea-0.1", "con": "conos-0.1", "eso": "eso-0.1", "des": "desaparece-0.1", "sol": "solución-0.1", "lad": "lado-0.1", "bar": "barrer-0.1"};
+    const T = {"ini": 0.652, "dia": 3.065, "ner": 4.006, "rec": 6.844, "noc": 8.908, "fov": 10.263, "con": 13.849, "eso": 16.635, "des": 19.151, "sol": 20.995, "lad": 22.505, "bar": 22.866, "dur": 24.92, "fin": 24.59};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#p-d", "#p-n", "#p-b", "#p-g2", "#p-sc"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#p-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.dia);
+    tl.to("#p-c1", { opacity: 0, duration: 0.25 }, T.noc - 0.3);
+    tl.fromTo("#p-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.noc);
+    tl.to("#p-c2", { opacity: 0, duration: 0.25 }, T.sol - 0.3);
+    tl.fromTo("#p-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.sol);
+    tl.to("#p-d", { opacity: 1, duration: 0.35 }, T.ner);
+    tl.fromTo("#p-d", { scale: 1 }, { scale: 1.12, svgOrigin: "420 232", duration: 0.25, yoyo: true, repeat: 1 }, T.rec);
+    tl.to("#p-n", { opacity: 1, duration: 0.35 }, T.fov);
+    tl.fromTo("#p-n", { scale: 1 }, { scale: 1.12, svgOrigin: "430 170", duration: 0.25, yoyo: true, repeat: 1 }, T.con);
+    tl.to("#p-b", { opacity: 1, duration: 0.35 }, T.eso);
+    tl.to("#p-a", { opacity: 0, duration: 0.3 }, T.eso+0.4);
+    tl.to("#p-obj", { opacity: 0.1, duration: 0.6 }, T.des);
+    tl.to("#p-g1", { opacity: 0, duration: 0.3 }, T.lad-0.2);
+    tl.to("#p-g2", { opacity: 1, duration: 0.35 }, T.lad);
+    tl.to("#p-obj", { opacity: 1, duration: 0.5 }, T.lad);
+    tl.to("#p-sc", { opacity: 1, duration: 0.35 }, T.bar);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["puntos"] = tl;
+  </script>
+</template>
