@@ -1,0 +1,1893 @@
+{
+ "duracion": 125.256,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 12.306,
+   "texto": "¿Sabías que en un despegue de noche o entre nubes tu cuerpo puede convencerte de que vas subiendo demasiado empinado? Episodio cuarenta y dos: las ilusiones somatográvica, de inversión y del ascensor."
+  },
+  {
+   "id": "otolitos",
+   "inicio": 13.197,
+   "fin": 19.492,
+   "texto": "Las tres nacen en los otolitos, el órgano del oído interno que detecta la aceleración lineal y la gravedad."
+  },
+  {
+   "id": "somato",
+   "inicio": 20.382,
+   "fin": 42.208,
+   "texto": "La ilusión somatográvica aparece con una aceleración rápida, como en el despegue. Los otolitos reaccionan igual que si inclinaras la cabeza hacia atrás, y sientes que llevas la nariz muy arriba, sobre todo cuando no tienes buenas referencias visuales. Entonces puedes empujar los mandos y poner el avión con la nariz abajo, o incluso en picada."
+  },
+  {
+   "id": "frenar",
+   "inicio": 43.099,
+   "fin": 55.702,
+   "texto": "Y al revés: si reduces la potencia de golpe, la desaceleración te hace sentir que bajas la nariz. Entonces puedes tirar de los mandos hasta poner la nariz arriba, o incluso entrar en pérdida."
+  },
+  {
+   "id": "inversion",
+   "inicio": 56.592,
+   "fin": 74.858,
+   "texto": "La ilusión de inversión ocurre cuando pasas bruscamente de un ascenso a vuelo recto y nivelado. Los otolitos se estimulan tanto que sientes que caes hacia atrás, como si dieras una voltereta. Si empujas los mandos de golpe para bajar la nariz, la ilusión puede hacerse todavía más fuerte."
+  },
+  {
+   "id": "ascensor",
+   "inicio": 75.748,
+   "fin": 94.814,
+   "texto": "La ilusión del ascensor aparece con una aceleración vertical brusca hacia arriba, como en una corriente ascendente. Sientes que vas subiendo, y puedes empujar la nariz hacia abajo. Con una corriente descendente pasa lo contrario: sientes que bajas, y tiras de los mandos hasta poner la nariz arriba."
+  },
+  {
+   "id": "repaso",
+   "inicio": 95.704,
+   "fin": 107.882,
+   "texto": "Recuerda: acelerar, frenar, nivelar de golpe o una corriente de aire pueden engañar a tus otolitos. Antes de empujar o tirar de los mandos, comprueba la actitud en tus instrumentos."
+  },
+  {
+   "id": "cierre",
+   "inicio": 108.772,
+   "fin": 118.124,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: las ilusiones visuales y la postura."
+  },
+  {
+   "id": "cta",
+   "inicio": 119.014,
+   "fin": 124.381,
+   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Sabías",
+   "inicio": 0.102,
+   "fin": 0.656,
+   "escena": "gancho"
+  },
+  {
+   "texto": "que",
+   "inicio": 0.669,
+   "fin": 0.798,
+   "escena": "gancho"
+  },
+  {
+   "texto": "en",
+   "inicio": 0.811,
+   "fin": 0.914,
+   "escena": "gancho"
+  },
+  {
+   "texto": "un",
+   "inicio": 0.927,
+   "fin": 1.043,
+   "escena": "gancho"
+  },
+  {
+   "texto": "despegue",
+   "inicio": 1.056,
+   "fin": 1.508,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 1.521,
+   "fin": 1.624,
+   "escena": "gancho"
+  },
+  {
+   "texto": "noche",
+   "inicio": 1.637,
+   "fin": 2.037,
+   "escena": "gancho"
+  },
+  {
+   "texto": "o",
+   "inicio": 2.05,
+   "fin": 2.179,
+   "escena": "gancho"
+  },
+  {
+   "texto": "entre",
+   "inicio": 2.191,
+   "fin": 2.449,
+   "escena": "gancho"
+  },
+  {
+   "texto": "nubes",
+   "inicio": 2.462,
+   "fin": 2.823,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tu",
+   "inicio": 2.836,
+   "fin": 2.952,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 2.965,
+   "fin": 3.352,
+   "escena": "gancho"
+  },
+  {
+   "texto": "puede",
+   "inicio": 3.365,
+   "fin": 3.636,
+   "escena": "gancho"
+  },
+  {
+   "texto": "convencerte",
+   "inicio": 3.649,
+   "fin": 4.333,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 4.346,
+   "fin": 4.475,
+   "escena": "gancho"
+  },
+  {
+   "texto": "que",
+   "inicio": 4.488,
+   "fin": 4.617,
+   "escena": "gancho"
+  },
+  {
+   "texto": "vas",
+   "inicio": 4.629,
+   "fin": 4.81,
+   "escena": "gancho"
+  },
+  {
+   "texto": "subiendo",
+   "inicio": 4.823,
+   "fin": 5.262,
+   "escena": "gancho"
+  },
+  {
+   "texto": "demasiado",
+   "inicio": 5.274,
+   "fin": 5.778,
+   "escena": "gancho"
+  },
+  {
+   "texto": "empinado",
+   "inicio": 5.79,
+   "fin": 6.371,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 7.263,
+   "fin": 7.882,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuarenta",
+   "inicio": 7.895,
+   "fin": 8.269,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 8.282,
+   "fin": 8.32,
+   "escena": "gancho"
+  },
+  {
+   "texto": "dos",
+   "inicio": 8.333,
+   "fin": 8.682,
+   "escena": "gancho"
+  },
+  {
+   "texto": "las",
+   "inicio": 8.965,
+   "fin": 9.146,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ilusiones",
+   "inicio": 9.159,
+   "fin": 9.662,
+   "escena": "gancho"
+  },
+  {
+   "texto": "somatográvica",
+   "inicio": 9.675,
+   "fin": 10.5,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.771,
+   "fin": 10.849,
+   "escena": "gancho"
+  },
+  {
+   "texto": "inversión",
+   "inicio": 10.862,
+   "fin": 11.403,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 11.416,
+   "fin": 11.468,
+   "escena": "gancho"
+  },
+  {
+   "texto": "del",
+   "inicio": 11.481,
+   "fin": 11.649,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ascensor",
+   "inicio": 11.662,
+   "fin": 12.306,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Las",
+   "inicio": 13.197,
+   "fin": 13.442,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "tres",
+   "inicio": 13.455,
+   "fin": 13.738,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "nacen",
+   "inicio": 13.751,
+   "fin": 14.1,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "en",
+   "inicio": 14.113,
+   "fin": 14.19,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "los",
+   "inicio": 14.203,
+   "fin": 14.345,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "otolitos",
+   "inicio": 14.358,
+   "fin": 14.977,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "el",
+   "inicio": 15.261,
+   "fin": 15.428,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "órgano",
+   "inicio": 15.441,
+   "fin": 15.777,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "del",
+   "inicio": 15.789,
+   "fin": 15.957,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "oído",
+   "inicio": 15.97,
+   "fin": 16.241,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "interno",
+   "inicio": 16.254,
+   "fin": 16.757,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "que",
+   "inicio": 16.77,
+   "fin": 16.886,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "detecta",
+   "inicio": 16.899,
+   "fin": 17.389,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "la",
+   "inicio": 17.402,
+   "fin": 17.505,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "aceleración",
+   "inicio": 17.518,
+   "fin": 18.189,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "lineal",
+   "inicio": 18.202,
+   "fin": 18.64,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "y",
+   "inicio": 18.653,
+   "fin": 18.705,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "la",
+   "inicio": 18.718,
+   "fin": 18.834,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "gravedad",
+   "inicio": 18.847,
+   "fin": 19.492,
+   "escena": "otolitos"
+  },
+  {
+   "texto": "La",
+   "inicio": 20.382,
+   "fin": 20.562,
+   "escena": "somato"
+  },
+  {
+   "texto": "ilusión",
+   "inicio": 20.575,
+   "fin": 21.027,
+   "escena": "somato"
+  },
+  {
+   "texto": "somatográvica",
+   "inicio": 21.04,
+   "fin": 21.878,
+   "escena": "somato"
+  },
+  {
+   "texto": "aparece",
+   "inicio": 21.891,
+   "fin": 22.368,
+   "escena": "somato"
+  },
+  {
+   "texto": "con",
+   "inicio": 22.381,
+   "fin": 22.575,
+   "escena": "somato"
+  },
+  {
+   "texto": "una",
+   "inicio": 22.588,
+   "fin": 22.755,
+   "escena": "somato"
+  },
+  {
+   "texto": "aceleración",
+   "inicio": 22.768,
+   "fin": 23.439,
+   "escena": "somato"
+  },
+  {
+   "texto": "rápida",
+   "inicio": 23.452,
+   "fin": 23.904,
+   "escena": "somato"
+  },
+  {
+   "texto": "como",
+   "inicio": 24.123,
+   "fin": 24.394,
+   "escena": "somato"
+  },
+  {
+   "texto": "en",
+   "inicio": 24.407,
+   "fin": 24.497,
+   "escena": "somato"
+  },
+  {
+   "texto": "el",
+   "inicio": 24.51,
+   "fin": 24.613,
+   "escena": "somato"
+  },
+  {
+   "texto": "despegue",
+   "inicio": 24.626,
+   "fin": 25.181,
+   "escena": "somato"
+  },
+  {
+   "texto": "Los",
+   "inicio": 26.071,
+   "fin": 26.303,
+   "escena": "somato"
+  },
+  {
+   "texto": "otolitos",
+   "inicio": 26.316,
+   "fin": 26.858,
+   "escena": "somato"
+  },
+  {
+   "texto": "reaccionan",
+   "inicio": 26.87,
+   "fin": 27.386,
+   "escena": "somato"
+  },
+  {
+   "texto": "igual",
+   "inicio": 27.399,
+   "fin": 27.709,
+   "escena": "somato"
+  },
+  {
+   "texto": "que",
+   "inicio": 27.722,
+   "fin": 27.825,
+   "escena": "somato"
+  },
+  {
+   "texto": "si",
+   "inicio": 27.838,
+   "fin": 27.98,
+   "escena": "somato"
+  },
+  {
+   "texto": "inclinaras",
+   "inicio": 27.993,
+   "fin": 28.651,
+   "escena": "somato"
+  },
+  {
+   "texto": "la",
+   "inicio": 28.664,
+   "fin": 28.754,
+   "escena": "somato"
+  },
+  {
+   "texto": "cabeza",
+   "inicio": 28.767,
+   "fin": 29.257,
+   "escena": "somato"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 29.27,
+   "fin": 29.502,
+   "escena": "somato"
+  },
+  {
+   "texto": "atrás",
+   "inicio": 29.515,
+   "fin": 29.954,
+   "escena": "somato"
+  },
+  {
+   "texto": "y",
+   "inicio": 30.224,
+   "fin": 30.289,
+   "escena": "somato"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 30.302,
+   "fin": 30.779,
+   "escena": "somato"
+  },
+  {
+   "texto": "que",
+   "inicio": 30.792,
+   "fin": 30.895,
+   "escena": "somato"
+  },
+  {
+   "texto": "llevas",
+   "inicio": 30.908,
+   "fin": 31.308,
+   "escena": "somato"
+  },
+  {
+   "texto": "la",
+   "inicio": 31.321,
+   "fin": 31.411,
+   "escena": "somato"
+  },
+  {
+   "texto": "nariz",
+   "inicio": 31.424,
+   "fin": 31.811,
+   "escena": "somato"
+  },
+  {
+   "texto": "muy",
+   "inicio": 31.824,
+   "fin": 32.056,
+   "escena": "somato"
+  },
+  {
+   "texto": "arriba",
+   "inicio": 32.069,
+   "fin": 32.495,
+   "escena": "somato"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 32.804,
+   "fin": 33.127,
+   "escena": "somato"
+  },
+  {
+   "texto": "todo",
+   "inicio": 33.14,
+   "fin": 33.449,
+   "escena": "somato"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 33.462,
+   "fin": 33.746,
+   "escena": "somato"
+  },
+  {
+   "texto": "no",
+   "inicio": 33.759,
+   "fin": 33.914,
+   "escena": "somato"
+  },
+  {
+   "texto": "tienes",
+   "inicio": 33.927,
+   "fin": 34.288,
+   "escena": "somato"
+  },
+  {
+   "texto": "buenas",
+   "inicio": 34.301,
+   "fin": 34.636,
+   "escena": "somato"
+  },
+  {
+   "texto": "referencias",
+   "inicio": 34.649,
+   "fin": 35.268,
+   "escena": "somato"
+  },
+  {
+   "texto": "visuales",
+   "inicio": 35.281,
+   "fin": 35.952,
+   "escena": "somato"
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 36.842,
+   "fin": 37.448,
+   "escena": "somato"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 37.461,
+   "fin": 37.784,
+   "escena": "somato"
+  },
+  {
+   "texto": "empujar",
+   "inicio": 37.797,
+   "fin": 38.248,
+   "escena": "somato"
+  },
+  {
+   "texto": "los",
+   "inicio": 38.261,
+   "fin": 38.429,
+   "escena": "somato"
+  },
+  {
+   "texto": "mandos",
+   "inicio": 38.442,
+   "fin": 38.893,
+   "escena": "somato"
+  },
+  {
+   "texto": "y",
+   "inicio": 38.906,
+   "fin": 38.971,
+   "escena": "somato"
+  },
+  {
+   "texto": "poner",
+   "inicio": 38.983,
+   "fin": 39.332,
+   "escena": "somato"
+  },
+  {
+   "texto": "el",
+   "inicio": 39.345,
+   "fin": 39.461,
+   "escena": "somato"
+  },
+  {
+   "texto": "avión",
+   "inicio": 39.474,
+   "fin": 39.783,
+   "escena": "somato"
+  },
+  {
+   "texto": "con",
+   "inicio": 39.796,
+   "fin": 39.951,
+   "escena": "somato"
+  },
+  {
+   "texto": "la",
+   "inicio": 39.964,
+   "fin": 40.028,
+   "escena": "somato"
+  },
+  {
+   "texto": "nariz",
+   "inicio": 40.041,
+   "fin": 40.377,
+   "escena": "somato"
+  },
+  {
+   "texto": "abajo",
+   "inicio": 40.39,
+   "fin": 40.828,
+   "escena": "somato"
+  },
+  {
+   "texto": "o",
+   "inicio": 41.035,
+   "fin": 41.112,
+   "escena": "somato"
+  },
+  {
+   "texto": "incluso",
+   "inicio": 41.125,
+   "fin": 41.576,
+   "escena": "somato"
+  },
+  {
+   "texto": "en",
+   "inicio": 41.589,
+   "fin": 41.68,
+   "escena": "somato"
+  },
+  {
+   "texto": "picada",
+   "inicio": 41.692,
+   "fin": 42.208,
+   "escena": "somato"
+  },
+  {
+   "texto": "Y",
+   "inicio": 43.099,
+   "fin": 43.266,
+   "escena": "frenar"
+  },
+  {
+   "texto": "al",
+   "inicio": 43.279,
+   "fin": 43.395,
+   "escena": "frenar"
+  },
+  {
+   "texto": "revés",
+   "inicio": 43.408,
+   "fin": 43.808,
+   "escena": "frenar"
+  },
+  {
+   "texto": "si",
+   "inicio": 44.066,
+   "fin": 44.272,
+   "escena": "frenar"
+  },
+  {
+   "texto": "reduces",
+   "inicio": 44.285,
+   "fin": 44.788,
+   "escena": "frenar"
+  },
+  {
+   "texto": "la",
+   "inicio": 44.801,
+   "fin": 44.879,
+   "escena": "frenar"
+  },
+  {
+   "texto": "potencia",
+   "inicio": 44.892,
+   "fin": 45.395,
+   "escena": "frenar"
+  },
+  {
+   "texto": "de",
+   "inicio": 45.408,
+   "fin": 45.498,
+   "escena": "frenar"
+  },
+  {
+   "texto": "golpe",
+   "inicio": 45.511,
+   "fin": 45.911,
+   "escena": "frenar"
+  },
+  {
+   "texto": "la",
+   "inicio": 46.246,
+   "fin": 46.311,
+   "escena": "frenar"
+  },
+  {
+   "texto": "desaceleración",
+   "inicio": 46.324,
+   "fin": 47.278,
+   "escena": "frenar"
+  },
+  {
+   "texto": "te",
+   "inicio": 47.291,
+   "fin": 47.433,
+   "escena": "frenar"
+  },
+  {
+   "texto": "hace",
+   "inicio": 47.446,
+   "fin": 47.665,
+   "escena": "frenar"
+  },
+  {
+   "texto": "sentir",
+   "inicio": 47.678,
+   "fin": 48.168,
+   "escena": "frenar"
+  },
+  {
+   "texto": "que",
+   "inicio": 48.181,
+   "fin": 48.323,
+   "escena": "frenar"
+  },
+  {
+   "texto": "bajas",
+   "inicio": 48.336,
+   "fin": 48.774,
+   "escena": "frenar"
+  },
+  {
+   "texto": "la",
+   "inicio": 48.787,
+   "fin": 48.878,
+   "escena": "frenar"
+  },
+  {
+   "texto": "nariz",
+   "inicio": 48.891,
+   "fin": 49.432,
+   "escena": "frenar"
+  },
+  {
+   "texto": "Entonces",
+   "inicio": 50.322,
+   "fin": 50.929,
+   "escena": "frenar"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 50.942,
+   "fin": 51.277,
+   "escena": "frenar"
+  },
+  {
+   "texto": "tirar",
+   "inicio": 51.29,
+   "fin": 51.587,
+   "escena": "frenar"
+  },
+  {
+   "texto": "de",
+   "inicio": 51.6,
+   "fin": 51.703,
+   "escena": "frenar"
+  },
+  {
+   "texto": "los",
+   "inicio": 51.716,
+   "fin": 51.883,
+   "escena": "frenar"
+  },
+  {
+   "texto": "mandos",
+   "inicio": 51.896,
+   "fin": 52.283,
+   "escena": "frenar"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 52.296,
+   "fin": 52.541,
+   "escena": "frenar"
+  },
+  {
+   "texto": "poner",
+   "inicio": 52.554,
+   "fin": 52.89,
+   "escena": "frenar"
+  },
+  {
+   "texto": "la",
+   "inicio": 52.902,
+   "fin": 52.993,
+   "escena": "frenar"
+  },
+  {
+   "texto": "nariz",
+   "inicio": 53.006,
+   "fin": 53.354,
+   "escena": "frenar"
+  },
+  {
+   "texto": "arriba",
+   "inicio": 53.367,
+   "fin": 53.818,
+   "escena": "frenar"
+  },
+  {
+   "texto": "o",
+   "inicio": 54.063,
+   "fin": 54.141,
+   "escena": "frenar"
+  },
+  {
+   "texto": "incluso",
+   "inicio": 54.154,
+   "fin": 54.605,
+   "escena": "frenar"
+  },
+  {
+   "texto": "entrar",
+   "inicio": 54.618,
+   "fin": 54.979,
+   "escena": "frenar"
+  },
+  {
+   "texto": "en",
+   "inicio": 54.992,
+   "fin": 55.108,
+   "escena": "frenar"
+  },
+  {
+   "texto": "pérdida",
+   "inicio": 55.121,
+   "fin": 55.702,
+   "escena": "frenar"
+  },
+  {
+   "texto": "La",
+   "inicio": 56.592,
+   "fin": 56.76,
+   "escena": "inversion"
+  },
+  {
+   "texto": "ilusión",
+   "inicio": 56.772,
+   "fin": 57.198,
+   "escena": "inversion"
+  },
+  {
+   "texto": "de",
+   "inicio": 57.211,
+   "fin": 57.288,
+   "escena": "inversion"
+  },
+  {
+   "texto": "inversión",
+   "inicio": 57.301,
+   "fin": 57.779,
+   "escena": "inversion"
+  },
+  {
+   "texto": "ocurre",
+   "inicio": 57.792,
+   "fin": 58.179,
+   "escena": "inversion"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 58.191,
+   "fin": 58.514,
+   "escena": "inversion"
+  },
+  {
+   "texto": "pasas",
+   "inicio": 58.527,
+   "fin": 58.927,
+   "escena": "inversion"
+  },
+  {
+   "texto": "bruscamente",
+   "inicio": 58.94,
+   "fin": 59.61,
+   "escena": "inversion"
+  },
+  {
+   "texto": "de",
+   "inicio": 59.623,
+   "fin": 59.752,
+   "escena": "inversion"
+  },
+  {
+   "texto": "un",
+   "inicio": 59.765,
+   "fin": 59.92,
+   "escena": "inversion"
+  },
+  {
+   "texto": "ascenso",
+   "inicio": 59.933,
+   "fin": 60.371,
+   "escena": "inversion"
+  },
+  {
+   "texto": "a",
+   "inicio": 60.384,
+   "fin": 60.41,
+   "escena": "inversion"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 60.423,
+   "fin": 60.707,
+   "escena": "inversion"
+  },
+  {
+   "texto": "recto",
+   "inicio": 60.72,
+   "fin": 61.055,
+   "escena": "inversion"
+  },
+  {
+   "texto": "y",
+   "inicio": 61.068,
+   "fin": 61.107,
+   "escena": "inversion"
+  },
+  {
+   "texto": "nivelado",
+   "inicio": 61.12,
+   "fin": 61.726,
+   "escena": "inversion"
+  },
+  {
+   "texto": "Los",
+   "inicio": 62.616,
+   "fin": 62.835,
+   "escena": "inversion"
+  },
+  {
+   "texto": "otolitos",
+   "inicio": 62.848,
+   "fin": 63.338,
+   "escena": "inversion"
+  },
+  {
+   "texto": "se",
+   "inicio": 63.351,
+   "fin": 63.442,
+   "escena": "inversion"
+  },
+  {
+   "texto": "estimulan",
+   "inicio": 63.455,
+   "fin": 63.996,
+   "escena": "inversion"
+  },
+  {
+   "texto": "tanto",
+   "inicio": 64.009,
+   "fin": 64.345,
+   "escena": "inversion"
+  },
+  {
+   "texto": "que",
+   "inicio": 64.358,
+   "fin": 64.474,
+   "escena": "inversion"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 64.487,
+   "fin": 64.964,
+   "escena": "inversion"
+  },
+  {
+   "texto": "que",
+   "inicio": 64.977,
+   "fin": 65.106,
+   "escena": "inversion"
+  },
+  {
+   "texto": "caes",
+   "inicio": 65.119,
+   "fin": 65.506,
+   "escena": "inversion"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 65.519,
+   "fin": 65.738,
+   "escena": "inversion"
+  },
+  {
+   "texto": "atrás",
+   "inicio": 65.751,
+   "fin": 66.176,
+   "escena": "inversion"
+  },
+  {
+   "texto": "como",
+   "inicio": 66.396,
+   "fin": 66.628,
+   "escena": "inversion"
+  },
+  {
+   "texto": "si",
+   "inicio": 66.641,
+   "fin": 66.796,
+   "escena": "inversion"
+  },
+  {
+   "texto": "dieras",
+   "inicio": 66.809,
+   "fin": 67.183,
+   "escena": "inversion"
+  },
+  {
+   "texto": "una",
+   "inicio": 67.196,
+   "fin": 67.376,
+   "escena": "inversion"
+  },
+  {
+   "texto": "voltereta",
+   "inicio": 67.389,
+   "fin": 68.073,
+   "escena": "inversion"
+  },
+  {
+   "texto": "Si",
+   "inicio": 68.963,
+   "fin": 69.182,
+   "escena": "inversion"
+  },
+  {
+   "texto": "empujas",
+   "inicio": 69.195,
+   "fin": 69.737,
+   "escena": "inversion"
+  },
+  {
+   "texto": "los",
+   "inicio": 69.75,
+   "fin": 69.917,
+   "escena": "inversion"
+  },
+  {
+   "texto": "mandos",
+   "inicio": 69.93,
+   "fin": 70.279,
+   "escena": "inversion"
+  },
+  {
+   "texto": "de",
+   "inicio": 70.292,
+   "fin": 70.356,
+   "escena": "inversion"
+  },
+  {
+   "texto": "golpe",
+   "inicio": 70.369,
+   "fin": 70.73,
+   "escena": "inversion"
+  },
+  {
+   "texto": "para",
+   "inicio": 70.743,
+   "fin": 70.949,
+   "escena": "inversion"
+  },
+  {
+   "texto": "bajar",
+   "inicio": 70.962,
+   "fin": 71.324,
+   "escena": "inversion"
+  },
+  {
+   "texto": "la",
+   "inicio": 71.336,
+   "fin": 71.427,
+   "escena": "inversion"
+  },
+  {
+   "texto": "nariz",
+   "inicio": 71.44,
+   "fin": 71.878,
+   "escena": "inversion"
+  },
+  {
+   "texto": "la",
+   "inicio": 72.136,
+   "fin": 72.252,
+   "escena": "inversion"
+  },
+  {
+   "texto": "ilusión",
+   "inicio": 72.265,
+   "fin": 72.794,
+   "escena": "inversion"
+  },
+  {
+   "texto": "puede",
+   "inicio": 72.807,
+   "fin": 73.065,
+   "escena": "inversion"
+  },
+  {
+   "texto": "hacerse",
+   "inicio": 73.078,
+   "fin": 73.555,
+   "escena": "inversion"
+  },
+  {
+   "texto": "todavía",
+   "inicio": 73.568,
+   "fin": 74.097,
+   "escena": "inversion"
+  },
+  {
+   "texto": "más",
+   "inicio": 74.11,
+   "fin": 74.355,
+   "escena": "inversion"
+  },
+  {
+   "texto": "fuerte",
+   "inicio": 74.368,
+   "fin": 74.858,
+   "escena": "inversion"
+  },
+  {
+   "texto": "La",
+   "inicio": 75.748,
+   "fin": 75.929,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "ilusión",
+   "inicio": 75.942,
+   "fin": 76.38,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "del",
+   "inicio": 76.393,
+   "fin": 76.522,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "ascensor",
+   "inicio": 76.535,
+   "fin": 77.025,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "aparece",
+   "inicio": 77.038,
+   "fin": 77.503,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "con",
+   "inicio": 77.516,
+   "fin": 77.709,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "una",
+   "inicio": 77.722,
+   "fin": 77.89,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "aceleración",
+   "inicio": 77.902,
+   "fin": 78.56,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "vertical",
+   "inicio": 78.573,
+   "fin": 79.076,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "brusca",
+   "inicio": 79.089,
+   "fin": 79.528,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 79.541,
+   "fin": 79.786,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "arriba",
+   "inicio": 79.799,
+   "fin": 80.212,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "como",
+   "inicio": 80.482,
+   "fin": 80.728,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "en",
+   "inicio": 80.74,
+   "fin": 80.831,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "una",
+   "inicio": 80.844,
+   "fin": 81.024,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "corriente",
+   "inicio": 81.037,
+   "fin": 81.54,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "ascendente",
+   "inicio": 81.553,
+   "fin": 82.237,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "Sientes",
+   "inicio": 83.127,
+   "fin": 83.682,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "que",
+   "inicio": 83.695,
+   "fin": 83.798,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "vas",
+   "inicio": 83.811,
+   "fin": 83.978,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "subiendo",
+   "inicio": 83.991,
+   "fin": 84.507,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "y",
+   "inicio": 84.765,
+   "fin": 84.868,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 84.881,
+   "fin": 85.243,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "empujar",
+   "inicio": 85.255,
+   "fin": 85.733,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "la",
+   "inicio": 85.746,
+   "fin": 85.849,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "nariz",
+   "inicio": 85.862,
+   "fin": 86.236,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 86.249,
+   "fin": 86.481,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "abajo",
+   "inicio": 86.494,
+   "fin": 86.919,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "Con",
+   "inicio": 87.81,
+   "fin": 87.99,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "una",
+   "inicio": 88.003,
+   "fin": 88.184,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "corriente",
+   "inicio": 88.197,
+   "fin": 88.687,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "descendente",
+   "inicio": 88.7,
+   "fin": 89.358,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "pasa",
+   "inicio": 89.371,
+   "fin": 89.667,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "lo",
+   "inicio": 89.68,
+   "fin": 89.783,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "contrario",
+   "inicio": 89.796,
+   "fin": 90.402,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 90.712,
+   "fin": 91.164,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "que",
+   "inicio": 91.176,
+   "fin": 91.293,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "bajas",
+   "inicio": 91.305,
+   "fin": 91.757,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "y",
+   "inicio": 92.028,
+   "fin": 92.131,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "tiras",
+   "inicio": 92.144,
+   "fin": 92.492,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "de",
+   "inicio": 92.505,
+   "fin": 92.583,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "los",
+   "inicio": 92.595,
+   "fin": 92.776,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "mandos",
+   "inicio": 92.789,
+   "fin": 93.202,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 93.215,
+   "fin": 93.46,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "poner",
+   "inicio": 93.473,
+   "fin": 93.821,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "la",
+   "inicio": 93.834,
+   "fin": 93.937,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "nariz",
+   "inicio": 93.95,
+   "fin": 94.324,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "arriba",
+   "inicio": 94.337,
+   "fin": 94.814,
+   "escena": "ascensor"
+  },
+  {
+   "texto": "Recuerda",
+   "inicio": 95.704,
+   "fin": 96.298,
+   "escena": "repaso"
+  },
+  {
+   "texto": "acelerar",
+   "inicio": 96.543,
+   "fin": 97.175,
+   "escena": "repaso"
+  },
+  {
+   "texto": "frenar",
+   "inicio": 97.446,
+   "fin": 97.859,
+   "escena": "repaso"
+  },
+  {
+   "texto": "nivelar",
+   "inicio": 98.181,
+   "fin": 98.607,
+   "escena": "repaso"
+  },
+  {
+   "texto": "de",
+   "inicio": 98.62,
+   "fin": 98.71,
+   "escena": "repaso"
+  },
+  {
+   "texto": "golpe",
+   "inicio": 98.723,
+   "fin": 99.161,
+   "escena": "repaso"
+  },
+  {
+   "texto": "o",
+   "inicio": 99.174,
+   "fin": 99.239,
+   "escena": "repaso"
+  },
+  {
+   "texto": "una",
+   "inicio": 99.252,
+   "fin": 99.484,
+   "escena": "repaso"
+  },
+  {
+   "texto": "corriente",
+   "inicio": 99.497,
+   "fin": 100.0,
+   "escena": "repaso"
+  },
+  {
+   "texto": "de",
+   "inicio": 100.013,
+   "fin": 100.155,
+   "escena": "repaso"
+  },
+  {
+   "texto": "aire",
+   "inicio": 100.168,
+   "fin": 100.49,
+   "escena": "repaso"
+  },
+  {
+   "texto": "pueden",
+   "inicio": 100.503,
+   "fin": 100.864,
+   "escena": "repaso"
+  },
+  {
+   "texto": "engañar",
+   "inicio": 100.877,
+   "fin": 101.354,
+   "escena": "repaso"
+  },
+  {
+   "texto": "a",
+   "inicio": 101.367,
+   "fin": 101.419,
+   "escena": "repaso"
+  },
+  {
+   "texto": "tus",
+   "inicio": 101.432,
+   "fin": 101.638,
+   "escena": "repaso"
+  },
+  {
+   "texto": "otolitos",
+   "inicio": 101.651,
+   "fin": 102.374,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Antes",
+   "inicio": 103.264,
+   "fin": 103.664,
+   "escena": "repaso"
+  },
+  {
+   "texto": "de",
+   "inicio": 103.676,
+   "fin": 103.741,
+   "escena": "repaso"
+  },
+  {
+   "texto": "empujar",
+   "inicio": 103.754,
+   "fin": 104.192,
+   "escena": "repaso"
+  },
+  {
+   "texto": "o",
+   "inicio": 104.205,
+   "fin": 104.257,
+   "escena": "repaso"
+  },
+  {
+   "texto": "tirar",
+   "inicio": 104.27,
+   "fin": 104.592,
+   "escena": "repaso"
+  },
+  {
+   "texto": "de",
+   "inicio": 104.605,
+   "fin": 104.696,
+   "escena": "repaso"
+  },
+  {
+   "texto": "los",
+   "inicio": 104.708,
+   "fin": 104.876,
+   "escena": "repaso"
+  },
+  {
+   "texto": "mandos",
+   "inicio": 104.889,
+   "fin": 105.328,
+   "escena": "repaso"
+  },
+  {
+   "texto": "comprueba",
+   "inicio": 105.573,
+   "fin": 106.05,
+   "escena": "repaso"
+  },
+  {
+   "texto": "la",
+   "inicio": 106.063,
+   "fin": 106.166,
+   "escena": "repaso"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 106.179,
+   "fin": 106.669,
+   "escena": "repaso"
+  },
+  {
+   "texto": "en",
+   "inicio": 106.682,
+   "fin": 106.798,
+   "escena": "repaso"
+  },
+  {
+   "texto": "tus",
+   "inicio": 106.811,
+   "fin": 107.005,
+   "escena": "repaso"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 107.018,
+   "fin": 107.882,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Información",
+   "inicio": 108.772,
+   "fin": 109.507,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 109.52,
+   "fin": 109.92,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 109.933,
+   "fin": 110.023,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 110.036,
+   "fin": 110.152,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 110.165,
+   "fin": 110.501,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 110.513,
+   "fin": 110.991,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 111.004,
+   "fin": 111.326,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 111.339,
+   "fin": 111.79,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 111.803,
+   "fin": 111.919,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 111.932,
+   "fin": 112.126,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 112.139,
+   "fin": 112.435,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 112.448,
+   "fin": 112.577,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 112.59,
+   "fin": 112.629,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 112.642,
+   "fin": 112.758,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 112.771,
+   "fin": 113.261,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 113.274,
+   "fin": 113.829,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 114.719,
+   "fin": 115.157,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 115.17,
+   "fin": 115.764,
+   "escena": "cierre"
+  },
+  {
+   "texto": "las",
+   "inicio": 116.086,
+   "fin": 116.254,
+   "escena": "cierre"
+  },
+  {
+   "texto": "ilusiones",
+   "inicio": 116.267,
+   "fin": 116.809,
+   "escena": "cierre"
+  },
+  {
+   "texto": "visuales",
+   "inicio": 116.821,
+   "fin": 117.389,
+   "escena": "cierre"
+  },
+  {
+   "texto": "y",
+   "inicio": 117.402,
+   "fin": 117.454,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 117.466,
+   "fin": 117.57,
+   "escena": "cierre"
+  },
+  {
+   "texto": "postura",
+   "inicio": 117.583,
+   "fin": 118.124,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 119.014,
+   "fin": 119.621,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 119.634,
+   "fin": 119.827,
+   "escena": "cta"
+  },
+  {
+   "texto": "más",
+   "inicio": 119.84,
+   "fin": 120.188,
+   "escena": "cta"
+  },
+  {
+   "texto": "muy",
+   "inicio": 120.472,
+   "fin": 120.679,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto",
+   "inicio": 120.691,
+   "fin": 121.065,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 121.078,
+   "fin": 121.414,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 121.427,
+   "fin": 121.775,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 121.788,
+   "fin": 122.252,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 122.265,
+   "fin": 122.381,
+   "escena": "cta"
+  },
+  {
+   "texto": "Vuelo",
+   "inicio": 122.394,
+   "fin": 122.717,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 122.73,
+   "fin": 122.91,
+   "escena": "cta"
+  },
+  {
+   "texto": "Instrumentos",
+   "inicio": 122.923,
+   "fin": 123.62,
+   "escena": "cta"
+  },
+  {
+   "texto": "Avanzados",
+   "inicio": 123.633,
+   "fin": 124.381,
+   "escena": "cta"
+  }
+ ]
+}

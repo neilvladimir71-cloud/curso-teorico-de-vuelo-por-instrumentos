@@ -3,8 +3,9 @@
 Uso (desde el build.py de un episodio):
     import sys; sys.path.insert(0, "tools"); from instrumentos import *
 Cada pieza expone un grupo con id para animarlo con GSAP usando svgOrigin = su centro:
+    avion_lateral(id, cx, cy) cabeceo: rotation negativa = nariz arriba (svgOrigin: "cx cy")
     avion_atras(id, cx, cy)   alabeo: tl.to("#id", {rotation: -20, svgOrigin: "cx cy"})  (negativo = ala izquierda abajo)
-    indicador(pfx, cx, cy)    horizonte "#pfx-hz": rotation = −alabeo del avión; y = cabeceo (px)
+    indicador(pfx, cx, cy)    horizonte "#pfx-hz": rotation = −alabeo del avión; y = +2 px por grado de nariz arriba
     altimetro(pfx, cx, cy)    aguja "#pfx-ag": rotation negativa = pierde altitud
     vario(pfx, cx, cy)        aguja "#pfx-ag": 0 = nivel; negativa = desciende, positiva = asciende
     piloto(id, cx, base)      cabeza y hombros de frente; se inclina rotando sobre (cx, base)
@@ -29,6 +30,18 @@ def avion_atras(id_, cx, cy, col="var(--ink)", s=1.0, linea=False):
             f'<circle cx="0" cy="0" r="30" {estilo} />'
             f'<path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" {estilo} />'
             f'<path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" {estilo} /></g></g>')
+
+
+def avion_lateral(id_, cx, cy, col="var(--ink)", s=1.0, linea=False):
+    """Avión de perfil con la nariz a la derecha. Cabeceo: rotation negativa = nariz arriba (svgOrigin = cx cy)."""
+    estilo = f'fill="none" stroke="{col}" stroke-width="4" stroke-dasharray="10 7"' if linea else f'fill="{col}"'
+    ala = 'fill="none"' if linea else 'fill="#5b7894"'
+    return (f'<g id="{id_}"><g transform="translate({cx} {cy}) scale({s})">'
+            f'<path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" {estilo} />'
+            f'<path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" {estilo} />'
+            f'<path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" {estilo} />'
+            f'<path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" {ala} stroke="{col}" stroke-width="2" />'
+            f'<path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="{0 if linea else 0.8}" /></g></g>')
 
 
 def _bisel(cx, cy, r):

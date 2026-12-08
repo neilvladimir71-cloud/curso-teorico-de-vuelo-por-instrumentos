@@ -1,0 +1,41 @@
+# Guion EP42 · Cap. 3 · Ilusiones somatográvica, de inversión y del ascensor
+# FAA-H-8083-15B, Cap. 3, Vestibular Illusions → Somatogravic Illusion, Inversion Illusion y Elevator Illusion,
+#   págs. 3-6 y 3-7 (texto original con zoom).
+# Términos en español (preferencia del usuario): somatográvica, de inversión, del ascensor; nose-up / nose-low =
+#   nariz arriba / nariz abajo; dive = picada; stall = entrada en pérdida.
+# Gráficos (regla 4B, vista LATERAL): arriba avión de perfil (real, verde) y silueta magenta "lo que sientes";
+#   abajo indicador de actitud (cabeceo), altímetro y variómetro en sincronía.
+#   Somatográvica: despegue acelerando → silueta con nariz arriba → empuja → nariz abajo / picada; reducción brusca
+#   de potencia → silueta nariz abajo → tira → nariz arriba / pérdida. Inversión: ascenso → nivelación brusca →
+#   sensación de voltereta hacia atrás → empuja → la ilusión crece. Ascensor: corriente ascendente (flechas) →
+#   "subes" → empuja; corriente descendente → "bajas" → tira. Texto original de las págs. 3-6 y 3-7 con zoom.
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las formas reales.
+
+## gancho
+¿Sabías que en un despegue de noche o entre nubes tu cuerpo puede convencerte de que vas subiendo demasiado empinado? Episodio cuarenta y dos: las ilusiones somatográvica, de inversión y del ascensor.
+
+## otolitos
+Las tres nacen en los otolitos, el órgano del oído interno que detecta la aceleración lineal y la gravedad.
+
+## somato
+La ilusión somatográvica aparece con una aceleración rápida, como en el despegue. Los otolitos reaccionan igual que si inclinaras la cabeza hacia atrás, y sientes que llevas la nariz muy arriba, sobre todo cuando no tienes buenas referencias visuales. Entonces puedes empujar los mandos y poner el avión con la nariz abajo, o incluso en picada.
+
+## frenar
+Y al revés: si reduces la potencia de golpe, la desaceleración te hace sentir que bajas la nariz. Entonces puedes tirar de los mandos hasta poner la nariz arriba, o incluso entrar en pérdida.
+
+## inversion
+La ilusión de inversión ocurre cuando pasas bruscamente de un ascenso a vuelo recto y nivelado. Los otolitos se estimulan tanto que sientes que caes hacia atrás, como si dieras una voltereta. Si empujas los mandos de golpe para bajar la nariz, la ilusión puede hacerse todavía más fuerte.
+
+## ascensor
+La ilusión del ascensor aparece con una aceleración vertical brusca hacia arriba, como en una corriente ascendente. Sientes que vas subiendo, y puedes empujar la nariz hacia abajo. Con una corriente descendente pasa lo contrario: sientes que bajas, y tiras de los mandos hasta poner la nariz arriba.
+
+## repaso
+Recuerda: acelerar, frenar, nivelar de golpe o una corriente de aire pueden engañar a tus otolitos. Antes de empujar o tirar de los mandos, comprueba la actitud en tus instrumentos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las ilusiones visuales y la postura.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
