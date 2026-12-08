@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #c-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="coriolis" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip" class="k-chip">PÁG. 3-6 · CORIOLIS</div>
+      <div id="c-tit" class="k-tit">Coriolis</div>
+      <div id="c-visor">
+      <div id="c-pg-pag3-6" class="cz-pg"><div id="c-cam-pag3-6" class="cz-cam"><img src="assets/cartas/pag3-6.png" width="3564" height="4644" alt="Carta FAA pag3-6" /><div id="c-mk1" class="cz-mk" style="left: 1198.9px; top: 338.3px; width: 448.7px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="c-mk2" class="cz-mk" style="left: 1221.8px; top: 413.3px; width: 426.1px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="c-mk3" class="cz-mk" style="left: 745.5px; top: 488.3px; width: 902.0px; height: 88.0px; border: 9.69px solid var(--magenta); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--magenta);"></div><div id="c-mk4" class="cz-mk" style="left: 1056.8px; top: 713.3px; width: 574.5px; height: 88.0px; border: 9.69px solid var(--magenta); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--magenta);"></div></div></div>
+        <div id="c-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <text x="20" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">VISTA DESDE ARRIBA</text>
+          <g id="c-vir"><ellipse cx="320" cy="240" rx="230" ry="70" fill="none" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="16 10" /><path d="M536 236 L550 258 L564 236 Z" fill="var(--cyan)" /></g>
+          <text x="24" y="356" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">VIRAJE LARGO</text>
+          <g id="c-cab"><ellipse cx="264" cy="240" rx="10" ry="18" fill="#1a2c3e" stroke="var(--ink)" stroke-width="3" /><ellipse cx="376" cy="240" rx="10" ry="18" fill="#1a2c3e" stroke="var(--ink)" stroke-width="3" /><circle cx="320" cy="240" r="56" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><path d="M306 188 L320 162 L334 188 Z" fill="var(--ink)" /></g>
+          <g id="c-mira"><path d="M250 240 L120 200" stroke="var(--amber)" stroke-width="4" stroke-dasharray="10 8" />
+            <rect x="40" y="160" width="90" height="60" rx="8" fill="none" stroke="var(--amber)" stroke-width="4" />
+            <text x="24" y="146" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">MIRAS</text></g>
+          <g id="c-otro"><ellipse cx="320" cy="240" rx="56" ry="160" fill="none" stroke="var(--magenta)" stroke-width="6" stroke-dasharray="16 10" /><path d="M362 236 L376 258 L390 236 Z" fill="var(--magenta)" /></g>
+          <g id="c-sie"><rect x="372" y="58" width="256" height="76" rx="8" fill="#0b1a2a" opacity="0.9" />
+            <text x="384" y="90" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">SIENTES GIRO</text>
+            <text x="384" y="124" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">EN OTRO EJE</text></g>
+        </svg></div>
+        <div id="c-fuente">FAA-H-8083-15B · pág. 3-6</div>
+      </div>
+      <div id="c-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">VIRAJE LARGO</span>El líquido ya va a la velocidad del canal: <b>no sientes el giro</b>.</div>
+      <div id="c-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">MUEVES LA CABEZA</span>En <b>otro plano</b>: miras otra parte de la cabina.</div>
+      <div id="c-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">ILUSIÓN DE CORIOLIS</span>Sientes que giras o aceleras <b>en otro eje</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "aparece-0.1", "vir": "viraje-0.1", "mis": "misma-0.1", "mue": "mueves-0.1", "pla": "plano-0.1", "mir": "mirar-0.1", "vue": "vuelve-0.1", "eje": "eje-0.1"};
+    const T = {"ini": 1.189, "vir": 2.621, "mis": 6.749, "mue": 10.4, "pla": 11.664, "mir": 13.186, "vue": 16.063, "eje": 19.159, "dur": 21.72, "fin": 21.39};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#c-cam-pag3-6", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#c-pg-pag3-6", { opacity: 1 }, 0);
+    tl.to("#c-cam-pag3-6", { ...{"x": -66.48, "y": -67.47, "rotation": 0, "scale": 0.4129}, duration: 1.0, ease: "power2.inOut" }, T.vir+0.6-0.2);
+    tl.fromTo("#c-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vir+1.2);
+    tl.to("#c-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#c-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.mis);
+    tl.to("#c-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#c-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.pla);
+    tl.to("#c-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#c-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vue);
+    tl.to("#c-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#c-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#c-n1", { opacity: 0, duration: 0.2 }, T.mue-0.25);
+    tl.fromTo("#c-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.mue);
+    tl.to("#c-n2", { opacity: 0, duration: 0.2 }, T.vue-0.25);
+    tl.fromTo("#c-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.vue);
+    tl.fromTo("#c-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.mue-0.3);
+    tl.to("#c-fuente", { opacity: 0, duration: 0.3 }, T.vir+0.6-0.2);
+    tl.set(["#c-mira", "#c-otro", "#c-sie"], { opacity: 0 }, 0);
+    tl.to("#c-cab", { rotation: -72, svgOrigin: "320 240", duration: 0.9, ease: "power2.inOut" }, T.mir);
+    tl.to("#c-mira", { opacity: 1, duration: 0.35 }, T.mir+0.6);
+    tl.to("#c-otro", { opacity: 1, duration: 0.4 }, T.vue);
+    tl.fromTo("#c-otro", { rotation: 0 }, { rotation: 8, svgOrigin: "320 240", duration: 0.5, yoyo: true, repeat: 5, ease: "sine.inOut" }, T.vue);
+    tl.to("#c-sie", { opacity: 1, duration: 0.35 }, T.eje);
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["coriolis"] = tl;
+  </script>
+</template>

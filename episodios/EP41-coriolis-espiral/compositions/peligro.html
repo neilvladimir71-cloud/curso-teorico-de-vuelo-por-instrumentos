@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-p1 { top: 568px; height: 340px; }
+    #p-c1 { top: 928px; border-color: var(--magenta); } #p-c1 .k-k { color: var(--magenta); }
+    #p-c2 { top: 928px; border-color: var(--red); } #p-c2 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="peligro" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">CORIOLIS · EL PELIGRO</div>
+      <div id="p-tit" class="k-tit">Maniobra falsa</div>
+      <div id="p-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="p-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="340" fill="url(#p-cielo)" />
+          <text x="20" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">REAL</text>
+          <text x="340" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">LO QUE SIENTES</text>
+          <line x1="320" y1="0" x2="320" y2="340" stroke="var(--ink)" stroke-width="2" opacity="0.4" />
+          <g id="p-av"><g transform="translate(160 190) scale(0.55)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="var(--ink)" /><circle cx="0" cy="0" r="30" fill="var(--ink)" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="var(--ink)" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="var(--ink)" /></g></g>
+          <g id="p-fx"><g transform="translate(480 190) scale(0.55)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /><circle cx="0" cy="0" r="30" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="10 7" /></g></g>
+          <g id="p-pel"><rect x="14" y="272" width="292" height="50" rx="8" fill="#0b1a2a" opacity="0.9" />
+            <text x="24" y="306" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">¡ACTITUD PELIGROSA!</text></g>
+        </svg>
+      </div>
+      <div id="p-c1" class="k-card"><span class="k-k">TU CUERPO TE ENGAÑA</span>Sientes una maniobra <b>que el avión no hace</b>.</div>
+      <div id="p-c2" class="k-card"><span class="k-k">SI LA CORRIGES</span>Llevas el avión a una <b>actitud peligrosa</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "cuerpo-0.1", "man": "maniobra-0.1", "rea": "realidad-0.1", "cor": "corregir-0.1", "pel": "peligrosa-0.1"};
+    const T = {"ini": 0.045, "man": 1.915, "rea": 2.689, "cor": 5.901, "pel": 9.707, "dur": 11.37, "fin": 11.04};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#p-pel"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#p-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ini);
+    tl.to("#p-c1", { opacity: 0, duration: 0.25 }, T.cor - 0.3);
+    tl.fromTo("#p-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cor);
+    tl.set("#p-av", { rotation: -20, svgOrigin: "160 190" }, 0);
+    tl.set("#p-fx", { rotation: -20, svgOrigin: "480 190" }, 0);
+    tl.to("#p-fx", { rotation: 25, y: -40, svgOrigin: "480 190", duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, T.man);
+    tl.to("#p-av", { rotation: 40, y: 30, svgOrigin: "160 190", duration: 1.8, ease: "power2.inOut" }, T.cor+0.3);
+    tl.to("#p-pel", { opacity: 1, duration: 0.35 }, T.pel);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["peligro"] = tl;
+  </script>
+</template>

@@ -1,0 +1,43 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 41</div>
+      <div id="g-tit">Coriolis</div>
+      <div id="g-sub">Y la espiral mortal</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="g-vir"><ellipse cx="200" cy="180" rx="150" ry="46" fill="none" stroke="var(--cyan)" stroke-width="5" stroke-dasharray="16 10" /><path d="M336 176 L350 198 L364 176 Z" fill="var(--cyan)" /></g>
+          <g id="g-cab"><ellipse cx="156" cy="180" rx="10" ry="18" fill="#1a2c3e" stroke="var(--ink)" stroke-width="3" /><ellipse cx="244" cy="180" rx="10" ry="18" fill="#1a2c3e" stroke="var(--ink)" stroke-width="3" /><circle cx="200" cy="180" r="44" fill="#1a2c3e" stroke="var(--ink)" stroke-width="4" /><path d="M186 140 L200 114 L214 140 Z" fill="var(--ink)" /></g>
+          <g id="g-otro"><ellipse cx="200" cy="180" rx="40" ry="130" fill="none" stroke="var(--magenta)" stroke-width="5" stroke-dasharray="16 10" /><path d="M226 176 L240 198 L254 176 Z" fill="var(--magenta)" /></g>
+          <defs><clipPath id="g-clip"><circle cx="500" cy="170" r="110" /></clipPath></defs><g clip-path="url(#g-clip)"><g id="g-hz"><rect x="280" y="-50" width="440" height="220" fill="var(--sky)" /><rect x="280" y="170" width="440" height="220" fill="var(--earth)" /><line x1="280" y1="170" x2="720" y2="170" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="500" cy="170" r="110" fill="none" stroke="#3b4652" stroke-width="9" /><line x1="500" y1="64" x2="500" y2="82" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 500 170)" /><line x1="500" y1="64" x2="500" y2="82" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 500 170)" /><line x1="500" y1="64" x2="500" y2="73" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 500 170)" /><line x1="500" y1="64" x2="500" y2="73" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 500 170)" /><line x1="500" y1="64" x2="500" y2="73" stroke="var(--ink)" stroke-width="4" transform="rotate(10 500 170)" /><line x1="500" y1="64" x2="500" y2="73" stroke="var(--ink)" stroke-width="4" transform="rotate(20 500 170)" /><line x1="500" y1="64" x2="500" y2="82" stroke="var(--ink)" stroke-width="4" transform="rotate(30 500 170)" /><line x1="500" y1="64" x2="500" y2="82" stroke="var(--ink)" stroke-width="4" transform="rotate(60 500 170)" /><path d="M500 66 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M434 170 L480 170 L500 186 L520 170 L566 170" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="500" cy="170" r="5" fill="var(--amber)" />
+          <text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">¿GIRAS?</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Vestibular Illusions · pág. 3-6</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "coriolis-0.1", "cab": "cabeza-0.1", "pel": "peligroso-0.1"};
+    const T = {"ep": 8.477, "sub": 10.762, "cab": 1.446, "pel": 6.853, "dur": 13.61, "fin": 13.28};
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#g-hz", { rotation: 25, svgOrigin: "500 170" }, 0);
+    tl.to("#g-cab", { rotation: -70, svgOrigin: "200 180", duration: 0.8, ease: "power2.inOut" }, T.cab);
+    tl.fromTo("#g-otro", { scale: 1 }, { scale: 1.15, svgOrigin: "200 180", duration: 0.25, yoyo: true, repeat: 1 }, T.pel);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

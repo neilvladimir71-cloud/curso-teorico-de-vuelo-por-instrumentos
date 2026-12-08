@@ -1,0 +1,39 @@
+# Guion EP41 · Cap. 3 · Ilusión de Coriolis + Espiral mortal
+# FAA-H-8083-15B, Cap. 3, Vestibular Illusions → Coriolis Illusion y Graveyard Spiral, pág. 3-6 (Fig. 3-7).
+# Términos en español (pedido del usuario): "espiral mortal" (graveyard spiral); "Coriolis" es nombre propio.
+# Gráficos: texto original de la pág. 3-6 con zoom a "Coriolis Illusion" y "minimal head movement";
+#   SVG del piloto en viraje que gira la cabeza para mirar a un lado (canales de otro plano se activan, flecha de
+#   giro en otro eje); barrido de instrumentos con mínimo movimiento de cabeza; objeto que se cae al piso.
+#   Espiral mortal (regla 4B): arriba avión visto desde atrás alabeado y bajando; abajo indicador de actitud,
+#   altímetro y variómetro reaccionando en sincronía (tirar de los mandos → más alabeo efectivo, más descenso);
+#   Fig. 3-7 original con zoom a "Graveyard spiral" frente a "Correct path".
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las formas reales.
+
+## gancho
+¿Puede un simple movimiento de cabeza hacerte sentir que el avión gira en otra dirección? Sí, y es muy peligroso. Episodio cuarenta y uno: la ilusión de Coriolis y la espiral mortal.
+
+## coriolis
+La ilusión de Coriolis aparece cuando llevas en un viraje el tiempo suficiente para que el líquido del oído interno se mueva a la misma velocidad que el canal. Si en ese momento mueves la cabeza en otro plano, por ejemplo para mirar algo en otra parte de la cabina, el líquido vuelve a moverse y sientes que giras o aceleras sobre un eje totalmente distinto.
+
+## peligro
+Tu cuerpo te dice que el avión hace una maniobra que en realidad no está haciendo. Y si intentas corregir esa actitud falsa, puedes llevar el avión a una actitud peligrosa.
+
+## cabeza
+Por eso es importante desarrollar un barrido de instrumentos con el mínimo movimiento de cabeza. Ten cuidado al buscar cartas u otros objetos en la cabina: si algo se te cae, recógelo moviendo la cabeza lo menos posible, y mantente alerta a la ilusión de Coriolis.
+
+## espiral
+Ahora, la espiral mortal. Como en otras ilusiones, en un viraje coordinado, prolongado y de régimen constante, sientes que ya no giras. Al nivelar sientes un giro hacia el lado contrario, y puedes volver al viraje original sin darte cuenta.
+
+## descenso
+Como el avión tiende a perder altitud en los virajes si no compensas la pérdida de sustentación, notas que vas bajando. Pero como no sientes el giro, crees que estás en un descenso con las alas niveladas. Entonces tiras de los mandos para subir o detener el descenso, y eso solo aprieta la espiral y aumenta la pérdida de altitud. Por eso se llama espiral mortal, y en algún momento puede llevarte a perder el control.
+
+## repaso
+Recuerda: mueve la cabeza lo menos posible, y si pierdes altitud en un viraje, tirar de los mandos solo aprieta la espiral. Confía en los instrumentos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la ilusión somatográvica, la de inversión y la del ascensor.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
