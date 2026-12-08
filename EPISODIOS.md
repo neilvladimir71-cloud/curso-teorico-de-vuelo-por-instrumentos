@@ -48,6 +48,28 @@ Tipo de gráfico: **N** = normativo/diagramas SVG (regla 4A del CLAUDE.md).
 | 34 | Control de aproximación y PRM (2-12 a 2-13) | MSSR 1 s, paralelas 3,000–4,300 ft, NTZ (Fig. 2-15); ACTUALIZACIÓN AIM 5-4-16 (PRM en la carta, entrenamiento, AAUP, 2.ª frecuencia, breakout) | N: SVG + Fig. 2-14 y 2-15 originales con zoom |
 | 35 | La secuencia de control y las LOA (2-13 a 2-15) | Vuelo IFR con torre y sin torre (Fig. 2-16), void time, LOA; ACTUALIZACIÓN EFAS/HIWAS (HIWAS suspendido 2020). Cierra el Cap. 2 | N: SVG + Fig. 2-16 original con zoom fila a fila |
 
+## Capítulo 3 · Factores humanos (aprobado 2026-12-07)
+
+Tipo de gráfico: **S** = sensación frente a realidad: arriba lo que **siente** el piloto frente a lo que **hace** la
+aeronave; abajo los instrumentos (actitud, altímetro, coordinador/bola) reaccionando al mismo estado de vuelo
+(regla 4B). **F** = figura original del manual (Fig. 3-1 a 3-9, dominio público) con zoom. Avión y helicóptero (regla
+4C): el manual no distingue entre ambos en este capítulo, y se dice así en pantalla.
+
+| EP | Sección del manual (pág.) | Contenido clave | Gráfico |
+|----|---------------------------|-----------------|---------|
+| 36 | 3 · Introducción + Sistemas sensoriales para la orientación (3-1 a 3-2) | Más del 80 % de los accidentes; IMC engaña a los sentidos; orientación / desorientación espacial; 3 sistemas: visual, vestibular, postural; 3 temas avanzados del capítulo; ACTUALIZACIÓN: el PHAK vigente (edición a verificar) | N: los 3 sistemas sobre una silueta del piloto |
+| 37 | Los ojos (3-2 a 3-3) | Conos (día) y bastones (noche), rodopsina, hipoxia de noche, punto ciego diurno y nocturno, mirar de lado y barrer; el cerebro interpreta el color (Fig. 3-1) y el tamaño (Fig. 3-2, pista de 75 ft) | F: Fig. 3-1 y 3-2 + SVG del ojo |
+| 38 | Visión con poca y con mucha luz (3-3) | Adaptación a la oscuridad: 30 min completa, 20 min con luz roja tenue; la luz roja distorsiona las cartas, luz blanca tenue en IMC; cerrar un ojo; relámpagos; > 5,000 ft, CO, vitamina A, sol; en IMC: reconocer, ignorar sensaciones y creer en los instrumentos | N: SVG de cabina de noche y curva de adaptación |
+| 39 | El oído interno (3-4 a 3-5) | Canales semicirculares (aceleración angular) y otolitos (aceleración lineal y gravedad); endolinfa, cúpula, 15–20 s; viraje sostenido = "no giro", salida = giro contrario; aceleración = cabeza hacia atrás | F: Fig. 3-3 a 3-6 + S |
+| 40 | Nervios + Ilusiones vestibulares I: the leans (3-5) | Sensaciones de piel, músculos y articulaciones; virajes descoordinados, derrapes, turbulencia, fatiga; el sistema vestibular causa la mayoría de las ilusiones; the leans | S: alabeo lento sin sensación y corrección brusca |
+| 41 | Ilusión de Coriolis + Espiral mortal (3-6) | Movimiento de cabeza en un viraje prolongado; barrido con poco movimiento de cabeza; graveyard spiral: tirar de los mandos aprieta la espiral (Fig. 3-7) | F: Fig. 3-7 + S (vista trasera e instrumentos) |
+| 42 | Ilusiones somatográvica, de inversión y del ascensor (3-6 a 3-7) | Aceleración en el despegue = morro arriba → picar; desaceleración = lo contrario; nivelación brusca = caer hacia atrás; corriente ascendente / descendente | S: vista lateral e instrumentos |
+| 43 | Ilusiones visuales + Consideraciones posturales (3-7) | Falso horizonte (nubes inclinadas, aurora, luces y estrellas), autocinesis; "seat of the pants", fuerzas que superan a la gravedad (Fig. 3-8) | F: Fig. 3-8 + SVG nocturno |
+| 44 | Demostración de la desorientación espacial (3-7 a 3-8) | Los 4 objetivos; nunca a baja altura ni sin instructor o piloto de seguridad; las 6 maniobras (ascenso al acelerar, ascenso en viraje 1.5 G / 50°, picado en viraje, inclinación por derrape, inversión del movimiento, más allá del plano vertical) y la variante con el alumno a los mandos | S: cada maniobra con "lo que sientes / lo que pasa" |
+| 45 | Cómo afrontar la desorientación espacial (3-8 a 3-9) | Los 8 puntos (silla de Barany, < 3 millas de visibilidad, vigencia nocturna, referencias fijas, sin movimientos bruscos de cabeza, enfermedad, alcohol, fatiga, hipoxia) y la clave: confiar en los instrumentos | N: lista animada + instrumentos |
+| 46 | Ilusiones ópticas I: ancho de pista, pendientes y terreno sin rasgos (3-9 a 3-10) | Pista angosta / ancha, pendiente hacia arriba / abajo (Fig. 3-9), aproximación de "agujero negro" | F: Fig. 3-9 + S (senda real frente a senda por la ilusión) |
+| 47 | Ilusiones ópticas II + Cómo prevenir errores de aterrizaje (3-9 a 3-10) | Lluvia en el parabrisas, bruma, aire muy claro, niebla, luces de tierra; los 7 puntos (diagramas, altímetro, VASI/PAPI/glide slope, VDP, distracciones); ACTUALIZACIÓN A/FD → Chart Supplement. Cierra el Cap. 3 | N: aproximación con cada ilusión + VASI/PAPI |
+
 Notas:
 - Las Clases de espacio aéreo y el Espacio de uso especial se dividen en dos episodios cada
   uno (decisión original de 60–90 s). Desde EP06 rige la duración natural con tope de 180 s (CLAUDE.md §2); no se fusionan episodios ya publicados.
