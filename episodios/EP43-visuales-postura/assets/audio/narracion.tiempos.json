@@ -1,0 +1,1923 @@
+{
+ "duracion": 127.488,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.102,
+   "fin": 9.688,
+   "texto": "¿Y si tus propios ojos te mostraran un horizonte que no existe? Episodio cuarenta y tres: las ilusiones visuales y las consideraciones posturales."
+  },
+  {
+   "id": "visuales",
+   "inicio": 10.578,
+   "fin": 23.504,
+   "texto": "Las ilusiones visuales son especialmente peligrosas, porque confiamos en los ojos para recibir información correcta. El manual describe dos que solo dependen de la vista: el falso horizonte y la autocinesis."
+  },
+  {
+   "id": "horizonte",
+   "inicio": 24.394,
+   "fin": 45.034,
+   "texto": "El falso horizonte aparece con una capa de nubes inclinada, un horizonte oculto, una aurora boreal, una noche oscura llena de luces en el suelo y de estrellas, o ciertos patrones geométricos de luces. Todo eso te da una referencia equivocada, y si alineas el avión con ella puedes ponerlo en una actitud peligrosa sin darte cuenta."
+  },
+  {
+   "id": "autocinesis",
+   "inicio": 45.924,
+   "fin": 58.862,
+   "texto": "La autocinesis ocurre en la oscuridad: si miras fijamente una luz quieta durante muchos segundos, parece que se mueve. Si intentas alinear el avión con esos movimientos falsos, puedes perder el control."
+  },
+  {
+   "id": "postural",
+   "inicio": 59.752,
+   "fin": 78.999,
+   "texto": "Ahora el sistema postural. La piel, las articulaciones y los músculos envían señales al cerebro, que las interpreta en relación con la gravedad de la Tierra. Volar por las sensaciones del asiento depende en gran parte de estas señales, y junto con la vista y el oído interno pueden ser bastante fiables."
+  },
+  {
+   "id": "figura",
+   "inicio": 79.889,
+   "fin": 99.845,
+   "texto": "Pero en ciertas situaciones las fuerzas de aceleración superan a la gravedad y aparecen sensaciones falsas. La figura tres ocho lo muestra: en un derrape, un resbale o un viraje descoordinado sientes lo mismo, como si te empujaran hacia un lado del asiento. Pasa también en los virajes en ascenso y en la turbulencia."
+  },
+  {
+   "id": "repaso",
+   "inicio": 100.735,
+   "fin": 109.378,
+   "texto": "Recuerda: de noche o sin horizonte claro, ni tus ojos ni tu asiento son una referencia segura. Tu referencia son los instrumentos."
+  },
+  {
+   "id": "cierre",
+   "inicio": 110.268,
+   "fin": 120.356,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: cómo se demuestra la desorientación espacial en vuelo."
+  },
+  {
+   "id": "cta",
+   "inicio": 121.246,
+   "fin": 126.612,
+   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Y",
+   "inicio": 0.102,
+   "fin": 0.218,
+   "escena": "gancho"
+  },
+  {
+   "texto": "si",
+   "inicio": 0.231,
+   "fin": 0.411,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tus",
+   "inicio": 0.424,
+   "fin": 0.618,
+   "escena": "gancho"
+  },
+  {
+   "texto": "propios",
+   "inicio": 0.63,
+   "fin": 1.056,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 1.069,
+   "fin": 1.392,
+   "escena": "gancho"
+  },
+  {
+   "texto": "te",
+   "inicio": 1.405,
+   "fin": 1.495,
+   "escena": "gancho"
+  },
+  {
+   "texto": "mostraran",
+   "inicio": 1.508,
+   "fin": 2.062,
+   "escena": "gancho"
+  },
+  {
+   "texto": "un",
+   "inicio": 2.075,
+   "fin": 2.204,
+   "escena": "gancho"
+  },
+  {
+   "texto": "horizonte",
+   "inicio": 2.217,
+   "fin": 2.759,
+   "escena": "gancho"
+  },
+  {
+   "texto": "que",
+   "inicio": 2.772,
+   "fin": 2.901,
+   "escena": "gancho"
+  },
+  {
+   "texto": "no",
+   "inicio": 2.914,
+   "fin": 3.094,
+   "escena": "gancho"
+  },
+  {
+   "texto": "existe",
+   "inicio": 3.107,
+   "fin": 3.675,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 4.567,
+   "fin": 5.186,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuarenta",
+   "inicio": 5.199,
+   "fin": 5.56,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 5.573,
+   "fin": 5.637,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tres",
+   "inicio": 5.65,
+   "fin": 6.063,
+   "escena": "gancho"
+  },
+  {
+   "texto": "las",
+   "inicio": 6.334,
+   "fin": 6.514,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ilusiones",
+   "inicio": 6.527,
+   "fin": 7.069,
+   "escena": "gancho"
+  },
+  {
+   "texto": "visuales",
+   "inicio": 7.082,
+   "fin": 7.675,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 7.688,
+   "fin": 7.753,
+   "escena": "gancho"
+  },
+  {
+   "texto": "las",
+   "inicio": 7.766,
+   "fin": 7.946,
+   "escena": "gancho"
+  },
+  {
+   "texto": "consideraciones",
+   "inicio": 7.959,
+   "fin": 8.875,
+   "escena": "gancho"
+  },
+  {
+   "texto": "posturales",
+   "inicio": 8.888,
+   "fin": 9.688,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Las",
+   "inicio": 10.578,
+   "fin": 10.81,
+   "escena": "visuales"
+  },
+  {
+   "texto": "ilusiones",
+   "inicio": 10.823,
+   "fin": 11.365,
+   "escena": "visuales"
+  },
+  {
+   "texto": "visuales",
+   "inicio": 11.378,
+   "fin": 11.868,
+   "escena": "visuales"
+  },
+  {
+   "texto": "son",
+   "inicio": 11.881,
+   "fin": 12.048,
+   "escena": "visuales"
+  },
+  {
+   "texto": "especialmente",
+   "inicio": 12.061,
+   "fin": 12.835,
+   "escena": "visuales"
+  },
+  {
+   "texto": "peligrosas",
+   "inicio": 12.848,
+   "fin": 13.558,
+   "escena": "visuales"
+  },
+  {
+   "texto": "porque",
+   "inicio": 13.803,
+   "fin": 14.1,
+   "escena": "visuales"
+  },
+  {
+   "texto": "confiamos",
+   "inicio": 14.113,
+   "fin": 14.706,
+   "escena": "visuales"
+  },
+  {
+   "texto": "en",
+   "inicio": 14.719,
+   "fin": 14.783,
+   "escena": "visuales"
+  },
+  {
+   "texto": "los",
+   "inicio": 14.796,
+   "fin": 14.977,
+   "escena": "visuales"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 14.99,
+   "fin": 15.312,
+   "escena": "visuales"
+  },
+  {
+   "texto": "para",
+   "inicio": 15.325,
+   "fin": 15.544,
+   "escena": "visuales"
+  },
+  {
+   "texto": "recibir",
+   "inicio": 15.557,
+   "fin": 16.009,
+   "escena": "visuales"
+  },
+  {
+   "texto": "información",
+   "inicio": 16.022,
+   "fin": 16.667,
+   "escena": "visuales"
+  },
+  {
+   "texto": "correcta",
+   "inicio": 16.68,
+   "fin": 17.234,
+   "escena": "visuales"
+  },
+  {
+   "texto": "El",
+   "inicio": 18.124,
+   "fin": 18.305,
+   "escena": "visuales"
+  },
+  {
+   "texto": "manual",
+   "inicio": 18.318,
+   "fin": 18.653,
+   "escena": "visuales"
+  },
+  {
+   "texto": "describe",
+   "inicio": 18.666,
+   "fin": 19.143,
+   "escena": "visuales"
+  },
+  {
+   "texto": "dos",
+   "inicio": 19.156,
+   "fin": 19.414,
+   "escena": "visuales"
+  },
+  {
+   "texto": "que",
+   "inicio": 19.427,
+   "fin": 19.543,
+   "escena": "visuales"
+  },
+  {
+   "texto": "solo",
+   "inicio": 19.556,
+   "fin": 19.853,
+   "escena": "visuales"
+  },
+  {
+   "texto": "dependen",
+   "inicio": 19.866,
+   "fin": 20.356,
+   "escena": "visuales"
+  },
+  {
+   "texto": "de",
+   "inicio": 20.369,
+   "fin": 20.459,
+   "escena": "visuales"
+  },
+  {
+   "texto": "la",
+   "inicio": 20.472,
+   "fin": 20.55,
+   "escena": "visuales"
+  },
+  {
+   "texto": "vista",
+   "inicio": 20.562,
+   "fin": 20.975,
+   "escena": "visuales"
+  },
+  {
+   "texto": "el",
+   "inicio": 21.233,
+   "fin": 21.401,
+   "escena": "visuales"
+  },
+  {
+   "texto": "falso",
+   "inicio": 21.414,
+   "fin": 21.749,
+   "escena": "visuales"
+  },
+  {
+   "texto": "horizonte",
+   "inicio": 21.762,
+   "fin": 22.317,
+   "escena": "visuales"
+  },
+  {
+   "texto": "y",
+   "inicio": 22.33,
+   "fin": 22.407,
+   "escena": "visuales"
+  },
+  {
+   "texto": "la",
+   "inicio": 22.42,
+   "fin": 22.523,
+   "escena": "visuales"
+  },
+  {
+   "texto": "autocinesis",
+   "inicio": 22.536,
+   "fin": 23.504,
+   "escena": "visuales"
+  },
+  {
+   "texto": "El",
+   "inicio": 24.394,
+   "fin": 24.587,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "falso",
+   "inicio": 24.6,
+   "fin": 24.948,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "horizonte",
+   "inicio": 24.961,
+   "fin": 25.439,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "aparece",
+   "inicio": 25.451,
+   "fin": 25.903,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "con",
+   "inicio": 25.916,
+   "fin": 26.109,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "una",
+   "inicio": 26.122,
+   "fin": 26.303,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "capa",
+   "inicio": 26.316,
+   "fin": 26.6,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "de",
+   "inicio": 26.613,
+   "fin": 26.729,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "nubes",
+   "inicio": 26.741,
+   "fin": 27.116,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "inclinada",
+   "inicio": 27.128,
+   "fin": 27.748,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "un",
+   "inicio": 28.096,
+   "fin": 28.212,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "horizonte",
+   "inicio": 28.225,
+   "fin": 28.702,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "oculto",
+   "inicio": 28.715,
+   "fin": 29.192,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "una",
+   "inicio": 29.528,
+   "fin": 29.696,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "aurora",
+   "inicio": 29.708,
+   "fin": 30.083,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "boreal",
+   "inicio": 30.095,
+   "fin": 30.534,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "una",
+   "inicio": 30.921,
+   "fin": 31.063,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "noche",
+   "inicio": 31.076,
+   "fin": 31.411,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "oscura",
+   "inicio": 31.424,
+   "fin": 31.798,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "llena",
+   "inicio": 31.811,
+   "fin": 32.095,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "de",
+   "inicio": 32.108,
+   "fin": 32.224,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "luces",
+   "inicio": 32.237,
+   "fin": 32.65,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "en",
+   "inicio": 32.663,
+   "fin": 32.766,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "el",
+   "inicio": 32.779,
+   "fin": 32.895,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "suelo",
+   "inicio": 32.908,
+   "fin": 33.23,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "y",
+   "inicio": 33.243,
+   "fin": 33.295,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "de",
+   "inicio": 33.308,
+   "fin": 33.411,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "estrellas",
+   "inicio": 33.424,
+   "fin": 34.017,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "o",
+   "inicio": 34.236,
+   "fin": 34.288,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "ciertos",
+   "inicio": 34.301,
+   "fin": 34.791,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "patrones",
+   "inicio": 34.804,
+   "fin": 35.294,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "geométricos",
+   "inicio": 35.307,
+   "fin": 35.978,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "de",
+   "inicio": 35.991,
+   "fin": 36.068,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "luces",
+   "inicio": 36.081,
+   "fin": 36.61,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "Todo",
+   "inicio": 37.5,
+   "fin": 37.81,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "eso",
+   "inicio": 37.822,
+   "fin": 38.081,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "te",
+   "inicio": 38.093,
+   "fin": 38.209,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "da",
+   "inicio": 38.222,
+   "fin": 38.364,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "una",
+   "inicio": 38.377,
+   "fin": 38.584,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "referencia",
+   "inicio": 38.596,
+   "fin": 39.138,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "equivocada",
+   "inicio": 39.151,
+   "fin": 39.809,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "y",
+   "inicio": 40.106,
+   "fin": 40.196,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "si",
+   "inicio": 40.209,
+   "fin": 40.351,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "alineas",
+   "inicio": 40.364,
+   "fin": 40.841,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "el",
+   "inicio": 40.854,
+   "fin": 40.97,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "avión",
+   "inicio": 40.983,
+   "fin": 41.305,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "con",
+   "inicio": 41.318,
+   "fin": 41.512,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "ella",
+   "inicio": 41.525,
+   "fin": 41.757,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 41.77,
+   "fin": 42.131,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "ponerlo",
+   "inicio": 42.144,
+   "fin": 42.583,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "en",
+   "inicio": 42.595,
+   "fin": 42.699,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "una",
+   "inicio": 42.712,
+   "fin": 42.853,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 42.866,
+   "fin": 43.344,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "peligrosa",
+   "inicio": 43.357,
+   "fin": 43.963,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "sin",
+   "inicio": 43.976,
+   "fin": 44.234,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "darte",
+   "inicio": 44.247,
+   "fin": 44.556,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "cuenta",
+   "inicio": 44.569,
+   "fin": 45.034,
+   "escena": "horizonte"
+  },
+  {
+   "texto": "La",
+   "inicio": 45.924,
+   "fin": 46.117,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "autocinesis",
+   "inicio": 46.13,
+   "fin": 46.852,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "ocurre",
+   "inicio": 46.865,
+   "fin": 47.252,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "en",
+   "inicio": 47.265,
+   "fin": 47.343,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "la",
+   "inicio": 47.356,
+   "fin": 47.407,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "oscuridad",
+   "inicio": 47.42,
+   "fin": 47.962,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "si",
+   "inicio": 48.271,
+   "fin": 48.413,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "miras",
+   "inicio": 48.426,
+   "fin": 48.774,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "fijamente",
+   "inicio": 48.787,
+   "fin": 49.432,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "una",
+   "inicio": 49.445,
+   "fin": 49.652,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "luz",
+   "inicio": 49.665,
+   "fin": 49.923,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "quieta",
+   "inicio": 49.935,
+   "fin": 50.245,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "durante",
+   "inicio": 50.258,
+   "fin": 50.645,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "muchos",
+   "inicio": 50.658,
+   "fin": 51.006,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "segundos",
+   "inicio": 51.019,
+   "fin": 51.587,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "parece",
+   "inicio": 51.832,
+   "fin": 52.245,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "que",
+   "inicio": 52.258,
+   "fin": 52.374,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "se",
+   "inicio": 52.386,
+   "fin": 52.515,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "mueve",
+   "inicio": 52.528,
+   "fin": 52.941,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "Si",
+   "inicio": 53.844,
+   "fin": 54.063,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "intentas",
+   "inicio": 54.076,
+   "fin": 54.644,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "alinear",
+   "inicio": 54.657,
+   "fin": 55.095,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "el",
+   "inicio": 55.108,
+   "fin": 55.224,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "avión",
+   "inicio": 55.237,
+   "fin": 55.586,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "con",
+   "inicio": 55.599,
+   "fin": 55.792,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "esos",
+   "inicio": 55.805,
+   "fin": 56.115,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "movimientos",
+   "inicio": 56.127,
+   "fin": 56.708,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "falsos",
+   "inicio": 56.721,
+   "fin": 57.25,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 57.495,
+   "fin": 57.817,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "perder",
+   "inicio": 57.83,
+   "fin": 58.217,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "el",
+   "inicio": 58.23,
+   "fin": 58.333,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "control",
+   "inicio": 58.346,
+   "fin": 58.862,
+   "escena": "autocinesis"
+  },
+  {
+   "texto": "Ahora",
+   "inicio": 59.752,
+   "fin": 60.101,
+   "escena": "postural"
+  },
+  {
+   "texto": "el",
+   "inicio": 60.114,
+   "fin": 60.178,
+   "escena": "postural"
+  },
+  {
+   "texto": "sistema",
+   "inicio": 60.191,
+   "fin": 60.668,
+   "escena": "postural"
+  },
+  {
+   "texto": "postural",
+   "inicio": 60.681,
+   "fin": 61.3,
+   "escena": "postural"
+  },
+  {
+   "texto": "La",
+   "inicio": 62.203,
+   "fin": 62.397,
+   "escena": "postural"
+  },
+  {
+   "texto": "piel",
+   "inicio": 62.41,
+   "fin": 62.745,
+   "escena": "postural"
+  },
+  {
+   "texto": "las",
+   "inicio": 63.081,
+   "fin": 63.248,
+   "escena": "postural"
+  },
+  {
+   "texto": "articulaciones",
+   "inicio": 63.261,
+   "fin": 64.164,
+   "escena": "postural"
+  },
+  {
+   "texto": "y",
+   "inicio": 64.177,
+   "fin": 64.229,
+   "escena": "postural"
+  },
+  {
+   "texto": "los",
+   "inicio": 64.242,
+   "fin": 64.435,
+   "escena": "postural"
+  },
+  {
+   "texto": "músculos",
+   "inicio": 64.448,
+   "fin": 64.964,
+   "escena": "postural"
+  },
+  {
+   "texto": "envían",
+   "inicio": 64.977,
+   "fin": 65.351,
+   "escena": "postural"
+  },
+  {
+   "texto": "señales",
+   "inicio": 65.364,
+   "fin": 65.893,
+   "escena": "postural"
+  },
+  {
+   "texto": "al",
+   "inicio": 65.906,
+   "fin": 66.022,
+   "escena": "postural"
+  },
+  {
+   "texto": "cerebro",
+   "inicio": 66.035,
+   "fin": 66.512,
+   "escena": "postural"
+  },
+  {
+   "texto": "que",
+   "inicio": 66.821,
+   "fin": 66.938,
+   "escena": "postural"
+  },
+  {
+   "texto": "las",
+   "inicio": 66.95,
+   "fin": 67.131,
+   "escena": "postural"
+  },
+  {
+   "texto": "interpreta",
+   "inicio": 67.144,
+   "fin": 67.737,
+   "escena": "postural"
+  },
+  {
+   "texto": "en",
+   "inicio": 67.75,
+   "fin": 67.828,
+   "escena": "postural"
+  },
+  {
+   "texto": "relación",
+   "inicio": 67.841,
+   "fin": 68.344,
+   "escena": "postural"
+  },
+  {
+   "texto": "con",
+   "inicio": 68.357,
+   "fin": 68.511,
+   "escena": "postural"
+  },
+  {
+   "texto": "la",
+   "inicio": 68.524,
+   "fin": 68.589,
+   "escena": "postural"
+  },
+  {
+   "texto": "gravedad",
+   "inicio": 68.602,
+   "fin": 69.092,
+   "escena": "postural"
+  },
+  {
+   "texto": "de",
+   "inicio": 69.105,
+   "fin": 69.195,
+   "escena": "postural"
+  },
+  {
+   "texto": "la",
+   "inicio": 69.208,
+   "fin": 69.311,
+   "escena": "postural"
+  },
+  {
+   "texto": "Tierra",
+   "inicio": 69.324,
+   "fin": 69.776,
+   "escena": "postural"
+  },
+  {
+   "texto": "Volar",
+   "inicio": 70.666,
+   "fin": 71.053,
+   "escena": "postural"
+  },
+  {
+   "texto": "por",
+   "inicio": 71.066,
+   "fin": 71.246,
+   "escena": "postural"
+  },
+  {
+   "texto": "las",
+   "inicio": 71.259,
+   "fin": 71.375,
+   "escena": "postural"
+  },
+  {
+   "texto": "sensaciones",
+   "inicio": 71.388,
+   "fin": 72.033,
+   "escena": "postural"
+  },
+  {
+   "texto": "del",
+   "inicio": 72.046,
+   "fin": 72.175,
+   "escena": "postural"
+  },
+  {
+   "texto": "asiento",
+   "inicio": 72.188,
+   "fin": 72.626,
+   "escena": "postural"
+  },
+  {
+   "texto": "depende",
+   "inicio": 72.639,
+   "fin": 73.065,
+   "escena": "postural"
+  },
+  {
+   "texto": "en",
+   "inicio": 73.078,
+   "fin": 73.194,
+   "escena": "postural"
+  },
+  {
+   "texto": "gran",
+   "inicio": 73.207,
+   "fin": 73.465,
+   "escena": "postural"
+  },
+  {
+   "texto": "parte",
+   "inicio": 73.478,
+   "fin": 73.826,
+   "escena": "postural"
+  },
+  {
+   "texto": "de",
+   "inicio": 73.839,
+   "fin": 73.942,
+   "escena": "postural"
+  },
+  {
+   "texto": "estas",
+   "inicio": 73.955,
+   "fin": 74.265,
+   "escena": "postural"
+  },
+  {
+   "texto": "señales",
+   "inicio": 74.278,
+   "fin": 74.858,
+   "escena": "postural"
+  },
+  {
+   "texto": "y",
+   "inicio": 75.129,
+   "fin": 75.194,
+   "escena": "postural"
+  },
+  {
+   "texto": "junto",
+   "inicio": 75.206,
+   "fin": 75.542,
+   "escena": "postural"
+  },
+  {
+   "texto": "con",
+   "inicio": 75.555,
+   "fin": 75.709,
+   "escena": "postural"
+  },
+  {
+   "texto": "la",
+   "inicio": 75.722,
+   "fin": 75.787,
+   "escena": "postural"
+  },
+  {
+   "texto": "vista",
+   "inicio": 75.8,
+   "fin": 76.187,
+   "escena": "postural"
+  },
+  {
+   "texto": "y",
+   "inicio": 76.2,
+   "fin": 76.342,
+   "escena": "postural"
+  },
+  {
+   "texto": "el",
+   "inicio": 76.355,
+   "fin": 76.458,
+   "escena": "postural"
+  },
+  {
+   "texto": "oído",
+   "inicio": 76.471,
+   "fin": 76.741,
+   "escena": "postural"
+  },
+  {
+   "texto": "interno",
+   "inicio": 76.754,
+   "fin": 77.245,
+   "escena": "postural"
+  },
+  {
+   "texto": "pueden",
+   "inicio": 77.257,
+   "fin": 77.619,
+   "escena": "postural"
+  },
+  {
+   "texto": "ser",
+   "inicio": 77.632,
+   "fin": 77.864,
+   "escena": "postural"
+  },
+  {
+   "texto": "bastante",
+   "inicio": 77.877,
+   "fin": 78.393,
+   "escena": "postural"
+  },
+  {
+   "texto": "fiables",
+   "inicio": 78.406,
+   "fin": 78.999,
+   "escena": "postural"
+  },
+  {
+   "texto": "Pero",
+   "inicio": 79.889,
+   "fin": 80.095,
+   "escena": "figura"
+  },
+  {
+   "texto": "en",
+   "inicio": 80.108,
+   "fin": 80.212,
+   "escena": "figura"
+  },
+  {
+   "texto": "ciertas",
+   "inicio": 80.224,
+   "fin": 80.637,
+   "escena": "figura"
+  },
+  {
+   "texto": "situaciones",
+   "inicio": 80.65,
+   "fin": 81.295,
+   "escena": "figura"
+  },
+  {
+   "texto": "las",
+   "inicio": 81.308,
+   "fin": 81.437,
+   "escena": "figura"
+  },
+  {
+   "texto": "fuerzas",
+   "inicio": 81.45,
+   "fin": 81.889,
+   "escena": "figura"
+  },
+  {
+   "texto": "de",
+   "inicio": 81.901,
+   "fin": 81.966,
+   "escena": "figura"
+  },
+  {
+   "texto": "aceleración",
+   "inicio": 81.979,
+   "fin": 82.663,
+   "escena": "figura"
+  },
+  {
+   "texto": "superan",
+   "inicio": 82.675,
+   "fin": 83.14,
+   "escena": "figura"
+  },
+  {
+   "texto": "a",
+   "inicio": 83.153,
+   "fin": 83.204,
+   "escena": "figura"
+  },
+  {
+   "texto": "la",
+   "inicio": 83.217,
+   "fin": 83.308,
+   "escena": "figura"
+  },
+  {
+   "texto": "gravedad",
+   "inicio": 83.32,
+   "fin": 83.862,
+   "escena": "figura"
+  },
+  {
+   "texto": "y",
+   "inicio": 83.875,
+   "fin": 83.978,
+   "escena": "figura"
+  },
+  {
+   "texto": "aparecen",
+   "inicio": 83.991,
+   "fin": 84.52,
+   "escena": "figura"
+  },
+  {
+   "texto": "sensaciones",
+   "inicio": 84.533,
+   "fin": 85.255,
+   "escena": "figura"
+  },
+  {
+   "texto": "falsas",
+   "inicio": 85.268,
+   "fin": 85.875,
+   "escena": "figura"
+  },
+  {
+   "texto": "La",
+   "inicio": 86.765,
+   "fin": 86.932,
+   "escena": "figura"
+  },
+  {
+   "texto": "figura",
+   "inicio": 86.945,
+   "fin": 87.332,
+   "escena": "figura"
+  },
+  {
+   "texto": "tres",
+   "inicio": 87.345,
+   "fin": 87.642,
+   "escena": "figura"
+  },
+  {
+   "texto": "ocho",
+   "inicio": 87.655,
+   "fin": 87.9,
+   "escena": "figura"
+  },
+  {
+   "texto": "lo",
+   "inicio": 87.913,
+   "fin": 88.003,
+   "escena": "figura"
+  },
+  {
+   "texto": "muestra",
+   "inicio": 88.016,
+   "fin": 88.48,
+   "escena": "figura"
+  },
+  {
+   "texto": "en",
+   "inicio": 88.738,
+   "fin": 88.893,
+   "escena": "figura"
+  },
+  {
+   "texto": "un",
+   "inicio": 88.906,
+   "fin": 89.022,
+   "escena": "figura"
+  },
+  {
+   "texto": "derrape",
+   "inicio": 89.035,
+   "fin": 89.512,
+   "escena": "figura"
+  },
+  {
+   "texto": "un",
+   "inicio": 89.861,
+   "fin": 89.951,
+   "escena": "figura"
+  },
+  {
+   "texto": "resbale",
+   "inicio": 89.964,
+   "fin": 90.467,
+   "escena": "figura"
+  },
+  {
+   "texto": "o",
+   "inicio": 90.48,
+   "fin": 90.544,
+   "escena": "figura"
+  },
+  {
+   "texto": "un",
+   "inicio": 90.557,
+   "fin": 90.686,
+   "escena": "figura"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 90.699,
+   "fin": 91.112,
+   "escena": "figura"
+  },
+  {
+   "texto": "descoordinado",
+   "inicio": 91.125,
+   "fin": 91.886,
+   "escena": "figura"
+  },
+  {
+   "texto": "sientes",
+   "inicio": 91.899,
+   "fin": 92.402,
+   "escena": "figura"
+  },
+  {
+   "texto": "lo",
+   "inicio": 92.415,
+   "fin": 92.505,
+   "escena": "figura"
+  },
+  {
+   "texto": "mismo",
+   "inicio": 92.518,
+   "fin": 92.918,
+   "escena": "figura"
+  },
+  {
+   "texto": "como",
+   "inicio": 93.202,
+   "fin": 93.434,
+   "escena": "figura"
+  },
+  {
+   "texto": "si",
+   "inicio": 93.447,
+   "fin": 93.602,
+   "escena": "figura"
+  },
+  {
+   "texto": "te",
+   "inicio": 93.615,
+   "fin": 93.692,
+   "escena": "figura"
+  },
+  {
+   "texto": "empujaran",
+   "inicio": 93.705,
+   "fin": 94.298,
+   "escena": "figura"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 94.311,
+   "fin": 94.569,
+   "escena": "figura"
+  },
+  {
+   "texto": "un",
+   "inicio": 94.582,
+   "fin": 94.737,
+   "escena": "figura"
+  },
+  {
+   "texto": "lado",
+   "inicio": 94.75,
+   "fin": 95.008,
+   "escena": "figura"
+  },
+  {
+   "texto": "del",
+   "inicio": 95.021,
+   "fin": 95.188,
+   "escena": "figura"
+  },
+  {
+   "texto": "asiento",
+   "inicio": 95.201,
+   "fin": 95.73,
+   "escena": "figura"
+  },
+  {
+   "texto": "Pasa",
+   "inicio": 96.62,
+   "fin": 96.93,
+   "escena": "figura"
+  },
+  {
+   "texto": "también",
+   "inicio": 96.943,
+   "fin": 97.33,
+   "escena": "figura"
+  },
+  {
+   "texto": "en",
+   "inicio": 97.343,
+   "fin": 97.433,
+   "escena": "figura"
+  },
+  {
+   "texto": "los",
+   "inicio": 97.446,
+   "fin": 97.588,
+   "escena": "figura"
+  },
+  {
+   "texto": "virajes",
+   "inicio": 97.601,
+   "fin": 98.078,
+   "escena": "figura"
+  },
+  {
+   "texto": "en",
+   "inicio": 98.091,
+   "fin": 98.194,
+   "escena": "figura"
+  },
+  {
+   "texto": "ascenso",
+   "inicio": 98.207,
+   "fin": 98.736,
+   "escena": "figura"
+  },
+  {
+   "texto": "y",
+   "inicio": 98.749,
+   "fin": 98.865,
+   "escena": "figura"
+  },
+  {
+   "texto": "en",
+   "inicio": 98.878,
+   "fin": 98.968,
+   "escena": "figura"
+  },
+  {
+   "texto": "la",
+   "inicio": 98.981,
+   "fin": 99.071,
+   "escena": "figura"
+  },
+  {
+   "texto": "turbulencia",
+   "inicio": 99.084,
+   "fin": 99.845,
+   "escena": "figura"
+  },
+  {
+   "texto": "Recuerda",
+   "inicio": 100.735,
+   "fin": 101.303,
+   "escena": "repaso"
+  },
+  {
+   "texto": "de",
+   "inicio": 101.6,
+   "fin": 101.677,
+   "escena": "repaso"
+  },
+  {
+   "texto": "noche",
+   "inicio": 101.69,
+   "fin": 102.064,
+   "escena": "repaso"
+  },
+  {
+   "texto": "o",
+   "inicio": 102.077,
+   "fin": 102.141,
+   "escena": "repaso"
+  },
+  {
+   "texto": "sin",
+   "inicio": 102.154,
+   "fin": 102.361,
+   "escena": "repaso"
+  },
+  {
+   "texto": "horizonte",
+   "inicio": 102.374,
+   "fin": 102.864,
+   "escena": "repaso"
+  },
+  {
+   "texto": "claro",
+   "inicio": 102.877,
+   "fin": 103.238,
+   "escena": "repaso"
+  },
+  {
+   "texto": "ni",
+   "inicio": 103.586,
+   "fin": 103.702,
+   "escena": "repaso"
+  },
+  {
+   "texto": "tus",
+   "inicio": 103.715,
+   "fin": 103.934,
+   "escena": "repaso"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 103.947,
+   "fin": 104.27,
+   "escena": "repaso"
+  },
+  {
+   "texto": "ni",
+   "inicio": 104.283,
+   "fin": 104.399,
+   "escena": "repaso"
+  },
+  {
+   "texto": "tu",
+   "inicio": 104.412,
+   "fin": 104.489,
+   "escena": "repaso"
+  },
+  {
+   "texto": "asiento",
+   "inicio": 104.502,
+   "fin": 104.941,
+   "escena": "repaso"
+  },
+  {
+   "texto": "son",
+   "inicio": 104.954,
+   "fin": 105.199,
+   "escena": "repaso"
+  },
+  {
+   "texto": "una",
+   "inicio": 105.212,
+   "fin": 105.392,
+   "escena": "repaso"
+  },
+  {
+   "texto": "referencia",
+   "inicio": 105.405,
+   "fin": 105.973,
+   "escena": "repaso"
+  },
+  {
+   "texto": "segura",
+   "inicio": 105.986,
+   "fin": 106.476,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Tu",
+   "inicio": 107.366,
+   "fin": 107.482,
+   "escena": "repaso"
+  },
+  {
+   "texto": "referencia",
+   "inicio": 107.495,
+   "fin": 108.101,
+   "escena": "repaso"
+  },
+  {
+   "texto": "son",
+   "inicio": 108.114,
+   "fin": 108.32,
+   "escena": "repaso"
+  },
+  {
+   "texto": "los",
+   "inicio": 108.333,
+   "fin": 108.501,
+   "escena": "repaso"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 108.514,
+   "fin": 109.378,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Información",
+   "inicio": 110.268,
+   "fin": 111.004,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 111.016,
+   "fin": 111.416,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 111.429,
+   "fin": 111.52,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 111.532,
+   "fin": 111.649,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 111.662,
+   "fin": 111.997,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 112.01,
+   "fin": 112.487,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 112.5,
+   "fin": 112.823,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 112.835,
+   "fin": 113.287,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 113.3,
+   "fin": 113.416,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 113.429,
+   "fin": 113.622,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 113.635,
+   "fin": 113.932,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 113.945,
+   "fin": 114.074,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 114.087,
+   "fin": 114.125,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 114.138,
+   "fin": 114.254,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 114.267,
+   "fin": 114.757,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos",
+   "inicio": 114.77,
+   "fin": 115.325,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 116.215,
+   "fin": 116.654,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio",
+   "inicio": 116.667,
+   "fin": 117.26,
+   "escena": "cierre"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 117.531,
+   "fin": 117.75,
+   "escena": "cierre"
+  },
+  {
+   "texto": "se",
+   "inicio": 117.763,
+   "fin": 117.892,
+   "escena": "cierre"
+  },
+  {
+   "texto": "demuestra",
+   "inicio": 117.905,
+   "fin": 118.421,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 118.434,
+   "fin": 118.511,
+   "escena": "cierre"
+  },
+  {
+   "texto": "desorientación",
+   "inicio": 118.524,
+   "fin": 119.311,
+   "escena": "cierre"
+  },
+  {
+   "texto": "espacial",
+   "inicio": 119.324,
+   "fin": 119.84,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 119.853,
+   "fin": 119.956,
+   "escena": "cierre"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 119.969,
+   "fin": 120.356,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 121.246,
+   "fin": 121.852,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 121.865,
+   "fin": 122.059,
+   "escena": "cta"
+  },
+  {
+   "texto": "más",
+   "inicio": 122.072,
+   "fin": 122.42,
+   "escena": "cta"
+  },
+  {
+   "texto": "muy",
+   "inicio": 122.704,
+   "fin": 122.91,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto",
+   "inicio": 122.923,
+   "fin": 123.297,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 123.31,
+   "fin": 123.646,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 123.658,
+   "fin": 124.007,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 124.02,
+   "fin": 124.484,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 124.497,
+   "fin": 124.613,
+   "escena": "cta"
+  },
+  {
+   "texto": "Vuelo",
+   "inicio": 124.626,
+   "fin": 124.948,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 124.961,
+   "fin": 125.142,
+   "escena": "cta"
+  },
+  {
+   "texto": "Instrumentos",
+   "inicio": 125.155,
+   "fin": 125.851,
+   "escena": "cta"
+  },
+  {
+   "texto": "Avanzados",
+   "inicio": 125.864,
+   "fin": 126.612,
+   "escena": "cta"
+  }
+ ]
+}

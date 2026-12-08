@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #f-wrap { position: absolute; inset: 0; }
+    #f-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #f-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="figura" data-width="1080" data-height="1920">
+    <div id="f-wrap">
+      <div id="f-chip" class="k-chip">FIG. 3-8 · FUERZA CENTRÍFUGA</div>
+      <div id="f-tit" class="k-tit">Sensaciones falsas</div>
+      <div id="f-visor">
+      <div id="f-pg-pag3-7" class="cz-pg"><div id="f-cam-pag3-7" class="cz-cam"><img src="assets/cartas/pag3-7.png" width="3564" height="4644" alt="Carta FAA pag3-7" /><div id="f-mk1" class="cz-mk" style="left: 2803.4px; top: 623.2px; width: 539.2px; height: 88.0px; border: 9.65px solid var(--red); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--red);"></div><div id="f-mk2" class="cz-mk" style="left: 921.2px; top: 3113.3px; width: 156.5px; height: 93.6px; border: 19.38px solid var(--green); border-radius: 29.06px; box-shadow: 0 0 77.5px var(--green);"></div><div id="f-mk3" class="cz-mk" style="left: 853.8px; top: 3864.1px; width: 278.9px; height: 93.6px; border: 6.41px solid var(--amber); border-radius: 9.61px; box-shadow: 0 0 25.6px var(--amber);"></div><div id="f-mk4" class="cz-mk" style="left: 1710.0px; top: 3864.1px; width: 338.5px; height: 93.6px; border: 6.56px solid var(--amber); border-radius: 9.84px; box-shadow: 0 0 26.3px var(--amber);"></div><div id="f-mk5" class="cz-mk" style="left: 2541.3px; top: 3864.1px; width: 517.4px; height: 93.6px; border: 6.48px solid var(--amber); border-radius: 9.73px; box-shadow: 0 0 25.9px var(--amber);"></div><div id="f-mk6" class="cz-mk" style="left: 1806.1px; top: 4040.2px; width: 437.0px; height: 93.6px; border: 10.94px solid var(--red); border-radius: 16.41px; box-shadow: 0 0 43.8px var(--red);"></div><div id="f-mk7" class="cz-mk" style="left: 1916.4px; top: 773.2px; width: 367.6px; height: 88.0px; border: 9.65px solid var(--amber); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--amber);"></div><div id="f-mk8" class="cz-mk" style="left: 2396.4px; top: 773.2px; width: 272.5px; height: 88.0px; border: 9.65px solid var(--amber); border-radius: 14.47px; box-shadow: 0 0 38.6px var(--amber);"></div></div></div>
+
+        <div id="f-fuente">FAA-H-8083-15B · pág. 3-7</div>
+      </div>
+      <div id="f-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">ACELERACIÓN > GRAVEDAD</span>Aparecen <b>sensaciones falsas</b>.</div>
+      <div id="f-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SE SIENTEN IGUAL</span>Derrape, resbale o descoordinado: <b>te empujan de lado</b>.</div>
+      <div id="f-n3" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">TAMBIÉN</span>Virajes en <b>ascenso</b> y <b>turbulencia</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "situaciones-0.1", "sup": "superan-0.1", "fal": "falsas-0.1", "fig": "figura-0.1", "der": "derrape-0.1", "res": "resbale-0.1", "vir": "descoordinado-0.1", "lad": "lado-0.1", "asc": "ascenso-0.1", "tur": "turbulencia-0.1"};
+    const T = {"ini": 0.66, "sup": 2.685, "fal": 5.278, "fig": 6.955, "der": 9.045, "res": 9.974, "vir": 11.135, "lad": 14.76, "asc": 18.217, "tur": 19.094, "dur": 20.85, "fin": 20.52};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#f-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#f-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#f-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#f-cam-pag3-7", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#f-pg-pag3-7", { opacity: 1 }, 0);
+    tl.to("#f-cam-pag3-7", { ...{"x": -775.72, "y": -93.47, "rotation": 0, "scale": 0.41457}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#f-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sup);
+    tl.to("#f-mk1", { opacity: 0, duration: 0.25 }, T.fig-0.6-1.2);
+    tl.to("#f-cam-pag3-7", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.fig-0.6-1.15);
+    tl.to("#f-cam-pag3-7", { ...{"x": -71.43, "y": -497.3, "rotation": 0, "scale": 0.20645}, duration: 0.95, ease: "power2.inOut" }, T.fig-0.6-0.25);
+    tl.fromTo("#f-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fig);
+    tl.to("#f-mk2", { opacity: 0, duration: 0.25 }, T.der-0.5-1.2);
+    tl.to("#f-cam-pag3-7", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.der-0.5-1.15);
+    tl.to("#f-cam-pag3-7", { ...{"x": -256.94, "y": -2071.52, "rotation": 0, "scale": 0.62439}, duration: 0.95, ease: "power2.inOut" }, T.der-0.5-0.25);
+    tl.fromTo("#f-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.der);
+    tl.to("#f-mk3", { opacity: 0, duration: 0.25 }, T.res-0.3-0.3);
+    tl.to("#f-cam-pag3-7", { ...{"x": -835.66, "y": -2017.2, "rotation": 0, "scale": 0.60952}, duration: 0.5, ease: "power2.inOut" }, T.res-0.3-0.2);
+    tl.fromTo("#f-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.res);
+    tl.to("#f-mk4", { opacity: 0, duration: 0.25 }, T.vir-0.3-0.3);
+    tl.to("#f-cam-pag3-7", { ...{"x": -1452.88, "y": -2044.03, "rotation": 0, "scale": 0.61687}, duration: 0.5, ease: "power2.inOut" }, T.vir-0.3-0.2);
+    tl.fromTo("#f-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vir);
+    tl.to("#f-mk5", { opacity: 0, duration: 0.25 }, T.lad-0.6-0.3);
+    tl.to("#f-cam-pag3-7", { ...{"x": -373.39, "y": -1266.75, "rotation": 0, "scale": 0.36571}, duration: 0.6, ease: "power2.inOut" }, T.lad-0.6-0.2);
+    tl.fromTo("#f-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.lad);
+    tl.to("#f-mk6", { opacity: 0, duration: 0.25 }, T.asc-0.6-1.2);
+    tl.to("#f-cam-pag3-7", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.asc-0.6-1.15);
+    tl.to("#f-cam-pag3-7", { ...{"x": -775.72, "y": -93.47, "rotation": 0, "scale": 0.41457}, duration: 0.95, ease: "power2.inOut" }, T.asc-0.6-0.25);
+    tl.fromTo("#f-mk7", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.asc);
+    tl.to("#f-mk7", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-mk8", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tur);
+    tl.to("#f-mk8", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#f-n1", { opacity: 0, duration: 0.2 }, T.der-0.25);
+    tl.fromTo("#f-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.der);
+    tl.to("#f-n2", { opacity: 0, duration: 0.2 }, T.asc-0.25);
+    tl.fromTo("#f-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.asc);
+    tl.to("#f-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.to("#f-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["figura"] = tl;
+  </script>
+</template>

@@ -1,0 +1,39 @@
+# Guion EP43 · Cap. 3 · Ilusiones visuales + Consideraciones posturales
+# FAA-H-8083-15B, Cap. 3, Visual Illusions (False Horizon, Autokinesis) y Postural Considerations, pág. 3-7,
+#   Fig. 3-8 "Sensations from centrifugal force" (texto y figura originales con zoom).
+# Términos en español (preferencia del usuario): falso horizonte, autocinesis, sistema postural,
+#   "volar por las sensaciones del asiento" (seat of the pants, solo citado en pantalla), derrape (skid), resbale (slip).
+# Gráficos: escena nocturna SVG (nube inclinada que parece el horizonte; luces del suelo y estrellas que se
+#   confunden; avión que se alinea con el falso horizonte mientras el indicador de actitud muestra el alabeo real);
+#   luz fija que "se mueve" en la oscuridad; silueta con señales de piel, articulaciones y músculos;
+#   Fig. 3-8 original con zoom a cada situación.
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las formas reales.
+
+## gancho
+¿Y si tus propios ojos te mostraran un horizonte que no existe? Episodio cuarenta y tres: las ilusiones visuales y las consideraciones posturales.
+
+## visuales
+Las ilusiones visuales son especialmente peligrosas, porque confiamos en los ojos para recibir información correcta. El manual describe dos que solo dependen de la vista: el falso horizonte y la autocinesis.
+
+## horizonte
+El falso horizonte aparece con una capa de nubes inclinada, un horizonte oculto, una aurora boreal, una noche oscura llena de luces en el suelo y de estrellas, o ciertos patrones geométricos de luces. Todo eso te da una referencia equivocada, y si alineas el avión con ella puedes ponerlo en una actitud peligrosa sin darte cuenta.
+
+## autocinesis
+La autocinesis ocurre en la oscuridad: si miras fijamente una luz quieta durante muchos segundos, parece que se mueve. Si intentas alinear el avión con esos movimientos falsos, puedes perder el control.
+
+## postural
+Ahora el sistema postural. La piel, las articulaciones y los músculos envían señales al cerebro, que las interpreta en relación con la gravedad de la Tierra. Volar por las sensaciones del asiento depende en gran parte de estas señales, y junto con la vista y el oído interno pueden ser bastante fiables.
+
+## figura
+Pero en ciertas situaciones las fuerzas de aceleración superan a la gravedad y aparecen sensaciones falsas. La figura tres ocho lo muestra: en un derrape, un resbale o un viraje descoordinado sientes lo mismo, como si te empujaran hacia un lado del asiento. Pasa también en los virajes en ascenso y en la turbulencia.
+
+## repaso
+Recuerda: de noche o sin horizonte claro, ni tus ojos ni tu asiento son una referencia segura. Tu referencia son los instrumentos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: cómo se demuestra la desorientación espacial en vuelo.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

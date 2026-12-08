@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 43</div>
+      <div id="g-tit">Falso horizonte</div>
+      <div id="g-sub">Autocinesis y postura</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <defs><linearGradient id="g-noche" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ground)" /><stop offset="1" stop-color="var(--sky-top)" /></linearGradient></defs><rect x="0" y="0" width="640" height="340" fill="url(#g-noche)" /><circle cx="40" cy="30" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="110" cy="64" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="180" cy="22" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="250" cy="50" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="330" cy="18" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="400" cy="58" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="470" cy="28" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="540" cy="70" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="600" cy="36" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="70" cy="104" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="500" cy="112" r="2.5" fill="var(--ink)" opacity="0.85" /><circle cx="610" cy="120" r="2.5" fill="var(--ink)" opacity="0.85" />
+          <g id="g-nube" transform="rotate(-12 320 200)"><path d="M-80 200 Q40 178 160 194 Q280 174 400 192 Q520 176 720 200 L720 224 L-80 224 Z" fill="var(--class-a)" opacity="0.55" /><circle cx="40" cy="240" r="4" fill="var(--amber)" /><circle cx="88" cy="240" r="4" fill="var(--amber)" /><circle cx="136" cy="240" r="4" fill="var(--amber)" /><circle cx="184" cy="240" r="4" fill="var(--amber)" /><circle cx="232" cy="240" r="4" fill="var(--amber)" /><circle cx="280" cy="240" r="4" fill="var(--amber)" /><circle cx="328" cy="240" r="4" fill="var(--amber)" /><circle cx="376" cy="240" r="4" fill="var(--amber)" /><circle cx="424" cy="240" r="4" fill="var(--amber)" /><circle cx="472" cy="240" r="4" fill="var(--amber)" /><circle cx="520" cy="240" r="4" fill="var(--amber)" /><circle cx="568" cy="240" r="4" fill="var(--amber)" /><circle cx="616" cy="240" r="4" fill="var(--amber)" /></g>
+          <g id="g-real"><line x1="0" y1="250" x2="640" y2="250" stroke="var(--green)" stroke-width="4" stroke-dasharray="14 10" />
+            <text x="440" y="290" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">REAL</text></g>
+          <g transform="rotate(-12 320 120)"><g id="g-av"><g transform="translate(320 120) scale(0.42)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="var(--ink)" /><circle cx="0" cy="0" r="30" fill="var(--ink)" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="var(--ink)" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="var(--ink)" /></g></g></g>
+          <text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">¿HORIZONTE?</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Visual Illusions · Postural Considerations · pág. 3-7</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "visuales-0.1", "hor": "horizonte-0.1"};
+    const T = {"ep": 4.517, "sub": 6.982, "hor": 2.117, "dur": 10.58, "fin": 10.25};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-real", { scale: 1 }, { scale: 1.15, svgOrigin: "320 250", duration: 0.25, yoyo: true, repeat: 1 }, T.hor);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

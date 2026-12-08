@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #v-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="visuales" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">PÁG. 3-7 · VISUAL ILLUSIONS</div>
+      <div id="v-tit" class="k-tit">Ilusiones visuales</div>
+      <div id="v-visor">
+      <div id="v-pg-pag3-7" class="cz-pg"><div id="v-cam-pag3-7" class="cz-cam"><img src="assets/cartas/pag3-7.png" width="3564" height="4644" alt="Carta FAA pag3-7" /><div id="v-mk1" class="cz-mk" style="left: 422.4px; top: 544.3px; width: 456.1px; height: 98.3px; border: 9.61px solid var(--amber); border-radius: 14.41px; box-shadow: 0 0 38.4px var(--amber);"></div><div id="v-mk2" class="cz-mk" style="left: 1027.4px; top: 779.2px; width: 334.7px; height: 88.0px; border: 9.61px solid var(--amber); border-radius: 14.41px; box-shadow: 0 0 38.4px var(--amber);"></div><div id="v-mk3" class="cz-mk" style="left: 1467.3px; top: 779.2px; width: 289.2px; height: 88.0px; border: 9.61px solid var(--magenta); border-radius: 14.41px; box-shadow: 0 0 38.4px var(--magenta);"></div></div></div>
+
+        <div id="v-fuente">FAA-H-8083-15B · pág. 3-7</div>
+      </div>
+      <div id="v-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">MUY PELIGROSAS</span>Porque confiamos en los <b>ojos</b>.</div>
+      <div id="v-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SOLO LA VISTA</span>Dos ilusiones: <b>falso horizonte</b> y <b>autocinesis</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "ilusiones-0.1", "ojo": "ojos-0.1", "dos": "dos-0.1", "fal": "falso-0.1", "aut": "autocinesis-0.1"};
+    const T = {"ini": 0.143, "ojo": 4.31, "dos": 8.476, "fal": 10.734, "aut": 11.856, "dur": 13.82, "fin": 13.49};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#v-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#v-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#v-cam-pag3-7", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#v-pg-pag3-7", { opacity: 1 }, 0);
+    tl.to("#v-cam-pag3-7", { ...{"x": -157.03, "y": -82.21, "rotation": 0, "scale": 0.41626}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#v-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#v-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fal);
+    tl.to("#v-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.aut);
+    tl.to("#v-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#v-n1", { opacity: 0, duration: 0.2 }, T.dos-0.25);
+    tl.fromTo("#v-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dos);
+    tl.to("#v-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.to("#v-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["visuales"] = tl;
+  </script>
+</template>

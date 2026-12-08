@@ -314,6 +314,7 @@ SUSTITUCIONES = [
     ("episodio tres", "episodio 3"),
     ("episodio cuatro", "episodio 4"),
     ("ene a ese", "NAS"),
+    ("figura tres ocho", "figura 3-8"),
     ("efe a a", "FAA"),
     ("a i eme", "AIM"),
     ("erre nav", "RNAV"),
