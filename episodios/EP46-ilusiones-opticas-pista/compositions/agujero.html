@@ -1,0 +1,81 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #h-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="agujero" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">PÁG. 3-9 · FEATURELESS</div>
+      <div id="h-tit" class="k-tit">Agujero negro</div>
+      <div id="h-visor">
+      <div id="h-pg-pag3-9" class="cz-pg"><div id="h-cam-pag3-9" class="cz-cam"><img src="assets/cartas/pag3-9.png" width="3564" height="4644" alt="Carta FAA pag3-9" /><div id="h-mk1" class="cz-mk" style="left: 422.3px; top: 3595.6px; width: 799.5px; height: 98.3px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="h-mk2" class="cz-mk" style="left: 422.3px; top: 3755.5px; width: 499.8px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="h-mk3" class="cz-mk" style="left: 1066.3px; top: 3755.5px; width: 383.2px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="h-mk4" class="cz-mk" style="left: 422.3px; top: 3830.5px; width: 496.6px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="h-mk5" class="cz-mk" style="left: 865.1px; top: 3980.5px; width: 500.5px; height: 88.0px; border: 9.69px solid var(--red); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--red);"></div></div></div>
+        <div id="h-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <rect x="0" y="0" width="640" height="90" fill="var(--ground)" />
+          <rect x="0" y="90" width="640" height="112" fill="#050d16" />
+          <g id="h-rw"><circle cx="220" cy="200" r="5.0" fill="var(--amber)" /><circle cx="236.0" cy="178.4" r="4.4" fill="var(--amber)" /><circle cx="252.0" cy="156.8" r="3.8" fill="var(--amber)" /><circle cx="268.0" cy="135.2" r="3.2" fill="var(--amber)" /><circle cx="284.0" cy="113.6" r="2.6" fill="var(--amber)" /><circle cx="300.0" cy="92.0" r="2.0" fill="var(--amber)" /><circle cx="420" cy="200" r="5.0" fill="var(--amber)" /><circle cx="404.0" cy="178.4" r="4.4" fill="var(--amber)" /><circle cx="388.0" cy="156.8" r="3.8" fill="var(--amber)" /><circle cx="372.0" cy="135.2" r="3.2" fill="var(--amber)" /><circle cx="356.0" cy="113.6" r="2.6" fill="var(--amber)" /><circle cx="340.0" cy="92.0" r="2.0" fill="var(--amber)" /></g>
+          <text x="14" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LO QUE VES</text>
+          <line x1="0" y1="206" x2="640" y2="206" stroke="var(--ink-dim)" stroke-width="2" />
+          <text x="14" y="244" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">DE PERFIL</text>
+          <line x1="0" y1="398" x2="640" y2="398" stroke="var(--earth)" stroke-width="6" /><path d="M60 392 q14 -6 28 0" fill="none" stroke="var(--class-a)" stroke-width="3" opacity="0.6" /><path d="M160 404 q14 -6 28 0" fill="none" stroke="var(--class-a)" stroke-width="3" opacity="0.6" /><path d="M260 394 q14 -6 28 0" fill="none" stroke="var(--class-a)" stroke-width="3" opacity="0.6" /><path d="M360 406 q14 -6 28 0" fill="none" stroke="var(--class-a)" stroke-width="3" opacity="0.6" /><path d="M100 412 q14 -6 28 0" fill="none" stroke="var(--class-a)" stroke-width="3" opacity="0.6" />
+          <g id="h-lrw"><rect x="480" y="392" width="140" height="10" fill="var(--ink)" /></g>
+          <line id="h-pn" x1="40" y1="250" x2="500" y2="396" stroke="var(--green)" stroke-width="4" stroke-dasharray="14 8" /><line id="h-pb" x1="40" y1="300" x2="420" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" /><line id="h-pa" x1="40" y1="218" x2="600" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" />
+          <circle id="h-dot" cx="0" cy="0" r="9" fill="var(--magenta)" />
+          <text id="h-lab" x="626" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)"></text>
+        </svg></div>
+        <div id="h-fuente">FAA-H-8083-15B · pág. 3-9</div>
+      </div>
+      <div id="h-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SIN NADA ALREDEDOR</span>Agua, zonas oscuras o nieve: crees que estás <b>alto</b>.</div>
+      <div id="h-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">“BLACK HOLE APPROACH”</span>La aproximación de agujero negro: <b>vuelas más bajo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "tercera-0.1", "nad": "nada-0.1", "agu": "agua-0.1", "osc": "oscuras-0.1", "nie": "nieve-0.1", "alt": "alto-0.1", "neg": "negro-0.1", "baj": "bajo-0.1"};
+    const T = {"ini": 0.086, "nad": 3.788, "agu": 6.562, "osc": 7.787, "nie": 8.664, "alt": 10.47, "neg": 14.521, "baj": 16.443, "dur": 18.41, "fin": 18.08};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#h-cam-pag3-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#h-pg-pag3-9", { opacity: 1 }, 0);
+    tl.to("#h-cam-pag3-9", { ...{"x": -155.66, "y": -1387.94, "rotation": 0, "scale": 0.4129}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#h-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#h-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.agu);
+    tl.to("#h-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.osc);
+    tl.to("#h-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.nie);
+    tl.to("#h-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.neg);
+    tl.to("#h-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#h-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#h-n1", { opacity: 0, duration: 0.2 }, T.neg-0.25);
+    tl.fromTo("#h-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.neg);
+    tl.fromTo("#h-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.alt-0.4);
+    tl.to("#h-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#h-pb", "#h-pa", "#h-dot"], { opacity: 0 }, 0);
+    tl.to("#h-pa", { opacity: 0, duration: 0.2 }, T.neg);
+    tl.to(["#h-pb", "#h-dot"], { opacity: 1, duration: 0.3 }, T.neg);
+    tl.fromTo("#h-dot", { x: 40, y: 300 }, { x: 420, y: 396, duration: 2.4, ease: "none", immediateRender: false }, T.neg);
+    tl.set("#h-lab", { textContent: "SENDA BAJA" }, T.neg);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["agujero"] = tl;
+  </script>
+</template>

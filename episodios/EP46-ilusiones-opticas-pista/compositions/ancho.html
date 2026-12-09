@@ -1,0 +1,87 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #a-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="ancho" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip" class="k-chip">PÁG. 3-9 · RUNWAY WIDTH</div>
+      <div id="a-tit" class="k-tit">Ancho de pista</div>
+      <div id="a-visor">
+      <div id="a-pg-pag3-9" class="cz-pg"><div id="a-cam-pag3-9" class="cz-cam"><img src="assets/cartas/pag3-9.png" width="3564" height="4644" alt="Carta FAA pag3-9" /><div id="a-mk1" class="cz-mk" style="left: 422.4px; top: 2314.6px; width: 659.3px; height: 98.3px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="a-mk2" class="cz-mk" style="left: 488.9px; top: 2399.5px; width: 716.8px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="a-mk3" class="cz-mk" style="left: 1470.2px; top: 2699.5px; width: 393.4px; height: 88.0px; border: 9.69px solid var(--red); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--red);"></div><div id="a-mk4" class="cz-mk" style="left: 1440.4px; top: 2774.5px; width: 422.3px; height: 88.0px; border: 9.69px solid var(--amber); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--amber);"></div><div id="a-mk5" class="cz-mk" style="left: 737.4px; top: 2924.5px; width: 320.8px; height: 88.0px; border: 9.69px solid var(--red); border-radius: 14.53px; box-shadow: 0 0 38.8px var(--red);"></div></div></div>
+        <div id="a-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <rect x="0" y="0" width="640" height="90" fill="var(--sky-top)" />
+          <rect x="0" y="90" width="640" height="112" fill="var(--earth)" />
+          <g id="a-rw"><path d="M220 200 L420 200 L340 92 L300 92 Z" fill="#3b4652" stroke="var(--ink)" stroke-width="3" /><path d="M320 196 L320 100" stroke="var(--ink)" stroke-width="3" stroke-dasharray="12 10" /></g>
+          <text x="14" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LO QUE VES</text>
+          <line x1="0" y1="206" x2="640" y2="206" stroke="var(--ink-dim)" stroke-width="2" />
+          <text x="14" y="244" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">DE PERFIL</text>
+          <line x1="0" y1="398" x2="640" y2="398" stroke="var(--earth)" stroke-width="6" />
+          <g id="a-lrw"><rect x="480" y="392" width="140" height="10" fill="var(--ink)" /></g>
+          <line id="a-pn" x1="40" y1="250" x2="500" y2="396" stroke="var(--green)" stroke-width="4" stroke-dasharray="14 8" /><line id="a-pb" x1="40" y1="300" x2="420" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" /><line id="a-pa" x1="40" y1="218" x2="600" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" />
+          <circle id="a-dot" cx="0" cy="0" r="9" fill="var(--magenta)" />
+          <text id="a-lab" x="626" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)"></text>
+        </svg></div>
+        <div id="a-fuente">FAA-H-8083-15B · pág. 3-9</div>
+      </div>
+      <div id="a-n1" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">PISTA ANGOSTA</span>Crees que estás <b>alto</b>: vuelas <b>bajo</b> y aterrizas antes.</div>
+      <div id="a-n2" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">PISTA ANCHA</span>Crees que estás <b>bajo</b>: nivelas alto, <b>aterrizas duro</b> o te pasas.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "ancho-0.1", "ang": "angosta-0.1", "alt": "alto-0.1", "baj": "baja-0.1", "cho": "chocar-0.1", "ant": "antes-0.1", "anc": "ancha-0.1", "baj2": "bajo-0.1", "niv": "nivelas-0.1", "dur": "duro-0.1"};
+    const T = {"ini": 1.052, "ang": 3.748, "alt": 6.444, "baj": 12.636, "cho": 14.08, "ant": 16.119, "anc": 18.905, "baj2": 21.343, "niv": 21.988, "dur": 26.5, "fin": 26.17};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#a-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#a-cam-pag3-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#a-pg-pag3-9", { opacity: 1 }, 0);
+    tl.to("#a-cam-pag3-9", { ...{"x": -155.66, "y": -887.5, "rotation": 0, "scale": 0.4129}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#a-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#a-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ang);
+    tl.to("#a-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cho);
+    tl.to("#a-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.anc);
+    tl.to("#a-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.dur);
+    tl.to("#a-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ang);
+    tl.to("#a-n1", { opacity: 0, duration: 0.2 }, T.anc-0.25);
+    tl.fromTo("#a-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.anc);
+    tl.fromTo("#a-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.ang+0.4);
+    tl.to("#a-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#a-pb", "#a-pa", "#a-dot"], { opacity: 0 }, 0);
+    tl.to("#a-rw", { scaleX: 0.5, scaleY: 1, svgOrigin: "320 200", duration: 0.8, ease: "power2.inOut" }, T.alt);
+    tl.to("#a-pa", { opacity: 0, duration: 0.2 }, T.baj);
+    tl.to(["#a-pb", "#a-dot"], { opacity: 1, duration: 0.3 }, T.baj);
+    tl.fromTo("#a-dot", { x: 40, y: 300 }, { x: 420, y: 396, duration: 2.0, ease: "none", immediateRender: false }, T.baj);
+    tl.set("#a-lab", { textContent: "SENDA BAJA" }, T.baj);
+    tl.to("#a-rw", { scaleX: 1.7, scaleY: 1, svgOrigin: "320 200", duration: 0.8, ease: "power2.inOut" }, T.anc);
+    tl.to("#a-pb", { opacity: 0, duration: 0.2 }, T.niv-0.4);
+    tl.to(["#a-pa", "#a-dot"], { opacity: 1, duration: 0.3 }, T.niv-0.4);
+    tl.fromTo("#a-dot", { x: 40, y: 218 }, { x: 600, y: 396, duration: 2.0, ease: "none", immediateRender: false }, T.niv-0.4);
+    tl.set("#a-lab", { textContent: "SENDA ALTA" }, T.niv-0.4);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["ancho"] = tl;
+  </script>
+</template>

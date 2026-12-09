@@ -1,0 +1,38 @@
+# Guion EP46 · Cap. 3 · Ilusiones ópticas I: ancho de pista, pendientes y terreno sin rasgos
+# FAA-H-8083-15B, Cap. 3, Optical Illusions (introducción), Runway Width Illusion, Runway and Terrain Slopes
+#   Illusion, Featureless Terrain Illusion, pág. 3-9, y Fig. 3-9 (Runway width and slope illusions), pág. 3-10.
+# Términos en español: pista angosta / ancha, pendiente hacia arriba / hacia abajo, aproximación de "agujero negro"
+#   (black hole approach, citado en pantalla).
+# Gráficos: Fig. 3-9 original con zoom a cada caso; pantalla dividida (regla 4B): arriba lo que ves desde la cabina
+#   (pista angosta/ancha, en pendiente, sin luces alrededor), abajo vista lateral con la senda normal (verde) y la
+#   senda por la ilusión (magenta) hacia la pista.
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las formas reales.
+
+## gancho
+¿Y si la pista que ves por el parabrisas te mintiera sobre tu altura? Episodio cuarenta y seis: las ilusiones ópticas en el aterrizaje.
+
+## opticas
+De todos los sentidos, la vista es el más importante para volar seguro. Pero algunos rasgos del terreno y ciertas condiciones de la atmósfera crean ilusiones ópticas, sobre todo en el aterrizaje. Y al final de una aproximación por instrumentos tienes que pasar de los instrumentos a las referencias de afuera, justo cuando estas ilusiones aparecen.
+
+## ancho
+La primera es la del ancho de la pista. Una pista más angosta de lo normal te hace creer que estás más alto de lo que realmente estás. Si no reconoces la ilusión, vuelas una aproximación más baja, con el riesgo de chocar con obstáculos o de aterrizar antes de la pista. Una pista más ancha hace lo contrario: crees que estás bajo, nivelas alto y puedes aterrizar duro o pasarte de la pista.
+
+## pendiente
+La segunda es la de la pendiente. Una pista o un terreno que suben hacia adelante te hacen creer que estás más alto, y vuelas una aproximación baja. Si la pista o el terreno bajan, pasa lo contrario: crees que estás bajo y te aproximas alto.
+
+## figura
+La figura tres nueve lo resume: la pista angosta y la que sube te llevan abajo, y la pista ancha y la que baja te llevan arriba.
+
+## agujero
+La tercera es la del terreno sin rasgos. Cuando no hay nada alrededor, como en una aproximación sobre el agua, sobre zonas oscuras o sobre nieve, crees que estás más alto de lo que estás. Es la famosa aproximación de agujero negro, y te lleva a volar más bajo de lo debido.
+
+## repaso
+Recuerda: en el aterrizaje, lo que ves puede engañarte, así que compara siempre con tus instrumentos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: más ilusiones ópticas y cómo prevenir errores en el aterrizaje.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
