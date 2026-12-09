@@ -41,6 +41,8 @@ SUSTITUCIONES = [
     ("episodio cuarenta y cinco", "episodio 45"),
     ("episodio cuarenta y seis", "episodio 46"),
     ("episodio cuarenta y siete", "episodio 47"),
+    ("episodio cuarenta y ocho", "episodio 48"),
+    ("episodio cuarenta y nueve", "episodio 49"),
     ("episodio cuarenta", "episodio 40"),
     ("setenta y cinco pies", "75 ft"),
     ("cinco mil pies", "5,000 ft"),

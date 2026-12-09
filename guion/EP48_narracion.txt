@@ -1,0 +1,38 @@
+# Guion EP48 · Cap. 4 · Introducción + El ala + Repaso de aerodinámica básica (abre el Cap. 4)
+# FAA-H-8083-15B, Cap. 4, Introduction, The Wing y Review of Basic Aerodynamics (inicio), págs. 4-1 y 4-2;
+#   Fig. 4-1 (The airfoil) y Fig. 4-2 (Angle of attack and relative wind), con zoom.
+# 3 temas avanzados (verificados en el índice del manual): Holding Procedures (Cap. 10, 10-10), ILS (Cap. 9, 9-35)
+#   e Inadvertent Icing Encounter (Cap. 11, 11-2).
+# Avión y helicóptero (regla 4C): estas páginas hablan del ala del avión; el manual no compara con el helicóptero aquí.
+# Gráficos: pág. 4-1 original (portada del Cap. 4) con zoom a atmosphere / aerodynamics / icing y a "approaches,
+#   holding, reduced airspeed"; perfil alar SVG construido por capas (bordes, cuerda, curvatura media, curvatura
+#   máxima) junto a la Fig. 4-1 original; viento relativo, trayectoria y ángulo de ataque animados (Fig. 4-2).
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales (AOA, IMC, IFR, VFR).
+
+## gancho
+¿Por qué un piloto que vuela solo con instrumentos necesita entender cómo vuela el ala? Episodio cuarenta y ocho: empezamos el capítulo cuatro, los factores aerodinámicos.
+
+## introduccion
+El manual dice que el rendimiento del avión depende de tres factores: la atmósfera, la aerodinámica y el hielo. Entenderlos te permite predecir cómo responderá el avión a cada movimiento de los mandos, sobre todo en las aproximaciones por instrumentos, en las esperas y cuando vuelas a baja velocidad dentro de las nubes.
+
+## ifr
+El piloto visual también necesita conocerlos, pero el piloto por instrumentos debe dominarlos todavía mejor, porque controla el avión solo con lo que marcan los instrumentos. La base de todo son las cuatro fuerzas y las tres leyes del movimiento de Newton, que veremos en los próximos episodios. Pero antes hay que conocer el ala.
+
+## perfil
+Mira el corte de un ala: eso es el perfil alar. Adelante está el borde de ataque y atrás el borde de salida. La línea recta que los une es la cuerda, y su longitud vista de lado también se llama cuerda.
+
+## curvatura
+La línea de curvatura media va justo a mitad de camino entre la superficie de arriba y la de abajo, y se junta con la cuerda en cada extremo. Su forma ayuda a definir las cualidades aerodinámicas del perfil, y la curvatura máxima, cuánto se separa de la cuerda y dónde, sirve para comparar un perfil con otro.
+
+## angulo
+El viento relativo es la dirección del aire con respecto al perfil, y la trayectoria es el camino que sigue o va a seguir el avión. El ángulo de ataque es el ángulo agudo entre el viento relativo, o la trayectoria, y la cuerda del ala. Recuérdalo bien, porque este ángulo aparecerá en todo el capítulo.
+
+## avanzado
+En el programa completo profundizaremos en tres temas avanzados que se apoyan en este capítulo: la velocidad y el control del avión en los patrones de espera; la relación entre cabeceo y potencia para mantener la senda de planeo de un i ele ese; y qué hacer ante un encuentro inesperado con hielo en vuelo por instrumentos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las cuatro fuerzas.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

@@ -1,0 +1,84 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #u-wrap { position: absolute; inset: 0; }
+    #u-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #u-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="curvatura" data-width="1080" data-height="1920">
+    <div id="u-wrap">
+      <div id="u-chip" class="k-chip">PÁG. 4-2 · THE WING</div>
+      <div id="u-tit" class="k-tit">Curvatura</div>
+      <div id="u-visor">
+      <div id="u-pg-pag4-2" class="cz-pg"><div id="u-cam-pag4-2" class="cz-cam"><img src="assets/cartas/pag4-2.png" width="3564" height="4644" alt="Carta FAA pag4-2" /><div id="u-mk1" class="cz-mk" style="left: 1656.4px; top: 3126.5px; width: 496.3px; height: 98.0px; border: 9.40px solid var(--amber); border-radius: 14.11px; box-shadow: 0 0 37.6px var(--amber);"></div><div id="u-mk2" class="cz-mk" style="left: 2437.9px; top: 3126.5px; width: 401.5px; height: 98.0px; border: 9.40px solid var(--amber); border-radius: 14.11px; box-shadow: 0 0 37.6px var(--amber);"></div><div id="u-mk3" class="cz-mk" style="left: 1874.0px; top: 3900.1px; width: 404.7px; height: 98.0px; border: 9.40px solid var(--amber); border-radius: 14.11px; box-shadow: 0 0 37.6px var(--amber);"></div></div></div>
+        <div id="u-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">PERFIL ALAR (CORTE DEL ALA)</text>
+          <path id="u-af" d="M80 220 C100 150 300 140 560 230 C380 240 130 260 80 220 Z" fill="#3b4652" stroke="var(--ink)" stroke-width="4" />
+          <g id="u-le"><circle cx="80" cy="220" r="10" fill="var(--amber)" />
+            <text x="20" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">BORDE DE</text>
+            <text x="20" y="334" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">ATAQUE</text></g>
+          <g id="u-te"><circle cx="560" cy="230" r="10" fill="var(--amber)" />
+            <text x="620" y="300" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">BORDE DE</text>
+            <text x="620" y="334" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">SALIDA</text></g>
+          <g id="u-ch"><line x1="80" y1="220" x2="560" y2="230" stroke="var(--cyan)" stroke-width="4" />
+            <text x="320" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">CUERDA</text></g>
+          <g id="u-len"><line x1="80" y1="360" x2="560" y2="360" stroke="var(--cyan)" stroke-width="3" />
+            <path d="M80 360 l16 -9 v18 Z M560 360 l-16 -9 v18 Z" fill="var(--cyan)" />
+            <text x="320" y="400" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LONGITUD = CUERDA</text></g>
+          <g id="u-cm"><path d="M80 220 C130 190 320 180 560 230" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="12 8" />
+            <text x="320" y="120" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">CURVATURA MEDIA</text></g>
+          <g id="u-mx"><line x1="202" y1="196" x2="202" y2="223" stroke="var(--red)" stroke-width="5" />
+            <circle cx="202" cy="196" r="6" fill="var(--red)" />
+            <text x="202" y="380" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">CURVATURA MÁXIMA</text>
+            <line x1="202" y1="228" x2="202" y2="352" stroke="var(--red)" stroke-width="2" stroke-dasharray="4 6" /></g>
+        </svg></div>
+        <div id="u-fuente">FAA-H-8083-15B · pág. 4-2</div>
+      </div>
+      <div id="u-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">CURVATURA MEDIA</span>A <b>mitad de camino</b> entre la superficie de arriba y la de abajo.</div>
+      <div id="u-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">CURVATURA MÁXIMA</span>Cuánto se separa de la cuerda y dónde: <b>compara perfiles</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "curvatura-0.1", "arr": "arriba-0.1", "aba": "abajo-0.1", "jun": "junta-0.1", "cua": "cualidades-0.1", "max": "máxima-0.1", "com": "comparar-0.1"};
+    const T = {"ini": 0.517, "arr": 3.949, "aba": 4.645, "jun": 5.6, "cua": 10.102, "max": 13.34, "com": 17.004, "dur": 19.66, "fin": 19.33};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#u-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#u-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#u-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#u-cam-pag4-2", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#u-pg-pag4-2", { opacity: 1 }, 0);
+    tl.to("#u-cam-pag4-2", { ...{"x": -624.2, "y": -1298.17, "rotation": 0, "scale": 0.42532}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#u-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#u-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#u-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.arr);
+    tl.to("#u-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#u-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.aba);
+    tl.to("#u-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#u-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.to("#u-n1", { opacity: 0, duration: 0.2 }, T.max-0.25);
+    tl.fromTo("#u-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.max);
+    tl.fromTo("#u-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.aba+0.8);
+    tl.to("#u-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#u-cm", "#u-mx", "#u-len"], { opacity: 0 }, 0);
+    tl.to("#u-cm", { opacity: 1, duration: 0.5 }, T.jun);
+    tl.fromTo(["#u-le circle", "#u-te circle"], { scale: 1 }, { scale: 1.8, transformOrigin: "50% 50%", duration: 0.3, yoyo: true, repeat: 1 }, T.jun+0.6);
+    tl.to("#u-mx", { opacity: 1, duration: 0.5 }, T.max);
+    tl.to("#u-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["curvatura"] = tl;
+  </script>
+</template>
