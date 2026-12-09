@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--green); } #k-c1 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">REPASO</div>
+      <div id="k-tit" class="k-tit">Recuerda</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <g id="k-todo">
+          <g id="k-av"><g transform="translate(320 170) scale(1.1)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="var(--ink)" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="var(--ink)" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="var(--ink)" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g>
+          <g id="k-L"><g id="k-L-v"><line x1="345" y1="162" x2="345" y2="49" stroke="var(--green)" stroke-width="8" /><path d="M345 49 L334.0 69.0 L356.0 69.0 Z" fill="var(--green)" /></g><text x="455" y="73" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" font-weight="700" fill="var(--green)">SUSTENTACIÓN</text></g>
+          <g id="k-W"><g id="k-W-v"><line x1="312" y1="180" x2="312" y2="291" stroke="var(--red)" stroke-width="8" /><path d="M312 291 L323.0 271.0 L301.0 271.0 Z" fill="var(--red)" /></g><text x="380" y="283" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" font-weight="700" fill="var(--red)">PESO</text></g>
+          <g id="k-T"><g id="k-T-v"><line x1="460" y1="170" x2="610" y2="170" stroke="var(--cyan)" stroke-width="8" /><path d="M610 170 L590.0 159.0 L590.0 181.0 Z" fill="var(--cyan)" /></g><text x="560" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" font-weight="700" fill="var(--cyan)">EMPUJE</text></g>
+          <g id="k-D"><g id="k-D-v"><line x1="175" y1="170" x2="30" y2="170" stroke="var(--amber)" stroke-width="8" /><path d="M30 170 L50.0 181.0 L50.0 159.0 Z" fill="var(--amber)" /></g><text x="20" y="220" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" font-weight="700" fill="var(--amber)">RESISTENCIA</text></g>
+          <g id="k-cp"><circle cx="345" cy="170" r="8" fill="var(--green)" stroke="var(--ground)" stroke-width="3" /></g>
+          <g id="k-cg"><circle cx="312" cy="170" r="8" fill="var(--red)" stroke="var(--ground)" stroke-width="3" /></g>
+          </g>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">EN EQUILIBRIO</span>Recto y nivelado: <b>sustentación = peso</b>. Al descender: <b>peso mayor</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "pes": "peso-0.1", "emp": "empuje-0.1", "res": "resistencia-0.1", "rec": "recto-0.1", "may": "mayor-0.1"};
+    const T = {"ini": 0.0, "pes": 2.477, "emp": 3.651, "res": 4.979, "rec": 7.92, "may": 12.384, "dur": 13.84, "fin": 13.51};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo(["#k-L", "#k-W", "#k-T", "#k-D"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.rec);
+    tl.to("#k-L", { opacity: 1, duration: 0.35 }, T.ini);
+    tl.to("#k-W", { opacity: 1, duration: 0.35 }, T.pes);
+    tl.to("#k-T", { opacity: 1, duration: 0.35 }, T.emp);
+    tl.to("#k-D", { opacity: 1, duration: 0.35 }, T.res);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

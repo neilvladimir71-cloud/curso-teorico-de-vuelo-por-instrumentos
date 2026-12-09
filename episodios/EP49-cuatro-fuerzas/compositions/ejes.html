@@ -1,0 +1,82 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #x-wrap { position: absolute; inset: 0; }
+    #x-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #x-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="ejes" data-width="1080" data-height="1920">
+    <div id="x-wrap">
+      <div id="x-chip" class="k-chip">FIG. 4-3 · THREE AXES</div>
+      <div id="x-tit" class="k-tit">Los tres ejes</div>
+      <div id="x-visor">
+      <div id="x-pg-pag4-3" class="cz-pg"><div id="x-cam-pag4-3" class="cz-cam"><img src="assets/cartas/pag4-3.png" width="3564" height="4644" alt="Carta FAA pag4-3" /><div id="x-mk1" class="cz-mk" style="left: 1153.1px; top: 1025.7px; width: 71.3px; height: 59.2px; border: 15.62px solid var(--amber); border-radius: 23.44px; box-shadow: 0 0 62.5px var(--amber);"></div><div id="x-mk2" class="cz-mk" style="left: 1412.6px; top: 290.3px; width: 365.8px; height: 97.8px; border: 15.62px solid var(--amber); border-radius: 23.44px; box-shadow: 0 0 62.5px var(--amber);"></div><div id="x-mk3" class="cz-mk" style="left: 1338.9px; top: 492.0px; width: 81.3px; height: 95.4px; border: 15.62px solid var(--green); border-radius: 23.44px; box-shadow: 0 0 62.5px var(--green);"></div><div id="x-mk4" class="cz-mk" style="left: 2602.8px; top: 1095.4px; width: 242.9px; height: 97.8px; border: 15.62px solid var(--green); border-radius: 23.44px; box-shadow: 0 0 62.5px var(--green);"></div><div id="x-mk5" class="cz-mk" style="left: 1844.3px; top: 1327.6px; width: 54.9px; height: 69.3px; border: 15.62px solid var(--red); border-radius: 23.44px; box-shadow: 0 0 62.5px var(--red);"></div><div id="x-mk6" class="cz-mk" style="left: 2687.1px; top: 718.6px; width: 217.7px; height: 97.8px; border: 15.62px solid var(--red); border-radius: 23.44px; box-shadow: 0 0 62.5px var(--red);"></div></div></div>
+        <div id="x-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <g id="x-r"><text x="20" y="40" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ALABEO · ALERONES</text>
+            <text x="20" y="72" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">EJE LONGITUDINAL</text>
+            <g id="x-ra"><g id="x-rb"><g transform="translate(500 70) scale(0.55)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="var(--ink)" /><circle cx="0" cy="0" r="30" fill="var(--ink)" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="var(--ink)" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="var(--ink)" /></g></g></g></g>
+          <g id="x-p"><text x="20" y="170" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">CABECEO · ELEVADOR</text>
+            <text x="20" y="202" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">EJE LATERAL</text>
+            <g id="x-pa"><g id="x-pb"><g transform="translate(520 200) scale(0.55)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="var(--ink)" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="var(--ink)" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="var(--ink)" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g></g></g>
+          <g id="x-y"><text x="20" y="300" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">GUIÑADA · TIMÓN</text>
+            <text x="20" y="332" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">EJE VERTICAL</text>
+            <g id="x-ya"><path d="M520 300 L528 318 L590 330 L590 340 L528 336 L524 372 L540 382 L540 388 L520 384 L500 388 L500 382 L516 372 L512 336 L450 340 L450 330 L512 318 Z" fill="var(--ink)" /></g></g>
+        </svg></div>
+        <div id="x-fuente">FAA-H-8083-15B · Fig. 4-3</div>
+      </div>
+      <div id="x-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">3 EJES Y 3 MANDOS</span>Alerones, elevador y timón de dirección.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "ejes-0.1", "ale": "alerones-0.1", "lon": "longitudinal-0.1", "ele": "elevador-0.1", "lat": "lateral-0.1", "tim": "timón-0.1", "ver": "vertical-0.1"};
+    const T = {"ini": 2.695, "ale": 4.462, "lon": 6.513, "ele": 7.906, "lat": 10.074, "tim": 11.312, "ver": 13.789, "dur": 15.44, "fin": 15.11};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#x-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#x-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#x-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#x-cam-pag4-3", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#x-pg-pag4-3", { opacity: 1 }, 0);
+    tl.to("#x-cam-pag4-3", { ...{"x": -171.52, "y": -52.66, "rotation": 0, "scale": 0.256}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#x-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ale);
+    tl.to("#x-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ale+0.3);
+    tl.to("#x-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ele);
+    tl.to("#x-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ele+0.3);
+    tl.to("#x-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tim);
+    tl.to("#x-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tim+0.3);
+    tl.to("#x-mk6", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#x-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ini);
+    tl.fromTo("#x-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.lon+0.3);
+    tl.to("#x-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#x-p", "#x-y"], { opacity: 0.25 }, 0);
+    tl.fromTo("#x-ra", { rotation: -20 }, { rotation: 20, svgOrigin: "500 70", duration: 0.8, yoyo: true, repeat: 1, immediateRender: false }, T.lon+0.5);
+    tl.to("#x-r", { opacity: 0.25, duration: 0.3 }, T.ele);
+    tl.to("#x-p", { opacity: 1, duration: 0.3 }, T.ele);
+    tl.fromTo("#x-pa", { rotation: -15 }, { rotation: 15, svgOrigin: "520 200", duration: 0.8, yoyo: true, repeat: 1, immediateRender: false }, T.lat);
+    tl.to("#x-p", { opacity: 0.25, duration: 0.3 }, T.tim);
+    tl.to("#x-y", { opacity: 1, duration: 0.3 }, T.tim);
+    tl.fromTo("#x-ya", { rotation: -20 }, { rotation: 20, svgOrigin: "520 340", duration: 0.8, yoyo: true, repeat: 1, immediateRender: false }, T.ver);
+    tl.to(["#x-r", "#x-p"], { opacity: 1, duration: 0.4 }, T.ver+2.0);
+    tl.to("#x-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["ejes"] = tl;
+  </script>
+</template>

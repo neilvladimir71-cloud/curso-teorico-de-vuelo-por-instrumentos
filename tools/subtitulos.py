@@ -321,6 +321,7 @@ SUSTITUCIONES = [
     ("ene a ese", "NAS"),
     ("figura tres ocho", "figura 3-8"),
     ("figura tres nueve", "figura 3-9"),
+    ("figura cuatro tres", "figura 4-3"),
     ("treinta o cuarenta grados", "30° o 40°"),
     ("cuarenta y cinco grados", "45°"),
     ("cincuenta grados", "50°"),

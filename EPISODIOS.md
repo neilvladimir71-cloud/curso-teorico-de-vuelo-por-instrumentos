@@ -77,7 +77,7 @@ Notas:
   La pantalla dividida aeronave + instrumentos (regla 4B) empieza con los capítulos de
   instrumentos y maniobras.
 
-## Capítulo 4 · Factores aerodinámicos (aprobado 2026-12-08)
+## Capítulo 4 · Factores aerodinámicos (aprobado 2026-12-08; EP49 dividido en EP49 + EP50 el mismo día)
 
 Tipo de gráfico: **F** = figura o página original del manual (Fig. 4-1 a 4-23, dominio público) con zoom; **N** = SVG
 propio construido por capas; **B** = pantalla dividida aeronave/instrumentos (regla 4B). Avión y helicóptero (regla
@@ -86,18 +86,19 @@ propio construido por capas; **B** = pantalla dividida aeronave/instrumentos (re
 | EP | Sección del manual (pág.) | Contenido clave | Gráfico |
 |----|---------------------------|-----------------|---------|
 | 48 | 4 · Introducción + El ala + Repaso de aerodinámica (4-1 a 4-2) | Atmósfera, aerodinámica y hielo; aproximaciones, esperas y baja velocidad en IMC; perfil alar (bordes, cuerda, curvatura media y máxima), viento relativo, AOA, trayectoria; 3 temas avanzados (esperas, cabeceo/potencia en el ILS, hielo inesperado) | F: pág. 4-1, Fig. 4-1 y 4-2 + N |
-| 49 | Las cuatro fuerzas (4-2 a 4-3) | Sustentación, peso, empuje y resistencia; los 3 ejes (Fig. 4-3) | F + N |
-| 50 | Las tres leyes de Newton (4-4 a 4-5) | Inercia, momento (F = m·a), acción y reacción (Fig. 4-4 a 4-6) | F + N |
-| 51 | Atmósfera: capas, ISA y altitud de presión (4-4 a 4-5) | Capas, atmósfera estándar, altitud de presión | N |
-| 52 | Altitud de densidad (4-6) | Altitud de densidad y gráfica de Koch (Fig. 4-7) | F |
-| 53 | Sustentación + relación cabeceo/potencia (4-6) | CL frente a AOA (Fig. 4-8) | F + B |
-| 54 | Curvas de resistencia + regiones de mando (4-6 a 4-7) | Empuje y potencia requeridos (Fig. 4-9, 4-10), características de control | F + N |
-| 55 | Estabilidad de velocidad: mando normal e inverso (4-8) | Fig. 4-11 | F + B |
-| 56 | Compensación + vuelo a baja velocidad en aviones pequeños (4-8 a 4-9) | Trim, flaps (Fig. 4-12), generadores de vórtices (Fig. 4-13) | F + B |
-| 57 | Aviones grandes + ascensos + aceleración en crucero (4-10) | | B |
-| 58 | Virajes: fuerzas, régimen y radio (4-10 a 4-11) | Fig. 4-14 y 4-15 | F + B |
-| 59 | Coordinación de timón y alerones + factor de carga (4-11 a 4-12) | Guiñada adversa (Fig. 4-16), derrape, resbale | F + B |
-| 60 | Tipos de hielo (4-13 a 4-14) | Estructural, de inducción, claro, escarcha, mixto (Fig. 4-17 a 4-19) | F |
-| 61 | Efectos del hielo en el perfil (4-14 a 4-15) | Fig. 4-20 y 4-21 | F + N |
-| 62 | Pérdida del estabilizador horizontal + síntomas (4-15 a 4-16) | Fig. 4-22 y 4-23, caso Piper PA-34-200T | F + B |
-| 63 | Hielo en hélice y sistemas críticos + Resumen (4-16 a 4-17) | Instrumentos, aviso de pérdida, parabrisas, antenas. Cierra el Cap. 4 | F + N |
+| 49 | Las cuatro fuerzas + los 3 ejes (4-2 a 4-3) | Sustentación (perpendicular al viento relativo, CP, factores, = peso en vuelo nivelado), peso (CG, > sustentación al descender), empuje (hélice o rotor), resistencia (inducida + parásita); ejes y mandos (Fig. 4-3) | F + N |
+| 50 | Tipos de resistencia + balance de fuerzas (4-3 a 4-4) | Inducida (crece con el AOA, baja con la velocidad), parásita (crece con la velocidad): fricción (capa límite), interferencia y forma; sustentación total vs. peso + carga de cola, empuje vs. resistencia | N |
+| 51 | Las tres leyes de Newton (4-4 a 4-5) | Inercia, momento (F = m·a), acción y reacción (Fig. 4-4 a 4-6) | F + N |
+| 52 | Atmósfera: capas, ISA y altitud de presión (4-4 a 4-5) | Capas, atmósfera estándar, altitud de presión | N |
+| 53 | Altitud de densidad (4-6) | Altitud de densidad y gráfica de Koch (Fig. 4-7) | F |
+| 54 | Sustentación + relación cabeceo/potencia (4-6) | CL frente a AOA (Fig. 4-8) | F + B |
+| 55 | Curvas de resistencia + regiones de mando (4-6 a 4-7) | Empuje y potencia requeridos (Fig. 4-9, 4-10), características de control | F + N |
+| 56 | Estabilidad de velocidad: mando normal e inverso (4-8) | Fig. 4-11 | F + B |
+| 57 | Compensación + vuelo a baja velocidad en aviones pequeños (4-8 a 4-9) | Trim, flaps (Fig. 4-12), generadores de vórtices (Fig. 4-13) | F + B |
+| 58 | Aviones grandes + ascensos + aceleración en crucero (4-10) | | B |
+| 59 | Virajes: fuerzas, régimen y radio (4-10 a 4-11) | Fig. 4-14 y 4-15 | F + B |
+| 60 | Coordinación de timón y alerones + factor de carga (4-11 a 4-12) | Guiñada adversa (Fig. 4-16), derrape, resbale | F + B |
+| 61 | Tipos de hielo (4-13 a 4-14) | Estructural, de inducción, claro, escarcha, mixto (Fig. 4-17 a 4-19) | F |
+| 62 | Efectos del hielo en el perfil (4-14 a 4-15) | Fig. 4-20 y 4-21 | F + N |
+| 63 | Pérdida del estabilizador horizontal + síntomas (4-15 a 4-16) | Fig. 4-22 y 4-23, caso Piper PA-34-200T | F + B |
+| 64 | Hielo en hélice y sistemas críticos + Resumen (4-16 a 4-17) | Instrumentos, aviso de pérdida, parabrisas, antenas. Cierra el Cap. 4 | F + N |

@@ -1,0 +1,42 @@
+# Guion EP49 · Cap. 4 · Las cuatro fuerzas y los tres ejes
+# FAA-H-8083-15B, Cap. 4, The Four Forces: Lift, Weight, Thrust, Drag (definición), págs. 4-2 y 4-3;
+#   Fig. 4-3 (The four forces and three axes of rotation), con zoom.
+# Los tipos de resistencia (inducida, parásita: fricción, interferencia y forma) y el balance de fuerzas
+#   (págs. 4-3 y 4-4) no caben en 180 s: pasan al EP50 (propuesta de división ajustada).
+# Ala fija y rotativa (regla 4C): el manual dice que el empuje lo produce el motor con la hélice "o el rotor";
+#   se rotula así. No se inventan otras diferencias.
+# Gráficos: Fig. 4-3 original con zoom (fuerzas y ejes); avión lateral SVG con las 4 flechas (verde sustentación,
+#   rojo peso, cian empuje, ámbar resistencia) que crecen o se acortan con la voz; centro de presión y CG marcados;
+#   descenso con peso > sustentación; los 3 ejes con alerones, elevador y timón de dirección.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las siglas y cifras reales (CP, CG, AOA, Fig. 4-3).
+
+## gancho
+¿Qué fuerzas sostienen a tu avión en el aire en este momento? Episodio cuarenta y nueve: las cuatro fuerzas y los tres ejes.
+
+## fuerzas
+Sobre un avión en vuelo actúan cuatro fuerzas básicas: la sustentación, el peso, el empuje y la resistencia. La figura cuatro tres del manual las muestra junto con los tres ejes de rotación.
+
+## sustentacion
+La sustentación es una parte de la fuerza aerodinámica total del ala y actúa perpendicular al viento relativo. Sale del centro de presión medio, también llamado centro de sustentación, un punto sobre la cuerda por el que se considera que actúan todas las fuerzas aerodinámicas. Su tamaño cambia con la velocidad, la densidad del aire, la forma y el tamaño del perfil y el ángulo de ataque. Y en vuelo recto y nivelado la sustentación y el peso son iguales.
+
+## peso
+El peso es la fuerza con que la gravedad tira del avión. Actúa siempre hacia abajo a través del centro de gravedad, que puede estar bastante lejos del centro de sustentación, así que no los confundas. Cuando el avión desciende, el peso es mayor que la sustentación.
+
+## empuje
+El empuje es la fuerza hacia adelante que produce el motor con la hélice, o el rotor. Se opone a la resistencia y la vence, y por regla general actúa paralelo al eje longitudinal.
+
+## resistencia
+La resistencia es la fuerza aerodinámica neta paralela al viento relativo, y casi siempre es la suma de dos partes: la resistencia inducida y la resistencia parásita, que veremos en detalle en el próximo episodio.
+
+## ejes
+Además, el avión gira alrededor de tres ejes. Con los alerones alabeas alrededor del eje longitudinal, con el elevador cabeceas alrededor del eje lateral, y con el timón de dirección guiñas alrededor del eje vertical.
+
+## repaso
+Recuerda: sustentación hacia arriba, peso hacia abajo, empuje hacia adelante y resistencia hacia atrás. En vuelo recto y nivelado la sustentación es igual al peso, y al descender el peso es mayor.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la resistencia inducida y la parásita.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
