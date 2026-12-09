@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 3 · EP 47</div>
+      <div id="g-tit">Más ilusiones</div>
+      <div id="g-sub">Y cómo prevenirlas</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+          <rect x="0" y="0" width="640" height="340" fill="#0b1a2a" />
+          <rect x="0" y="0" width="640" height="130" fill="var(--sky-top)" />
+          <rect x="0" y="130" width="640" height="210" fill="var(--earth)" />
+          <g id="g-rw"><path d="M270 340 L370 340 L330 136 L310 136 Z" fill="#3b4652" stroke="var(--ink)" stroke-width="3" />
+            <path d="M320 334 L320 146" stroke="var(--ink)" stroke-width="3" stroke-dasharray="12 10" /></g>
+          <g id="g-rain"><ellipse cx="70" cy="60" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="70" y1="73" x2="67" y2="94" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="150" cy="150" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="150" y1="163" x2="147" y2="184" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="210" cy="40" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="210" y1="53" x2="207" y2="74" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="290" cy="120" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="290" y1="133" x2="287" y2="154" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="380" cy="70" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="380" y1="83" x2="377" y2="104" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="450" cy="170" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="450" y1="183" x2="447" y2="204" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="520" cy="50" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="520" y1="63" x2="517" y2="84" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="590" cy="130" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="590" y1="143" x2="587" y2="164" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="120" cy="110" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="120" y1="123" x2="117" y2="144" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="480" cy="110" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="480" y1="123" x2="477" y2="144" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /></g>
+          <text x="20" y="44" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">¿UNA GOTA?</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 3 · Optical Illusions · págs. 3-9 y 3-10</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "ilusiones-0.1", "pre": "prevenir-0.1"};
+    const T = {"ep": 4.13, "sub": 6.144, "pre": 7.64, "dur": 10.58, "fin": 10.25};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-rw", { scale: 1 }, { scale: 1.15, svgOrigin: "320 240", duration: 0.25, yoyo: true, repeat: 1 }, T.pre);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

@@ -1,0 +1,86 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #l-wrap { position: absolute; inset: 0; }
+    #l-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #l-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="luces" data-width="1080" data-height="1920">
+    <div id="l-wrap">
+      <div id="l-chip" class="k-chip">PÁG. 3-9 · GROUND LIGHTING</div>
+      <div id="l-tit" class="k-tit">Luces del suelo</div>
+      <div id="l-visor">
+      <div id="l-pg-pag3-9" class="cz-pg"><div id="l-cam-pag3-9" class="cz-cam"><img src="assets/cartas/pag3-9.png" width="3564" height="4644" alt="Carta FAA pag3-9" /><div id="l-mk1" class="cz-mk" style="left: 1916.4px; top: 1983.4px; width: 749.3px; height: 98.3px; border: 9.77px solid var(--amber); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--amber);"></div><div id="l-mk2" class="cz-mk" style="left: 2655.2px; top: 2068.3px; width: 702.4px; height: 88.0px; border: 9.77px solid var(--amber); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--amber);"></div><div id="l-mk3" class="cz-mk" style="left: 1916.4px; top: 2143.3px; width: 361.3px; height: 88.0px; border: 9.77px solid var(--amber); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--amber);"></div><div id="l-mk4" class="cz-mk" style="left: 2293.4px; top: 2143.3px; width: 1064.1px; height: 88.0px; border: 9.77px solid var(--red); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--red);"></div></div></div>
+        <div id="l-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <defs><clipPath id="l-clip"><rect x="0" y="0" width="640" height="204" /></clipPath></defs>
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <g clip-path="url(#l-clip)">
+            <g id="l-mundo"><rect x="0" y="-60" width="640" height="150" fill="var(--ground)" />
+              <rect x="0" y="90" width="640" height="180" fill="#050d16" />
+              <g id="l-rw"><circle cx="220" cy="200" r="5.0" fill="var(--amber)" /><circle cx="236.0" cy="178.4" r="4.4" fill="var(--amber)" /><circle cx="252.0" cy="156.8" r="3.8" fill="var(--amber)" /><circle cx="268.0" cy="135.2" r="3.2" fill="var(--amber)" /><circle cx="284.0" cy="113.6" r="2.6" fill="var(--amber)" /><circle cx="300.0" cy="92.0" r="2.0" fill="var(--amber)" /><circle cx="420" cy="200" r="5.0" fill="var(--amber)" /><circle cx="404.0" cy="178.4" r="4.4" fill="var(--amber)" /><circle cx="388.0" cy="156.8" r="3.8" fill="var(--amber)" /><circle cx="372.0" cy="135.2" r="3.2" fill="var(--amber)" /><circle cx="356.0" cy="113.6" r="2.6" fill="var(--amber)" /><circle cx="340.0" cy="92.0" r="2.0" fill="var(--amber)" /></g></g>
+            <g id="l-road"><circle cx="60" cy="196" r="5.0" fill="var(--amber)" /><circle cx="94" cy="181" r="4.7" fill="var(--amber)" /><circle cx="128" cy="166" r="4.3" fill="var(--amber)" /><circle cx="162" cy="151" r="4.0" fill="var(--amber)" /><circle cx="196" cy="136" r="3.6" fill="var(--amber)" /><circle cx="230" cy="121" r="3.2" fill="var(--amber)" /><circle cx="264" cy="106" r="2.9" fill="var(--amber)" /><circle cx="298" cy="91" r="2.6" fill="var(--amber)" /><circle cx="332" cy="76" r="2.2" fill="var(--amber)" /><text x="30" y="80" font-family="var(--font-mono)" font-size="28" fill="var(--red)">¿PISTA?</text></g>
+          </g>
+          <text x="14" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LO QUE VES</text>
+          <line x1="0" y1="206" x2="640" y2="206" stroke="var(--ink-dim)" stroke-width="2" />
+          <text x="14" y="244" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">DE PERFIL</text>
+          <line x1="0" y1="398" x2="640" y2="398" stroke="var(--earth)" stroke-width="6" />
+          <rect x="480" y="392" width="140" height="10" fill="var(--ink)" />
+          <line id="l-pn" x1="40" y1="250" x2="500" y2="396" stroke="var(--green)" stroke-width="4" stroke-dasharray="14 8" /><line id="l-pb" x1="40" y1="300" x2="420" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" /><line id="l-pa" x1="40" y1="218" x2="600" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" />
+          <circle id="l-dot" cx="0" cy="0" r="9" fill="var(--magenta)" />
+          <text id="l-lab" x="626" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)"></text>
+        </svg></div>
+        <div id="l-fuente">FAA-H-8083-15B · pág. 3-9</div>
+      </div>
+      <div id="l-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">CARRETERA O TREN</span>Una fila de luces <b>parece la pista</b>.</div>
+      <div id="l-n2" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">PISTA MUY ILUMINADA</span>Sin luces alrededor <b>parece más cerca</b>: vuelas <b>alto</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "luces-0.1", "car": "carretera-0.1", "tre": "tren-0.1", "par": "parecer-0.1", "ilu": "iluminada@2-0.1", "cer": "cercana-0.1", "alt": "alto-0.1"};
+    const T = {"ini": 0.299, "car": 2.543, "tre": 4.04, "par": 5.407, "ilu": 9.045, "cer": 12.012, "alt": 13.302, "dur": 14.69, "fin": 14.36};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#l-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#l-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#l-cam-pag3-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#l-pg-pag3-9", { opacity: 1 }, 0);
+    tl.to("#l-cam-pag3-9", { ...{"x": -763.8, "y": -730.03, "rotation": 0, "scale": 0.4096}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#l-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#l-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#l-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.car);
+    tl.to("#l-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#l-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tre);
+    tl.to("#l-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#l-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.par);
+    tl.to("#l-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#l-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.car);
+    tl.to("#l-n1", { opacity: 0, duration: 0.2 }, T.ilu-0.25);
+    tl.fromTo("#l-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ilu);
+    tl.fromTo("#l-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.par+0.4);
+    tl.to("#l-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#l-pb", "#l-pa", "#l-dot"], { opacity: 0 }, 0);
+    tl.from("#l-road", { opacity: 0, duration: 0.6 }, T.par+0.6);
+    tl.to("#l-road", { opacity: 0, duration: 0.4 }, T.ilu);
+    tl.to("#l-rw", { scaleX: 1.5, scaleY: 1.5, svgOrigin: "320 200", duration: 0.8, ease: "power2.inOut" }, T.ilu);
+    tl.to("#l-pb", { opacity: 0, duration: 0.2 }, T.cer);
+    tl.to(["#l-pa", "#l-dot"], { opacity: 1, duration: 0.3 }, T.cer);
+    tl.fromTo("#l-dot", { x: 40, y: 218 }, { x: 600, y: 396, duration: 2.0, ease: "none", immediateRender: false }, T.cer);
+    tl.set("#l-lab", { textContent: "SENDA ALTA" }, T.cer);
+    tl.to("#l-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["luces"] = tl;
+  </script>
+</template>

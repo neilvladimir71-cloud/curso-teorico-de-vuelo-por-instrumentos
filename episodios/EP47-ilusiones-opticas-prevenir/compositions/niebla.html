@@ -1,0 +1,82 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #n-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="niebla" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-chip" class="k-chip">PÁG. 3-9 · FOG</div>
+      <div id="n-tit" class="k-tit">Niebla</div>
+      <div id="n-visor">
+      <div id="n-pg-pag3-9" class="cz-pg"><div id="n-cam-pag3-9" class="cz-cam"><img src="assets/cartas/pag3-9.png" width="3564" height="4644" alt="Carta FAA pag3-9" /><div id="n-mk1" class="cz-mk" style="left: 1916.4px; top: 1690.3px; width: 383.3px; height: 88.0px; border: 9.77px solid var(--amber); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--amber);"></div><div id="n-mk2" class="cz-mk" style="left: 2631.8px; top: 1690.3px; width: 557.0px; height: 88.0px; border: 9.77px solid var(--amber); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--amber);"></div><div id="n-mk3" class="cz-mk" style="left: 2847.7px; top: 1765.3px; width: 509.9px; height: 88.0px; border: 9.77px solid var(--red); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--red);"></div></div></div>
+        <div id="n-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <defs><clipPath id="n-clip"><rect x="0" y="0" width="640" height="204" /></clipPath></defs>
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <g clip-path="url(#n-clip)">
+            <g id="n-mundo"><rect x="0" y="-60" width="640" height="150" fill="var(--sky-top)" />
+              <rect x="0" y="90" width="640" height="180" fill="var(--earth)" />
+              <g id="n-rw"><path d="M220 200 L420 200 L340 92 L300 92 Z" fill="#3b4652" stroke="var(--ink)" stroke-width="3" /><path d="M320 196 L320 100" stroke="var(--ink)" stroke-width="3" stroke-dasharray="12 10" /></g></g>
+            <rect id="n-fog" x="0" y="0" width="640" height="204" fill="var(--ink-dim)" opacity="0.0" />
+          </g>
+          <text x="14" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LO QUE VES</text>
+          <line x1="0" y1="206" x2="640" y2="206" stroke="var(--ink-dim)" stroke-width="2" />
+          <text x="14" y="244" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">DE PERFIL</text>
+          <line x1="0" y1="398" x2="640" y2="398" stroke="var(--earth)" stroke-width="6" />
+          <rect x="480" y="392" width="140" height="10" fill="var(--ink)" />
+          <line id="n-pn" x1="40" y1="250" x2="500" y2="396" stroke="var(--green)" stroke-width="4" stroke-dasharray="14 8" /><line id="n-pb" x1="40" y1="300" x2="420" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" /><line id="n-pa" x1="40" y1="218" x2="600" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" />
+          <path id="n-st" d="M40 250 L260 320 L330 396" fill="none" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="335" stroke-dashoffset="335" />
+          <circle id="n-dot" cx="0" cy="0" r="9" fill="var(--magenta)" />
+          <text id="n-lab" x="626" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)"></text>
+        </svg></div>
+        <div id="n-fuente">FAA-H-8083-15B · pág. 3-9</div>
+      </div>
+      <div id="n-n1" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">SIENTES: NARIZ ARRIBA</span>Si no lo reconoces, <b>empinas la aproximación</b> de golpe.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "niebla-0.1", "nar": "nariz-0.1", "emp": "empinas-0.1"};
+    const T = {"ini": 0.735, "nar": 1.818, "emp": 4.424, "dur": 7.35, "fin": 7.02};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#n-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#n-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#n-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#n-cam-pag3-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#n-pg-pag3-9", { opacity: 1 }, 0);
+    tl.to("#n-cam-pag3-9", { ...{"x": -763.8, "y": -513.76, "rotation": 0, "scale": 0.4096}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#n-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#n-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.nar);
+    tl.to("#n-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.emp);
+    tl.to("#n-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.nar);
+    tl.fromTo("#n-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.nar+0.6);
+    tl.to("#n-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#n-pb", "#n-pa", "#n-dot"], { opacity: 0 }, 0);
+    tl.to("#n-fog", { opacity: 0.6, duration: 1.0 }, T.ini);
+    tl.to("#n-mundo", { y: 30, duration: 0.8, ease: "power2.inOut" }, T.nar+0.8);
+    tl.set("#n-lab", { textContent: "EMPINAS" }, T.emp);
+    tl.to("#n-dot", { opacity: 1, duration: 0.3 }, T.emp);
+    tl.fromTo("#n-dot", { x: 40, y: 250 }, { x: 260, y: 320, duration: 1.0, ease: "none", immediateRender: false }, T.emp);
+    tl.to("#n-dot", { x: 330, y: 396, duration: 0.6, ease: "power2.in" }, T.emp+1.0);
+    tl.to("#n-st", { strokeDashoffset: 0, duration: 1.6, ease: "none" }, T.emp);
+    tl.to("#n-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["niebla"] = tl;
+  </script>
+</template>

@@ -1,0 +1,44 @@
+# Guion EP47 · Cap. 3 · Ilusiones ópticas II + Cómo prevenir errores de aterrizaje (cierra el Cap. 3)
+# FAA-H-8083-15B, Cap. 3, Water Refraction, Haze, Fog, Ground Lighting Illusions y How To Prevent Landing Errors
+#   Due to Optical Illusions, págs. 3-9 y 3-10 (texto original con zoom).
+# ACTUALIZACIÓN: A/FD (Airport/Facility Directory) -> Chart Supplement (FAA AIS).
+# Términos: refracción del agua, bruma (haze), niebla, punto de descenso visual (VDP), VASI, PAPI, senda de planeo electrónica.
+# Gráficos: pantalla dividida (regla 4B) con la vista de cabina (lluvia en el parabrisas, bruma, aire muy claro,
+#   niebla, carretera iluminada vs. pista) y la vista lateral con senda normal (verde) y por la ilusión (magenta);
+#   lista animada de los 7 puntos con VASI/PAPI dibujado.
+# Avión y helicóptero (regla 4C): el manual no distingue; no se menciona.
+# Guion FONÉTICO para edge-tts; en pantalla y subtítulos van las formas reales.
+
+## gancho
+¿Puede una gota de lluvia hacerte aterrizar antes de la pista? Episodio cuarenta y siete: más ilusiones ópticas y cómo prevenir errores en el aterrizaje.
+
+## lluvia
+La lluvia en el parabrisas hace que el horizonte parezca más bajo, así que crees que estás más alto y vuelas una aproximación baja.
+
+## bruma
+La bruma te hace creer que estás más lejos y más alto de la pista, y tiendes a quedar bajo. Al revés, el aire muy claro de un aeropuerto alto te hace sentir más cerca, y te aproximas alto, con riesgo de pasarte o tener que ir al aire. Además, el agua en el parabrisas difumina la luz y empeora tu percepción de la profundidad.
+
+## niebla
+Al entrar en la niebla sientes que la nariz sube, y si no reconoces la ilusión empinas la aproximación de golpe.
+
+## luces
+Y las luces del suelo también engañan: una carretera iluminada o un tren en movimiento pueden parecer las luces de la pista. Y una pista muy iluminada, sin luces alrededor, parece más cercana, y vuelas alto.
+
+## prevenir
+Para prevenir estos errores el manual da siete medidas. Primera: espera estas ilusiones en aeropuertos que no conoces, sobre todo de noche o con mal tiempo, y consulta el diagrama del aeropuerto y el Chart Supplement para conocer la pendiente, el terreno y las luces. Segunda: mira el altímetro a menudo en todas las aproximaciones, de día y de noche. Tercera: si puedes, inspecciona desde el aire el aeropuerto antes de aterrizar.
+
+## vasi
+Cuarta: usa el vasi, el papi o una senda de planeo electrónica siempre que estén disponibles. Quinta: usa el punto de descenso visual, el uve de pe, que aparece en muchas cartas de aproximación de no precisión.
+
+## distraccion
+Sexta: recuerda que el riesgo de accidente aumenta cuando una emergencia u otra tarea te distrae de lo habitual. Y séptima: mantén al máximo tu destreza en los aterrizajes.
+
+## repaso
+Con esto cerramos el capítulo tres: tus sentidos pueden engañarte, tus instrumentos no.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: empezamos el capítulo cuatro, los factores aerodinámicos.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.

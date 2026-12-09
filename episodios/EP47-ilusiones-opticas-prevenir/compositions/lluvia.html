@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #w-wrap { position: absolute; inset: 0; }
+    #w-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #w-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="lluvia" data-width="1080" data-height="1920">
+    <div id="w-wrap">
+      <div id="w-chip" class="k-chip">PÁG. 3-9 · WATER REFRACTION</div>
+      <div id="w-tit" class="k-tit">Lluvia</div>
+      <div id="w-visor">
+      <div id="w-pg-pag3-9" class="cz-pg"><div id="w-cam-pag3-9" class="cz-cam"><img src="assets/cartas/pag3-9.png" width="3564" height="4644" alt="Carta FAA pag3-9" /><div id="w-mk1" class="cz-mk" style="left: 1916.4px; top: 331.3px; width: 589.7px; height: 88.0px; border: 9.77px solid var(--amber); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--amber);"></div><div id="w-mk2" class="cz-mk" style="left: 2523.2px; top: 406.3px; width: 819.3px; height: 88.0px; border: 9.77px solid var(--cyan); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--cyan);"></div></div></div>
+        <div id="w-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420">
+          <defs><clipPath id="w-clip"><rect x="0" y="0" width="640" height="204" /></clipPath></defs>
+          <rect x="0" y="0" width="640" height="420" fill="#0b1a2a" />
+          <g clip-path="url(#w-clip)">
+            <g id="w-mundo"><rect x="0" y="-60" width="640" height="150" fill="var(--sky-top)" />
+              <rect x="0" y="90" width="640" height="180" fill="var(--earth)" />
+              <g id="w-rw"><path d="M220 200 L420 200 L340 92 L300 92 Z" fill="#3b4652" stroke="var(--ink)" stroke-width="3" /><path d="M320 196 L320 100" stroke="var(--ink)" stroke-width="3" stroke-dasharray="12 10" /></g></g>
+            <g id="w-rain"><ellipse cx="70" cy="60" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="70" y1="73" x2="67" y2="94" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="150" cy="150" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="150" y1="163" x2="147" y2="184" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="210" cy="40" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="210" y1="53" x2="207" y2="74" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="290" cy="120" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="290" y1="133" x2="287" y2="154" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="380" cy="70" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="380" y1="83" x2="377" y2="104" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="450" cy="170" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="450" y1="183" x2="447" y2="204" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="520" cy="50" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="520" y1="63" x2="517" y2="84" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="590" cy="130" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="590" y1="143" x2="587" y2="164" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="120" cy="110" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="120" y1="123" x2="117" y2="144" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /><ellipse cx="480" cy="110" rx="9" ry="13" fill="var(--cyan)" opacity="0.55" /><line x1="480" y1="123" x2="477" y2="144" stroke="var(--cyan)" stroke-width="3" opacity="0.4" /></g>
+          </g>
+          <text x="14" y="34" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LO QUE VES</text>
+          <line x1="0" y1="206" x2="640" y2="206" stroke="var(--ink-dim)" stroke-width="2" />
+          <text x="14" y="244" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">DE PERFIL</text>
+          <line x1="0" y1="398" x2="640" y2="398" stroke="var(--earth)" stroke-width="6" />
+          <rect x="480" y="392" width="140" height="10" fill="var(--ink)" />
+          <line id="w-pn" x1="40" y1="250" x2="500" y2="396" stroke="var(--green)" stroke-width="4" stroke-dasharray="14 8" /><line id="w-pb" x1="40" y1="300" x2="420" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" /><line id="w-pa" x1="40" y1="218" x2="600" y2="396" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="6 6" />
+          <circle id="w-dot" cx="0" cy="0" r="9" fill="var(--magenta)" />
+          <text id="w-lab" x="626" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)"></text>
+        </svg></div>
+        <div id="w-fuente">FAA-H-8083-15B · pág. 3-9</div>
+      </div>
+      <div id="w-n1" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">HORIZONTE MÁS BAJO</span>Crees que estás <b>alto</b>: vuelas <b>bajo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "lluvia-0.1", "hor": "horizonte-0.1", "cre": "crees-0.1", "baj": "baja-0.3"};
+    const T = {"ini": 0.078, "hor": 1.833, "cre": 4.168, "baj": 6.741, "dur": 8.33, "fin": 8.0};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#w-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#w-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#w-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#w-cam-pag3-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#w-pg-pag3-9", { opacity: 1 }, 0);
+    tl.to("#w-cam-pag3-9", { ...{"x": -763.8, "y": 42.88, "rotation": 0, "scale": 0.4096}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#w-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#w-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#w-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.hor);
+    tl.to("#w-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#w-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.hor);
+    tl.fromTo("#w-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.hor+0.4);
+    tl.to("#w-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#w-pb", "#w-pa", "#w-dot"], { opacity: 0 }, 0);
+    tl.to("#w-mundo", { y: 28, duration: 0.8, ease: "power2.inOut" }, T.hor+0.6);
+    tl.to("#w-pa", { opacity: 0, duration: 0.2 }, T.baj);
+    tl.to(["#w-pb", "#w-dot"], { opacity: 1, duration: 0.3 }, T.baj);
+    tl.fromTo("#w-dot", { x: 40, y: 300 }, { x: 420, y: 396, duration: 2.0, ease: "none", immediateRender: false }, T.baj);
+    tl.set("#w-lab", { textContent: "SENDA BAJA" }, T.baj);
+    tl.to("#w-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["lluvia"] = tl;
+  </script>
+</template>
