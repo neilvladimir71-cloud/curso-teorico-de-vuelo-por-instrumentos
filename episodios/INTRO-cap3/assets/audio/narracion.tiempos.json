@@ -1,0 +1,657 @@
+{
+ "duracion": 41.712,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0.102,
+   "fin": 5.068,
+   "texto": "¿Y si el mayor peligro dentro de una nube no fuera la tormenta, sino tu propio cerebro?"
+  },
+  {
+   "id": "inclinado",
+   "inicio": 5.96,
+   "fin": 9.417,
+   "texto": "Puedes volar perfectamente nivelado y jurar que vas inclinado."
+  },
+  {
+   "id": "espiral",
+   "inicio": 10.307,
+   "fin": 14.332,
+   "texto": "Puedes caer en una espiral mortal sin sentir siquiera que estás girando."
+  },
+  {
+   "id": "luz",
+   "inicio": 15.222,
+   "fin": 18.692,
+   "texto": "Una sola luz fuerte puede borrar en segundos tu visión nocturna."
+  },
+  {
+   "id": "pista",
+   "inicio": 19.582,
+   "fin": 24.806,
+   "texto": "Y una simple pista puede engañarte, y hacerte creer que vienes más alto de lo que estás."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 25.697,
+   "fin": 40.815,
+   "texto": "Esto es el capítulo tres: los factores humanos. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a reconocer cuándo tus sentidos te engañan, y vuela con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Y",
+   "inicio": 0.102,
+   "fin": 0.231,
+   "escena": "portada"
+  },
+  {
+   "texto": "si",
+   "inicio": 0.243,
+   "fin": 0.411,
+   "escena": "portada"
+  },
+  {
+   "texto": "el",
+   "inicio": 0.424,
+   "fin": 0.514,
+   "escena": "portada"
+  },
+  {
+   "texto": "mayor",
+   "inicio": 0.527,
+   "fin": 0.863,
+   "escena": "portada"
+  },
+  {
+   "texto": "peligro",
+   "inicio": 0.876,
+   "fin": 1.301,
+   "escena": "portada"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 1.314,
+   "fin": 1.65,
+   "escena": "portada"
+  },
+  {
+   "texto": "de",
+   "inicio": 1.663,
+   "fin": 1.766,
+   "escena": "portada"
+  },
+  {
+   "texto": "una",
+   "inicio": 1.779,
+   "fin": 1.998,
+   "escena": "portada"
+  },
+  {
+   "texto": "nube",
+   "inicio": 2.011,
+   "fin": 2.307,
+   "escena": "portada"
+  },
+  {
+   "texto": "no",
+   "inicio": 2.32,
+   "fin": 2.501,
+   "escena": "portada"
+  },
+  {
+   "texto": "fuera",
+   "inicio": 2.514,
+   "fin": 2.772,
+   "escena": "portada"
+  },
+  {
+   "texto": "la",
+   "inicio": 2.785,
+   "fin": 2.901,
+   "escena": "portada"
+  },
+  {
+   "texto": "tormenta",
+   "inicio": 2.914,
+   "fin": 3.507,
+   "escena": "portada"
+  },
+  {
+   "texto": "sino",
+   "inicio": 3.765,
+   "fin": 4.023,
+   "escena": "portada"
+  },
+  {
+   "texto": "tu",
+   "inicio": 4.036,
+   "fin": 4.165,
+   "escena": "portada"
+  },
+  {
+   "texto": "propio",
+   "inicio": 4.178,
+   "fin": 4.526,
+   "escena": "portada"
+  },
+  {
+   "texto": "cerebro",
+   "inicio": 4.539,
+   "fin": 5.068,
+   "escena": "portada"
+  },
+  {
+   "texto": "Puedes",
+   "inicio": 5.96,
+   "fin": 6.269,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "volar",
+   "inicio": 6.282,
+   "fin": 6.592,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "perfectamente",
+   "inicio": 6.605,
+   "fin": 7.405,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "nivelado",
+   "inicio": 7.417,
+   "fin": 7.921,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "y",
+   "inicio": 7.933,
+   "fin": 7.972,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "jurar",
+   "inicio": 7.985,
+   "fin": 8.359,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "que",
+   "inicio": 8.372,
+   "fin": 8.501,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "vas",
+   "inicio": 8.514,
+   "fin": 8.746,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "inclinado",
+   "inicio": 8.759,
+   "fin": 9.417,
+   "escena": "inclinado"
+  },
+  {
+   "texto": "Puedes",
+   "inicio": 10.307,
+   "fin": 10.63,
+   "escena": "espiral"
+  },
+  {
+   "texto": "caer",
+   "inicio": 10.642,
+   "fin": 10.965,
+   "escena": "espiral"
+  },
+  {
+   "texto": "en",
+   "inicio": 10.978,
+   "fin": 11.081,
+   "escena": "espiral"
+  },
+  {
+   "texto": "una",
+   "inicio": 11.094,
+   "fin": 11.223,
+   "escena": "espiral"
+  },
+  {
+   "texto": "espiral",
+   "inicio": 11.236,
+   "fin": 11.649,
+   "escena": "espiral"
+  },
+  {
+   "texto": "mortal",
+   "inicio": 11.662,
+   "fin": 12.087,
+   "escena": "espiral"
+  },
+  {
+   "texto": "sin",
+   "inicio": 12.1,
+   "fin": 12.306,
+   "escena": "espiral"
+  },
+  {
+   "texto": "sentir",
+   "inicio": 12.319,
+   "fin": 12.758,
+   "escena": "espiral"
+  },
+  {
+   "texto": "siquiera",
+   "inicio": 12.771,
+   "fin": 13.235,
+   "escena": "espiral"
+  },
+  {
+   "texto": "que",
+   "inicio": 13.248,
+   "fin": 13.39,
+   "escena": "espiral"
+  },
+  {
+   "texto": "estás",
+   "inicio": 13.403,
+   "fin": 13.764,
+   "escena": "espiral"
+  },
+  {
+   "texto": "girando",
+   "inicio": 13.777,
+   "fin": 14.332,
+   "escena": "espiral"
+  },
+  {
+   "texto": "Una",
+   "inicio": 15.222,
+   "fin": 15.441,
+   "escena": "luz"
+  },
+  {
+   "texto": "sola",
+   "inicio": 15.454,
+   "fin": 15.738,
+   "escena": "luz"
+  },
+  {
+   "texto": "luz",
+   "inicio": 15.751,
+   "fin": 15.97,
+   "escena": "luz"
+  },
+  {
+   "texto": "fuerte",
+   "inicio": 15.983,
+   "fin": 16.37,
+   "escena": "luz"
+  },
+  {
+   "texto": "puede",
+   "inicio": 16.383,
+   "fin": 16.641,
+   "escena": "luz"
+  },
+  {
+   "texto": "borrar",
+   "inicio": 16.654,
+   "fin": 16.989,
+   "escena": "luz"
+  },
+  {
+   "texto": "en",
+   "inicio": 17.002,
+   "fin": 17.092,
+   "escena": "luz"
+  },
+  {
+   "texto": "segundos",
+   "inicio": 17.105,
+   "fin": 17.608,
+   "escena": "luz"
+  },
+  {
+   "texto": "tu",
+   "inicio": 17.621,
+   "fin": 17.724,
+   "escena": "luz"
+  },
+  {
+   "texto": "visión",
+   "inicio": 17.737,
+   "fin": 18.073,
+   "escena": "luz"
+  },
+  {
+   "texto": "nocturna",
+   "inicio": 18.086,
+   "fin": 18.692,
+   "escena": "luz"
+  },
+  {
+   "texto": "Y",
+   "inicio": 19.582,
+   "fin": 19.724,
+   "escena": "pista"
+  },
+  {
+   "texto": "una",
+   "inicio": 19.737,
+   "fin": 19.93,
+   "escena": "pista"
+  },
+  {
+   "texto": "simple",
+   "inicio": 19.943,
+   "fin": 20.343,
+   "escena": "pista"
+  },
+  {
+   "texto": "pista",
+   "inicio": 20.356,
+   "fin": 20.717,
+   "escena": "pista"
+  },
+  {
+   "texto": "puede",
+   "inicio": 20.73,
+   "fin": 20.975,
+   "escena": "pista"
+  },
+  {
+   "texto": "engañarte",
+   "inicio": 20.988,
+   "fin": 21.607,
+   "escena": "pista"
+  },
+  {
+   "texto": "y",
+   "inicio": 21.917,
+   "fin": 22.007,
+   "escena": "pista"
+  },
+  {
+   "texto": "hacerte",
+   "inicio": 22.02,
+   "fin": 22.459,
+   "escena": "pista"
+  },
+  {
+   "texto": "creer",
+   "inicio": 22.472,
+   "fin": 22.82,
+   "escena": "pista"
+  },
+  {
+   "texto": "que",
+   "inicio": 22.833,
+   "fin": 22.962,
+   "escena": "pista"
+  },
+  {
+   "texto": "vienes",
+   "inicio": 22.975,
+   "fin": 23.362,
+   "escena": "pista"
+  },
+  {
+   "texto": "más",
+   "inicio": 23.375,
+   "fin": 23.633,
+   "escena": "pista"
+  },
+  {
+   "texto": "alto",
+   "inicio": 23.645,
+   "fin": 23.929,
+   "escena": "pista"
+  },
+  {
+   "texto": "de",
+   "inicio": 23.942,
+   "fin": 24.045,
+   "escena": "pista"
+  },
+  {
+   "texto": "lo",
+   "inicio": 24.058,
+   "fin": 24.161,
+   "escena": "pista"
+  },
+  {
+   "texto": "que",
+   "inicio": 24.174,
+   "fin": 24.278,
+   "escena": "pista"
+  },
+  {
+   "texto": "estás",
+   "inicio": 24.291,
+   "fin": 24.806,
+   "escena": "pista"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 25.697,
+   "fin": 26.019,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 26.032,
+   "fin": 26.174,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 26.187,
+   "fin": 26.29,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 26.303,
+   "fin": 26.832,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "tres",
+   "inicio": 26.845,
+   "fin": 27.257,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 27.528,
+   "fin": 27.67,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "factores",
+   "inicio": 27.683,
+   "fin": 28.212,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "humanos",
+   "inicio": 28.225,
+   "fin": 28.805,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 29.696,
+   "fin": 30.302,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 30.315,
+   "fin": 30.379,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 30.392,
+   "fin": 30.766,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 30.779,
+   "fin": 31.334,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 31.347,
+   "fin": 31.592,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales",
+   "inicio": 31.605,
+   "fin": 32.198,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 32.456,
+   "fin": 32.521,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 32.534,
+   "fin": 32.688,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 32.701,
+   "fin": 32.804,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 32.817,
+   "fin": 33.166,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 33.179,
+   "fin": 33.501,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido",
+   "inicio": 33.514,
+   "fin": 34.107,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 34.378,
+   "fin": 34.636,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 34.649,
+   "fin": 34.985,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 34.997,
+   "fin": 35.075,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte",
+   "inicio": 35.088,
+   "fin": 35.72,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Aprende",
+   "inicio": 36.61,
+   "fin": 37.048,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 37.061,
+   "fin": 37.087,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "reconocer",
+   "inicio": 37.1,
+   "fin": 37.681,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "cuándo",
+   "inicio": 37.694,
+   "fin": 37.964,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "tus",
+   "inicio": 37.977,
+   "fin": 38.132,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sentidos",
+   "inicio": 38.145,
+   "fin": 38.661,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 38.674,
+   "fin": 38.751,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "engañan",
+   "inicio": 38.764,
+   "fin": 39.293,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 39.564,
+   "fin": 39.616,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 39.629,
+   "fin": 39.925,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 39.938,
+   "fin": 40.093,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 40.106,
+   "fin": 40.815,
+   "escena": "invitacion"
+  }
+ ]
+}

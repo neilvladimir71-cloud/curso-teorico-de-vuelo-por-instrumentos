@@ -7,7 +7,7 @@ from pathlib import Path
 from instrumentos import M
 
 BASE = Path("episodios/EP50-tipos-resistencia")   # plantilla de index.html
-COL = {k: f"var(--{k})" for k in ("cyan", "magenta", "green", "amber", "red", "violet", "coral")}
+COL = {k: f"var(--{k})" for k in ("cyan", "magenta", "green", "amber", "red", "violet", "coral", "class-e", "class-d")}
 CX, CY = 505, 860
 
 

@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #h-ang { position: absolute; left: 140px; top: 1055px; padding: 4px 18px; background: var(--magenta); font-family: var(--font-mono); font-weight: 700; font-size: 38px; color: var(--ground); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="pista" data-width="1080" data-height="1920">
+    <div id="h-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="h-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="h-c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0aa5a0" /><stop offset="1" stop-color="#ffd98a" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#h-c)" /><path d="M0 800 Q200 720 420 790 T1080 760 V1000 H0 Z" fill="#157a52" /><rect y="800" width="1080" height="1120" fill="#3fae4a" /><path d="M90 830 l-34 70 h68 Z" fill="#0f5a33" /><path d="M190 900 l-34 70 h68 Z" fill="#0f5a33" /><path d="M60 1020 l-34 70 h68 Z" fill="#0f5a33" /><path d="M960 840 l-34 70 h68 Z" fill="#0f5a33" /><path d="M1010 940 l-34 70 h68 Z" fill="#0f5a33" /><path d="M880 900 l-34 70 h68 Z" fill="#0f5a33" /><path d="M70 1500 l-34 70 h68 Z" fill="#0f5a33" /><path d="M1020 1400 l-34 70 h68 Z" fill="#0f5a33" /><g id="h-pi"><path d="M470 800 L610 800 L980 1920 L100 1920 Z" fill="#20242c" stroke="#fff" stroke-width="10" /><path d="M540 830 V1900" stroke="#fff" stroke-width="16" stroke-dasharray="70 55" /><path d="M450 1780 L458 1640 L428 1640 L410 1780 Z" fill="#fff" /><path d="M630 1780 L622 1640 L652 1640 L670 1780 Z" fill="#fff" /><path d="M360 1780 L368 1640 L338 1640 L320 1780 Z" fill="#fff" /><path d="M720 1780 L712 1640 L742 1640 L760 1780 Z" fill="#fff" /><path d="M270 1780 L278 1640 L248 1640 L230 1780 Z" fill="#fff" /><path d="M810 1780 L802 1640 L832 1640 L850 1780 Z" fill="#fff" /></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="h-b0" class="beat"><div class="et" style="background: var(--coral)">AL ATERRIZAR</div><div class="tit">Una pista</div></div>
+    <div id="h-b1" class="beat"><div class="et" style="background: var(--magenta)">ILUSIÓN ÓPTICA</div><div class="tit">Te puede<br />engañar</div></div>
+    <div id="h-b2" class="beat"><div class="et" style="background: var(--red)">CREES QUE VIENES ALTO…</div><div class="tit">¡Y vas<br />bajo!</div></div>
+    <div id="h-ang">PISTA MÁS ANGOSTA</div>
+  </div>
+  <script>
+    const ANCLAS = {"eng": "engañarte-0.2", "cre": "creer-0.1", "alt": "alto-0.2", "est": "estás-0.2"};
+    const T = {"eng": 1.208, "cre": 2.792, "alt": 3.865, "est": 4.511, "dur": 6.11, "fin": 5.78};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#h-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#h-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.eng-0.22);
+    tl.fromTo("#h-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.eng);
+    tl.to("#h-b1", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.alt-0.22);
+    tl.fromTo("#h-b2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.alt);
+    tl.fromTo("#h-pi", { scaleX: 1, svgOrigin: "540 800" }, { scaleX: 0.42, svgOrigin: "540 800", duration: 0.9, ease: "power2.inOut" }, T.eng);
+    tl.to("#h-ang", { opacity: 1, duration: 0.3 }, T.eng+0.5);
+    window.__timelines["pista"] = tl;
+  </script>
+</template>
