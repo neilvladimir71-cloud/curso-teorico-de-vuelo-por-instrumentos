@@ -1,5 +1,5 @@
 {
- "duracion": 53.304,
+ "duracion": 60.48,
  "voz": "es-US-AlonsoNeural",
  "velocidad": "+2%",
  "escenas": [
@@ -36,8 +36,8 @@
   {
    "id": "invitacion",
    "inicio": 38.674,
-   "fin": 52.425,
-   "texto": "Ocho capítulos del manual oficial de la efe a a, explicados en español. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Despega con nosotros!"
+   "fin": 59.585,
+   "texto": "Ocho capítulos del manual oficial de la efe a a, explicados en español y diseñados para entusiastas de la aviación, aficionados a los simuladores, estudiantes, pilotos y escuelas de vuelo. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Despega con nosotros!"
   }
  ],
  "palabras": [
@@ -638,175 +638,277 @@
   {
    "texto": "manual",
    "inicio": 39.693,
-   "fin": 40.015,
+   "fin": 40.028,
    "escena": "invitacion"
   },
   {
    "texto": "oficial",
-   "inicio": 40.028,
-   "fin": 40.506,
+   "inicio": 40.041,
+   "fin": 40.519,
    "escena": "invitacion"
   },
   {
    "texto": "de",
-   "inicio": 40.519,
-   "fin": 40.622,
+   "inicio": 40.531,
+   "fin": 40.635,
    "escena": "invitacion"
   },
   {
    "texto": "la",
-   "inicio": 40.635,
-   "fin": 40.828,
+   "inicio": 40.648,
+   "fin": 40.841,
    "escena": "invitacion"
   },
   {
    "texto": "efe",
-   "inicio": 40.841,
-   "fin": 41.138,
+   "inicio": 40.854,
+   "fin": 41.151,
    "escena": "invitacion"
   },
   {
    "texto": "a",
-   "inicio": 41.151,
+   "inicio": 41.164,
    "fin": 41.331,
    "escena": "invitacion"
   },
   {
    "texto": "a",
    "inicio": 41.344,
-   "fin": 41.512,
+   "fin": 41.499,
    "escena": "invitacion"
   },
   {
    "texto": "explicados",
    "inicio": 41.744,
-   "fin": 42.505,
+   "fin": 42.466,
    "escena": "invitacion"
   },
   {
    "texto": "en",
-   "inicio": 42.518,
-   "fin": 42.595,
+   "inicio": 42.479,
+   "fin": 42.57,
    "escena": "invitacion"
   },
   {
    "texto": "español",
-   "inicio": 42.608,
-   "fin": 43.189,
+   "inicio": 42.583,
+   "fin": 43.073,
    "escena": "invitacion"
   },
   {
-   "texto": "Síguenos",
-   "inicio": 44.079,
-   "fin": 44.685,
+   "texto": "y",
+   "inicio": 43.086,
+   "fin": 43.124,
    "escena": "invitacion"
   },
   {
-   "texto": "en",
-   "inicio": 44.698,
+   "texto": "diseñados",
+   "inicio": 43.137,
+   "fin": 43.795,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "para",
+   "inicio": 43.808,
+   "fin": 43.989,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "entusiastas",
+   "inicio": 44.002,
+   "fin": 44.672,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 44.685,
    "fin": 44.763,
    "escena": "invitacion"
   },
   {
-   "texto": "nuestras",
+   "texto": "la",
    "inicio": 44.776,
-   "fin": 45.15,
+   "fin": 44.879,
    "escena": "invitacion"
   },
   {
-   "texto": "distintas",
-   "inicio": 45.163,
-   "fin": 45.717,
+   "texto": "aviación",
+   "inicio": 44.892,
+   "fin": 45.42,
    "escena": "invitacion"
   },
   {
-   "texto": "redes",
-   "inicio": 45.73,
-   "fin": 45.975,
+   "texto": "aficionados",
+   "inicio": 45.704,
+   "fin": 46.44,
    "escena": "invitacion"
   },
   {
-   "texto": "sociales",
-   "inicio": 45.988,
-   "fin": 46.581,
+   "texto": "a",
+   "inicio": 46.453,
+   "fin": 46.504,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 46.517,
+   "fin": 46.633,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "simuladores",
+   "inicio": 46.646,
+   "fin": 47.368,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "estudiantes",
+   "inicio": 47.626,
+   "fin": 48.465,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "pilotos",
+   "inicio": 48.71,
+   "fin": 49.291,
    "escena": "invitacion"
   },
   {
    "texto": "y",
-   "inicio": 46.84,
-   "fin": 46.904,
-   "escena": "invitacion"
-  },
-  {
-   "texto": "si",
-   "inicio": 46.917,
-   "fin": 47.072,
-   "escena": "invitacion"
-  },
-  {
-   "texto": "te",
-   "inicio": 47.085,
-   "fin": 47.188,
-   "escena": "invitacion"
-  },
-  {
-   "texto": "gusta",
-   "inicio": 47.201,
-   "fin": 47.549,
-   "escena": "invitacion"
-  },
-  {
-   "texto": "nuestro",
-   "inicio": 47.562,
-   "fin": 47.884,
-   "escena": "invitacion"
-  },
-  {
-   "texto": "contenido",
-   "inicio": 47.897,
-   "fin": 48.491,
-   "escena": "invitacion"
-  },
-  {
-   "texto": "dale",
-   "inicio": 48.762,
-   "fin": 49.02,
-   "escena": "invitacion"
-  },
-  {
-   "texto": "laik",
-   "inicio": 49.032,
+   "inicio": 49.303,
    "fin": 49.368,
    "escena": "invitacion"
   },
   {
-   "texto": "y",
+   "texto": "escuelas",
    "inicio": 49.381,
-   "fin": 49.458,
+   "fin": 49.871,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 49.884,
+   "fin": 49.948,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 49.961,
+   "fin": 50.348,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 51.238,
+   "fin": 51.845,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 51.858,
+   "fin": 51.922,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 51.935,
+   "fin": 52.309,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 52.322,
+   "fin": 52.877,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 52.89,
+   "fin": 53.135,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales",
+   "inicio": 53.148,
+   "fin": 53.741,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 53.999,
+   "fin": 54.063,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 54.076,
+   "fin": 54.231,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 54.244,
+   "fin": 54.347,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 54.36,
+   "fin": 54.708,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 54.721,
+   "fin": 55.044,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido",
+   "inicio": 55.057,
+   "fin": 55.65,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 55.921,
+   "fin": 56.179,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 56.192,
+   "fin": 56.527,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 56.54,
+   "fin": 56.618,
    "escena": "invitacion"
   },
   {
    "texto": "comparte",
-   "inicio": 49.471,
-   "fin": 50.103,
+   "inicio": 56.631,
+   "fin": 57.263,
    "escena": "invitacion"
   },
   {
    "texto": "Despega",
-   "inicio": 50.993,
-   "fin": 51.535,
+   "inicio": 58.153,
+   "fin": 58.695,
    "escena": "invitacion"
   },
   {
    "texto": "con",
-   "inicio": 51.548,
-   "fin": 51.703,
+   "inicio": 58.707,
+   "fin": 58.862,
    "escena": "invitacion"
   },
   {
    "texto": "nosotros",
-   "inicio": 51.716,
-   "fin": 52.425,
+   "inicio": 58.875,
+   "fin": 59.585,
    "escena": "invitacion"
   }
  ]
