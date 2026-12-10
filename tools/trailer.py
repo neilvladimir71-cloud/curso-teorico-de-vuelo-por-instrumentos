@@ -93,14 +93,14 @@ def portada(num, titulo, color, fondo, anclas, js=()):
         js=list(js))
 
 
-def invitacion(EP, beats, anclas, anclas_cita):
+def invitacion(EP, beats, anclas, anclas_cita, dur_v2=11.6):
     """Cierre: beats propios + síguenos en redes + dale like y comparte + cita FAA. El guion debe decir
     'Síguenos en nuestras distintas redes sociales … dale laik y comparte'."""
     d = json.loads((EP / "assets/audio/narracion.tiempos.json").read_text(encoding="utf-8"))
     total = round(d["duracion"] + 1.5, 2)
     ini = next(e["inicio"] for e in d["escenas"] if e["id"] == "invitacion")
     tsig = next(w["inicio"] for w in d["palabras"] if w["escena"] == "invitacion" and w["texto"].lower().startswith("síguenos")) - ini - 0.15
-    v2 = f'<video id="z-v2" class="clip v" src="assets/clips/cabina-lenta.mp4" muted playsinline data-start="{tsig:.2f}" data-duration="{min(11.6, total - ini - tsig):.2f}" data-track-index="1"></video>'
+    v2 = f'<video id="z-v2" class="clip v" src="assets/clips/cabina-lenta.mp4" muted playsinline data-start="{tsig:.2f}" data-duration="{min(dur_v2, total - ini - tsig):.2f}" data-track-index="1"></video>'
     return escena("invitacion", "z", {"ofi": anclas_cita, **anclas, "sig": "síguenos-0.15", "red": "distintas-0.1", "like": "dale-0.15", "com": "comparte-0.15"},
         [(video("z-v", "nube.mp4", 8.93), None), (v2, "T.sig")],
         beats + [

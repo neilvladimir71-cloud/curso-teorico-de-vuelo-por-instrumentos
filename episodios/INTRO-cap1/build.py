@@ -88,6 +88,6 @@ E.append(escena("minimos", "w", {"alt": "altitud-0.2", "ves": "todavía-0.2", "i
         'tl.to("#w-m", { x: 900, y: 760, duration: 1.7, ease: "power1.in" }, T.irte+0.1);']))
 
 E.append(invitacion(EP, [("0.1", "cyan", "CAPÍTULO 1", "Empieza<br />aquí"), ("T.sis", "cyan", "CAPÍTULO 1", f'<span style="font-size: 78px; line-height: 1.1; display: block">{TIT}</span>')],
-                    {"sis": "sistema-0.3"}, "sistema+0.2"))
+                    {"sis": "sistema-0.3"}, "sistema+0.2", dur_v2=12.8))
 montar(EP, E)
 print("INTRO-cap1:", [i for i, _ in E])
