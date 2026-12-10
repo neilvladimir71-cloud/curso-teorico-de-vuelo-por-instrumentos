@@ -1,0 +1,741 @@
+{
+ "duracion": 47.904,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0.102,
+   "fin": 4.307,
+   "texto": "¿Quién te cuida cuando vuelas dentro de una nube y no ves absolutamente nada?"
+  },
+  {
+   "id": "autorizacion",
+   "inicio": 5.212,
+   "fin": 12.526,
+   "texto": "Alguien que te dicta una autorización a toda velocidad. ¿Sabrías copiarla completa, sin perder un solo dato?"
+  },
+  {
+   "id": "terreno",
+   "inicio": 13.416,
+   "fin": 19.492,
+   "texto": "Un sistema que calcula dónde estarás en dos minutos y le avisa al controlador si vas directo contra un cerro."
+  },
+  {
+   "id": "tormenta",
+   "inicio": 20.382,
+   "fin": 25.232,
+   "texto": "Una voz que te ayuda a rodear la tormenta que tienes enfrente, si sabes cómo pedirlo."
+  },
+  {
+   "id": "paralelas",
+   "inicio": 26.122,
+   "fin": 31.76,
+   "texto": "Y dos aviones que aterrizan al mismo tiempo, en pistas paralelas, sin verse entre ellos."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 32.65,
+   "fin": 47.02,
+   "texto": "Esto es el capítulo dos: el sistema de control de tránsito aéreo. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Nunca vueles solo, vuela con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Quién",
+   "inicio": 0.102,
+   "fin": 0.321,
+   "escena": "portada"
+  },
+  {
+   "texto": "te",
+   "inicio": 0.334,
+   "fin": 0.437,
+   "escena": "portada"
+  },
+  {
+   "texto": "cuida",
+   "inicio": 0.45,
+   "fin": 0.772,
+   "escena": "portada"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 0.785,
+   "fin": 1.095,
+   "escena": "portada"
+  },
+  {
+   "texto": "vuelas",
+   "inicio": 1.108,
+   "fin": 1.43,
+   "escena": "portada"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 1.443,
+   "fin": 1.727,
+   "escena": "portada"
+  },
+  {
+   "texto": "de",
+   "inicio": 1.74,
+   "fin": 1.843,
+   "escena": "portada"
+  },
+  {
+   "texto": "una",
+   "inicio": 1.856,
+   "fin": 2.062,
+   "escena": "portada"
+  },
+  {
+   "texto": "nube",
+   "inicio": 2.075,
+   "fin": 2.424,
+   "escena": "portada"
+  },
+  {
+   "texto": "y",
+   "inicio": 2.437,
+   "fin": 2.553,
+   "escena": "portada"
+  },
+  {
+   "texto": "no",
+   "inicio": 2.566,
+   "fin": 2.746,
+   "escena": "portada"
+  },
+  {
+   "texto": "ves",
+   "inicio": 2.759,
+   "fin": 3.004,
+   "escena": "portada"
+  },
+  {
+   "texto": "absolutamente",
+   "inicio": 3.017,
+   "fin": 3.894,
+   "escena": "portada"
+  },
+  {
+   "texto": "nada",
+   "inicio": 3.907,
+   "fin": 4.307,
+   "escena": "portada"
+  },
+  {
+   "texto": "Alguien",
+   "inicio": 5.212,
+   "fin": 5.573,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "que",
+   "inicio": 5.586,
+   "fin": 5.715,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 5.728,
+   "fin": 5.831,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "dicta",
+   "inicio": 5.844,
+   "fin": 6.179,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "una",
+   "inicio": 6.192,
+   "fin": 6.373,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "autorización",
+   "inicio": 6.385,
+   "fin": 7.121,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 7.134,
+   "fin": 7.198,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "toda",
+   "inicio": 7.211,
+   "fin": 7.521,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 7.534,
+   "fin": 8.269,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "Sabrías",
+   "inicio": 9.159,
+   "fin": 9.726,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "copiarla",
+   "inicio": 9.739,
+   "fin": 10.242,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "completa",
+   "inicio": 10.255,
+   "fin": 10.849,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "sin",
+   "inicio": 11.107,
+   "fin": 11.313,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "perder",
+   "inicio": 11.326,
+   "fin": 11.713,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "un",
+   "inicio": 11.726,
+   "fin": 11.829,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "solo",
+   "inicio": 11.842,
+   "fin": 12.126,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "dato",
+   "inicio": 12.139,
+   "fin": 12.526,
+   "escena": "autorizacion"
+  },
+  {
+   "texto": "Un",
+   "inicio": 13.416,
+   "fin": 13.571,
+   "escena": "terreno"
+  },
+  {
+   "texto": "sistema",
+   "inicio": 13.584,
+   "fin": 14.061,
+   "escena": "terreno"
+  },
+  {
+   "texto": "que",
+   "inicio": 14.074,
+   "fin": 14.216,
+   "escena": "terreno"
+  },
+  {
+   "texto": "calcula",
+   "inicio": 14.229,
+   "fin": 14.654,
+   "escena": "terreno"
+  },
+  {
+   "texto": "dónde",
+   "inicio": 14.667,
+   "fin": 14.938,
+   "escena": "terreno"
+  },
+  {
+   "texto": "estarás",
+   "inicio": 14.951,
+   "fin": 15.428,
+   "escena": "terreno"
+  },
+  {
+   "texto": "en",
+   "inicio": 15.441,
+   "fin": 15.583,
+   "escena": "terreno"
+  },
+  {
+   "texto": "dos",
+   "inicio": 15.596,
+   "fin": 15.802,
+   "escena": "terreno"
+  },
+  {
+   "texto": "minutos",
+   "inicio": 15.815,
+   "fin": 16.357,
+   "escena": "terreno"
+  },
+  {
+   "texto": "y",
+   "inicio": 16.37,
+   "fin": 16.447,
+   "escena": "terreno"
+  },
+  {
+   "texto": "le",
+   "inicio": 16.46,
+   "fin": 16.551,
+   "escena": "terreno"
+  },
+  {
+   "texto": "avisa",
+   "inicio": 16.563,
+   "fin": 16.912,
+   "escena": "terreno"
+  },
+  {
+   "texto": "al",
+   "inicio": 16.925,
+   "fin": 17.028,
+   "escena": "terreno"
+  },
+  {
+   "texto": "controlador",
+   "inicio": 17.041,
+   "fin": 17.686,
+   "escena": "terreno"
+  },
+  {
+   "texto": "si",
+   "inicio": 17.699,
+   "fin": 17.853,
+   "escena": "terreno"
+  },
+  {
+   "texto": "vas",
+   "inicio": 17.866,
+   "fin": 18.099,
+   "escena": "terreno"
+  },
+  {
+   "texto": "directo",
+   "inicio": 18.111,
+   "fin": 18.537,
+   "escena": "terreno"
+  },
+  {
+   "texto": "contra",
+   "inicio": 18.55,
+   "fin": 18.885,
+   "escena": "terreno"
+  },
+  {
+   "texto": "un",
+   "inicio": 18.898,
+   "fin": 19.04,
+   "escena": "terreno"
+  },
+  {
+   "texto": "cerro",
+   "inicio": 19.053,
+   "fin": 19.492,
+   "escena": "terreno"
+  },
+  {
+   "texto": "Una",
+   "inicio": 20.382,
+   "fin": 20.575,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "voz",
+   "inicio": 20.588,
+   "fin": 20.82,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "que",
+   "inicio": 20.833,
+   "fin": 20.962,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "te",
+   "inicio": 20.975,
+   "fin": 21.066,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "ayuda",
+   "inicio": 21.078,
+   "fin": 21.427,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "a",
+   "inicio": 21.44,
+   "fin": 21.465,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "rodear",
+   "inicio": 21.478,
+   "fin": 21.865,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "la",
+   "inicio": 21.878,
+   "fin": 21.968,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "tormenta",
+   "inicio": 21.981,
+   "fin": 22.497,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "que",
+   "inicio": 22.51,
+   "fin": 22.652,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "tienes",
+   "inicio": 22.665,
+   "fin": 23.026,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "enfrente",
+   "inicio": 23.039,
+   "fin": 23.594,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "si",
+   "inicio": 23.852,
+   "fin": 23.994,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "sabes",
+   "inicio": 24.007,
+   "fin": 24.407,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 24.419,
+   "fin": 24.677,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "pedirlo",
+   "inicio": 24.69,
+   "fin": 25.232,
+   "escena": "tormenta"
+  },
+  {
+   "texto": "Y",
+   "inicio": 26.122,
+   "fin": 26.264,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "dos",
+   "inicio": 26.277,
+   "fin": 26.509,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "aviones",
+   "inicio": 26.522,
+   "fin": 26.961,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "que",
+   "inicio": 26.974,
+   "fin": 27.077,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "aterrizan",
+   "inicio": 27.09,
+   "fin": 27.657,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "al",
+   "inicio": 27.67,
+   "fin": 27.799,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "mismo",
+   "inicio": 27.812,
+   "fin": 28.16,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "tiempo",
+   "inicio": 28.173,
+   "fin": 28.625,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "en",
+   "inicio": 28.857,
+   "fin": 29.038,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "pistas",
+   "inicio": 29.051,
+   "fin": 29.476,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "paralelas",
+   "inicio": 29.489,
+   "fin": 30.095,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "sin",
+   "inicio": 30.328,
+   "fin": 30.599,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "verse",
+   "inicio": 30.611,
+   "fin": 30.96,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "entre",
+   "inicio": 30.973,
+   "fin": 31.282,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "ellos",
+   "inicio": 31.295,
+   "fin": 31.76,
+   "escena": "paralelas"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 32.65,
+   "fin": 32.998,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 33.011,
+   "fin": 33.153,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 33.166,
+   "fin": 33.269,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 33.282,
+   "fin": 33.824,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dos",
+   "inicio": 33.836,
+   "fin": 34.172,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 34.456,
+   "fin": 34.598,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sistema",
+   "inicio": 34.61,
+   "fin": 35.049,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 35.062,
+   "fin": 35.165,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "control",
+   "inicio": 35.178,
+   "fin": 35.63,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 35.642,
+   "fin": 35.746,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "tránsito",
+   "inicio": 35.758,
+   "fin": 36.3,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 36.313,
+   "fin": 36.79,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 37.681,
+   "fin": 38.287,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 38.3,
+   "fin": 38.364,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 38.377,
+   "fin": 38.751,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 38.764,
+   "fin": 39.319,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 39.332,
+   "fin": 39.577,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales",
+   "inicio": 39.59,
+   "fin": 40.183,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 40.441,
+   "fin": 40.506,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 40.519,
+   "fin": 40.673,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 40.686,
+   "fin": 40.789,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 40.802,
+   "fin": 41.151,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 41.164,
+   "fin": 41.486,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido",
+   "inicio": 41.499,
+   "fin": 42.092,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 42.363,
+   "fin": 42.621,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 42.634,
+   "fin": 42.97,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 42.982,
+   "fin": 43.06,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte",
+   "inicio": 43.073,
+   "fin": 43.705,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Nunca",
+   "inicio": 44.595,
+   "fin": 44.943,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vueles",
+   "inicio": 44.956,
+   "fin": 45.24,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "solo",
+   "inicio": 45.253,
+   "fin": 45.588,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 45.872,
+   "fin": 46.143,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 46.156,
+   "fin": 46.311,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 46.324,
+   "fin": 47.02,
+   "escena": "invitacion"
+  }
+ ]
+}

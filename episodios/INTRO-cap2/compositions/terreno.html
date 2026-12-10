@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #t-min { position: absolute; left: 420px; top: 720px; padding: 2px 18px; background: var(--ground); font-family: var(--font-mono); font-weight: 700; font-size: 40px; color: var(--ink); }
+  </style>
+  <div id="root" data-composition-id="terreno" data-width="1080" data-height="1920">
+    <div id="t-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="t-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="t-c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5f45" /><stop offset="1" stop-color="#ffd08a" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#t-c)" /><path d="M-20 1120 L120 1030 L260 1090 L420 1010 L560 1080 L760 840 L900 660 L1010 790 L1100 720 L1100 1920 L-20 1920 Z" fill="#5b2333" /><path id="t-cer" d="M560 1080 L760 840 L900 660 L1010 790 L1100 720 L1100 1920 L480 1920 Z" fill="#ff4d4d" opacity="0" /><path d="M-20 1180 Q300 1090 620 1170 T1100 1120 L1100 1920 L-20 1920 Z" fill="#3a1526" /><path d="M-20 1400 Q300 1300 620 1390 T1100 1330 L1100 1920 L-20 1920 Z" fill="#240b18" /><line id="t-pro" x1="260" y1="800" x2="742" y2="862" stroke="#ffffff" stroke-width="9" stroke-dasharray="28 16" /><g id="t-av"><g id="t-avi"><g transform="translate(0 0) scale(0.75)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="var(--ink)" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="var(--ink)" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="var(--ink)" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="t-b0" class="beat"><div class="et" style="background: var(--cyan)">RADAR + COMPUTADOR</div><div class="tit">Mira 2 min<br />adelante</div></div>
+    <div id="t-b1" class="beat"><div class="et" style="background: var(--red)">¡ALERTA DE ALTITUD!</div><div class="tit">Directo<br />al cerro</div></div>
+    <div id="t-min">2 MIN</div>
+  </div>
+  <script>
+    const ANCLAS = {"cal": "calcula-0.2", "dos": "dos-0.2", "avi": "avisa-0.2", "dir": "directo-0.2"};
+    const T = {"cal": 0.609, "dos": 1.976, "avi": 2.943, "dir": 4.491, "dur": 6.97, "fin": 6.64};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#t-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#t-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.avi-0.22);
+    tl.fromTo("#t-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.avi);
+    tl.set("#t-avi", { rotation: 7, svgOrigin: "0 0" }, 0);
+    tl.fromTo("#t-av", { x: -60, y: 760 }, { x: 250, y: 799, duration: 2.0, ease: "none" }, 0);
+    tl.to("#t-av", { x: 400, y: 818, duration: 4.4, ease: "none" }, 2.0);
+    tl.from("#t-pro", { scaleX: 0, svgOrigin: "260 800", duration: 0.7, ease: "power2.out" }, T.cal+0.5);
+    tl.from("#t-min", { opacity: 0, scale: 0.4, duration: 0.35, ease: "back.out(1.8)" }, T.dos);
+    tl.to("#t-pro", { attr: { stroke: "#ff4d4d" }, duration: 0.2 }, T.avi);
+    tl.to("#t-cer", { opacity: 0.75, duration: 0.28, yoyo: true, repeat: 7 }, T.avi+0.1);
+    window.__timelines["terreno"] = tl;
+  </script>
+</template>
