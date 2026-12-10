@@ -1,0 +1,813 @@
+{
+ "duracion": 53.304,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0.102,
+   "fin": 5.894,
+   "texto": "¿Te imaginas volar sin referencias visuales exteriores y aun así saber exactamente dónde estás?"
+  },
+  {
+   "id": "promesa",
+   "inicio": 6.798,
+   "fin": 14.628,
+   "texto": "Eso es volar por instrumentos. Y aquí lo vas a entender paso a paso, desde cero, en videos de pocos minutos."
+  },
+  {
+   "id": "espacio",
+   "inicio": 15.519,
+   "fin": 22.497,
+   "texto": "Primero aprenderás a moverte por el espacio aéreo, a leer sus cartas y a entenderte con el control de tránsito aéreo."
+  },
+  {
+   "id": "cuerpo",
+   "inicio": 23.387,
+   "fin": 30.457,
+   "texto": "Después descubrirás cómo tu propio cuerpo puede engañarte dentro de una nube, y qué fuerzas mantienen tu aeronave en el aire."
+  },
+  {
+   "id": "cabina",
+   "inicio": 31.347,
+   "fin": 37.784,
+   "texto": "Y por último entrarás a la cabina: los instrumentos, la actitud y las maniobras, en avión y en helicóptero."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 38.674,
+   "fin": 52.425,
+   "texto": "Ocho capítulos del manual oficial de la efe a a, explicados en español. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Despega con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Te",
+   "inicio": 0.102,
+   "fin": 0.218,
+   "escena": "portada"
+  },
+  {
+   "texto": "imaginas",
+   "inicio": 0.231,
+   "fin": 0.811,
+   "escena": "portada"
+  },
+  {
+   "texto": "volar",
+   "inicio": 0.824,
+   "fin": 1.147,
+   "escena": "portada"
+  },
+  {
+   "texto": "sin",
+   "inicio": 1.159,
+   "fin": 1.366,
+   "escena": "portada"
+  },
+  {
+   "texto": "referencias",
+   "inicio": 1.379,
+   "fin": 2.011,
+   "escena": "portada"
+  },
+  {
+   "texto": "visuales",
+   "inicio": 2.024,
+   "fin": 2.514,
+   "escena": "portada"
+  },
+  {
+   "texto": "exteriores",
+   "inicio": 2.527,
+   "fin": 3.275,
+   "escena": "portada"
+  },
+  {
+   "texto": "y",
+   "inicio": 3.288,
+   "fin": 3.417,
+   "escena": "portada"
+  },
+  {
+   "texto": "aun",
+   "inicio": 3.43,
+   "fin": 3.649,
+   "escena": "portada"
+  },
+  {
+   "texto": "así",
+   "inicio": 3.662,
+   "fin": 3.92,
+   "escena": "portada"
+  },
+  {
+   "texto": "saber",
+   "inicio": 3.933,
+   "fin": 4.268,
+   "escena": "portada"
+  },
+  {
+   "texto": "exactamente",
+   "inicio": 4.281,
+   "fin": 5.068,
+   "escena": "portada"
+  },
+  {
+   "texto": "dónde",
+   "inicio": 5.081,
+   "fin": 5.352,
+   "escena": "portada"
+  },
+  {
+   "texto": "estás",
+   "inicio": 5.365,
+   "fin": 5.894,
+   "escena": "portada"
+  },
+  {
+   "texto": "Eso",
+   "inicio": 6.798,
+   "fin": 7.095,
+   "escena": "promesa"
+  },
+  {
+   "texto": "es",
+   "inicio": 7.108,
+   "fin": 7.25,
+   "escena": "promesa"
+  },
+  {
+   "texto": "volar",
+   "inicio": 7.263,
+   "fin": 7.585,
+   "escena": "promesa"
+  },
+  {
+   "texto": "por",
+   "inicio": 7.598,
+   "fin": 7.753,
+   "escena": "promesa"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 7.766,
+   "fin": 8.617,
+   "escena": "promesa"
+  },
+  {
+   "texto": "Y",
+   "inicio": 9.507,
+   "fin": 9.675,
+   "escena": "promesa"
+  },
+  {
+   "texto": "aquí",
+   "inicio": 9.688,
+   "fin": 9.946,
+   "escena": "promesa"
+  },
+  {
+   "texto": "lo",
+   "inicio": 9.959,
+   "fin": 10.075,
+   "escena": "promesa"
+  },
+  {
+   "texto": "vas",
+   "inicio": 10.088,
+   "fin": 10.333,
+   "escena": "promesa"
+  },
+  {
+   "texto": "a",
+   "inicio": 10.346,
+   "fin": 10.384,
+   "escena": "promesa"
+  },
+  {
+   "texto": "entender",
+   "inicio": 10.397,
+   "fin": 10.888,
+   "escena": "promesa"
+  },
+  {
+   "texto": "paso",
+   "inicio": 10.9,
+   "fin": 11.21,
+   "escena": "promesa"
+  },
+  {
+   "texto": "a",
+   "inicio": 11.223,
+   "fin": 11.262,
+   "escena": "promesa"
+  },
+  {
+   "texto": "paso",
+   "inicio": 11.274,
+   "fin": 11.662,
+   "escena": "promesa"
+  },
+  {
+   "texto": "desde",
+   "inicio": 11.958,
+   "fin": 12.216,
+   "escena": "promesa"
+  },
+  {
+   "texto": "cero",
+   "inicio": 12.229,
+   "fin": 12.629,
+   "escena": "promesa"
+  },
+  {
+   "texto": "en",
+   "inicio": 12.861,
+   "fin": 13.029,
+   "escena": "promesa"
+  },
+  {
+   "texto": "videos",
+   "inicio": 13.042,
+   "fin": 13.467,
+   "escena": "promesa"
+  },
+  {
+   "texto": "de",
+   "inicio": 13.48,
+   "fin": 13.571,
+   "escena": "promesa"
+  },
+  {
+   "texto": "pocos",
+   "inicio": 13.584,
+   "fin": 13.983,
+   "escena": "promesa"
+  },
+  {
+   "texto": "minutos",
+   "inicio": 13.996,
+   "fin": 14.628,
+   "escena": "promesa"
+  },
+  {
+   "texto": "Primero",
+   "inicio": 15.519,
+   "fin": 15.893,
+   "escena": "espacio"
+  },
+  {
+   "texto": "aprenderás",
+   "inicio": 15.906,
+   "fin": 16.499,
+   "escena": "espacio"
+  },
+  {
+   "texto": "a",
+   "inicio": 16.512,
+   "fin": 16.551,
+   "escena": "espacio"
+  },
+  {
+   "texto": "moverte",
+   "inicio": 16.563,
+   "fin": 17.054,
+   "escena": "espacio"
+  },
+  {
+   "texto": "por",
+   "inicio": 17.067,
+   "fin": 17.247,
+   "escena": "espacio"
+  },
+  {
+   "texto": "el",
+   "inicio": 17.26,
+   "fin": 17.35,
+   "escena": "espacio"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 17.363,
+   "fin": 17.815,
+   "escena": "espacio"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 17.828,
+   "fin": 18.253,
+   "escena": "espacio"
+  },
+  {
+   "texto": "a",
+   "inicio": 18.524,
+   "fin": 18.64,
+   "escena": "espacio"
+  },
+  {
+   "texto": "leer",
+   "inicio": 18.653,
+   "fin": 18.963,
+   "escena": "espacio"
+  },
+  {
+   "texto": "sus",
+   "inicio": 18.976,
+   "fin": 19.195,
+   "escena": "espacio"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 19.208,
+   "fin": 19.724,
+   "escena": "espacio"
+  },
+  {
+   "texto": "y",
+   "inicio": 19.737,
+   "fin": 19.853,
+   "escena": "espacio"
+  },
+  {
+   "texto": "a",
+   "inicio": 19.866,
+   "fin": 19.905,
+   "escena": "espacio"
+  },
+  {
+   "texto": "entenderte",
+   "inicio": 19.917,
+   "fin": 20.55,
+   "escena": "espacio"
+  },
+  {
+   "texto": "con",
+   "inicio": 20.562,
+   "fin": 20.73,
+   "escena": "espacio"
+  },
+  {
+   "texto": "el",
+   "inicio": 20.743,
+   "fin": 20.846,
+   "escena": "espacio"
+  },
+  {
+   "texto": "control",
+   "inicio": 20.859,
+   "fin": 21.311,
+   "escena": "espacio"
+  },
+  {
+   "texto": "de",
+   "inicio": 21.324,
+   "fin": 21.427,
+   "escena": "espacio"
+  },
+  {
+   "texto": "tránsito",
+   "inicio": 21.44,
+   "fin": 21.994,
+   "escena": "espacio"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 22.007,
+   "fin": 22.497,
+   "escena": "espacio"
+  },
+  {
+   "texto": "Después",
+   "inicio": 23.387,
+   "fin": 23.813,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "descubrirás",
+   "inicio": 23.826,
+   "fin": 24.484,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 24.497,
+   "fin": 24.742,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "tu",
+   "inicio": 24.755,
+   "fin": 24.884,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "propio",
+   "inicio": 24.897,
+   "fin": 25.258,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 25.271,
+   "fin": 25.671,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "puede",
+   "inicio": 25.684,
+   "fin": 25.929,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "engañarte",
+   "inicio": 25.942,
+   "fin": 26.496,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 26.509,
+   "fin": 26.87,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "de",
+   "inicio": 26.883,
+   "fin": 26.987,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "una",
+   "inicio": 27.0,
+   "fin": 27.206,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "nube",
+   "inicio": 27.219,
+   "fin": 27.58,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "y",
+   "inicio": 27.864,
+   "fin": 27.967,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "qué",
+   "inicio": 27.98,
+   "fin": 28.122,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "fuerzas",
+   "inicio": 28.135,
+   "fin": 28.599,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "mantienen",
+   "inicio": 28.612,
+   "fin": 29.154,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "tu",
+   "inicio": 29.167,
+   "fin": 29.283,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "aeronave",
+   "inicio": 29.296,
+   "fin": 29.825,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "en",
+   "inicio": 29.837,
+   "fin": 29.941,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "el",
+   "inicio": 29.954,
+   "fin": 30.095,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "aire",
+   "inicio": 30.108,
+   "fin": 30.457,
+   "escena": "cuerpo"
+  },
+  {
+   "texto": "Y",
+   "inicio": 31.347,
+   "fin": 31.476,
+   "escena": "cabina"
+  },
+  {
+   "texto": "por",
+   "inicio": 31.489,
+   "fin": 31.682,
+   "escena": "cabina"
+  },
+  {
+   "texto": "último",
+   "inicio": 31.695,
+   "fin": 32.03,
+   "escena": "cabina"
+  },
+  {
+   "texto": "entrarás",
+   "inicio": 32.043,
+   "fin": 32.521,
+   "escena": "cabina"
+  },
+  {
+   "texto": "a",
+   "inicio": 32.534,
+   "fin": 32.585,
+   "escena": "cabina"
+  },
+  {
+   "texto": "la",
+   "inicio": 32.598,
+   "fin": 32.688,
+   "escena": "cabina"
+  },
+  {
+   "texto": "cabina",
+   "inicio": 32.701,
+   "fin": 33.153,
+   "escena": "cabina"
+  },
+  {
+   "texto": "los",
+   "inicio": 33.475,
+   "fin": 33.63,
+   "escena": "cabina"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 33.643,
+   "fin": 34.43,
+   "escena": "cabina"
+  },
+  {
+   "texto": "la",
+   "inicio": 34.675,
+   "fin": 34.778,
+   "escena": "cabina"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 34.791,
+   "fin": 35.281,
+   "escena": "cabina"
+  },
+  {
+   "texto": "y",
+   "inicio": 35.294,
+   "fin": 35.346,
+   "escena": "cabina"
+  },
+  {
+   "texto": "las",
+   "inicio": 35.359,
+   "fin": 35.539,
+   "escena": "cabina"
+  },
+  {
+   "texto": "maniobras",
+   "inicio": 35.552,
+   "fin": 36.12,
+   "escena": "cabina"
+  },
+  {
+   "texto": "en",
+   "inicio": 36.313,
+   "fin": 36.468,
+   "escena": "cabina"
+  },
+  {
+   "texto": "avión",
+   "inicio": 36.481,
+   "fin": 36.816,
+   "escena": "cabina"
+  },
+  {
+   "texto": "y",
+   "inicio": 36.829,
+   "fin": 36.945,
+   "escena": "cabina"
+  },
+  {
+   "texto": "en",
+   "inicio": 36.958,
+   "fin": 37.061,
+   "escena": "cabina"
+  },
+  {
+   "texto": "helicóptero",
+   "inicio": 37.074,
+   "fin": 37.784,
+   "escena": "cabina"
+  },
+  {
+   "texto": "Ocho",
+   "inicio": 38.674,
+   "fin": 38.958,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulos",
+   "inicio": 38.971,
+   "fin": 39.538,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "del",
+   "inicio": 39.551,
+   "fin": 39.68,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "manual",
+   "inicio": 39.693,
+   "fin": 40.015,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "oficial",
+   "inicio": 40.028,
+   "fin": 40.506,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 40.519,
+   "fin": 40.622,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "la",
+   "inicio": 40.635,
+   "fin": 40.828,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "efe",
+   "inicio": 40.841,
+   "fin": 41.138,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 41.151,
+   "fin": 41.331,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 41.344,
+   "fin": 41.512,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "explicados",
+   "inicio": 41.744,
+   "fin": 42.505,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 42.518,
+   "fin": 42.595,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "español",
+   "inicio": 42.608,
+   "fin": 43.189,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 44.079,
+   "fin": 44.685,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 44.698,
+   "fin": 44.763,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 44.776,
+   "fin": 45.15,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 45.163,
+   "fin": 45.717,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 45.73,
+   "fin": 45.975,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales",
+   "inicio": 45.988,
+   "fin": 46.581,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 46.84,
+   "fin": 46.904,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 46.917,
+   "fin": 47.072,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 47.085,
+   "fin": 47.188,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 47.201,
+   "fin": 47.549,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 47.562,
+   "fin": 47.884,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido",
+   "inicio": 47.897,
+   "fin": 48.491,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 48.762,
+   "fin": 49.02,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 49.032,
+   "fin": 49.368,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 49.381,
+   "fin": 49.458,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte",
+   "inicio": 49.471,
+   "fin": 50.103,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Despega",
+   "inicio": 50.993,
+   "fin": 51.535,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 51.548,
+   "fin": 51.703,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 51.716,
+   "fin": 52.425,
+   "escena": "invitacion"
+  }
+ ]
+}

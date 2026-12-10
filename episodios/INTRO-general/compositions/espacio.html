@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #e-os { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.9) 0, rgba(5,8,11,0.85) 620px, rgba(5,8,11,0) 800px); } #e-fte { position: absolute; left: 140px; top: 1050px; padding: 4px 14px; background: rgba(5,8,11,0.9); font-family: var(--font-mono); font-size: 28px; color: var(--ink); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="espacio" data-width="1080" data-height="1920">
+    <div id="e-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="e-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="e-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2f63" /><stop offset="1" stop-color="#5db4f0" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#e-cielo)" /><g id="e-a"><rect x="0" y="0" width="1080" height="640" fill="#8b5cf6" opacity="0.45" /><line x1="0" y1="640" x2="1080" y2="640" stroke="#8b5cf6" stroke-width="10" /></g><text id="e-at" x="190" y="720" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--ink)">CLASE A</text><g id="e-b" stroke="#ffffff" stroke-width="4"><rect x="110" y="750" width="400" height="90" fill="#3b82f6" /><rect x="170" y="840" width="280" height="90" fill="#1e6fd9" /><rect x="230" y="930" width="160" height="110" fill="#0b4fb0" /></g><text id="e-bt" x="310" y="1005" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="72" fill="var(--ink)">B</text><g id="e-c" stroke="#ffffff" stroke-width="4"><rect x="560" y="860" width="260" height="80" fill="#d946ef" /><rect x="620" y="940" width="140" height="100" fill="#a21caf" /></g><text id="e-ct" x="690" y="1015" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="72" fill="var(--ink)">C</text><path d="M0 1040 L1080 1040 L1080 1920 L0 1920 Z" fill="#2e8b45" /><path d="M0 1100 Q300 1040 560 1110 T1080 1080 L1080 1920 L0 1920 Z" fill="#8a5a2b" /></svg></div></div>
+    <div id="e-l1" class="capa" data-layout-ignore data-layout-allow-overflow><div id="e-l1-in" class="capa"><div class="capa" style="background: #fff"><img id="e-img" src="assets/img/carta.jpg" width="1500" height="2299" style="position: absolute; left: -210px; top: 0" /><div id="e-os"></div></div></div></div>
+    <div id="e-l2" class="capa" data-layout-ignore data-layout-allow-overflow><div id="e-l2-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="e-rad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03140c" /><stop offset="1" stop-color="#062a1a" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#e-rad)" /><circle cx="505" cy="860" r="130" fill="none" stroke="#3ddc84" stroke-width="4" opacity="0.55" /><circle cx="505" cy="860" r="270" fill="none" stroke="#3ddc84" stroke-width="4" opacity="0.55" /><circle cx="505" cy="860" r="410" fill="none" stroke="#3ddc84" stroke-width="4" opacity="0.55" /><circle cx="505" cy="860" r="560" fill="none" stroke="#3ddc84" stroke-width="4" opacity="0.55" /><circle cx="505" cy="860" r="720" fill="none" stroke="#3ddc84" stroke-width="4" opacity="0.55" /><line x1="505" y1="0" x2="505" y2="1920" stroke="#3ddc84" opacity="0.3" stroke-width="3" /><line x1="0" y1="860" x2="1080" y2="860" stroke="#3ddc84" opacity="0.3" stroke-width="3" /><g id="e-barrido"><path d="M505 860 L505 -240 A1100 1100 0 0 0 -45 -93 Z" fill="#3ddc84" opacity="0.35" /><line x1="505" y1="860" x2="505" y2="-240" stroke="#3ddc84" stroke-width="8" /></g><g><circle cx="330" cy="760" r="16" fill="#ffb020" /><line x1="330" y1="760" x2="366" y2="724" stroke="#ffb020" stroke-width="4" /><text  x="374" y="724" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="#ffb020">N123</text></g><g><circle cx="620" cy="720" r="16" fill="#22d3ee" /><line x1="620" y1="720" x2="656" y2="684" stroke="#22d3ee" stroke-width="4" /><text  x="664" y="684" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="#22d3ee">N456</text></g><g><circle cx="520" cy="980" r="16" fill="#ff3df0" /><line x1="520" y1="980" x2="556" y2="944" stroke="#ff3df0" stroke-width="4" /><text  x="564" y="944" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="#ff3df0">N789</text></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="e-b0" class="beat"><div class="et" style="background: var(--cyan)">CAPÍTULO 1</div><div class="tit">El espacio<br />aéreo</div></div>
+    <div id="e-b1" class="beat"><div class="et" style="background: var(--magenta)">CAPÍTULO 1</div><div class="tit">Lee sus<br />cartas</div></div>
+    <div id="e-b2" class="beat"><div class="et" style="background: var(--green)">CAPÍTULO 2</div><div class="tit">Habla con<br />el control</div></div>
+    <div id="e-fte">KORL · ILS or LOC RWY 7 · ejemplo</div>
+  </div>
+  <script>
+    const ANCLAS = {"cartas": "leer-0.1", "control": "control-0.25"};
+    const T = {"cartas": 3.033, "control": 5.089, "dur": 7.87, "fin": 7.54};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#e-l1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.cartas);
+    tl.fromTo("#e-l1-in", { scale: 1.25 }, { scale: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, T.cartas);
+    tl.fromTo("#e-l2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.control);
+    tl.fromTo("#e-l2-in", { scale: 1.25 }, { scale: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, T.control);
+    tl.fromTo("#e-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#e-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.cartas-0.22);
+    tl.fromTo("#e-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.cartas);
+    tl.to("#e-b1", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.control-0.22);
+    tl.fromTo("#e-b2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.control);
+    tl.from(["#e-b", "#e-bt"], { y: 500, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.6);
+    tl.from(["#e-c", "#e-ct"], { y: 500, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 1.0);
+    tl.from(["#e-a", "#e-at"], { y: -700, duration: 0.6, ease: "power3.out" }, 0.3);
+    tl.fromTo("#e-img", { y: 0 }, { y: -200, duration: 3, ease: "power1.inOut" }, T.cartas);
+    tl.to("#e-fte", { opacity: 1, duration: 0.2 }, T.cartas+0.1);
+    tl.to("#e-fte", { opacity: 0, duration: 0.2 }, T.control-0.2);
+    tl.fromTo("#e-barrido", { rotation: 0 }, { rotation: 540, svgOrigin: "505 860", duration: 5, ease: "none" }, T.control);
+    window.__timelines["espacio"] = tl;
+  </script>
+</template>

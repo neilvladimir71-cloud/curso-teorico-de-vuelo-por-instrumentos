@@ -1,0 +1,22 @@
+# Guion INTRODUCCIÓN CAPÍTULO 1 · El sistema nacional del espacio aéreo (tráiler, ≈ 40 s)
+# Sin portada de 10 s ni número de episodio. Fotograma 0: "CAPÍTULO 1" + título del capítulo.
+# Temas: EP03–EP04 (clases), EP05 (zonas prohibidas), EP09 y EP15 (cartas), EP20 (mínimos). Cita FAA en pantalla.
+# Guion FONÉTICO para edge-tts.
+
+## portada
+¿Sabías que el cielo está lleno de fronteras que nadie puede ver?
+
+## clases
+Hay capas apiladas unas sobre otras, y cada una tiene sus propias reglas para dejarte entrar.
+
+## prohibidas
+Hay zonas donde no se puede volar, y tu ruta podría pasar justo por ahí.
+
+## cartas
+Hay cartas llenas de símbolos que parecen un idioma secreto, hasta que aprendes a leerlas.
+
+## minimos
+Y hay una altitud exacta en la que, si todavía no ves la pista, tienes que irte al aire.
+
+## invitacion
+Esto es el capítulo uno: el sistema nacional del espacio aéreo. Síguenos, y aprende a leer el cielo.

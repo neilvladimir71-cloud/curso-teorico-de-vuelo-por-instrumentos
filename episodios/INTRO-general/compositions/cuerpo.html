@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #u-no { position: absolute; left: 140px; top: 1046px; padding: 2px 16px; background: var(--magenta); font-family: var(--font-mono); font-weight: 700; font-size: 36px; color: var(--ground); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="cuerpo" data-width="1080" data-height="1920">
+    <div id="u-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="u-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="u-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b0764" /><stop offset="1" stop-color="#0b1a2a" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#u-g)" /><defs><clipPath id="u-clip"><circle cx="505" cy="860" r="175" /></clipPath></defs><g clip-path="url(#u-clip)"><g id="u-hz"><rect x="155" y="510" width="700" height="350" fill="var(--sky)" /><rect x="155" y="860" width="700" height="350" fill="var(--earth)" /><line x1="155" y1="860" x2="855" y2="860" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="505" cy="860" r="175" fill="none" stroke="#3b4652" stroke-width="14" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 505 860)" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(10 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(20 505 860)" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(30 505 860)" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(60 505 860)" /><path d="M505 691 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M400 860 L485 860 L505 876 L525 860 L610 860" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="505" cy="860" r="5" fill="var(--amber)" /></svg></div></div>
+    <div id="u-l1" class="capa" data-layout-ignore data-layout-allow-overflow><div id="u-l1-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="u-c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2f63" /><stop offset="1" stop-color="#5db4f0" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#u-c)" /><g id="u-av"><g transform="translate(505 850) scale(2.2)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="var(--ink)" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="var(--ink)" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="var(--ink)" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g><g id="u-L"><line x1="525" y1="830" x2="525" y2="680" stroke="var(--green)" stroke-width="20" /><path d="M525 650 L495 696 L555 696 Z" fill="var(--green)" /></g><g id="u-W"><line x1="485" y1="880" x2="485" y2="1030" stroke="var(--red)" stroke-width="20" /><path d="M485 1060 L515 1014 L455 1014 Z" fill="var(--red)" /></g><g id="u-T"><line x1="780" y1="850" x2="900" y2="850" stroke="var(--cyan)" stroke-width="20" /><path d="M930 850 L884 880 L884 820 Z" fill="var(--cyan)" /></g><g id="u-D"><line x1="215" y1="850" x2="100" y2="850" stroke="var(--amber)" stroke-width="20" /><path d="M70 850 L116 820 L116 880 Z" fill="var(--amber)" /></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="u-b0" class="beat"><div class="et" style="background: var(--magenta)">CAPÍTULO 3</div><div class="tit">Tu cuerpo<br />te engaña</div></div>
+    <div id="u-b1" class="beat"><div class="et" style="background: var(--amber)">CAPÍTULO 4</div><div class="tit">Las cuatro<br />fuerzas</div></div>
+    <div id="u-no">TÚ SIENTES: NIVELADO</div>
+  </div>
+  <script>
+    const ANCLAS = {"eng": "engañarte-0.2", "fue": "fuerzas-0.5"};
+    const T = {"eng": 2.352, "fue": 4.245, "dur": 7.96, "fin": 7.63};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#u-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#u-l1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.fue);
+    tl.fromTo("#u-l1-in", { scale: 1.25 }, { scale: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, T.fue);
+    tl.fromTo("#u-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#u-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.fue-0.22);
+    tl.fromTo("#u-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.fue);
+    tl.to("#u-hz", { rotation: 35, svgOrigin: "505 860", duration: 2.4, ease: "power1.inOut" }, 0.4);
+    tl.to("#u-hz", { rotation: -20, svgOrigin: "505 860", duration: 1.4, ease: "power1.inOut" }, T.eng+0.6);
+    tl.to("#u-no", { opacity: 1, duration: 0.25 }, T.eng);
+    tl.to("#u-no", { opacity: 0, duration: 0.2 }, T.fue-0.2);
+    tl.from("#u-L", { opacity: 0, scale: 0.2, svgOrigin: "505 850", duration: 0.45, ease: "back.out(1.6)" }, T.fue+0.3);
+    tl.from("#u-W", { opacity: 0, scale: 0.2, svgOrigin: "505 850", duration: 0.45, ease: "back.out(1.6)" }, T.fue+0.6);
+    tl.from("#u-T", { opacity: 0, scale: 0.2, svgOrigin: "505 850", duration: 0.45, ease: "back.out(1.6)" }, T.fue+0.9);
+    tl.from("#u-D", { opacity: 0, scale: 0.2, svgOrigin: "505 850", duration: 0.45, ease: "back.out(1.6)" }, T.fue+1.2);
+    window.__timelines["cuerpo"] = tl;
+  </script>
+</template>

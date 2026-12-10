@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    
+  </style>
+  <div id="root" data-composition-id="promesa" data-width="1080" data-height="1920">
+    <div id="m-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="m-l0-in" class="capa"><video id="m-v" class="clip v" src="assets/clips/cabina.mp4" muted playsinline data-start="0" data-duration="8.72" data-track-index="0"></video></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="m-b0" class="beat"><div class="et" style="background: var(--cyan)">ESO ES</div><div class="tit">Volar por<br />instrumentos</div></div>
+    <div id="m-b1" class="beat"><div class="et" style="background: var(--green)">DESDE CERO</div><div class="tit">Paso<br />a paso</div></div>
+    <div id="m-b2" class="beat"><div class="et" style="background: var(--coral)">A TU RITMO</div><div class="tit">Pocos<br />minutos</div></div>
+
+  </div>
+  <script>
+    const ANCLAS = {"paso": "paso-0.15", "min": "videos-0.15"};
+    const T = {"paso": 3.95, "min": 6.092, "dur": 8.72, "fin": 8.39};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#m-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#m-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.15);
+    tl.to("#m-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.paso-0.22);
+    tl.fromTo("#m-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.paso);
+    tl.to("#m-b1", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.min-0.22);
+    tl.fromTo("#m-b2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.min);
+    window.__timelines["promesa"] = tl;
+  </script>
+</template>

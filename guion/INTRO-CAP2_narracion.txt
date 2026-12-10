@@ -1,0 +1,22 @@
+# Guion INTRODUCCIÓN CAPÍTULO 2 · El sistema de control de tránsito aéreo (tráiler, ≈ 40 s)
+# Sin portada de 10 s ni número de episodio. Fotograma 0: "CAPÍTULO 2" + título del capítulo (miniatura del perfil).
+# Temas: EP27 (CRAFT), EP29 (MSAW), EP33 (mal tiempo), EP34 (PRM). La cita FAA va en pantalla en el cierre.
+# Guion FONÉTICO para edge-tts.
+
+## portada
+¿Quién te cuida cuando vuelas dentro de una nube y no ves absolutamente nada?
+
+## autorizacion
+Alguien que te dicta una autorización a toda velocidad. ¿Sabrías copiarla completa, sin perder un solo dato?
+
+## terreno
+Un sistema que calcula dónde estarás en dos minutos y le avisa al controlador si vas directo contra un cerro.
+
+## tormenta
+Una voz que te ayuda a rodear la tormenta que tienes enfrente, si sabes cómo pedirlo.
+
+## paralelas
+Y dos aviones que aterrizan al mismo tiempo, en pistas paralelas, sin verse entre ellos.
+
+## invitacion
+Esto es el capítulo dos: el sistema de control de tránsito aéreo. Síguenos, y acompáñanos en este vuelo.

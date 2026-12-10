@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    
+  </style>
+  <div id="root" data-composition-id="cabina" data-width="1080" data-height="1920">
+    <div id="q-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="q-l0-in" class="capa"><video id="q-v" class="clip v" src="assets/clips/cabina.mp4" muted playsinline data-start="0" data-duration="7.32" data-track-index="0"></video></div></div>
+    <div id="q-l1" class="capa" data-layout-ignore data-layout-allow-overflow><div id="q-l1-in" class="capa"><div class="capa"><img id="q-img" src="assets/img/panel.jpg" width="2340" height="2345" style="position: absolute; left: -960px; top: -415px" /></div></div></div>
+    <div id="q-l2" class="capa" data-layout-ignore data-layout-allow-overflow><div id="q-l2-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="q-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2f63" /><stop offset="1" stop-color="#134e6f" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#q-g)" /><defs><clipPath id="q-clip"><circle cx="505" cy="860" r="175" /></clipPath></defs><g clip-path="url(#q-clip)"><g id="q-hz"><rect x="155" y="510" width="700" height="350" fill="var(--sky)" /><rect x="155" y="860" width="700" height="350" fill="var(--earth)" /><line x1="155" y1="860" x2="855" y2="860" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="505" cy="860" r="175" fill="none" stroke="#3b4652" stroke-width="14" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 505 860)" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(10 505 860)" /><line x1="505" y1="689" x2="505" y2="706" stroke="var(--ink)" stroke-width="4" transform="rotate(20 505 860)" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(30 505 860)" /><line x1="505" y1="689" x2="505" y2="720" stroke="var(--ink)" stroke-width="4" transform="rotate(60 505 860)" /><path d="M505 691 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M400 860 L485 860 L505 876 L525 860 L610 860" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="505" cy="860" r="5" fill="var(--amber)" /></svg></div></div>
+    <div id="q-l3" class="capa" data-layout-ignore data-layout-allow-overflow><div id="q-l3-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="q-c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e6fd9" /><stop offset="1" stop-color="#ffb48a" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#q-c)" /><g id="q-av"><g transform="translate(505 850) scale(1.45)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="var(--ink)" /><circle cx="0" cy="0" r="30" fill="var(--ink)" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="var(--ink)" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="var(--ink)" /></g></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="q-b0" class="beat"><div class="et" style="background: var(--green)">CAPÍTULO 5</div><div class="tit">Los<br />instrumentos</div></div>
+    <div id="q-b1" class="beat"><div class="et" style="background: var(--cyan)">CAPÍTULOS 6 Y 7</div><div class="tit">Actitud y<br />maniobras</div></div>
+    <div id="q-b2" class="beat"><div class="et" style="background: var(--amber)">CAPÍTULOS 6, 7 Y 8</div><div class="tit">Avión y<br />helicóptero</div></div>
+
+  </div>
+  <script>
+    const ANCLAS = {"ins": "cabina-0.15", "act": "actitud-0.25", "avi": "avión-0.3", "hel": "helicóptero-0.3"};
+    const T = {"ins": 1.201, "act": 3.191, "avi": 4.831, "hel": 5.424, "dur": 7.33, "fin": 7.0};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#q-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#q-l1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.02);
+    tl.fromTo("#q-l1-in", { scale: 1.25 }, { scale: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, 0.02);
+    tl.fromTo("#q-l2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.act);
+    tl.fromTo("#q-l2-in", { scale: 1.25 }, { scale: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, T.act);
+    tl.fromTo("#q-l3", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.avi);
+    tl.fromTo("#q-l3-in", { scale: 1.25 }, { scale: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, T.avi);
+    tl.fromTo("#q-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.ins);
+    tl.to("#q-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.act-0.22);
+    tl.fromTo("#q-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.act);
+    tl.to("#q-b1", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.avi-0.22);
+    tl.fromTo("#q-b2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.avi);
+    tl.fromTo("#q-img", { scale: 1 }, { scale: 1.12, duration: 4, ease: "none" }, 0);
+    tl.fromTo("#q-hz", { y: 0, rotation: 0 }, { y: 50, rotation: -22, svgOrigin: "505 860", duration: 1.4, ease: "power1.inOut" }, T.act);
+    tl.fromTo("#q-av", { rotation: 0 }, { rotation: -22, svgOrigin: "505 850", duration: 0.9, ease: "power1.inOut" }, T.avi);
+    tl.to(["#q-l1", "#q-l2", "#q-l3"], { opacity: 0, duration: 0.25 }, T.hel);
+    window.__timelines["cabina"] = tl;
+  </script>
+</template>

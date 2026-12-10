@@ -86,6 +86,12 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   - **Cierre**: emblema nítido (≥ 96 px) junto al texto `flyhnd / FlyWithMe · @flyhnd`
     (≥ 28 px), visible al menos 4 s, dentro de la zona segura.
 
+- **Videos de introducción (regla del usuario, 2026-12-10)**: una **introducción general** del curso y **una por
+  capítulo**, antes de sus episodios. Guiones en `guion/INTRO-GENERAL_narracion.txt` e `INTRO-CAPN_narracion.txt`.
+  Muestran 3–4 temas atractivos del capítulo, con emoción, clips coloridos y dinámicos, e invitan a ver el resto.
+  Fotograma 0: **"CAPÍTULO N" + título del capítulo**, muy legible y distinto en cada una, para que no se vean
+  iguales en la cuadrícula de las redes.
+
 ## 3. Estética: cabina técnica oscura
 
 - Tokens definidos **una sola vez** en `:root` de `index.html` (fondo `--ground #05080b`,
@@ -300,4 +306,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP50 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`; EP35 cierra el Cap. 2; EP36 abre el Cap. 3; EP47 cierra el Cap. 3; EP48 abre el Cap. 4). Se produce **uno por uno**: guion → aprobación → producción → aprobación → render. El Cap. 3 (Factores humanos) se dividió en EP36–EP47 (aprobado 2026-12-07). El Cap. 4 (Factores aerodinámicos) se divide en EP48–EP64 (aprobado 2026-12-08). Siguiente (decidido 2026-12-10): videos de introducción por capítulo, desde el Cap. 2 (portada "CAPÍTULO N" + título); después EP51 (leyes de Newton, págs. 4-4 a 4-5), según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP50 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`; EP35 cierra el Cap. 2; EP36 abre el Cap. 3; EP47 cierra el Cap. 3; EP48 abre el Cap. 4). Se produce **uno por uno**: guion → aprobación → producción → aprobación → render. El Cap. 3 (Factores humanos) se dividió en EP36–EP47 (aprobado 2026-12-07). El Cap. 4 (Factores aerodinámicos) se divide en EP48–EP64 (aprobado 2026-12-08). Siguiente (decidido 2026-12-10): videos de introducción: general del curso y uno por capítulo, desde el Cap. 1 (portada "CAPÍTULO N" + título); después EP51 (leyes de Newton, págs. 4-4 a 4-5), según [EPISODIOS.md](EPISODIOS.md).
