@@ -1,0 +1,22 @@
+# Guion INTRODUCCIÓN CAPÍTULO 3 · Factores humanos (tráiler, ≈ 45 s)
+# Sin portada de 10 s ni número de episodio. Fotograma 0: "CAPÍTULO 3" + título (portada violeta, espiral girando).
+# Temas: EP38 (luz y visión nocturna), EP40 (inclinaciones), EP41 (espiral mortal), EP46 (ilusiones de pista). Cita FAA en pantalla en el cierre.
+# Guion FONÉTICO para edge-tts. BORRADOR: pendiente de aprobación del usuario.
+
+## portada
+¿Y si el mayor peligro dentro de una nube no fuera la tormenta, sino tu propio cerebro?
+
+## inclinado
+Puedes volar perfectamente nivelado y jurar que vas inclinado.
+
+## espiral
+Puedes caer en una espiral mortal sin sentir siquiera que estás girando.
+
+## luz
+Una sola luz fuerte puede borrar en segundos tu visión nocturna.
+
+## pista
+Y una simple pista puede engañarte, y hacerte creer que vienes más alto de lo que estás.
+
+## invitacion
+Esto es el capítulo tres: los factores humanos. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a desconfiar de tus sentidos, y vuela con nosotros!
