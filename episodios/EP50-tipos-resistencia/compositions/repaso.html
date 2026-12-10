@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--green); } #k-c1 .k-k { color: var(--green); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">REPASO</div>
+      <div id="k-tit" class="k-tit">Recuerda</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><text x="24" y="140" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">VELOCIDAD</text><g id="k-v"><line x1="24" y1="175" x2="172.0" y2="175.0" stroke="var(--green)" stroke-width="10" /><path d="M190 175 L168.0 163.0 L168.0 187.0 Z" fill="var(--green)" /></g><rect x="290" y="50" width="100" height="230" rx="6" fill="none" stroke="#2c4358" stroke-width="3" /><rect id="k-i" x="290" y="50" width="100" height="230" rx="6" fill="var(--cyan)" /><text x="340" y="316" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">INDUCIDA</text><rect x="480" y="50" width="100" height="230" rx="6" fill="none" stroke="#2c4358" stroke-width="3" /><rect id="k-p" x="480" y="50" width="100" height="230" rx="6" fill="var(--magenta)" /><text x="530" y="316" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--magenta)">PARÁSITA</text>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">MÁS VELOCIDAD</span><b>Menos</b> inducida y <b>más</b> parásita.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "vel": "velocidad-0.3", "ind": "inducida-0.4", "pas": "parásita-0.4"};
+    const T = {"ini": 0.0, "vel": 0.811, "ind": 1.885, "pas": 2.826, "dur": 4.72, "fin": 4.39};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vel);
+    tl.set("#k-i", { scaleY: 0.95, svgOrigin: "340 280" }, 0);
+    tl.set("#k-p", { scaleY: 0.2, svgOrigin: "530 280" }, 0);
+    tl.set("#k-v", { scaleX: 0.4, svgOrigin: "24 175" }, 0);
+    tl.to("#k-v", { scaleX: 1, svgOrigin: "24 175", duration: 0.8, ease: "power2.inOut" }, T.vel);
+    tl.to("#k-i", { scaleY: 0.2, svgOrigin: "340 280", duration: 0.8, ease: "power2.inOut" }, T.ind);
+    tl.to("#k-p", { scaleY: 0.95, svgOrigin: "530 280", duration: 0.8, ease: "power2.inOut" }, T.pas);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

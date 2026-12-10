@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #i-wrap { position: absolute; inset: 0; }
+    #i-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #i-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="inducida" data-width="1080" data-height="1920">
+    <div id="i-wrap">
+      <div id="i-chip" class="k-chip">PÁG. 4-3 · INDUCED DRAG</div>
+      <div id="i-tit" class="k-tit">Inducida</div>
+      <div id="i-visor">
+      <div id="i-pg-pag4-3" class="cz-pg"><div id="i-cam-pag4-3" class="cz-cam"><img src="assets/cartas/pag4-3.png" width="3564" height="4644" alt="Carta FAA pag4-3" /><div id="i-mk1" class="cz-mk" style="left: 422.4px; top: 3296.0px; width: 1114.0px; height: 88.0px; border: 9.84px solid var(--amber); border-radius: 14.77px; box-shadow: 0 0 39.4px var(--amber);"></div><div id="i-mk2" class="cz-mk" style="left: 1183.8px; top: 3296.0px; width: 352.6px; height: 88.0px; border: 9.84px solid var(--green); border-radius: 14.77px; box-shadow: 0 0 39.4px var(--green);"></div></div></div>
+        <div id="i-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><text x="20" y="44" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">VIENTO RELATIVO</text><g id="i-f" fill="none" stroke="var(--cyan)" stroke-width="4" stroke-linecap="round" opacity="0.45"><path d="M470 90 L10 90" stroke-dasharray="30 20" /><path d="M470 150 L10 150" stroke-dasharray="30 20" /><path d="M470 300 L10 300" stroke-dasharray="30 20" /><path d="M470 350 L10 350" stroke-dasharray="30 20" /></g><g id="i-ala"><path transform="translate(235 225)" d="M130 0 C125 -42 40 -48 -130 0 C-40 14 110 26 130 0 Z" fill="var(--ink)" /></g><g id="i-L"><line x1="265" y1="205" x2="265.0" y2="93.0" stroke="var(--green)" stroke-width="10" /><path d="M265 75 L253.0 97.0 L277.0 97.0 Z" fill="var(--green)" /></g><text id="i-Lt" x="285" y="130" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">SUSTENTACIÓN</text><g id="i-D"><line x1="100" y1="225" x2="38.0" y2="225.0" stroke="var(--amber)" stroke-width="10" /><path d="M20 225 L42.0 237.0 L42.0 213.0 Z" fill="var(--amber)" /></g><rect x="510" y="60" width="80" height="290" rx="6" fill="none" stroke="#2c4358" stroke-width="3" /><rect id="i-b" x="510" y="60" width="80" height="290" rx="6" fill="var(--cyan)" /><text x="550" y="386" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">INDUCIDA</text></svg></div>
+        <div id="i-fuente">FAA-H-8083-15B · pág. 4-3</div>
+      </div>
+      <div id="i-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">EL PRECIO DE SUSTENTAR</span>Nace al <b>producir sustentación</b>.</div>
+      <div id="i-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">MÁS ÁNGULO DE ATAQUE (AOA)</span><b>Más</b> resistencia inducida.</div>
+      <div id="i-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">MÁS VELOCIDAD</span><b>Menos</b> resistencia inducida.</div>
+      <div id="i-n4" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">SIN SUSTENTACIÓN</span>Resistencia inducida = <b>cero</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "primera-0.1", "sus": "sustentación-0.1", "cre": "crece-0.1", "ata": "ataque-0.2", "dis": "disminuye-0.1", "vel": "velocidad-0.2", "no": "produce-0.3", "cer": "cero-0.2"};
+    const T = {"ini": 0.11, "sus": 3.554, "cre": 5.309, "ata": 6.821, "dis": 7.373, "vel": 8.808, "no": 11.249, "cer": 14.432, "dur": 15.89, "fin": 15.56};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#i-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#i-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#i-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#i-cam-pag4-3", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#i-pg-pag4-3", { opacity: 1 }, 0);
+    tl.to("#i-cam-pag4-3", { ...{"x": -148.11, "y": -1165.09, "rotation": 0, "scale": 0.40635}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#i-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#i-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#i-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sus);
+    tl.to("#i-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#i-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sus);
+    tl.to("#i-n1", { opacity: 0, duration: 0.2 }, T.cre-0.25);
+    tl.fromTo("#i-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cre);
+    tl.to("#i-n2", { opacity: 0, duration: 0.2 }, T.dis-0.25);
+    tl.fromTo("#i-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dis);
+    tl.to("#i-n3", { opacity: 0, duration: 0.2 }, T.no-0.25);
+    tl.fromTo("#i-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.no);
+    tl.fromTo("#i-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.cre-0.5);
+    tl.to("#i-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.fromTo("#i-f path", { strokeDashoffset: 0 }, { strokeDashoffset: -1430, duration: 11, ease: "none" }, T.cre-0.5);
+    tl.set("#i-b", { scaleY: 0.35, svgOrigin: "550 350" }, 0);
+    tl.set("#i-D", { scaleX: 0.5, svgOrigin: "100 225" }, 0);
+    tl.to("#i-ala", { rotation: -14, svgOrigin: "235 225", duration: 1.2 }, T.ata-0.6);
+    tl.to("#i-b", { scaleY: 0.95, svgOrigin: "550 350", duration: 1.2, ease: "power2.inOut" }, T.ata-0.4);
+    tl.to("#i-D", { scaleX: 1, svgOrigin: "100 225", duration: 1.2, ease: "power2.inOut" }, T.ata-0.4);
+    tl.to("#i-ala", { rotation: -3, svgOrigin: "235 225", duration: 1.2 }, T.vel-0.6);
+    tl.to("#i-b", { scaleY: 0.25, svgOrigin: "550 350", duration: 1.2, ease: "power2.inOut" }, T.vel-0.4);
+    tl.to("#i-D", { scaleX: 0.4, svgOrigin: "100 225", duration: 1.2, ease: "power2.inOut" }, T.vel-0.4);
+    tl.to("#i-f", { opacity: 0.95, duration: 0.6 }, T.vel-0.4);
+    tl.to("#i-ala", { rotation: 5, svgOrigin: "235 225", duration: 0.8 }, T.no);
+    tl.to(["#i-L", "#i-Lt"], { opacity: 0, duration: 0.6 }, T.no);
+    tl.to("#i-b", { scaleY: 0, svgOrigin: "550 350", duration: 0.6, ease: "power2.inOut" }, T.cer-0.3);
+    tl.to("#i-D", { opacity: 0, duration: 0.5 }, T.cer-0.3);
+    tl.to("#i-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["inducida"] = tl;
+  </script>
+</template>

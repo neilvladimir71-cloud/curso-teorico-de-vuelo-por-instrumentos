@@ -1,0 +1,75 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #n-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="interferencia" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-chip" class="k-chip">PÁG. 4-3 · INTERFERENCE</div>
+      <div id="n-tit" class="k-tit">Interferencia</div>
+      <div id="n-visor">
+      <div id="n-pg-pag4-3" class="cz-pg"><div id="n-cam-pag4-3" class="cz-cam"><img src="assets/cartas/pag4-3.png" width="3564" height="4644" alt="Carta FAA pag4-3" /><div id="n-mk1" class="cz-mk" style="left: 2810.6px; top: 3412.9px; width: 547.3px; height: 88.0px; border: 9.84px solid var(--amber); border-radius: 14.77px; box-shadow: 0 0 39.4px var(--amber);"></div><div id="n-mk2" class="cz-mk" style="left: 1916.4px; top: 3862.9px; width: 741.5px; height: 88.0px; border: 9.84px solid var(--cyan); border-radius: 14.77px; box-shadow: 0 0 39.4px var(--cyan);"></div></div></div>
+        <div id="n-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><g id="n-fa" fill="none" stroke="var(--cyan)" stroke-width="4" stroke-linecap="round" opacity="0.75"><path d="M640 55 L0 55" stroke-dasharray="30 20" /><path d="M640 105 L0 105" stroke-dasharray="30 20" /><path d="M640 155 L0 155" stroke-dasharray="30 20" /><path d="M640 205 L0 205" stroke-dasharray="30 20" /></g><g id="n-ff" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" opacity="0.75"><path d="M640 285 L0 285" stroke-dasharray="30 20" /></g><g id="n-fb" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" opacity="0.75"><path d="M640 408 L0 408" stroke-dasharray="30 20" /></g><path d="M290 305 L410 305 L375 20 L315 20 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="3" /><path d="M20 345 Q60 305 160 302 L540 302 Q610 310 630 345 Q610 385 540 390 L160 390 Q60 385 20 345 Z" fill="var(--ink)" /><text x="345" y="130" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">ALA</text><text x="340" y="357" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">FUSELAJE</text><circle id="n-ra" cx="300" cy="290" r="46" fill="none" stroke="var(--amber)" stroke-width="5" /><g id="n-re"><g id="n-r1"><path d="M274 270 A24 24 0 1 1 250 246 M262.0 270 A12.0 12.0 0 1 1 250 258.0" fill="none" stroke="var(--coral)" stroke-width="5" stroke-linecap="round" /></g><g id="n-r2"><path d="M208 245 A18 18 0 1 1 190 227 M199.0 245 A9.0 9.0 0 1 1 190 236.0" fill="none" stroke="var(--coral)" stroke-width="5" stroke-linecap="round" /></g><g id="n-r3"><path d="M154 272 A14 14 0 1 1 140 258 M147.0 272 A7.0 7.0 0 1 1 140 265.0" fill="none" stroke="var(--coral)" stroke-width="5" stroke-linecap="round" /></g></g></svg></div>
+        <div id="n-sum" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><g id="n-s1"><rect x="120" y="200" width="120" height="75" fill="var(--cyan)" /><rect x="120" y="275" width="120" height="75" fill="var(--green)" /><text x="180" y="246" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">ALA</text><text x="180" y="322" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">FUSEL.</text></g><text x="180" y="386" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">POR SEPARADO</text><text x="340" y="240" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">&lt;</text><rect id="n-s2" x="410" y="90" width="120" height="260" rx="6" fill="var(--coral)" /><text x="470" y="386" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--coral)">JUNTAS</text></svg></div>
+        <div id="n-fuente">FAA-H-8083-15B · pág. 4-3</div>
+      </div>
+      <div id="n-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">CHOQUE DE CORRIENTES</span>Ala y fuselaje se encuentran en la <b>raíz del ala</b>.</div>
+      <div id="n-n2" class="cz-nota" style="border-color: var(--coral);"><span class="k-k" style="color: var(--coral);">REMOLINOS</span>El flujo deja de ser <b>suave</b>.</div>
+      <div id="n-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">JUNTAS FRENAN MÁS</span>El total es <b>mayor que la suma</b> por separado.</div>
+      <div id="n-n4" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">EQUIPOS EXTERNOS</span>Ocurre <b>lo mismo</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"cho": "chocan-0.1", "ala": "ala-0.2", "fus": "fuselaje-0.2", "rai": "raíz-0.2", "rem": "remolinos-0.3", "may": "mayor-0.2", "sum": "mayor-0.6", "ext": "pasa-0.1"};
+    const T = {"cho": 1.614, "ala": 4.404, "fus": 5.062, "rai": 6.352, "rem": 8.664, "may": 11.189, "sum": 10.789, "ext": 14.463, "dur": 17.87, "fin": 17.54};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#n-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#n-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#n-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#n-cam-pag4-3", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#n-pg-pag4-3", { opacity: 1 }, 0);
+    tl.to("#n-cam-pag4-3", { ...{"x": -755.2, "y": -1299.18, "rotation": 0, "scale": 0.40635}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#n-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cho);
+    tl.to("#n-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ext);
+    tl.to("#n-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cho);
+    tl.to("#n-n1", { opacity: 0, duration: 0.2 }, T.rem-0.25);
+    tl.fromTo("#n-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rem);
+    tl.to("#n-n2", { opacity: 0, duration: 0.2 }, T.sum-0.25);
+    tl.fromTo("#n-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sum);
+    tl.to("#n-n3", { opacity: 0, duration: 0.2 }, T.ext-0.25);
+    tl.fromTo("#n-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ext);
+    tl.fromTo("#n-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.ala-0.5);
+    tl.fromTo("#n-sum", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.sum);
+    tl.to("#n-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.to("#n-dib svg", { opacity: 0, duration: 0.3 }, T.sum+0.3);
+    tl.fromTo("#n-fa path", { strokeDashoffset: 0 }, { strokeDashoffset: -1200, duration: 8, ease: "none" }, T.ala-0.5);
+    tl.fromTo("#n-ff path", { strokeDashoffset: 0 }, { strokeDashoffset: -1200, duration: 8, ease: "none" }, T.ala-0.5);
+    tl.fromTo("#n-fb path", { strokeDashoffset: 0 }, { strokeDashoffset: -1200, duration: 8, ease: "none" }, T.ala-0.5);
+    tl.fromTo("#n-ra", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.rai);
+    tl.fromTo("#n-re", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.rem);
+    tl.fromTo("#n-r1", { rotation: 0 }, { rotation: -1200, svgOrigin: "250 270", duration: 4, ease: "none" }, T.rem);
+    tl.fromTo("#n-r2", { rotation: 0 }, { rotation: -1200, svgOrigin: "190 245", duration: 4, ease: "none" }, T.rem);
+    tl.fromTo("#n-r3", { rotation: 0 }, { rotation: -1200, svgOrigin: "140 272", duration: 4, ease: "none" }, T.rem);
+    tl.from("#n-s2", { scaleY: 0, svgOrigin: "470 350", duration: 0.8 }, T.may+0.2);
+    tl.to("#n-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["interferencia"] = tl;
+  </script>
+</template>

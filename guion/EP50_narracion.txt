@@ -1,0 +1,40 @@
+# Guion EP50 · Cap. 4 · Tipos de resistencia y balance de fuerzas
+# FAA-H-8083-15B, Cap. 4, Drag (Induced Drag; Parasite Drag: Skin Friction, Interference, Form), págs. 4-3 y 4-4.
+# Fig. 4-4 en adelante (leyes de Newton) queda para el EP51.
+# Ala fija y rotativa (regla 4C): el manual no distingue en esta sección; no se inventan diferencias.
+# Gráficos: texto original de las págs. 4-3 y 4-4 con zoom; avión lateral SVG con flecha ámbar de resistencia;
+#   barras inducida/parásita que se cruzan al cambiar la velocidad (cualitativas, sin cifras: el manual no las da);
+#   capa límite con flechas de velocidad crecientes; unión ala-fuselaje con remolinos; disco contra gota;
+#   balance final: sustentación contra peso + fuerza de cola hacia abajo, empuje contra resistencia.
+# Guion FONÉTICO para edge-tts; en pantalla van las siglas reales (AOA, FAA).
+
+## gancho
+¿Por qué el aire frena a tu avión aunque no puedas verlo? Episodio cincuenta: los tipos de resistencia.
+
+## inducida
+La primera es la resistencia inducida, el precio de producir sustentación. Crece cuando aumenta el ángulo de ataque y disminuye cuando aumenta la velocidad. Y si el ala no produce sustentación, la resistencia inducida es cero.
+
+## parasita
+La segunda es la resistencia parásita, toda la que no viene de producir sustentación sino de mover un objeto a través del aire. Esta hace lo contrario: aumenta con la velocidad. Y se divide en tres tipos: fricción, interferencia y forma.
+
+## friccion
+La fricción nace en la capa límite, una película de aire que cubre toda la superficie. Las moléculas pegadas a la piel del avión no se mueven respecto a ella, y cada capa de más arriba va un poco más rápido hasta alcanzar la corriente libre. A velocidad subsónica todo eso mide más o menos lo que el grosor de un naipe, pero al deslizarse unas capas sobre otras la viscosidad del aire te frena. En un avión pequeño influye poco, en uno grande de transporte puede ser considerable.
+
+## interferencia
+La interferencia aparece cuando chocan dos corrientes de aire, por ejemplo la del ala y la del fuselaje cerca de la raíz del ala. Se forman remolinos, y la resistencia total es mayor que la suma de las dos por separado. Pasa lo mismo al colgar equipos externos.
+
+## forma
+La resistencia de forma depende de la silueta. Detrás de un disco el flujo se rompe, se vuelve turbulento y baja la presión, y eso frena. Por eso los aviones modernos llevan carenados en forma de gota.
+
+## balance
+Ahora junta todo. La sustentación debe vencer el peso total, que es el peso real más la fuerza hacia abajo de la cola que controla el cabeceo. Y el empuje debe vencer toda la resistencia para darte la velocidad que produce sustentación. Entender ese equilibrio te ayuda a interpretar bien tus instrumentos.
+
+## repaso
+Recuerda: más velocidad, menos inducida y más parásita.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las leyes de Newton.
+
+## cta
+Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.
