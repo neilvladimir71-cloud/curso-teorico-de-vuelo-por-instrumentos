@@ -1,0 +1,3 @@
+# Guion INTRODUCCIÓN CAPÍTULO 5 · Instrumentos de vuelo (tráiler, ≈ 45 s)
+# EN PAUSA (2026-12-10): guion sin redactar. Retomar leyendo el Cap. 5 en ../curso-vuelo-instrumentos.pdf desde la página 96 del PDF (pág. 5-1).
+# Mismo modelo que los Cap. 1–4 (tools/trailer.py, build.py de INTRO-cap4). Portada de color distinto: ya usados azul/cian, verde, violeta y naranja.
