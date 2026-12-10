@@ -1,0 +1,22 @@
+# Guion INTRODUCCIÓN CAPÍTULO 4 · Factores aerodinámicos (tráiler, ≈ 45 s)
+# Sin portada de 10 s ni número de episodio. Fotograma 0: "CAPÍTULO 4" + título (portada naranja, aire pasando por un ala).
+# Temas: EP53 (altitud de densidad), EP56 (mando inverso), EP60 (factor de carga), EP61–62 (hielo). Cita FAA en pantalla en el cierre.
+# Guion FONÉTICO para edge-tts. Aprobado por el usuario el 2026-12-10.
+
+## portada
+¿Por qué el mismo avión despega con facilidad por la mañana, y le cuesta tanto al mediodía?
+
+## calor
+Porque con el calor el aire se vuelve más delgado, y tus alas lo sienten.
+
+## lento
+Y eso no es todo. Hay un punto en que, mientras más lento vuelas, más potencia necesitas.
+
+## viraje
+Si viras inclinado a sesenta grados sin perder altura, sentirás que pesas el doble.
+
+## hielo
+Y una delgada capa de hielo puede robarle a tu ala la fuerza que te sostiene.
+
+## invitacion
+Esto es el capítulo cuatro: los factores aerodinámicos. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Descubre qué te mantiene en el aire, y vuela con nosotros!

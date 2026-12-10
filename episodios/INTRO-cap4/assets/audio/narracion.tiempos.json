@@ -1,0 +1,729 @@
+{
+ "duracion": 45.216,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0.102,
+   "fin": 5.145,
+   "texto": "¿Por qué el mismo avión despega con facilidad por la mañana, y le cuesta tanto al mediodía?"
+  },
+  {
+   "id": "calor",
+   "inicio": 6.037,
+   "fin": 10.152,
+   "texto": "Porque con el calor el aire se vuelve más delgado, y tus alas lo sienten."
+  },
+  {
+   "id": "lento",
+   "inicio": 11.042,
+   "fin": 17.737,
+   "texto": "Y eso no es todo. Hay un punto en que, mientras más lento vuelas, más potencia necesitas."
+  },
+  {
+   "id": "viraje",
+   "inicio": 18.627,
+   "fin": 23.697,
+   "texto": "Si viras inclinado a sesenta grados sin perder altura, sentirás que pesas el doble."
+  },
+  {
+   "id": "hielo",
+   "inicio": 24.587,
+   "fin": 28.741,
+   "texto": "Y una delgada capa de hielo puede robarle a tu ala la fuerza que te sostiene."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 29.631,
+   "fin": 44.324,
+   "texto": "Esto es el capítulo cuatro: los factores aerodinámicos. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Descubre qué te mantiene en el aire, y vuela con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Por",
+   "inicio": 0.102,
+   "fin": 0.282,
+   "escena": "portada"
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.295,
+   "fin": 0.424,
+   "escena": "portada"
+  },
+  {
+   "texto": "el",
+   "inicio": 0.437,
+   "fin": 0.54,
+   "escena": "portada"
+  },
+  {
+   "texto": "mismo",
+   "inicio": 0.553,
+   "fin": 0.876,
+   "escena": "portada"
+  },
+  {
+   "texto": "avión",
+   "inicio": 0.888,
+   "fin": 1.159,
+   "escena": "portada"
+  },
+  {
+   "texto": "despega",
+   "inicio": 1.172,
+   "fin": 1.637,
+   "escena": "portada"
+  },
+  {
+   "texto": "con",
+   "inicio": 1.65,
+   "fin": 1.83,
+   "escena": "portada"
+  },
+  {
+   "texto": "facilidad",
+   "inicio": 1.843,
+   "fin": 2.424,
+   "escena": "portada"
+  },
+  {
+   "texto": "por",
+   "inicio": 2.437,
+   "fin": 2.617,
+   "escena": "portada"
+  },
+  {
+   "texto": "la",
+   "inicio": 2.63,
+   "fin": 2.707,
+   "escena": "portada"
+  },
+  {
+   "texto": "mañana",
+   "inicio": 2.72,
+   "fin": 3.21,
+   "escena": "portada"
+  },
+  {
+   "texto": "y",
+   "inicio": 3.494,
+   "fin": 3.597,
+   "escena": "portada"
+  },
+  {
+   "texto": "le",
+   "inicio": 3.61,
+   "fin": 3.726,
+   "escena": "portada"
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 3.739,
+   "fin": 4.101,
+   "escena": "portada"
+  },
+  {
+   "texto": "tanto",
+   "inicio": 4.113,
+   "fin": 4.41,
+   "escena": "portada"
+  },
+  {
+   "texto": "al",
+   "inicio": 4.423,
+   "fin": 4.5,
+   "escena": "portada"
+  },
+  {
+   "texto": "mediodía",
+   "inicio": 4.513,
+   "fin": 5.145,
+   "escena": "portada"
+  },
+  {
+   "texto": "Porque",
+   "inicio": 6.037,
+   "fin": 6.334,
+   "escena": "calor"
+  },
+  {
+   "texto": "con",
+   "inicio": 6.347,
+   "fin": 6.502,
+   "escena": "calor"
+  },
+  {
+   "texto": "el",
+   "inicio": 6.514,
+   "fin": 6.631,
+   "escena": "calor"
+  },
+  {
+   "texto": "calor",
+   "inicio": 6.643,
+   "fin": 6.979,
+   "escena": "calor"
+  },
+  {
+   "texto": "el",
+   "inicio": 6.992,
+   "fin": 7.121,
+   "escena": "calor"
+  },
+  {
+   "texto": "aire",
+   "inicio": 7.134,
+   "fin": 7.392,
+   "escena": "calor"
+  },
+  {
+   "texto": "se",
+   "inicio": 7.405,
+   "fin": 7.534,
+   "escena": "calor"
+  },
+  {
+   "texto": "vuelve",
+   "inicio": 7.546,
+   "fin": 7.843,
+   "escena": "calor"
+  },
+  {
+   "texto": "más",
+   "inicio": 7.856,
+   "fin": 8.101,
+   "escena": "calor"
+  },
+  {
+   "texto": "delgado",
+   "inicio": 8.114,
+   "fin": 8.591,
+   "escena": "calor"
+  },
+  {
+   "texto": "y",
+   "inicio": 8.849,
+   "fin": 8.953,
+   "escena": "calor"
+  },
+  {
+   "texto": "tus",
+   "inicio": 8.965,
+   "fin": 9.198,
+   "escena": "calor"
+  },
+  {
+   "texto": "alas",
+   "inicio": 9.211,
+   "fin": 9.507,
+   "escena": "calor"
+  },
+  {
+   "texto": "lo",
+   "inicio": 9.52,
+   "fin": 9.598,
+   "escena": "calor"
+  },
+  {
+   "texto": "sienten",
+   "inicio": 9.61,
+   "fin": 10.152,
+   "escena": "calor"
+  },
+  {
+   "texto": "Y",
+   "inicio": 11.042,
+   "fin": 11.249,
+   "escena": "lento"
+  },
+  {
+   "texto": "eso",
+   "inicio": 11.262,
+   "fin": 11.507,
+   "escena": "lento"
+  },
+  {
+   "texto": "no",
+   "inicio": 11.52,
+   "fin": 11.713,
+   "escena": "lento"
+  },
+  {
+   "texto": "es",
+   "inicio": 11.726,
+   "fin": 11.881,
+   "escena": "lento"
+  },
+  {
+   "texto": "todo",
+   "inicio": 11.894,
+   "fin": 12.255,
+   "escena": "lento"
+  },
+  {
+   "texto": "Hay",
+   "inicio": 13.145,
+   "fin": 13.351,
+   "escena": "lento"
+  },
+  {
+   "texto": "un",
+   "inicio": 13.364,
+   "fin": 13.48,
+   "escena": "lento"
+  },
+  {
+   "texto": "punto",
+   "inicio": 13.493,
+   "fin": 13.803,
+   "escena": "lento"
+  },
+  {
+   "texto": "en",
+   "inicio": 13.816,
+   "fin": 13.932,
+   "escena": "lento"
+  },
+  {
+   "texto": "que",
+   "inicio": 13.945,
+   "fin": 14.19,
+   "escena": "lento"
+  },
+  {
+   "texto": "mientras",
+   "inicio": 14.474,
+   "fin": 14.874,
+   "escena": "lento"
+  },
+  {
+   "texto": "más",
+   "inicio": 14.886,
+   "fin": 15.119,
+   "escena": "lento"
+  },
+  {
+   "texto": "lento",
+   "inicio": 15.132,
+   "fin": 15.428,
+   "escena": "lento"
+  },
+  {
+   "texto": "vuelas",
+   "inicio": 15.441,
+   "fin": 15.906,
+   "escena": "lento"
+  },
+  {
+   "texto": "más",
+   "inicio": 16.164,
+   "fin": 16.383,
+   "escena": "lento"
+  },
+  {
+   "texto": "potencia",
+   "inicio": 16.396,
+   "fin": 16.899,
+   "escena": "lento"
+  },
+  {
+   "texto": "necesitas",
+   "inicio": 16.912,
+   "fin": 17.737,
+   "escena": "lento"
+  },
+  {
+   "texto": "Si",
+   "inicio": 18.627,
+   "fin": 18.86,
+   "escena": "viraje"
+  },
+  {
+   "texto": "viras",
+   "inicio": 18.873,
+   "fin": 19.195,
+   "escena": "viraje"
+  },
+  {
+   "texto": "inclinado",
+   "inicio": 19.208,
+   "fin": 19.75,
+   "escena": "viraje"
+  },
+  {
+   "texto": "a",
+   "inicio": 19.763,
+   "fin": 19.788,
+   "escena": "viraje"
+  },
+  {
+   "texto": "sesenta",
+   "inicio": 19.801,
+   "fin": 20.279,
+   "escena": "viraje"
+  },
+  {
+   "texto": "grados",
+   "inicio": 20.292,
+   "fin": 20.666,
+   "escena": "viraje"
+  },
+  {
+   "texto": "sin",
+   "inicio": 20.679,
+   "fin": 20.859,
+   "escena": "viraje"
+  },
+  {
+   "texto": "perder",
+   "inicio": 20.872,
+   "fin": 21.246,
+   "escena": "viraje"
+  },
+  {
+   "texto": "altura",
+   "inicio": 21.259,
+   "fin": 21.736,
+   "escena": "viraje"
+  },
+  {
+   "texto": "sentirás",
+   "inicio": 21.994,
+   "fin": 22.588,
+   "escena": "viraje"
+  },
+  {
+   "texto": "que",
+   "inicio": 22.601,
+   "fin": 22.755,
+   "escena": "viraje"
+  },
+  {
+   "texto": "pesas",
+   "inicio": 22.768,
+   "fin": 23.181,
+   "escena": "viraje"
+  },
+  {
+   "texto": "el",
+   "inicio": 23.194,
+   "fin": 23.31,
+   "escena": "viraje"
+  },
+  {
+   "texto": "doble",
+   "inicio": 23.323,
+   "fin": 23.697,
+   "escena": "viraje"
+  },
+  {
+   "texto": "Y",
+   "inicio": 24.587,
+   "fin": 24.729,
+   "escena": "hielo"
+  },
+  {
+   "texto": "una",
+   "inicio": 24.742,
+   "fin": 24.923,
+   "escena": "hielo"
+  },
+  {
+   "texto": "delgada",
+   "inicio": 24.936,
+   "fin": 25.374,
+   "escena": "hielo"
+  },
+  {
+   "texto": "capa",
+   "inicio": 25.387,
+   "fin": 25.671,
+   "escena": "hielo"
+  },
+  {
+   "texto": "de",
+   "inicio": 25.684,
+   "fin": 25.8,
+   "escena": "hielo"
+  },
+  {
+   "texto": "hielo",
+   "inicio": 25.813,
+   "fin": 26.135,
+   "escena": "hielo"
+  },
+  {
+   "texto": "puede",
+   "inicio": 26.148,
+   "fin": 26.432,
+   "escena": "hielo"
+  },
+  {
+   "texto": "robarle",
+   "inicio": 26.445,
+   "fin": 26.883,
+   "escena": "hielo"
+  },
+  {
+   "texto": "a",
+   "inicio": 26.896,
+   "fin": 26.935,
+   "escena": "hielo"
+  },
+  {
+   "texto": "tu",
+   "inicio": 26.948,
+   "fin": 27.116,
+   "escena": "hielo"
+  },
+  {
+   "texto": "ala",
+   "inicio": 27.128,
+   "fin": 27.322,
+   "escena": "hielo"
+  },
+  {
+   "texto": "la",
+   "inicio": 27.335,
+   "fin": 27.464,
+   "escena": "hielo"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 27.477,
+   "fin": 27.877,
+   "escena": "hielo"
+  },
+  {
+   "texto": "que",
+   "inicio": 27.89,
+   "fin": 28.031,
+   "escena": "hielo"
+  },
+  {
+   "texto": "te",
+   "inicio": 28.044,
+   "fin": 28.148,
+   "escena": "hielo"
+  },
+  {
+   "texto": "sostiene",
+   "inicio": 28.16,
+   "fin": 28.741,
+   "escena": "hielo"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 29.631,
+   "fin": 29.954,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 29.966,
+   "fin": 30.108,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 30.121,
+   "fin": 30.224,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 30.237,
+   "fin": 30.753,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 30.766,
+   "fin": 31.14,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 31.463,
+   "fin": 31.592,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "factores",
+   "inicio": 31.605,
+   "fin": 32.159,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "aerodinámicos",
+   "inicio": 32.172,
+   "fin": 33.191,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 34.082,
+   "fin": 34.688,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 34.701,
+   "fin": 34.765,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 34.778,
+   "fin": 35.152,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 35.165,
+   "fin": 35.72,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 35.733,
+   "fin": 35.978,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales",
+   "inicio": 35.991,
+   "fin": 36.584,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 36.842,
+   "fin": 36.907,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 36.919,
+   "fin": 37.074,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 37.087,
+   "fin": 37.19,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 37.203,
+   "fin": 37.552,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 37.565,
+   "fin": 37.887,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido",
+   "inicio": 37.9,
+   "fin": 38.493,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 38.764,
+   "fin": 39.022,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 39.035,
+   "fin": 39.37,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 39.383,
+   "fin": 39.461,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte",
+   "inicio": 39.474,
+   "fin": 40.106,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Descubre",
+   "inicio": 40.996,
+   "fin": 41.486,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "qué",
+   "inicio": 41.499,
+   "fin": 41.615,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 41.628,
+   "fin": 41.718,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "mantiene",
+   "inicio": 41.731,
+   "fin": 42.183,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 42.196,
+   "fin": 42.286,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 42.299,
+   "fin": 42.428,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "aire",
+   "inicio": 42.441,
+   "fin": 42.763,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 43.034,
+   "fin": 43.124,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 43.137,
+   "fin": 43.434,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 43.447,
+   "fin": 43.602,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 43.615,
+   "fin": 44.324,
+   "escena": "invitacion"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    
+  </style>
+  <div id="root" data-composition-id="lento" data-width="1080" data-height="1920">
+    <div id="s-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="s-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><rect width="1080" height="1920" fill="#037a76" /><path d="M0 1330 Q300 1240 640 1330 T1100 1290 V1920 H0 Z" fill="#0a5f6b" /><path d="M0 1560 Q400 1460 1080 1580 V1920 H0 Z" fill="#12364f" /><rect x="120" y="690" width="668" height="430" rx="18" fill="#05131c" /><path d="M165 715 V1060 H765" fill="none" stroke="#e9f1f5" stroke-width="6" /><text  x="185" y="1102" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#ff4d4d">LENTO</text><text  x="760" y="1102" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#22d3ee">RÁPIDO</text><text  x="470" y="750" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="#ffb020">POTENCIA NECESARIA</text><path id="s-cur" d="M175 735 C225 900 300 1005 400 1005 C540 1005 660 930 745 770" fill="none" stroke="#22d3ee" stroke-width="12" stroke-linecap="round" /><path id="s-roj" d="M175 735 C225 900 300 1005 400 1005" fill="none" stroke="#ff4d4d" stroke-width="16" stroke-linecap="round" opacity="0" /><g id="s-av"><g id="s-avi"><g transform="translate(0 0) scale(0.6)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="var(--ink)" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="var(--ink)" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="var(--ink)" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="s-b0" class="beat"><div class="et" style="background: var(--green)">Y NO ES TODO…</div><div class="tit">Vuela más<br />lento</div></div>
+    <div id="s-b1" class="beat"><div class="et" style="background: var(--red)">¡AL REVÉS!</div><div class="tit">Más<br />potencia</div></div>
+
+  </div>
+  <script>
+    const ANCLAS = {"pun": "punto-0.1", "len": "lento-0.2", "pot": "más@2-0.1"};
+    const T = {"pun": 2.353, "len": 3.892, "pot": 5.024, "dur": 7.58, "fin": 7.25};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#s-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#s-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.pot-0.22);
+    tl.fromTo("#s-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.pot);
+    const sp = document.querySelector("#s-cur"); const sl = sp.getTotalLength();
+    tl.fromTo("#s-cur", { strokeDasharray: sl, strokeDashoffset: sl }, { strokeDashoffset: 0, duration: 1, ease: "power2.out" }, 0.2);
+    const ss = { p: 0.97 }; const pon = () => { const a = sp.getPointAtLength(sl * ss.p); document.querySelector("#s-av").setAttribute("transform", `translate(${a.x} ${a.y - 34}) rotate(${-14 * (1 - ss.p)})`); };
+    tl.to(ss, { p: 0.45, duration: 2.2, ease: "power1.inOut", onUpdate: pon }, 0.3);
+    tl.to(ss, { p: 0.15, duration: 2.6, ease: "power1.in", onUpdate: pon }, T.len-0.5);
+    tl.to("#s-roj", { opacity: 1, duration: 0.3 }, T.len);
+    window.__timelines["lento"] = tl;
+  </script>
+</template>
