@@ -1,0 +1,711 @@
+{
+ "duracion": 43.104,
+ "voz": "es-US-AlonsoNeural",
+ "velocidad": "+2%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0.102,
+   "fin": 3.494,
+   "texto": "¿Sabías que el cielo está lleno de fronteras que nadie puede ver?"
+  },
+  {
+   "id": "clases",
+   "inicio": 4.386,
+   "fin": 9.946,
+   "texto": "Hay capas apiladas unas sobre otras, y cada una tiene sus propias reglas para dejarte entrar."
+  },
+  {
+   "id": "prohibidas",
+   "inicio": 10.836,
+   "fin": 15.003,
+   "texto": "Hay zonas donde no se puede volar, y tu ruta podría pasar justo por ahí."
+  },
+  {
+   "id": "cartas",
+   "inicio": 15.893,
+   "fin": 21.104,
+   "texto": "Hay cartas llenas de símbolos que parecen un idioma secreto, hasta que aprendes a leerlas."
+  },
+  {
+   "id": "minimos",
+   "inicio": 21.994,
+   "fin": 27.309,
+   "texto": "Y hay una altitud exacta en la que, si todavía no ves la pista, tienes que irte al aire."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 28.199,
+   "fin": 42.221,
+   "texto": "Esto es el capítulo uno: el sistema nacional del espacio aéreo. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a leer el cielo con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "Sabías",
+   "inicio": 0.102,
+   "fin": 0.643,
+   "escena": "portada"
+  },
+  {
+   "texto": "que",
+   "inicio": 0.656,
+   "fin": 0.759,
+   "escena": "portada"
+  },
+  {
+   "texto": "el",
+   "inicio": 0.772,
+   "fin": 0.876,
+   "escena": "portada"
+  },
+  {
+   "texto": "cielo",
+   "inicio": 0.888,
+   "fin": 1.172,
+   "escena": "portada"
+  },
+  {
+   "texto": "está",
+   "inicio": 1.185,
+   "fin": 1.417,
+   "escena": "portada"
+  },
+  {
+   "texto": "lleno",
+   "inicio": 1.43,
+   "fin": 1.701,
+   "escena": "portada"
+  },
+  {
+   "texto": "de",
+   "inicio": 1.714,
+   "fin": 1.817,
+   "escena": "portada"
+  },
+  {
+   "texto": "fronteras",
+   "inicio": 1.83,
+   "fin": 2.385,
+   "escena": "portada"
+  },
+  {
+   "texto": "que",
+   "inicio": 2.398,
+   "fin": 2.527,
+   "escena": "portada"
+  },
+  {
+   "texto": "nadie",
+   "inicio": 2.54,
+   "fin": 2.901,
+   "escena": "portada"
+  },
+  {
+   "texto": "puede",
+   "inicio": 2.914,
+   "fin": 3.172,
+   "escena": "portada"
+  },
+  {
+   "texto": "ver",
+   "inicio": 3.185,
+   "fin": 3.494,
+   "escena": "portada"
+  },
+  {
+   "texto": "Hay",
+   "inicio": 4.386,
+   "fin": 4.579,
+   "escena": "clases"
+  },
+  {
+   "texto": "capas",
+   "inicio": 4.592,
+   "fin": 4.979,
+   "escena": "clases"
+  },
+  {
+   "texto": "apiladas",
+   "inicio": 4.992,
+   "fin": 5.534,
+   "escena": "clases"
+  },
+  {
+   "texto": "unas",
+   "inicio": 5.547,
+   "fin": 5.766,
+   "escena": "clases"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 5.779,
+   "fin": 6.037,
+   "escena": "clases"
+  },
+  {
+   "texto": "otras",
+   "inicio": 6.05,
+   "fin": 6.489,
+   "escena": "clases"
+  },
+  {
+   "texto": "y",
+   "inicio": 6.734,
+   "fin": 6.837,
+   "escena": "clases"
+  },
+  {
+   "texto": "cada",
+   "inicio": 6.85,
+   "fin": 7.121,
+   "escena": "clases"
+  },
+  {
+   "texto": "una",
+   "inicio": 7.134,
+   "fin": 7.353,
+   "escena": "clases"
+  },
+  {
+   "texto": "tiene",
+   "inicio": 7.366,
+   "fin": 7.65,
+   "escena": "clases"
+  },
+  {
+   "texto": "sus",
+   "inicio": 7.663,
+   "fin": 7.882,
+   "escena": "clases"
+  },
+  {
+   "texto": "propias",
+   "inicio": 7.895,
+   "fin": 8.32,
+   "escena": "clases"
+  },
+  {
+   "texto": "reglas",
+   "inicio": 8.333,
+   "fin": 8.746,
+   "escena": "clases"
+  },
+  {
+   "texto": "para",
+   "inicio": 8.759,
+   "fin": 8.953,
+   "escena": "clases"
+  },
+  {
+   "texto": "dejarte",
+   "inicio": 8.965,
+   "fin": 9.43,
+   "escena": "clases"
+  },
+  {
+   "texto": "entrar",
+   "inicio": 9.443,
+   "fin": 9.946,
+   "escena": "clases"
+  },
+  {
+   "texto": "Hay",
+   "inicio": 10.836,
+   "fin": 11.004,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "zonas",
+   "inicio": 11.017,
+   "fin": 11.391,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "donde",
+   "inicio": 11.403,
+   "fin": 11.623,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "no",
+   "inicio": 11.636,
+   "fin": 11.778,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "se",
+   "inicio": 11.79,
+   "fin": 11.932,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "puede",
+   "inicio": 11.945,
+   "fin": 12.177,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "volar",
+   "inicio": 12.19,
+   "fin": 12.513,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "y",
+   "inicio": 12.822,
+   "fin": 12.887,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "tu",
+   "inicio": 12.9,
+   "fin": 13.029,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "ruta",
+   "inicio": 13.042,
+   "fin": 13.364,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "podría",
+   "inicio": 13.377,
+   "fin": 13.764,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "pasar",
+   "inicio": 13.777,
+   "fin": 14.138,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "justo",
+   "inicio": 14.151,
+   "fin": 14.538,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "por",
+   "inicio": 14.551,
+   "fin": 14.719,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "ahí",
+   "inicio": 14.732,
+   "fin": 15.003,
+   "escena": "prohibidas"
+  },
+  {
+   "texto": "Hay",
+   "inicio": 15.893,
+   "fin": 16.086,
+   "escena": "cartas"
+  },
+  {
+   "texto": "cartas",
+   "inicio": 16.099,
+   "fin": 16.538,
+   "escena": "cartas"
+  },
+  {
+   "texto": "llenas",
+   "inicio": 16.551,
+   "fin": 16.873,
+   "escena": "cartas"
+  },
+  {
+   "texto": "de",
+   "inicio": 16.886,
+   "fin": 16.963,
+   "escena": "cartas"
+  },
+  {
+   "texto": "símbolos",
+   "inicio": 16.976,
+   "fin": 17.505,
+   "escena": "cartas"
+  },
+  {
+   "texto": "que",
+   "inicio": 17.518,
+   "fin": 17.647,
+   "escena": "cartas"
+  },
+  {
+   "texto": "parecen",
+   "inicio": 17.66,
+   "fin": 18.099,
+   "escena": "cartas"
+  },
+  {
+   "texto": "un",
+   "inicio": 18.111,
+   "fin": 18.24,
+   "escena": "cartas"
+  },
+  {
+   "texto": "idioma",
+   "inicio": 18.253,
+   "fin": 18.602,
+   "escena": "cartas"
+  },
+  {
+   "texto": "secreto",
+   "inicio": 18.615,
+   "fin": 19.182,
+   "escena": "cartas"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 19.427,
+   "fin": 19.737,
+   "escena": "cartas"
+  },
+  {
+   "texto": "que",
+   "inicio": 19.75,
+   "fin": 19.866,
+   "escena": "cartas"
+  },
+  {
+   "texto": "aprendes",
+   "inicio": 19.879,
+   "fin": 20.369,
+   "escena": "cartas"
+  },
+  {
+   "texto": "a",
+   "inicio": 20.382,
+   "fin": 20.433,
+   "escena": "cartas"
+  },
+  {
+   "texto": "leerlas",
+   "inicio": 20.446,
+   "fin": 21.104,
+   "escena": "cartas"
+  },
+  {
+   "texto": "Y",
+   "inicio": 21.994,
+   "fin": 22.175,
+   "escena": "minimos"
+  },
+  {
+   "texto": "hay",
+   "inicio": 22.188,
+   "fin": 22.343,
+   "escena": "minimos"
+  },
+  {
+   "texto": "una",
+   "inicio": 22.356,
+   "fin": 22.485,
+   "escena": "minimos"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 22.497,
+   "fin": 22.936,
+   "escena": "minimos"
+  },
+  {
+   "texto": "exacta",
+   "inicio": 22.949,
+   "fin": 23.413,
+   "escena": "minimos"
+  },
+  {
+   "texto": "en",
+   "inicio": 23.426,
+   "fin": 23.504,
+   "escena": "minimos"
+  },
+  {
+   "texto": "la",
+   "inicio": 23.517,
+   "fin": 23.607,
+   "escena": "minimos"
+  },
+  {
+   "texto": "que",
+   "inicio": 23.62,
+   "fin": 23.865,
+   "escena": "minimos"
+  },
+  {
+   "texto": "si",
+   "inicio": 24.136,
+   "fin": 24.29,
+   "escena": "minimos"
+  },
+  {
+   "texto": "todavía",
+   "inicio": 24.303,
+   "fin": 24.806,
+   "escena": "minimos"
+  },
+  {
+   "texto": "no",
+   "inicio": 24.819,
+   "fin": 24.974,
+   "escena": "minimos"
+  },
+  {
+   "texto": "ves",
+   "inicio": 24.987,
+   "fin": 25.206,
+   "escena": "minimos"
+  },
+  {
+   "texto": "la",
+   "inicio": 25.219,
+   "fin": 25.297,
+   "escena": "minimos"
+  },
+  {
+   "texto": "pista",
+   "inicio": 25.31,
+   "fin": 25.722,
+   "escena": "minimos"
+  },
+  {
+   "texto": "tienes",
+   "inicio": 26.006,
+   "fin": 26.342,
+   "escena": "minimos"
+  },
+  {
+   "texto": "que",
+   "inicio": 26.355,
+   "fin": 26.496,
+   "escena": "minimos"
+  },
+  {
+   "texto": "irte",
+   "inicio": 26.509,
+   "fin": 26.819,
+   "escena": "minimos"
+  },
+  {
+   "texto": "al",
+   "inicio": 26.832,
+   "fin": 26.935,
+   "escena": "minimos"
+  },
+  {
+   "texto": "aire",
+   "inicio": 26.948,
+   "fin": 27.309,
+   "escena": "minimos"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 28.199,
+   "fin": 28.522,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 28.535,
+   "fin": 28.676,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 28.689,
+   "fin": 28.793,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 28.805,
+   "fin": 29.347,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "uno",
+   "inicio": 29.36,
+   "fin": 29.721,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 30.005,
+   "fin": 30.147,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sistema",
+   "inicio": 30.16,
+   "fin": 30.586,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nacional",
+   "inicio": 30.599,
+   "fin": 31.102,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "del",
+   "inicio": 31.115,
+   "fin": 31.256,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 31.269,
+   "fin": 31.747,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "aéreo",
+   "inicio": 31.76,
+   "fin": 32.224,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 33.114,
+   "fin": 33.72,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 33.733,
+   "fin": 33.798,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 33.811,
+   "fin": 34.185,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 34.198,
+   "fin": 34.752,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 34.765,
+   "fin": 35.01,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales",
+   "inicio": 35.023,
+   "fin": 35.617,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 35.875,
+   "fin": 35.939,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 35.952,
+   "fin": 36.107,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 36.12,
+   "fin": 36.223,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 36.236,
+   "fin": 36.584,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 36.597,
+   "fin": 36.919,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido",
+   "inicio": 36.932,
+   "fin": 37.526,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 37.797,
+   "fin": 38.055,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 38.068,
+   "fin": 38.403,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 38.416,
+   "fin": 38.493,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte",
+   "inicio": 38.506,
+   "fin": 39.138,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Aprende",
+   "inicio": 40.028,
+   "fin": 40.48,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 40.493,
+   "fin": 40.531,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "leer",
+   "inicio": 40.544,
+   "fin": 40.841,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 40.854,
+   "fin": 40.97,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "cielo",
+   "inicio": 40.983,
+   "fin": 41.344,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 41.357,
+   "fin": 41.499,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros",
+   "inicio": 41.512,
+   "fin": 42.221,
+   "escena": "invitacion"
+  }
+ ]
+}

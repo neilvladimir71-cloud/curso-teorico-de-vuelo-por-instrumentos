@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #p-pel { position: absolute; left: 470px; top: 1058px; padding: 2px 14px; background: var(--ground); border: 3px solid var(--red); font-family: var(--font-mono); font-weight: 700; font-size: 28px; color: var(--ink); }
+  </style>
+  <div id="root" data-composition-id="prohibidas" data-width="1080" data-height="1920">
+    <div id="p-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="p-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><rect width="1080" height="1920" fill="#1f6b43" /><path d="M0 300 Q300 420 420 900 T300 1920 L0 1920 Z" fill="#2e8b45" /><path d="M1080 200 Q800 700 900 1200 T700 1920 L1080 1920 Z" fill="#8a7a3b" opacity="0.7" /><path d="M-20 1500 Q400 1350 600 1500 T1100 1400" fill="none" stroke="#1e6fd9" stroke-width="46" /><path d="M60 1060 L1060 800" stroke="#ff3df0" stroke-width="10" stroke-dasharray="30 18" /><g id="p-z"><circle cx="600" cy="910" r="140" fill="#ff4d4d" fill-opacity="0.5" stroke="#ff4d4d" stroke-width="8" /><line x1="560" y1="782" x2="560" y2="1038" stroke="#ff4d4d" stroke-width="5" /><line x1="600" y1="782" x2="600" y2="1038" stroke="#ff4d4d" stroke-width="5" /><line x1="640" y1="782" x2="640" y2="1038" stroke="#ff4d4d" stroke-width="5" /></g><g id="p-av"><path d="M0 -46 L10 -14 L62 6 L62 18 L10 12 L7 40 L22 52 L22 60 L0 54 L-22 60 L-22 52 L-7 40 L-10 12 L-62 18 L-62 6 L-10 -14 Z" fill="#fff" stroke="#05080b" stroke-width="3" /></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="p-b0" class="beat"><div class="et" style="background: var(--red)">ÁREA PROHIBIDA</div><div class="tit">Aquí no<br />se vuela</div></div>
+    <div id="p-b1" class="beat"><div class="et" style="background: var(--magenta)">¿Y SI TU RUTA…</div><div class="tit">Pasa justo<br />por ahí?</div></div>
+    <div id="p-pel">P-123 · EJEMPLO</div>
+  </div>
+  <script>
+    const ANCLAS = {"no": "no-0.15", "ruta": "ruta-0.25", "just": "justo-0.15"};
+    const T = {"no": 0.646, "ruta": 1.952, "just": 3.161, "dur": 5.06, "fin": 4.73};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#p-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#p-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.ruta-0.22);
+    tl.fromTo("#p-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.ruta);
+    tl.from("#p-z", { scale: 0, svgOrigin: "600 910", duration: 0.5, ease: "back.out(1.6)" }, T.no-0.3);
+    tl.from("#p-pel", { opacity: 0, duration: 0.3 }, T.no);
+    tl.fromTo("#p-av", { x: 40, y: 1065, rotation: 75, svgOrigin: "0 0" }, { x: 420, y: 966, duration: 4.4, ease: "none" }, 0);
+    tl.to("#p-z", { opacity: 0.35, duration: 0.15, yoyo: true, repeat: 5 }, T.just);
+    window.__timelines["prohibidas"] = tl;
+  </script>
+</template>

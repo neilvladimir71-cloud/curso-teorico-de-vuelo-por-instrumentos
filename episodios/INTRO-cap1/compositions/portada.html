@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #o-cap { font-size: 120px; line-height: 1; color: var(--ink); white-space: nowrap; } #o-num { font-size: 300px; line-height: 0.9; color: var(--cyan); } #o-tit { position: absolute; left: 140px; top: 790px; width: 640px; padding: 14px 24px 20px; background: var(--cyan); font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1.1; text-transform: uppercase; color: var(--ground); }
+  </style>
+  <div id="root" data-composition-id="portada" data-width="1080" data-height="1920">
+    <div id="o-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="o-l0-in" class="capa"><video id="o-v" class="clip v" src="assets/clips/cabina-lenta.mp4" muted playsinline data-start="0" data-duration="4.39" data-track-index="0"></video><div class="capa" style="background: rgba(11,47,130,0.55)"></div><svg style="position: absolute; inset: 0" viewBox="0 0 1080 1920" width="1080" height="1920"><g id="o-fr"><path class="fr" d="M-20 1120 L-20 1030 L300 1030 L300 1300 L820 1300 L820 1030 L1100 1030 L1100 1120" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-width="6" stroke-dasharray="26 16" /><path class="fr" d="M60 1920 L60 1380 L1020 1380 L1020 1920" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6" stroke-width="6" stroke-dasharray="26 16" /><path class="fr" d="M200 1920 L200 1560 L880 1560 L880 1920" fill="#d946ef" fill-opacity="0.14" stroke="#d946ef" stroke-width="6" stroke-dasharray="26 16" /><path class="fr" d="M-20 240 L1100 240 L1100 -20 L-20 -20 Z" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-width="6" stroke-dasharray="26 16" /></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="o-b0" class="beat"><div class="et" style="background: var(--cyan)">CURSO IFR EN ESPAÑOL</div><div class="tit"><span id="o-cap">Capítulo <span id="o-num">1</span></span></div></div>
+    <div id="o-tit">El sistema nacional del espacio aéreo</div>
+  </div>
+  <script>
+    const ANCLAS = {"fro": "fronteras-0.2"};
+    const T = {"fro": 1.63, "dur": 4.39, "fin": 4.06};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo(".fr", { strokeDashoffset: 0 }, { strokeDashoffset: -420, duration: 4.4, ease: "none" }, 0);
+    tl.fromTo("#o-fr", { opacity: 0.65 }, { opacity: 1, duration: 0.3, yoyo: true, repeat: 3 }, T.fro);
+    window.__timelines["portada"] = tl;
+  </script>
+</template>
