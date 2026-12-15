@@ -21,13 +21,19 @@ ventana = (f'<defs><clipPath id="o-wclip"><rect x="{WX0}" y="{WY0}" width="{WX1 
            f'<g clip-path="url(#o-wclip)"><g id="o-win">'
            f'<rect x="-200" y="{WC - 700}" width="1480" height="700" fill="var(--sky)" />'
            f'<rect x="-200" y="{WC}" width="1480" height="700" fill="var(--earth)" />'
+           f'<path d="M-200 {WC} L120 {WC} Q220 {WC - 46} 330 {WC - 14} Q420 {WC - 58} 520 {WC} L760 {WC} Q850 {WC - 40} 960 {WC - 10} Q1060 {WC - 36} 1280 {WC} Z" fill="#3f6b4a" />'
            f'<line x1="-200" y1="{WC}" x2="1280" y2="{WC}" stroke="var(--ink)" stroke-width="5" />'
-           f'</g></g>'
+           + "".join(f'<rect x="{x - 4}" y="{WC + 6 - h * 0.35:.0f}" width="8" height="{h * 0.4:.0f}" fill="#5a3a1e" />'
+                     f'<path d="M{x} {WC + 6 - h} L{x + h * 0.32:.0f} {WC + 6 - h * 0.3:.0f} L{x - h * 0.32:.0f} {WC + 6 - h * 0.3:.0f} Z" fill="#1f7a3a" />'
+                     for x, h in ((215, 62), (262, 46), (610, 70), (668, 52), (850, 58), (895, 42)))
+           + "".join(f'<g fill="#f3f7fa" opacity="0.9"><ellipse cx="{x}" cy="{y}" rx="46" ry="16" /><ellipse cx="{x + 24}" cy="{y - 12}" rx="28" ry="16" /></g>'
+                     for x, y in ((300, WC - 78), (760, WC - 86)))
+           + f'</g></g>'
            f'<rect x="{WX0}" y="{WY0}" width="{WX1 - WX0}" height="{WY1 - WY0}" rx="34" fill="none" stroke="#0a0f14" stroke-width="16" />'
            f'<rect x="533" y="{WY0}" width="14" height="{WY1 - WY0}" fill="#0a0f14" />'
            f'<path d="M{WX0 - 20} {WY1 + 4} Q540 {WY1 - 40} {WX1 + 20} {WY1 + 4} L{WX1 + 20} {WY1 + 60} L{WX0 - 20} {WY1 + 60} Z" fill="#0a0f14" />')
 fondo = svg(grad("o-g", "#03361f", "#16a34a") + ventana + indicador("o", 540, 1520, 210))
-gira = lambda sel, oy: f'tl.to("{sel}", {{ rotation: 25, svgOrigin: "540 {oy}", duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1 }}, 0.1);'
+gira = lambda sel, oy: f'tl.to("{sel}", {{ rotation: 15, svgOrigin: "540 {oy}", duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1 }}, 0.1);'
 E.append(portada("6", TIT, "green", fondo, {"ins": "instrumentos-0.3"}, js=[gira("#o-win", WC), gira("#o-hz", 1520)]))
 
 # 1) Método: primero la actitud (indicador), después el resultado (velocidad, altitud, vario)
