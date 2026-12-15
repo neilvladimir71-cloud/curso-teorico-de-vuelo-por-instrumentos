@@ -1,7 +1,7 @@
 # Guion INTRODUCCIÓN CAPÍTULO 5 · Instrumentos de vuelo (tráiler, ≈ 45 s)
 # Sin portada de 10 s ni número de episodio. Fotograma 0: "CAPÍTULO 5" + título (portada roja, seis instrumentos iluminados).
-# Fuentes: bloqueo del tubo pitot (5-2 a 5-3), errores del altímetro por frío (5-5), errores de viraje de la brújula (5-13), giróscopos (5-16). Cita FAA en pantalla en el cierre.
-# Guion FONÉTICO para edge-tts. BORRADOR en pausa desde el 2026-12-10: pendiente de aprobación del usuario.
+# Fuentes: bloqueo del tubo pitot (5-2 a 5-3), errores del altímetro por frío (5-5), errores de viraje de la brújula (5-13), giróscopos (5-16), cabina de cristal / PFD. Cita FAA en pantalla en el cierre.
+# Guion FONÉTICO. Aprobado por el usuario el 2026-12-14, con la línea de cabina de cristal (PFD).
 
 ## portada
 ¿Le confiarías tu vida a seis pequeños relojes?
@@ -17,6 +17,9 @@ Y hasta la brújula se equivoca, justo cuando viras.
 
 ## giro
 Pero una pequeña rueda, girando a toda velocidad, puede devolverte el horizonte que la nube te quitó.
+
+## cristal
+Y hoy, esos seis relojes caben en una sola pantalla.
 
 ## invitacion
 Esto es el capítulo cinco: los instrumentos de vuelo. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a leer tu cabina, y vuela con nosotros!

@@ -1,0 +1,705 @@
+{
+ "duracion": 35.918,
+ "voz": "808183ead2aa4d57a4b5f432808bc73e",
+ "velocidad": "+0%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0,
+   "fin": 2.645,
+   "texto": "¿Le confiarías tu vida a seis pequeños relojes?"
+  },
+  {
+   "id": "insecto",
+   "inicio": 2.859,
+   "fin": 7.084,
+   "texto": "Un simple insecto dentro de un tubo puede dejarte sin saber a qué velocidad vuelas."
+  },
+  {
+   "id": "frio",
+   "inicio": 7.213,
+   "fin": 11.501,
+   "texto": "En el aire muy frío, puedes estar volando más bajo de lo que marca tu altímetro."
+  },
+  {
+   "id": "brujula",
+   "inicio": 11.736,
+   "fin": 14.824,
+   "texto": "Y hasta la brújula se equivoca, justo cuando viras."
+  },
+  {
+   "id": "giro",
+   "inicio": 15.097,
+   "fin": 20.452,
+   "texto": "Pero una pequeña rueda, girando a toda velocidad, puede devolverte el horizonte que la nube te quitó."
+  },
+  {
+   "id": "cristal",
+   "inicio": 20.644,
+   "fin": 23.993,
+   "texto": "Y hoy, esos seis relojes caben en una sola pantalla."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 24.228,
+   "fin": 35.676,
+   "texto": "Esto es el capítulo cinco: los instrumentos de vuelo. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a leer tu cabina, y vuela con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Le",
+   "inicio": 0,
+   "fin": 0.384,
+   "escena": "portada"
+  },
+  {
+   "texto": "confiarías",
+   "inicio": 0.427,
+   "fin": 0.853,
+   "escena": "portada"
+  },
+  {
+   "texto": "tu",
+   "inicio": 0.896,
+   "fin": 0.981,
+   "escena": "portada"
+  },
+  {
+   "texto": "vida",
+   "inicio": 1.024,
+   "fin": 1.237,
+   "escena": "portada"
+  },
+  {
+   "texto": "a",
+   "inicio": 1.28,
+   "fin": 1.323,
+   "escena": "portada"
+  },
+  {
+   "texto": "seis",
+   "inicio": 1.365,
+   "fin": 1.579,
+   "escena": "portada"
+  },
+  {
+   "texto": "pequeños",
+   "inicio": 1.664,
+   "fin": 2.048,
+   "escena": "portada"
+  },
+  {
+   "texto": "relojes?",
+   "inicio": 2.091,
+   "fin": 2.645,
+   "escena": "portada"
+  },
+  {
+   "texto": "Un",
+   "inicio": 2.859,
+   "fin": 3.115,
+   "escena": "insecto"
+  },
+  {
+   "texto": "simple",
+   "inicio": 3.157,
+   "fin": 3.328,
+   "escena": "insecto"
+  },
+  {
+   "texto": "insecto",
+   "inicio": 3.456,
+   "fin": 3.84,
+   "escena": "insecto"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 3.925,
+   "fin": 4.181,
+   "escena": "insecto"
+  },
+  {
+   "texto": "de",
+   "inicio": 4.224,
+   "fin": 4.267,
+   "escena": "insecto"
+  },
+  {
+   "texto": "un",
+   "inicio": 4.309,
+   "fin": 4.352,
+   "escena": "insecto"
+  },
+  {
+   "texto": "tubo",
+   "inicio": 4.395,
+   "fin": 4.651,
+   "escena": "insecto"
+  },
+  {
+   "texto": "puede",
+   "inicio": 4.736,
+   "fin": 4.992,
+   "escena": "insecto"
+  },
+  {
+   "texto": "dejarte",
+   "inicio": 5.035,
+   "fin": 5.376,
+   "escena": "insecto"
+  },
+  {
+   "texto": "sin",
+   "inicio": 5.419,
+   "fin": 5.547,
+   "escena": "insecto"
+  },
+  {
+   "texto": "saber",
+   "inicio": 5.589,
+   "fin": 5.845,
+   "escena": "insecto"
+  },
+  {
+   "texto": "a",
+   "inicio": 5.888,
+   "fin": 5.931,
+   "escena": "insecto"
+  },
+  {
+   "texto": "qué",
+   "inicio": 5.973,
+   "fin": 6.144,
+   "escena": "insecto"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 6.187,
+   "fin": 6.571,
+   "escena": "insecto"
+  },
+  {
+   "texto": "vuelas.",
+   "inicio": 6.613,
+   "fin": 7.084,
+   "escena": "insecto"
+  },
+  {
+   "texto": "En",
+   "inicio": 7.213,
+   "fin": 7.341,
+   "escena": "frio"
+  },
+  {
+   "texto": "el",
+   "inicio": 7.383,
+   "fin": 7.469,
+   "escena": "frio"
+  },
+  {
+   "texto": "aire",
+   "inicio": 7.511,
+   "fin": 7.639,
+   "escena": "frio"
+  },
+  {
+   "texto": "muy",
+   "inicio": 7.725,
+   "fin": 7.853,
+   "escena": "frio"
+  },
+  {
+   "texto": "frío,",
+   "inicio": 7.896,
+   "fin": 8.344,
+   "escena": "frio"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 8.536,
+   "fin": 8.791,
+   "escena": "frio"
+  },
+  {
+   "texto": "estar",
+   "inicio": 8.834,
+   "fin": 9.047,
+   "escena": "frio"
+  },
+  {
+   "texto": "volando",
+   "inicio": 9.09,
+   "fin": 9.431,
+   "escena": "frio"
+  },
+  {
+   "texto": "más",
+   "inicio": 9.474,
+   "fin": 9.688,
+   "escena": "frio"
+  },
+  {
+   "texto": "bajo",
+   "inicio": 9.773,
+   "fin": 10.072,
+   "escena": "frio"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.114,
+   "fin": 10.2,
+   "escena": "frio"
+  },
+  {
+   "texto": "lo",
+   "inicio": 10.242,
+   "fin": 10.285,
+   "escena": "frio"
+  },
+  {
+   "texto": "que",
+   "inicio": 10.328,
+   "fin": 10.413,
+   "escena": "frio"
+  },
+  {
+   "texto": "marca",
+   "inicio": 10.456,
+   "fin": 10.669,
+   "escena": "frio"
+  },
+  {
+   "texto": "tu",
+   "inicio": 10.711,
+   "fin": 10.797,
+   "escena": "frio"
+  },
+  {
+   "texto": "altímetro.",
+   "inicio": 10.839,
+   "fin": 11.501,
+   "escena": "frio"
+  },
+  {
+   "texto": "Y",
+   "inicio": 11.736,
+   "fin": 11.992,
+   "escena": "brujula"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 12.034,
+   "fin": 12.248,
+   "escena": "brujula"
+  },
+  {
+   "texto": "la",
+   "inicio": 12.29,
+   "fin": 12.376,
+   "escena": "brujula"
+  },
+  {
+   "texto": "brújula",
+   "inicio": 12.418,
+   "fin": 12.802,
+   "escena": "brujula"
+  },
+  {
+   "texto": "se",
+   "inicio": 12.845,
+   "fin": 12.973,
+   "escena": "brujula"
+  },
+  {
+   "texto": "equivoca,",
+   "inicio": 13.015,
+   "fin": 13.485,
+   "escena": "brujula"
+  },
+  {
+   "texto": "justo",
+   "inicio": 13.655,
+   "fin": 13.997,
+   "escena": "brujula"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 14.082,
+   "fin": 14.296,
+   "escena": "brujula"
+  },
+  {
+   "texto": "viras.",
+   "inicio": 14.338,
+   "fin": 14.824,
+   "escena": "brujula"
+  },
+  {
+   "texto": "Pero",
+   "inicio": 15.097,
+   "fin": 15.268,
+   "escena": "giro"
+  },
+  {
+   "texto": "una",
+   "inicio": 15.311,
+   "fin": 15.439,
+   "escena": "giro"
+  },
+  {
+   "texto": "pequeña",
+   "inicio": 15.481,
+   "fin": 15.823,
+   "escena": "giro"
+  },
+  {
+   "texto": "rueda,",
+   "inicio": 15.865,
+   "fin": 16.313,
+   "escena": "giro"
+  },
+  {
+   "texto": "girando",
+   "inicio": 16.463,
+   "fin": 16.847,
+   "escena": "giro"
+  },
+  {
+   "texto": "a",
+   "inicio": 16.889,
+   "fin": 16.932,
+   "escena": "giro"
+  },
+  {
+   "texto": "toda",
+   "inicio": 16.975,
+   "fin": 17.231,
+   "escena": "giro"
+  },
+  {
+   "texto": "velocidad,",
+   "inicio": 17.273,
+   "fin": 17.892,
+   "escena": "giro"
+  },
+  {
+   "texto": "puede",
+   "inicio": 18.084,
+   "fin": 18.297,
+   "escena": "giro"
+  },
+  {
+   "texto": "devolverte",
+   "inicio": 18.34,
+   "fin": 18.852,
+   "escena": "giro"
+  },
+  {
+   "texto": "el",
+   "inicio": 18.895,
+   "fin": 18.937,
+   "escena": "giro"
+  },
+  {
+   "texto": "horizonte",
+   "inicio": 18.98,
+   "fin": 19.449,
+   "escena": "giro"
+  },
+  {
+   "texto": "que",
+   "inicio": 19.492,
+   "fin": 19.535,
+   "escena": "giro"
+  },
+  {
+   "texto": "la",
+   "inicio": 19.577,
+   "fin": 19.62,
+   "escena": "giro"
+  },
+  {
+   "texto": "nube",
+   "inicio": 19.663,
+   "fin": 19.876,
+   "escena": "giro"
+  },
+  {
+   "texto": "te",
+   "inicio": 19.919,
+   "fin": 19.961,
+   "escena": "giro"
+  },
+  {
+   "texto": "quitó.",
+   "inicio": 20.004,
+   "fin": 20.452,
+   "escena": "giro"
+  },
+  {
+   "texto": "Y",
+   "inicio": 20.644,
+   "fin": 20.729,
+   "escena": "cristal"
+  },
+  {
+   "texto": "hoy,",
+   "inicio": 20.772,
+   "fin": 21.028,
+   "escena": "cristal"
+  },
+  {
+   "texto": "esos",
+   "inicio": 21.156,
+   "fin": 21.54,
+   "escena": "cristal"
+  },
+  {
+   "texto": "seis",
+   "inicio": 21.625,
+   "fin": 21.796,
+   "escena": "cristal"
+  },
+  {
+   "texto": "relojes",
+   "inicio": 21.881,
+   "fin": 22.351,
+   "escena": "cristal"
+  },
+  {
+   "texto": "caben",
+   "inicio": 22.436,
+   "fin": 22.735,
+   "escena": "cristal"
+  },
+  {
+   "texto": "en",
+   "inicio": 22.777,
+   "fin": 22.82,
+   "escena": "cristal"
+  },
+  {
+   "texto": "una",
+   "inicio": 22.863,
+   "fin": 23.076,
+   "escena": "cristal"
+  },
+  {
+   "texto": "sola",
+   "inicio": 23.119,
+   "fin": 23.289,
+   "escena": "cristal"
+  },
+  {
+   "texto": "pantalla.",
+   "inicio": 23.332,
+   "fin": 23.993,
+   "escena": "cristal"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 24.228,
+   "fin": 24.484,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 24.569,
+   "fin": 24.655,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 24.697,
+   "fin": 24.74,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 24.825,
+   "fin": 25.252,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "cinco:",
+   "inicio": 25.295,
+   "fin": 25.764,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 25.935,
+   "fin": 26.063,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 26.105,
+   "fin": 26.703,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 26.745,
+   "fin": 26.831,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuelo.",
+   "inicio": 26.873,
+   "fin": 27.29,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 27.494,
+   "fin": 27.878,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 27.963,
+   "fin": 28.006,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 28.049,
+   "fin": 28.305,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 28.347,
+   "fin": 28.774,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 28.817,
+   "fin": 29.03,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales,",
+   "inicio": 29.073,
+   "fin": 29.563,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 29.755,
+   "fin": 29.841,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 29.883,
+   "fin": 30.011,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 30.054,
+   "fin": 30.097,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 30.139,
+   "fin": 30.353,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 30.395,
+   "fin": 30.566,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido,",
+   "inicio": 30.609,
+   "fin": 31.206,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 31.334,
+   "fin": 31.505,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 31.633,
+   "fin": 31.889,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 32.017,
+   "fin": 32.145,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte.",
+   "inicio": 32.187,
+   "fin": 32.728,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "¡Aprende",
+   "inicio": 32.884,
+   "fin": 33.467,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 33.51,
+   "fin": 33.553,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "leer",
+   "inicio": 33.595,
+   "fin": 33.723,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "tu",
+   "inicio": 33.809,
+   "fin": 33.894,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "cabina,",
+   "inicio": 33.937,
+   "fin": 34.257,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 34.406,
+   "fin": 34.534,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 34.577,
+   "fin": 34.833,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 34.875,
+   "fin": 34.961,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros!",
+   "inicio": 35.003,
+   "fin": 35.676,
+   "escena": "invitacion"
+  }
+ ]
+}
