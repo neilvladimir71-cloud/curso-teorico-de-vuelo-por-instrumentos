@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, "tools")
-from instrumentos import altimetro, avion_atras, indicador, vario
+from instrumentos import altimetro, indicador, vario
 from tablero import sixpack, velocimetro
 from trailer import escena, grad, invitacion, montar, portada, svg, t
 
@@ -13,13 +13,22 @@ E = []
 X0, DX, Y0, DY, R = 300, 240, 830, 250, 100       # six-pack dentro de la zona segura (x ≤ 880)
 POS = [(X0 + c * DX, Y0 + f * DY) for f in range(2) for c in range(3)]   # 0 VEL 1 ACT 2 ALT 3 VIR 4 RUMBO 5 VARIO
 
-# 0) Portada: verde, horizonte artificial grande con el avión inclinándose
-fondo = svg(grad("o-g", "#03361f", "#16a34a")
-            + f'<g id="o-av">{avion_atras("o-avi", 540, 1100, col="#e9f1f5", s=0.9)}</g>'
-            + indicador("o", 540, 1480, 220))
-E.append(portada("6", TIT, "green", fondo, {"ins": "instrumentos-0.3"},
-    js=['tl.to("#o-avi", { rotation: -25, svgOrigin: "540 1100", duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.1);',
-        'tl.to("#o-hz", { rotation: 25, svgOrigin: "540 1480", duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.1);']))
+# 0) Portada: vista desde la cabina. Arriba el parabrisas con el horizonte real, abajo el indicador de actitud;
+#    en el banqueo a la izquierda los dos horizontes giran igual (el disco queda fijo con el mundo, el avión rota alrededor).
+WX0, WX1, WY0, WY1 = 140, 940, 1062, 1262          # parabrisas
+WC = (WY0 + WY1) // 2
+ventana = (f'<defs><clipPath id="o-wclip"><rect x="{WX0}" y="{WY0}" width="{WX1 - WX0}" height="{WY1 - WY0}" rx="34" /></clipPath></defs>'
+           f'<g clip-path="url(#o-wclip)"><g id="o-win">'
+           f'<rect x="-200" y="{WC - 700}" width="1480" height="700" fill="var(--sky)" />'
+           f'<rect x="-200" y="{WC}" width="1480" height="700" fill="var(--earth)" />'
+           f'<line x1="-200" y1="{WC}" x2="1280" y2="{WC}" stroke="var(--ink)" stroke-width="5" />'
+           f'</g></g>'
+           f'<rect x="{WX0}" y="{WY0}" width="{WX1 - WX0}" height="{WY1 - WY0}" rx="34" fill="none" stroke="#0a0f14" stroke-width="16" />'
+           f'<rect x="533" y="{WY0}" width="14" height="{WY1 - WY0}" fill="#0a0f14" />'
+           f'<path d="M{WX0 - 20} {WY1 + 4} Q540 {WY1 - 40} {WX1 + 20} {WY1 + 4} L{WX1 + 20} {WY1 + 60} L{WX0 - 20} {WY1 + 60} Z" fill="#0a0f14" />')
+fondo = svg(grad("o-g", "#03361f", "#16a34a") + ventana + indicador("o", 540, 1520, 210))
+gira = lambda sel, oy: f'tl.to("{sel}", {{ rotation: 25, svgOrigin: "540 {oy}", duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1 }}, 0.1);'
+E.append(portada("6", TIT, "green", fondo, {"ins": "instrumentos-0.3"}, js=[gira("#o-win", WC), gira("#o-hz", 1520)]))
 
 # 1) Método: primero la actitud (indicador), después el resultado (velocidad, altitud, vario)
 paso = lambda i, x, y, n, txt, col: (f'<g id="m-{i}" opacity="0"><circle cx="{x}" cy="{y}" r="30" fill="{col}" />'
@@ -30,11 +39,12 @@ metodo = svg(grad("m-g", "#052e1a", "#0f6b3d") + paso("p1", 150, 720, "1", "ACTI
              + indicador("m1", 540, 815, 100)
              + paso("p2", 150, 945, "2", "RESULTADO", "#22d3ee")
              + f'<g id="m-res" opacity="0.25">{"".join(h for _, h in res)}</g>' + chk)
-E.append(escena("metodo", "m", {"act": "actitud-0.3", "res": "resultado-0.3"},
+E.append(escena("metodo", "m", {"pon": "pones", "act": "actitud-0.3", "res": "resultado-0.3"},
     [(metodo, None)],
     [("0.1", "green", "EL SECRETO", "Primero<br />la actitud"), ("T.res", "cyan", "DESPUÉS", "Revisa el<br />resultado")],
     js=['tl.to("#m-p1", { opacity: 1, duration: 0.3 }, 0.2);',
-        'tl.fromTo("#m1-hz", { rotation: -18, y: 24 }, { rotation: 0, y: 0, svgOrigin: "540 815", duration: 1.0, ease: "power2.out" }, T.act);',
+        'tl.set("#m1-hz", { rotation: -22, y: 30, svgOrigin: "540 815" }, 0);',
+        'tl.to("#m1-hz", { rotation: 0, y: 0, svgOrigin: "540 815", duration: 1.3, ease: "sine.inOut" }, T.pon);',
         'tl.to("#m-p2", { opacity: 1, duration: 0.3 }, T.res-0.2);', 'tl.to("#m-res", { opacity: 1, duration: 0.3 }, T.res-0.2);',
         'tl.to(".m-ok", { opacity: 1, scale: 1.2, transformOrigin: "50% 50%", duration: 0.25, stagger: 0.3, ease: "back.out(2)" }, T.res+0.3);']))
 

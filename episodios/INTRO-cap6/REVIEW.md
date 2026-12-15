@@ -2,9 +2,9 @@
 
 - **Guion**: `guion/INTRO-CAP6_narracion.txt`. Aprobado por el usuario el 2026-12-15.
 - **Voz**: HeyGen "Hernando", velocidad normal, un bloque: 34,30 s. **Duración**: 35,8 s. Sin portada de 10 s.
-- **Portada**: color del capítulo = verde, avión inclinándose sobre el horizonte artificial. Generador común: `tools/trailer.py`;
+- **Portada**: color del capítulo = verde, vista desde la cabina: el horizonte del parabrisas y el del indicador de actitud se inclinan igual (banqueo a la izquierda) y se nivelan; cambio pedido por el usuario el 2026-12-15 para que el comportamiento sea coherente (manual 5-17: el disco queda fijo con el giróscopo y el avión rota alrededor). Generador común: `tools/trailer.py`;
   instrumentos del tablero en `tools/tablero.py` (extraídos de la intro del Cap. 5, salida idéntica).
-- Escenas: método de control y desempeño (actitud → resultado, 6-18), barrido de instrumentos (6-10, 6-24),
+- Escenas: método de control y desempeño (el horizonte se nivela con el avioncito entre "pones" y "correcta", luego el resultado, 6-18), barrido de instrumentos (6-10, 6-24),
   errores de fijación, omisión y énfasis (6-27, 6-28).
 
 ## Material (de libre uso)
