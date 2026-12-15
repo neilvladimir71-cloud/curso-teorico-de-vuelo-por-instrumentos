@@ -70,6 +70,12 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   sustituye por dibujos sin pedirlo. `escena.montar()` la instala (`intro=True`) y
   `sincronizar.py` retrasa voz, escenas, marco y subtítulos 10 s. El tope de 180 s **incluye** la
   portada: el guion dispone de ≈ 168 s (≈ 355 palabras). EP01–EP15 se re-renderizaron con la portada el 2026-12-05 (EP06, EP09, EP11 y EP12 con recorte de muletillas en el guion para no pasar de 180 s).
+- **Comienzo directo, portada al final (decidido por el usuario el 2026-12-14)**: los episodios **no** abren con la portada de 10 s
+  (la gente decide en 3 s). El video arranca con la primera escena y la voz desde el segundo 0; encima, el **"EP NN" ámbar grande**
+  (≈1,5 s) para la cuadrícula del perfil; y tras "Síguenos para más…" van ≈3 s de marca (cabina + "VUELO POR INSTRUMENTOS" + escudo,
+  tramo 6,8–10 s de la portada). Se aplica después del render con `python tools/sin_portada.py renders/EPNN-slug.mp4 --nuevo`
+  (el render con portada queda en `respaldo-portada/`, fuera de git). Las **introducciones** (general y de capítulo) conservan su portada.
+  Aplicado a EP01–EP50 el 2026-12-14.
 - Fotograma 0 (**desde EP03**, pedido del usuario 2026-12-05): la portada muestra desde el primer
   fotograma un **"EP NN" grande en ámbar** (Oswald 220 px, recuadro, + "CURSO IFR") en el centro
   (y≈700–960), visible ≈2,2 s y disuelto antes del nombre de la serie; así la cuadrícula del perfil de
@@ -188,8 +194,11 @@ la regla de material libre (solo publicaciones FAA, nada de Jeppesen) y el tope 
 
 ## 5. Narración y audio
 
-- Voz en off generada con **Python + edge-tts** usando `tools/narracion.py`
-  (voz por defecto `es-US-AlonsoNeural`, elegida por su tono cálido y natural; alternativa `es-CO-GonzaloNeural`; cambiar solo con `--voz`).
+- **Voz (desde el 2026-12-14): HeyGen "Hernando" a velocidad normal** (id `808183ead2aa4d57a4b5f432808bc73e`; al 5 % sonaba acelerado en el episodio completo), elegida por el
+  usuario por sonar más natural que edge-tts; distinta de Gustavo (serie ¡Aspas al vuelo!). `tools/narracion.py` la usa por defecto
+  (`--motor heygen`), una sola llamada continua con marcas por palabra; ≈ 60 créditos por episodio. `--motor edge` vuelve a Alonso
+  (`es-US-AlonsoNeural`); la voz anterior de cada episodio queda en `assets/audio/narracion-alonso.*`. Rehacer en lote:
+  `bash tools/rehacer_voz.sh 04 05 …` (registro en `rehacer_voz.log`).
 - **Voz continua, fluida y natural (cero cortes)**: toda la narración del episodio se sintetiza
   en **una sola llamada de edge-tts, un único bloque de audio continuo**. Las pausas salen de la
   puntuación natural del texto (comas, puntos, dos puntos); **nunca** se sintetizan frases o
@@ -227,7 +236,8 @@ la regla de material libre (solo publicaciones FAA, nada de Jeppesen) y el tope 
 - Música ambiental muy suave bajo la voz (≈ -22 dB) y SFX sutiles de interfaz solo si no
   compiten con la narración.
 - Números en el guion escritos como se pronuncian si edge-tts los lee mal
-  ("dieciocho mil pies", "FL seiscientos" → "nivel de vuelo seiscientos").
+  ("dieciocho mil pies").
+- **Niveles de vuelo, dígito por dígito** (regla del usuario, 2026-12-11): en la narración un nivel de vuelo se dice número por número, como en la radio: FL 450 → "nivel de vuelo cuatro cinco cero", FL240 → "nivel de vuelo dos cuatro cero" (nunca "cuatrocientos cincuenta"). Igual para las cifras de cartas en centenas de pies (240/100 → "dos cuatro cero sobre uno cero cero"). En pantalla y subtítulos: "FL 450" (añadir la forma dígito por dígito a `SUSTITUCIONES` de `tools/subtitulos.py`).
 
 ## 6. Estructura y flujo de trabajo
 

@@ -1,2582 +1,2582 @@
 {
- "duracion": 166.728,
- "voz": "es-US-AlonsoNeural",
- "velocidad": "+2%",
+ "duracion": 145.11,
+ "voz": "808183ead2aa4d57a4b5f432808bc73e",
+ "velocidad": "+0%",
  "escenas": [
   {
    "id": "gancho",
-   "inicio": 0.102,
-   "fin": 9.378,
+   "inicio": 0,
+   "fin": 8.384,
    "texto": "¿Qué haces si tu ruta i efe erre pasa por donde entrenan los aviones militares? Episodio seis: terminamos el espacio aéreo de uso especial."
   },
   {
    "id": "moa",
-   "inicio": 10.268,
-   "fin": 43.937,
+   "inicio": 8.533,
+   "fin": 39.01,
    "texto": "Primero, las áreas de operaciones militares, las eme o a. Son espacios con límites verticales y laterales definidos, creados para separar ciertas actividades de entrenamiento militar del tráfico i efe erre. Cuando una eme o a está en uso, el control puede dejarte cruzarla solo si te garantiza la separación i efe erre; si no puede, te cambia la ruta o te restringe. Otro detalle: las eme o a no llevan número sino nombre, como Boardman eme o a, y aparecen en la carta en ruta de altitud baja."
   },
   {
    "id": "alerta",
-   "inicio": 44.827,
-   "fin": 63.377,
+   "inicio": 39.233,
+   "fin": 55.594,
    "texto": "Las áreas de alerta se marcan con la letra a y un número, como a ciento veintitrés. Avisan de mucho entrenamiento de pilotos o de actividad aérea inusual. La clave: quienes participan y quienes solo la cruzan son igual de responsables de evitar colisiones. Vuela con precaución."
   },
   {
    "id": "mtr",
-   "inicio": 64.267,
-   "fin": 111.442,
+   "inicio": 55.927,
+   "fin": 97.453,
    "texto": "Las rutas de entrenamiento militar, o eme te erre, sirven para que los pilotos militares mantengan su pericia en vuelo táctico. Normalmente están por debajo de diez mil pies sobre el nivel del mar, a más de doscientos cincuenta nudos. Se identifican como i erre si son instrumentales, o uve erre si son visuales, seguidas de un número. Con cuatro dígitos, como i erre mil doscientos seis, ningún tramo supera mil quinientos pies sobre el terreno; con tres dígitos, como i erre doscientos seis, al menos un tramo pasa de esa altura. La carta en ruta de altitud baja muestra todas las rutas i erre y las uve erre que operan por encima de mil quinientos pies, y las i erre se vuelan siempre bajo reglas i efe erre, con cualquier tiempo."
   },
   {
    "id": "tfr",
-   "inicio": 112.332,
-   "fin": 132.804,
+   "inicio": 97.7,
+   "fin": 116.397,
    "texto": "Las restricciones temporales de vuelo, o te efe erre, se activan cuando el tráfico pondría en peligro o estorbaría una actividad en el aire o en tierra: un incendio forestal, un accidente químico, una inundación o una operación de ayuda en un desastre. Se publican por notam, que hoy significa aviso a misiones aéreas."
   },
   {
    "id": "nsa",
-   "inicio": 133.695,
-   "fin": 149.858,
+   "inicio": 116.646,
+   "fin": 130.745,
    "texto": "Las áreas de seguridad nacional, o ene ese a, protegen instalaciones en tierra que necesitan más seguridad. Allí el vuelo puede prohibirse temporalmente según la parte noventa y nueve del catorce ce efe erre, y esa prohibición se difunde por notam."
   },
   {
    "id": "cierre",
-   "inicio": 150.761,
-   "fin": 159.61,
+   "inicio": 131.019,
+   "fin": 139.275,
    "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: las aerovías federales."
   },
   {
    "id": "cta",
-   "inicio": 160.5,
-   "fin": 165.867,
-   "texto": "Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados."
+   "inicio": 139.595,
+   "fin": 144.875,
+   "texto": "Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados."
   }
  ],
  "palabras": [
   {
-   "texto": "Qué",
-   "inicio": 0.102,
-   "fin": 0.256,
+   "texto": "¿Qué",
+   "inicio": 0,
+   "fin": 0.469,
    "escena": "gancho"
   },
   {
    "texto": "haces",
-   "inicio": 0.269,
-   "fin": 0.527,
+   "inicio": 0.512,
+   "fin": 0.768,
    "escena": "gancho"
   },
   {
    "texto": "si",
-   "inicio": 0.54,
-   "fin": 0.656,
+   "inicio": 0.811,
+   "fin": 0.896,
    "escena": "gancho"
   },
   {
    "texto": "tu",
-   "inicio": 0.669,
-   "fin": 0.798,
+   "inicio": 0.939,
+   "fin": 1.024,
    "escena": "gancho"
   },
   {
    "texto": "ruta",
-   "inicio": 0.811,
-   "fin": 1.159,
+   "inicio": 1.067,
+   "fin": 1.323,
    "escena": "gancho"
   },
   {
    "texto": "i",
-   "inicio": 1.172,
-   "fin": 1.314,
+   "inicio": 1.408,
+   "fin": 1.579,
    "escena": "gancho"
   },
   {
    "texto": "efe",
-   "inicio": 1.327,
-   "fin": 1.559,
+   "inicio": 1.621,
+   "fin": 1.835,
    "escena": "gancho"
   },
   {
    "texto": "erre",
-   "inicio": 1.572,
-   "fin": 1.779,
+   "inicio": 1.92,
+   "fin": 2.091,
    "escena": "gancho"
   },
   {
    "texto": "pasa",
-   "inicio": 1.792,
-   "fin": 2.14,
+   "inicio": 2.133,
+   "fin": 2.389,
    "escena": "gancho"
   },
   {
    "texto": "por",
-   "inicio": 2.153,
-   "fin": 2.359,
+   "inicio": 2.475,
+   "fin": 2.56,
    "escena": "gancho"
   },
   {
    "texto": "donde",
-   "inicio": 2.372,
-   "fin": 2.63,
+   "inicio": 2.645,
+   "fin": 2.816,
    "escena": "gancho"
   },
   {
    "texto": "entrenan",
-   "inicio": 2.643,
-   "fin": 3.12,
+   "inicio": 2.859,
+   "fin": 3.2,
    "escena": "gancho"
   },
   {
    "texto": "los",
-   "inicio": 3.133,
-   "fin": 3.288,
+   "inicio": 3.243,
+   "fin": 3.328,
    "escena": "gancho"
   },
   {
    "texto": "aviones",
-   "inicio": 3.301,
-   "fin": 3.752,
+   "inicio": 3.371,
+   "fin": 3.627,
    "escena": "gancho"
   },
   {
-   "texto": "militares",
-   "inicio": 3.765,
-   "fin": 4.513,
+   "texto": "militares?",
+   "inicio": 3.669,
+   "fin": 4.437,
    "escena": "gancho"
   },
   {
    "texto": "Episodio",
-   "inicio": 5.405,
-   "fin": 6.011,
+   "inicio": 4.779,
+   "fin": 5.248,
    "escena": "gancho"
   },
   {
-   "texto": "seis",
-   "inicio": 6.024,
-   "fin": 6.411,
+   "texto": "seis:",
+   "inicio": 5.291,
+   "fin": 5.803,
    "escena": "gancho"
   },
   {
    "texto": "terminamos",
-   "inicio": 6.695,
-   "fin": 7.34,
+   "inicio": 6.101,
+   "fin": 6.613,
    "escena": "gancho"
   },
   {
    "texto": "el",
-   "inicio": 7.353,
-   "fin": 7.456,
+   "inicio": 6.656,
+   "fin": 6.741,
    "escena": "gancho"
   },
   {
    "texto": "espacio",
-   "inicio": 7.469,
-   "fin": 7.959,
+   "inicio": 6.784,
+   "fin": 7.168,
    "escena": "gancho"
   },
   {
    "texto": "aéreo",
-   "inicio": 7.972,
-   "fin": 8.359,
+   "inicio": 7.211,
+   "fin": 7.467,
    "escena": "gancho"
   },
   {
    "texto": "de",
-   "inicio": 8.372,
-   "fin": 8.488,
+   "inicio": 7.552,
+   "fin": 7.637,
    "escena": "gancho"
   },
   {
    "texto": "uso",
-   "inicio": 8.501,
-   "fin": 8.759,
+   "inicio": 7.68,
+   "fin": 7.808,
    "escena": "gancho"
   },
   {
-   "texto": "especial",
-   "inicio": 8.772,
-   "fin": 9.378,
+   "texto": "especial.",
+   "inicio": 7.893,
+   "fin": 8.384,
    "escena": "gancho"
   },
   {
-   "texto": "Primero",
-   "inicio": 10.268,
-   "fin": 10.759,
+   "texto": "Primero,",
+   "inicio": 8.533,
+   "fin": 9.088,
    "escena": "moa"
   },
   {
    "texto": "las",
-   "inicio": 11.094,
-   "fin": 11.287,
+   "inicio": 9.259,
+   "fin": 9.429,
    "escena": "moa"
   },
   {
    "texto": "áreas",
-   "inicio": 11.3,
-   "fin": 11.597,
+   "inicio": 9.472,
+   "fin": 9.728,
    "escena": "moa"
   },
   {
    "texto": "de",
-   "inicio": 11.61,
-   "fin": 11.674,
+   "inicio": 9.771,
+   "fin": 9.856,
    "escena": "moa"
   },
   {
    "texto": "operaciones",
-   "inicio": 11.687,
-   "fin": 12.319,
+   "inicio": 9.899,
+   "fin": 10.325,
    "escena": "moa"
   },
   {
-   "texto": "militares",
-   "inicio": 12.332,
-   "fin": 13.016,
+   "texto": "militares,",
+   "inicio": 10.368,
+   "fin": 10.987,
    "escena": "moa"
   },
   {
    "texto": "las",
-   "inicio": 13.274,
-   "fin": 13.506,
+   "inicio": 11.136,
+   "fin": 11.307,
    "escena": "moa"
   },
   {
    "texto": "eme",
-   "inicio": 13.519,
-   "fin": 13.816,
+   "inicio": 11.349,
+   "fin": 11.563,
    "escena": "moa"
   },
   {
    "texto": "o",
-   "inicio": 13.829,
-   "fin": 14.087,
+   "inicio": 11.733,
+   "fin": 11.989,
    "escena": "moa"
   },
   {
-   "texto": "a",
-   "inicio": 14.1,
-   "fin": 14.37,
+   "texto": "a.",
+   "inicio": 12.032,
+   "fin": 12.219,
    "escena": "moa"
   },
   {
    "texto": "Son",
-   "inicio": 15.261,
-   "fin": 15.531,
+   "inicio": 12.321,
+   "fin": 12.492,
    "escena": "moa"
   },
   {
    "texto": "espacios",
-   "inicio": 15.544,
-   "fin": 16.099,
+   "inicio": 12.535,
+   "fin": 12.919,
    "escena": "moa"
   },
   {
    "texto": "con",
-   "inicio": 16.112,
-   "fin": 16.293,
+   "inicio": 12.961,
+   "fin": 13.089,
    "escena": "moa"
   },
   {
    "texto": "límites",
-   "inicio": 16.305,
-   "fin": 16.783,
+   "inicio": 13.132,
+   "fin": 13.473,
    "escena": "moa"
   },
   {
    "texto": "verticales",
-   "inicio": 16.796,
-   "fin": 17.492,
+   "inicio": 13.516,
+   "fin": 13.943,
    "escena": "moa"
   },
   {
    "texto": "y",
-   "inicio": 17.505,
-   "fin": 17.557,
+   "inicio": 14.113,
+   "fin": 14.156,
    "escena": "moa"
   },
   {
    "texto": "laterales",
-   "inicio": 17.57,
-   "fin": 18.163,
+   "inicio": 14.199,
+   "fin": 14.583,
    "escena": "moa"
   },
   {
-   "texto": "definidos",
-   "inicio": 18.176,
-   "fin": 18.795,
+   "texto": "definidos,",
+   "inicio": 14.668,
+   "fin": 15.351,
    "escena": "moa"
   },
   {
    "texto": "creados",
-   "inicio": 19.053,
-   "fin": 19.53,
+   "inicio": 15.564,
+   "fin": 15.905,
    "escena": "moa"
   },
   {
    "texto": "para",
-   "inicio": 19.543,
-   "fin": 19.75,
+   "inicio": 15.991,
+   "fin": 16.161,
    "escena": "moa"
   },
   {
    "texto": "separar",
-   "inicio": 19.763,
-   "fin": 20.214,
+   "inicio": 16.204,
+   "fin": 16.503,
    "escena": "moa"
   },
   {
    "texto": "ciertas",
-   "inicio": 20.227,
-   "fin": 20.73,
+   "inicio": 16.588,
+   "fin": 16.972,
    "escena": "moa"
   },
   {
    "texto": "actividades",
-   "inicio": 20.743,
-   "fin": 21.401,
+   "inicio": 17.015,
+   "fin": 17.441,
    "escena": "moa"
   },
   {
    "texto": "de",
-   "inicio": 21.414,
-   "fin": 21.491,
+   "inicio": 17.569,
+   "fin": 17.74,
    "escena": "moa"
   },
   {
    "texto": "entrenamiento",
-   "inicio": 21.504,
-   "fin": 22.201,
+   "inicio": 17.783,
+   "fin": 18.252,
    "escena": "moa"
   },
   {
    "texto": "militar",
-   "inicio": 22.214,
-   "fin": 22.665,
+   "inicio": 18.295,
+   "fin": 18.636,
    "escena": "moa"
   },
   {
    "texto": "del",
-   "inicio": 22.678,
-   "fin": 22.872,
+   "inicio": 18.721,
+   "fin": 18.807,
    "escena": "moa"
   },
   {
    "texto": "tráfico",
-   "inicio": 22.884,
-   "fin": 23.478,
+   "inicio": 18.849,
+   "fin": 19.319,
    "escena": "moa"
   },
   {
    "texto": "i",
-   "inicio": 23.491,
-   "fin": 23.671,
+   "inicio": 19.404,
+   "fin": 19.617,
    "escena": "moa"
   },
   {
    "texto": "efe",
-   "inicio": 23.684,
-   "fin": 23.981,
+   "inicio": 19.66,
+   "fin": 19.873,
    "escena": "moa"
   },
   {
-   "texto": "erre",
-   "inicio": 23.994,
-   "fin": 24.355,
+   "texto": "erre.",
+   "inicio": 19.959,
+   "fin": 20.442,
    "escena": "moa"
   },
   {
    "texto": "Cuando",
-   "inicio": 25.245,
-   "fin": 25.555,
+   "inicio": 20.67,
+   "fin": 20.969,
    "escena": "moa"
   },
   {
    "texto": "una",
-   "inicio": 25.568,
-   "fin": 25.877,
+   "inicio": 21.012,
+   "fin": 21.14,
    "escena": "moa"
   },
   {
    "texto": "eme",
-   "inicio": 25.89,
-   "fin": 26.161,
+   "inicio": 21.182,
+   "fin": 21.395,
    "escena": "moa"
   },
   {
    "texto": "o",
-   "inicio": 26.174,
-   "fin": 26.277,
+   "inicio": 21.523,
+   "fin": 21.779,
    "escena": "moa"
   },
   {
    "texto": "a",
-   "inicio": 26.29,
-   "fin": 26.342,
+   "inicio": 21.822,
+   "fin": 21.907,
    "escena": "moa"
   },
   {
    "texto": "está",
-   "inicio": 26.355,
-   "fin": 26.613,
+   "inicio": 21.95,
+   "fin": 22.163,
    "escena": "moa"
   },
   {
    "texto": "en",
-   "inicio": 26.625,
-   "fin": 26.716,
+   "inicio": 22.206,
+   "fin": 22.249,
    "escena": "moa"
   },
   {
-   "texto": "uso",
-   "inicio": 26.729,
-   "fin": 27.064,
+   "texto": "uso,",
+   "inicio": 22.291,
+   "fin": 22.675,
    "escena": "moa"
   },
   {
    "texto": "el",
-   "inicio": 27.335,
-   "fin": 27.49,
+   "inicio": 22.846,
+   "fin": 23.017,
    "escena": "moa"
   },
   {
    "texto": "control",
-   "inicio": 27.503,
-   "fin": 27.941,
+   "inicio": 23.059,
+   "fin": 23.23,
    "escena": "moa"
   },
   {
    "texto": "puede",
-   "inicio": 27.954,
-   "fin": 28.212,
+   "inicio": 23.401,
+   "fin": 23.657,
    "escena": "moa"
   },
   {
    "texto": "dejarte",
-   "inicio": 28.225,
-   "fin": 28.676,
+   "inicio": 23.7,
+   "fin": 24.041,
    "escena": "moa"
   },
   {
    "texto": "cruzarla",
-   "inicio": 28.689,
-   "fin": 29.218,
+   "inicio": 24.084,
+   "fin": 24.51,
    "escena": "moa"
   },
   {
    "texto": "solo",
-   "inicio": 29.231,
-   "fin": 29.528,
+   "inicio": 24.553,
+   "fin": 24.894,
    "escena": "moa"
   },
   {
    "texto": "si",
-   "inicio": 29.541,
-   "fin": 29.696,
+   "inicio": 24.937,
+   "fin": 25.065,
    "escena": "moa"
   },
   {
    "texto": "te",
-   "inicio": 29.708,
-   "fin": 29.812,
+   "inicio": 25.108,
+   "fin": 25.193,
    "escena": "moa"
   },
   {
    "texto": "garantiza",
-   "inicio": 29.825,
-   "fin": 30.444,
+   "inicio": 25.235,
+   "fin": 25.577,
    "escena": "moa"
   },
   {
    "texto": "la",
-   "inicio": 30.457,
-   "fin": 30.547,
+   "inicio": 25.705,
+   "fin": 25.747,
    "escena": "moa"
   },
   {
    "texto": "separación",
-   "inicio": 30.56,
-   "fin": 31.205,
+   "inicio": 25.79,
+   "fin": 26.302,
    "escena": "moa"
   },
   {
    "texto": "i",
-   "inicio": 31.218,
-   "fin": 31.36,
+   "inicio": 26.473,
+   "fin": 26.558,
    "escena": "moa"
   },
   {
    "texto": "efe",
-   "inicio": 31.373,
-   "fin": 31.643,
+   "inicio": 26.601,
+   "fin": 26.814,
    "escena": "moa"
   },
   {
-   "texto": "erre",
-   "inicio": 31.656,
-   "fin": 31.966,
+   "texto": "erre;",
+   "inicio": 26.942,
+   "fin": 27.39,
    "escena": "moa"
   },
   {
    "texto": "si",
-   "inicio": 32.276,
-   "fin": 32.417,
+   "inicio": 27.625,
+   "fin": 27.796,
    "escena": "moa"
   },
   {
    "texto": "no",
-   "inicio": 32.43,
-   "fin": 32.598,
+   "inicio": 27.838,
+   "fin": 27.881,
    "escena": "moa"
   },
   {
-   "texto": "puede",
-   "inicio": 32.611,
-   "fin": 32.972,
+   "texto": "puede,",
+   "inicio": 27.924,
+   "fin": 28.371,
    "escena": "moa"
   },
   {
    "texto": "te",
-   "inicio": 33.243,
-   "fin": 33.359,
+   "inicio": 28.521,
+   "fin": 28.606,
    "escena": "moa"
   },
   {
    "texto": "cambia",
-   "inicio": 33.372,
-   "fin": 33.72,
+   "inicio": 28.649,
+   "fin": 28.905,
    "escena": "moa"
   },
   {
    "texto": "la",
-   "inicio": 33.733,
-   "fin": 33.836,
+   "inicio": 28.948,
+   "fin": 29.033,
    "escena": "moa"
   },
   {
    "texto": "ruta",
-   "inicio": 33.849,
-   "fin": 34.198,
+   "inicio": 29.076,
+   "fin": 29.331,
    "escena": "moa"
   },
   {
    "texto": "o",
-   "inicio": 34.211,
-   "fin": 34.275,
+   "inicio": 29.459,
+   "fin": 29.587,
    "escena": "moa"
   },
   {
    "texto": "te",
-   "inicio": 34.288,
-   "fin": 34.417,
+   "inicio": 29.63,
+   "fin": 29.715,
    "escena": "moa"
   },
   {
-   "texto": "restringe",
-   "inicio": 34.43,
-   "fin": 35.049,
+   "texto": "restringe.",
+   "inicio": 29.758,
+   "fin": 30.411,
    "escena": "moa"
   },
   {
    "texto": "Otro",
-   "inicio": 35.939,
-   "fin": 36.223,
+   "inicio": 30.637,
+   "fin": 30.85,
    "escena": "moa"
   },
   {
-   "texto": "detalle",
-   "inicio": 36.236,
-   "fin": 36.713,
+   "texto": "detalle:",
+   "inicio": 30.893,
+   "fin": 31.554,
    "escena": "moa"
   },
   {
    "texto": "las",
-   "inicio": 37.061,
-   "fin": 37.242,
+   "inicio": 31.831,
+   "fin": 32.002,
    "escena": "moa"
   },
   {
    "texto": "eme",
-   "inicio": 37.255,
-   "fin": 37.5,
+   "inicio": 32.045,
+   "fin": 32.258,
    "escena": "moa"
   },
   {
    "texto": "o",
-   "inicio": 37.513,
-   "fin": 37.616,
+   "inicio": 32.343,
+   "fin": 32.514,
    "escena": "moa"
   },
   {
    "texto": "a",
-   "inicio": 37.629,
-   "fin": 37.655,
+   "inicio": 32.557,
+   "fin": 32.685,
    "escena": "moa"
   },
   {
    "texto": "no",
-   "inicio": 37.668,
-   "fin": 37.848,
+   "inicio": 32.855,
+   "fin": 32.983,
    "escena": "moa"
   },
   {
    "texto": "llevan",
-   "inicio": 37.861,
-   "fin": 38.197,
+   "inicio": 33.026,
+   "fin": 33.239,
    "escena": "moa"
   },
   {
    "texto": "número",
-   "inicio": 38.209,
-   "fin": 38.571,
+   "inicio": 33.282,
+   "fin": 33.666,
    "escena": "moa"
   },
   {
    "texto": "sino",
-   "inicio": 38.584,
-   "fin": 38.854,
+   "inicio": 33.709,
+   "fin": 33.922,
    "escena": "moa"
   },
   {
-   "texto": "nombre",
-   "inicio": 38.867,
-   "fin": 39.267,
+   "texto": "nombre,",
+   "inicio": 33.965,
+   "fin": 34.349,
    "escena": "moa"
   },
   {
    "texto": "como",
-   "inicio": 39.525,
-   "fin": 39.796,
+   "inicio": 34.477,
+   "fin": 34.647,
    "escena": "moa"
   },
   {
    "texto": "Boardman",
-   "inicio": 39.809,
-   "fin": 40.273,
+   "inicio": 34.733,
+   "fin": 35.117,
    "escena": "moa"
   },
   {
    "texto": "eme",
-   "inicio": 40.286,
-   "fin": 40.557,
+   "inicio": 35.287,
+   "fin": 35.543,
    "escena": "moa"
   },
   {
    "texto": "o",
-   "inicio": 40.57,
-   "fin": 40.789,
+   "inicio": 35.671,
+   "fin": 35.885,
    "escena": "moa"
   },
   {
-   "texto": "a",
-   "inicio": 40.802,
-   "fin": 40.97,
+   "texto": "a,",
+   "inicio": 35.927,
+   "fin": 36.247,
    "escena": "moa"
   },
   {
    "texto": "y",
-   "inicio": 41.305,
-   "fin": 41.396,
+   "inicio": 36.482,
+   "fin": 36.567,
    "escena": "moa"
   },
   {
    "texto": "aparecen",
-   "inicio": 41.409,
-   "fin": 41.925,
+   "inicio": 36.61,
+   "fin": 36.994,
    "escena": "moa"
   },
   {
    "texto": "en",
-   "inicio": 41.938,
-   "fin": 42.041,
+   "inicio": 37.037,
+   "fin": 37.079,
    "escena": "moa"
   },
   {
    "texto": "la",
-   "inicio": 42.054,
-   "fin": 42.144,
+   "inicio": 37.122,
+   "fin": 37.165,
    "escena": "moa"
   },
   {
    "texto": "carta",
-   "inicio": 42.157,
-   "fin": 42.492,
+   "inicio": 37.207,
+   "fin": 37.549,
    "escena": "moa"
   },
   {
    "texto": "en",
-   "inicio": 42.505,
-   "fin": 42.608,
+   "inicio": 37.591,
+   "fin": 37.634,
    "escena": "moa"
   },
   {
    "texto": "ruta",
-   "inicio": 42.621,
-   "fin": 42.918,
+   "inicio": 37.677,
+   "fin": 37.933,
    "escena": "moa"
   },
   {
    "texto": "de",
-   "inicio": 42.931,
-   "fin": 43.034,
+   "inicio": 38.018,
+   "fin": 38.061,
    "escena": "moa"
   },
   {
    "texto": "altitud",
-   "inicio": 43.047,
-   "fin": 43.511,
+   "inicio": 38.103,
+   "fin": 38.445,
    "escena": "moa"
   },
   {
-   "texto": "baja",
-   "inicio": 43.524,
-   "fin": 43.937,
+   "texto": "baja.",
+   "inicio": 38.487,
+   "fin": 39.01,
    "escena": "moa"
   },
   {
    "texto": "Las",
-   "inicio": 44.827,
-   "fin": 45.098,
+   "inicio": 39.233,
+   "fin": 39.404,
    "escena": "alerta"
   },
   {
    "texto": "áreas",
-   "inicio": 45.111,
-   "fin": 45.408,
+   "inicio": 39.446,
+   "fin": 39.66,
    "escena": "alerta"
   },
   {
    "texto": "de",
-   "inicio": 45.421,
-   "fin": 45.498,
+   "inicio": 39.702,
+   "fin": 39.788,
    "escena": "alerta"
   },
   {
    "texto": "alerta",
-   "inicio": 45.511,
-   "fin": 45.898,
+   "inicio": 39.83,
+   "fin": 40.129,
    "escena": "alerta"
   },
   {
    "texto": "se",
-   "inicio": 45.911,
-   "fin": 46.04,
+   "inicio": 40.172,
+   "fin": 40.3,
    "escena": "alerta"
   },
   {
    "texto": "marcan",
-   "inicio": 46.053,
-   "fin": 46.465,
+   "inicio": 40.342,
+   "fin": 40.598,
    "escena": "alerta"
   },
   {
    "texto": "con",
-   "inicio": 46.478,
-   "fin": 46.659,
+   "inicio": 40.641,
+   "fin": 40.726,
    "escena": "alerta"
   },
   {
    "texto": "la",
-   "inicio": 46.672,
-   "fin": 46.762,
+   "inicio": 40.769,
+   "fin": 40.854,
    "escena": "alerta"
   },
   {
    "texto": "letra",
-   "inicio": 46.775,
-   "fin": 47.201,
+   "inicio": 40.897,
+   "fin": 41.153,
    "escena": "alerta"
   },
   {
    "texto": "a",
-   "inicio": 47.214,
-   "fin": 47.317,
+   "inicio": 41.238,
+   "fin": 41.494,
    "escena": "alerta"
   },
   {
    "texto": "y",
-   "inicio": 47.33,
-   "fin": 47.446,
+   "inicio": 41.58,
+   "fin": 41.921,
    "escena": "alerta"
   },
   {
    "texto": "un",
-   "inicio": 47.459,
-   "fin": 47.575,
+   "inicio": 41.964,
+   "fin": 42.092,
    "escena": "alerta"
   },
   {
-   "texto": "número",
-   "inicio": 47.588,
-   "fin": 48.039,
+   "texto": "número,",
+   "inicio": 42.134,
+   "fin": 42.604,
    "escena": "alerta"
   },
   {
    "texto": "como",
-   "inicio": 48.284,
-   "fin": 48.529,
+   "inicio": 42.732,
+   "fin": 42.902,
    "escena": "alerta"
   },
   {
    "texto": "a",
-   "inicio": 48.542,
-   "fin": 48.568,
+   "inicio": 42.988,
+   "fin": 43.073,
    "escena": "alerta"
   },
   {
    "texto": "ciento",
-   "inicio": 48.581,
-   "fin": 48.994,
+   "inicio": 43.158,
+   "fin": 43.457,
    "escena": "alerta"
   },
   {
-   "texto": "veintitrés",
-   "inicio": 49.007,
-   "fin": 49.768,
+   "texto": "veintitrés.",
+   "inicio": 43.542,
+   "fin": 44.182,
    "escena": "alerta"
   },
   {
    "texto": "Avisan",
-   "inicio": 50.658,
-   "fin": 51.148,
+   "inicio": 44.396,
+   "fin": 44.694,
    "escena": "alerta"
   },
   {
    "texto": "de",
-   "inicio": 51.161,
-   "fin": 51.251,
+   "inicio": 44.737,
+   "fin": 44.865,
    "escena": "alerta"
   },
   {
    "texto": "mucho",
-   "inicio": 51.264,
-   "fin": 51.561,
+   "inicio": 44.908,
+   "fin": 45.121,
    "escena": "alerta"
   },
   {
    "texto": "entrenamiento",
-   "inicio": 51.574,
-   "fin": 52.232,
+   "inicio": 45.164,
+   "fin": 45.633,
    "escena": "alerta"
   },
   {
    "texto": "de",
-   "inicio": 52.245,
-   "fin": 52.361,
+   "inicio": 45.676,
+   "fin": 45.761,
    "escena": "alerta"
   },
   {
    "texto": "pilotos",
-   "inicio": 52.374,
-   "fin": 52.89,
+   "inicio": 45.804,
+   "fin": 46.23,
    "escena": "alerta"
   },
   {
    "texto": "o",
-   "inicio": 52.902,
-   "fin": 52.954,
+   "inicio": 46.316,
+   "fin": 46.401,
    "escena": "alerta"
   },
   {
    "texto": "de",
-   "inicio": 52.967,
-   "fin": 53.057,
+   "inicio": 46.444,
+   "fin": 46.529,
    "escena": "alerta"
   },
   {
    "texto": "actividad",
-   "inicio": 53.07,
-   "fin": 53.612,
+   "inicio": 46.572,
+   "fin": 46.956,
    "escena": "alerta"
   },
   {
    "texto": "aérea",
-   "inicio": 53.625,
-   "fin": 54.025,
+   "inicio": 46.998,
+   "fin": 47.254,
    "escena": "alerta"
   },
   {
-   "texto": "inusual",
-   "inicio": 54.038,
-   "fin": 54.592,
+   "texto": "inusual.",
+   "inicio": 47.297,
+   "fin": 47.801,
    "escena": "alerta"
   },
   {
    "texto": "La",
-   "inicio": 55.482,
-   "fin": 55.663,
+   "inicio": 48.135,
+   "fin": 48.306,
    "escena": "alerta"
   },
   {
-   "texto": "clave",
-   "inicio": 55.676,
-   "fin": 56.063,
+   "texto": "clave:",
+   "inicio": 48.349,
+   "fin": 48.839,
    "escena": "alerta"
   },
   {
    "texto": "quienes",
-   "inicio": 56.385,
-   "fin": 56.708,
+   "inicio": 49.074,
+   "fin": 49.33,
    "escena": "alerta"
   },
   {
    "texto": "participan",
-   "inicio": 56.721,
-   "fin": 57.379,
+   "inicio": 49.415,
+   "fin": 50.013,
    "escena": "alerta"
   },
   {
    "texto": "y",
-   "inicio": 57.392,
-   "fin": 57.456,
+   "inicio": 50.183,
+   "fin": 50.269,
    "escena": "alerta"
   },
   {
    "texto": "quienes",
-   "inicio": 57.469,
-   "fin": 57.792,
+   "inicio": 50.311,
+   "fin": 50.525,
    "escena": "alerta"
   },
   {
    "texto": "solo",
-   "inicio": 57.804,
-   "fin": 58.075,
+   "inicio": 50.567,
+   "fin": 50.781,
    "escena": "alerta"
   },
   {
    "texto": "la",
-   "inicio": 58.088,
-   "fin": 58.204,
+   "inicio": 50.823,
+   "fin": 50.908,
    "escena": "alerta"
   },
   {
    "texto": "cruzan",
-   "inicio": 58.217,
-   "fin": 58.63,
+   "inicio": 50.951,
+   "fin": 51.25,
    "escena": "alerta"
   },
   {
    "texto": "son",
-   "inicio": 58.643,
-   "fin": 58.836,
+   "inicio": 51.42,
+   "fin": 51.762,
    "escena": "alerta"
   },
   {
    "texto": "igual",
-   "inicio": 58.849,
-   "fin": 59.133,
+   "inicio": 51.804,
+   "fin": 52.103,
    "escena": "alerta"
   },
   {
    "texto": "de",
-   "inicio": 59.146,
-   "fin": 59.223,
+   "inicio": 52.146,
+   "fin": 52.231,
    "escena": "alerta"
   },
   {
    "texto": "responsables",
-   "inicio": 59.236,
-   "fin": 59.985,
+   "inicio": 52.274,
+   "fin": 52.743,
    "escena": "alerta"
   },
   {
    "texto": "de",
-   "inicio": 59.997,
-   "fin": 60.088,
+   "inicio": 52.871,
+   "fin": 52.999,
    "escena": "alerta"
   },
   {
    "texto": "evitar",
-   "inicio": 60.101,
-   "fin": 60.475,
+   "inicio": 53.042,
+   "fin": 53.298,
    "escena": "alerta"
   },
   {
-   "texto": "colisiones",
-   "inicio": 60.488,
-   "fin": 61.275,
+   "texto": "colisiones.",
+   "inicio": 53.34,
+   "fin": 54.066,
    "escena": "alerta"
   },
   {
    "texto": "Vuela",
-   "inicio": 62.165,
-   "fin": 62.474,
+   "inicio": 54.279,
+   "fin": 54.62,
    "escena": "alerta"
   },
   {
    "texto": "con",
-   "inicio": 62.487,
-   "fin": 62.655,
+   "inicio": 54.663,
+   "fin": 54.791,
    "escena": "alerta"
   },
   {
-   "texto": "precaución",
-   "inicio": 62.668,
-   "fin": 63.377,
+   "texto": "precaución.",
+   "inicio": 54.834,
+   "fin": 55.594,
    "escena": "alerta"
   },
   {
    "texto": "Las",
-   "inicio": 64.267,
-   "fin": 64.538,
+   "inicio": 55.927,
+   "fin": 56.055,
    "escena": "mtr"
   },
   {
    "texto": "rutas",
-   "inicio": 64.551,
-   "fin": 64.874,
+   "inicio": 56.14,
+   "fin": 56.311,
    "escena": "mtr"
   },
   {
    "texto": "de",
-   "inicio": 64.886,
-   "fin": 64.951,
+   "inicio": 56.353,
+   "fin": 56.396,
    "escena": "mtr"
   },
   {
    "texto": "entrenamiento",
-   "inicio": 64.964,
-   "fin": 65.635,
+   "inicio": 56.439,
+   "fin": 56.865,
    "escena": "mtr"
   },
   {
-   "texto": "militar",
-   "inicio": 65.648,
-   "fin": 66.138,
+   "texto": "militar,",
+   "inicio": 56.908,
+   "fin": 57.356,
    "escena": "mtr"
   },
   {
    "texto": "o",
-   "inicio": 66.396,
-   "fin": 66.525,
+   "inicio": 57.463,
+   "fin": 57.548,
    "escena": "mtr"
   },
   {
    "texto": "eme",
-   "inicio": 66.538,
-   "fin": 66.783,
+   "inicio": 57.633,
+   "fin": 57.847,
    "escena": "mtr"
   },
   {
    "texto": "te",
-   "inicio": 66.796,
-   "fin": 66.963,
+   "inicio": 57.932,
+   "fin": 58.06,
    "escena": "mtr"
   },
   {
-   "texto": "erre",
-   "inicio": 66.976,
-   "fin": 67.286,
+   "texto": "erre,",
+   "inicio": 58.103,
+   "fin": 58.444,
    "escena": "mtr"
   },
   {
    "texto": "sirven",
-   "inicio": 67.608,
-   "fin": 67.995,
+   "inicio": 58.615,
+   "fin": 58.871,
    "escena": "mtr"
   },
   {
    "texto": "para",
-   "inicio": 68.008,
-   "fin": 68.24,
+   "inicio": 58.913,
+   "fin": 59.041,
    "escena": "mtr"
   },
   {
    "texto": "que",
-   "inicio": 68.253,
-   "fin": 68.382,
+   "inicio": 59.084,
+   "fin": 59.127,
    "escena": "mtr"
   },
   {
    "texto": "los",
-   "inicio": 68.395,
-   "fin": 68.563,
+   "inicio": 59.169,
+   "fin": 59.255,
    "escena": "mtr"
   },
   {
    "texto": "pilotos",
-   "inicio": 68.576,
-   "fin": 69.04,
+   "inicio": 59.297,
+   "fin": 59.639,
    "escena": "mtr"
   },
   {
    "texto": "militares",
-   "inicio": 69.053,
-   "fin": 69.621,
+   "inicio": 59.681,
+   "fin": 60.065,
    "escena": "mtr"
   },
   {
    "texto": "mantengan",
-   "inicio": 69.634,
-   "fin": 70.15,
+   "inicio": 60.108,
+   "fin": 60.492,
    "escena": "mtr"
   },
   {
    "texto": "su",
-   "inicio": 70.163,
-   "fin": 70.304,
+   "inicio": 60.535,
+   "fin": 60.663,
    "escena": "mtr"
   },
   {
    "texto": "pericia",
-   "inicio": 70.317,
-   "fin": 70.795,
+   "inicio": 60.705,
+   "fin": 61.047,
    "escena": "mtr"
   },
   {
    "texto": "en",
-   "inicio": 70.808,
-   "fin": 70.924,
+   "inicio": 61.089,
+   "fin": 61.175,
    "escena": "mtr"
   },
   {
    "texto": "vuelo",
-   "inicio": 70.937,
-   "fin": 71.22,
+   "inicio": 61.217,
+   "fin": 61.388,
    "escena": "mtr"
   },
   {
-   "texto": "táctico",
-   "inicio": 71.233,
-   "fin": 71.801,
+   "texto": "táctico.",
+   "inicio": 61.431,
+   "fin": 62.062,
    "escena": "mtr"
   },
   {
    "texto": "Normalmente",
-   "inicio": 72.691,
-   "fin": 73.439,
+   "inicio": 62.309,
+   "fin": 62.779,
    "escena": "mtr"
   },
   {
    "texto": "están",
-   "inicio": 73.452,
-   "fin": 73.775,
+   "inicio": 62.907,
+   "fin": 63.077,
    "escena": "mtr"
   },
   {
    "texto": "por",
-   "inicio": 73.787,
-   "fin": 73.955,
+   "inicio": 63.12,
+   "fin": 63.205,
    "escena": "mtr"
   },
   {
    "texto": "debajo",
-   "inicio": 73.968,
-   "fin": 74.368,
+   "inicio": 63.248,
+   "fin": 63.547,
    "escena": "mtr"
   },
   {
    "texto": "de",
-   "inicio": 74.381,
-   "fin": 74.471,
+   "inicio": 63.589,
+   "fin": 63.717,
    "escena": "mtr"
   },
   {
    "texto": "diez",
-   "inicio": 74.484,
-   "fin": 74.742,
+   "inicio": 63.76,
+   "fin": 63.931,
    "escena": "mtr"
   },
   {
    "texto": "mil",
-   "inicio": 74.755,
-   "fin": 74.948,
+   "inicio": 63.973,
+   "fin": 64.144,
    "escena": "mtr"
   },
   {
    "texto": "pies",
-   "inicio": 74.961,
-   "fin": 75.206,
+   "inicio": 64.229,
+   "fin": 64.443,
    "escena": "mtr"
   },
   {
    "texto": "sobre",
-   "inicio": 75.219,
-   "fin": 75.49,
+   "inicio": 64.571,
+   "fin": 64.741,
    "escena": "mtr"
   },
   {
    "texto": "el",
-   "inicio": 75.503,
-   "fin": 75.606,
+   "inicio": 64.784,
+   "fin": 64.827,
    "escena": "mtr"
   },
   {
    "texto": "nivel",
-   "inicio": 75.619,
-   "fin": 75.929,
+   "inicio": 64.869,
+   "fin": 65.04,
    "escena": "mtr"
   },
   {
    "texto": "del",
-   "inicio": 75.942,
-   "fin": 76.096,
+   "inicio": 65.125,
+   "fin": 65.211,
    "escena": "mtr"
   },
   {
-   "texto": "mar",
-   "inicio": 76.109,
-   "fin": 76.342,
+   "texto": "mar,",
+   "inicio": 65.253,
+   "fin": 65.595,
    "escena": "mtr"
   },
   {
    "texto": "a",
-   "inicio": 76.587,
-   "fin": 76.638,
+   "inicio": 65.808,
+   "fin": 65.893,
    "escena": "mtr"
   },
   {
    "texto": "más",
-   "inicio": 76.651,
-   "fin": 76.922,
+   "inicio": 65.936,
+   "fin": 66.107,
    "escena": "mtr"
   },
   {
    "texto": "de",
-   "inicio": 76.935,
-   "fin": 77.012,
+   "inicio": 66.149,
+   "fin": 66.235,
    "escena": "mtr"
   },
   {
    "texto": "doscientos",
-   "inicio": 77.025,
-   "fin": 77.554,
+   "inicio": 66.277,
+   "fin": 66.747,
    "escena": "mtr"
   },
   {
    "texto": "cincuenta",
-   "inicio": 77.567,
-   "fin": 78.044,
+   "inicio": 66.789,
+   "fin": 67.131,
    "escena": "mtr"
   },
   {
-   "texto": "nudos",
-   "inicio": 78.057,
-   "fin": 78.599,
+   "texto": "nudos.",
+   "inicio": 67.173,
+   "fin": 67.792,
    "escena": "mtr"
   },
   {
    "texto": "Se",
-   "inicio": 79.489,
-   "fin": 79.721,
+   "inicio": 68.155,
+   "fin": 68.283,
    "escena": "mtr"
   },
   {
    "texto": "identifican",
-   "inicio": 79.734,
-   "fin": 80.457,
+   "inicio": 68.325,
+   "fin": 68.709,
    "escena": "mtr"
   },
   {
    "texto": "como",
-   "inicio": 80.47,
-   "fin": 80.766,
+   "inicio": 68.837,
+   "fin": 69.008,
    "escena": "mtr"
   },
   {
    "texto": "i",
-   "inicio": 80.779,
-   "fin": 80.921,
+   "inicio": 69.136,
+   "fin": 69.392,
    "escena": "mtr"
   },
   {
    "texto": "erre",
-   "inicio": 80.934,
-   "fin": 81.14,
+   "inicio": 69.435,
+   "fin": 69.776,
    "escena": "mtr"
   },
   {
    "texto": "si",
-   "inicio": 81.153,
-   "fin": 81.308,
+   "inicio": 69.904,
+   "fin": 70.032,
    "escena": "mtr"
   },
   {
    "texto": "son",
-   "inicio": 81.321,
-   "fin": 81.527,
+   "inicio": 70.075,
+   "fin": 70.203,
    "escena": "mtr"
   },
   {
-   "texto": "instrumentales",
-   "inicio": 81.54,
-   "fin": 82.443,
+   "texto": "instrumentales,",
+   "inicio": 70.245,
+   "fin": 70.992,
    "escena": "mtr"
   },
   {
    "texto": "o",
-   "inicio": 82.701,
-   "fin": 82.779,
+   "inicio": 71.099,
+   "fin": 71.44,
    "escena": "mtr"
   },
   {
    "texto": "uve",
-   "inicio": 82.792,
-   "fin": 83.088,
+   "inicio": 71.483,
+   "fin": 71.739,
    "escena": "mtr"
   },
   {
    "texto": "erre",
-   "inicio": 83.101,
-   "fin": 83.32,
+   "inicio": 71.824,
+   "fin": 72.08,
    "escena": "mtr"
   },
   {
    "texto": "si",
-   "inicio": 83.333,
-   "fin": 83.488,
+   "inicio": 72.123,
+   "fin": 72.251,
    "escena": "mtr"
   },
   {
    "texto": "son",
-   "inicio": 83.501,
-   "fin": 83.707,
+   "inicio": 72.293,
+   "fin": 72.379,
    "escena": "mtr"
   },
   {
-   "texto": "visuales",
-   "inicio": 83.72,
-   "fin": 84.275,
+   "texto": "visuales,",
+   "inicio": 72.421,
+   "fin": 72.955,
    "escena": "mtr"
   },
   {
    "texto": "seguidas",
-   "inicio": 84.533,
-   "fin": 85.114,
+   "inicio": 73.104,
+   "fin": 73.488,
    "escena": "mtr"
   },
   {
    "texto": "de",
-   "inicio": 85.126,
-   "fin": 85.217,
+   "inicio": 73.531,
+   "fin": 73.616,
    "escena": "mtr"
   },
   {
    "texto": "un",
-   "inicio": 85.23,
-   "fin": 85.359,
+   "inicio": 73.659,
+   "fin": 73.701,
    "escena": "mtr"
   },
   {
-   "texto": "número",
-   "inicio": 85.371,
-   "fin": 85.836,
+   "texto": "número.",
+   "inicio": 73.701,
+   "fin": 74.223,
    "escena": "mtr"
   },
   {
    "texto": "Con",
-   "inicio": 86.726,
-   "fin": 86.945,
+   "inicio": 74.447,
+   "fin": 74.575,
    "escena": "mtr"
   },
   {
    "texto": "cuatro",
-   "inicio": 86.958,
-   "fin": 87.268,
+   "inicio": 74.618,
+   "fin": 74.916,
    "escena": "mtr"
   },
   {
-   "texto": "dígitos",
-   "inicio": 87.281,
-   "fin": 87.861,
+   "texto": "dígitos,",
+   "inicio": 75.001,
+   "fin": 75.578,
    "escena": "mtr"
   },
   {
    "texto": "como",
-   "inicio": 88.093,
-   "fin": 88.377,
+   "inicio": 75.727,
+   "fin": 75.897,
    "escena": "mtr"
   },
   {
    "texto": "i",
-   "inicio": 88.39,
-   "fin": 88.519,
+   "inicio": 75.94,
+   "fin": 76.025,
    "escena": "mtr"
   },
   {
    "texto": "erre",
-   "inicio": 88.532,
-   "fin": 88.725,
+   "inicio": 76.068,
+   "fin": 76.281,
    "escena": "mtr"
   },
   {
    "texto": "mil",
-   "inicio": 88.738,
-   "fin": 88.958,
+   "inicio": 76.324,
+   "fin": 76.537,
    "escena": "mtr"
   },
   {
    "texto": "doscientos",
-   "inicio": 88.971,
-   "fin": 89.512,
+   "inicio": 76.623,
+   "fin": 77.049,
    "escena": "mtr"
   },
   {
-   "texto": "seis",
-   "inicio": 89.525,
-   "fin": 89.874,
+   "texto": "seis,",
+   "inicio": 77.135,
+   "fin": 77.562,
    "escena": "mtr"
   },
   {
    "texto": "ningún",
-   "inicio": 90.132,
-   "fin": 90.544,
+   "inicio": 77.86,
+   "fin": 78.201,
    "escena": "mtr"
   },
   {
    "texto": "tramo",
-   "inicio": 90.557,
-   "fin": 90.867,
+   "inicio": 78.287,
+   "fin": 78.5,
    "escena": "mtr"
   },
   {
    "texto": "supera",
-   "inicio": 90.88,
-   "fin": 91.254,
+   "inicio": 78.543,
+   "fin": 78.841,
    "escena": "mtr"
   },
   {
    "texto": "mil",
-   "inicio": 91.267,
-   "fin": 91.486,
+   "inicio": 78.927,
+   "fin": 79.14,
    "escena": "mtr"
   },
   {
    "texto": "quinientos",
-   "inicio": 91.499,
-   "fin": 92.092,
+   "inicio": 79.183,
+   "fin": 79.609,
    "escena": "mtr"
   },
   {
    "texto": "pies",
-   "inicio": 92.105,
-   "fin": 92.337,
+   "inicio": 79.695,
+   "fin": 79.865,
    "escena": "mtr"
   },
   {
    "texto": "sobre",
-   "inicio": 92.35,
-   "fin": 92.595,
+   "inicio": 79.993,
+   "fin": 80.164,
    "escena": "mtr"
   },
   {
    "texto": "el",
-   "inicio": 92.608,
-   "fin": 92.712,
+   "inicio": 80.207,
+   "fin": 80.249,
    "escena": "mtr"
   },
   {
-   "texto": "terreno",
-   "inicio": 92.724,
-   "fin": 93.202,
+   "texto": "terreno;",
+   "inicio": 80.292,
+   "fin": 80.847,
    "escena": "mtr"
   },
   {
    "texto": "con",
-   "inicio": 93.434,
-   "fin": 93.64,
+   "inicio": 81.103,
+   "fin": 81.273,
    "escena": "mtr"
   },
   {
    "texto": "tres",
-   "inicio": 93.653,
-   "fin": 93.898,
+   "inicio": 81.316,
+   "fin": 81.487,
    "escena": "mtr"
   },
   {
-   "texto": "dígitos",
-   "inicio": 93.911,
-   "fin": 94.479,
+   "texto": "dígitos,",
+   "inicio": 81.529,
+   "fin": 82.148,
    "escena": "mtr"
   },
   {
    "texto": "como",
-   "inicio": 94.724,
-   "fin": 95.021,
+   "inicio": 82.297,
+   "fin": 82.468,
    "escena": "mtr"
   },
   {
    "texto": "i",
-   "inicio": 95.034,
-   "fin": 95.175,
+   "inicio": 82.553,
+   "fin": 82.596,
    "escena": "mtr"
   },
   {
    "texto": "erre",
-   "inicio": 95.188,
-   "fin": 95.382,
+   "inicio": 82.639,
+   "fin": 82.852,
    "escena": "mtr"
   },
   {
    "texto": "doscientos",
-   "inicio": 95.395,
-   "fin": 95.949,
+   "inicio": 82.895,
+   "fin": 83.407,
    "escena": "mtr"
   },
   {
-   "texto": "seis",
-   "inicio": 95.962,
-   "fin": 96.324,
+   "texto": "seis,",
+   "inicio": 83.492,
+   "fin": 83.748,
    "escena": "mtr"
   },
   {
    "texto": "al",
-   "inicio": 96.543,
-   "fin": 96.698,
+   "inicio": 83.876,
+   "fin": 84.218,
    "escena": "mtr"
   },
   {
    "texto": "menos",
-   "inicio": 96.711,
-   "fin": 97.072,
+   "inicio": 84.26,
+   "fin": 84.431,
    "escena": "mtr"
   },
   {
    "texto": "un",
-   "inicio": 97.085,
-   "fin": 97.227,
+   "inicio": 84.474,
+   "fin": 84.559,
    "escena": "mtr"
   },
   {
    "texto": "tramo",
-   "inicio": 97.239,
-   "fin": 97.562,
+   "inicio": 84.602,
+   "fin": 84.815,
    "escena": "mtr"
   },
   {
    "texto": "pasa",
-   "inicio": 97.575,
-   "fin": 97.91,
+   "inicio": 84.9,
+   "fin": 85.199,
    "escena": "mtr"
   },
   {
    "texto": "de",
-   "inicio": 97.923,
-   "fin": 98.091,
+   "inicio": 85.242,
+   "fin": 85.37,
    "escena": "mtr"
   },
   {
    "texto": "esa",
-   "inicio": 98.104,
-   "fin": 98.323,
+   "inicio": 85.412,
+   "fin": 85.54,
    "escena": "mtr"
   },
   {
-   "texto": "altura",
-   "inicio": 98.336,
-   "fin": 98.826,
+   "texto": "altura.",
+   "inicio": 85.583,
+   "fin": 86.061,
    "escena": "mtr"
   },
   {
    "texto": "La",
-   "inicio": 99.716,
-   "fin": 99.884,
+   "inicio": 86.282,
+   "fin": 86.453,
    "escena": "mtr"
   },
   {
    "texto": "carta",
-   "inicio": 99.897,
-   "fin": 100.232,
+   "inicio": 86.496,
+   "fin": 86.709,
    "escena": "mtr"
   },
   {
    "texto": "en",
-   "inicio": 100.245,
-   "fin": 100.348,
+   "inicio": 86.752,
+   "fin": 86.794,
    "escena": "mtr"
   },
   {
    "texto": "ruta",
-   "inicio": 100.361,
-   "fin": 100.645,
+   "inicio": 86.837,
+   "fin": 87.05,
    "escena": "mtr"
   },
   {
    "texto": "de",
-   "inicio": 100.658,
-   "fin": 100.748,
+   "inicio": 87.093,
+   "fin": 87.178,
    "escena": "mtr"
   },
   {
    "texto": "altitud",
-   "inicio": 100.761,
-   "fin": 101.225,
+   "inicio": 87.221,
+   "fin": 87.52,
    "escena": "mtr"
   },
   {
    "texto": "baja",
-   "inicio": 101.238,
-   "fin": 101.522,
+   "inicio": 87.605,
+   "fin": 87.904,
    "escena": "mtr"
   },
   {
    "texto": "muestra",
-   "inicio": 101.535,
-   "fin": 101.948,
+   "inicio": 87.947,
+   "fin": 88.288,
    "escena": "mtr"
   },
   {
    "texto": "todas",
-   "inicio": 101.961,
-   "fin": 102.348,
+   "inicio": 88.331,
+   "fin": 88.715,
    "escena": "mtr"
   },
   {
    "texto": "las",
-   "inicio": 102.361,
-   "fin": 102.528,
+   "inicio": 88.757,
+   "fin": 88.843,
    "escena": "mtr"
   },
   {
    "texto": "rutas",
-   "inicio": 102.541,
-   "fin": 102.928,
+   "inicio": 88.885,
+   "fin": 89.184,
    "escena": "mtr"
   },
   {
    "texto": "i",
-   "inicio": 102.941,
-   "fin": 103.07,
+   "inicio": 89.269,
+   "fin": 89.483,
    "escena": "mtr"
   },
   {
    "texto": "erre",
-   "inicio": 103.083,
-   "fin": 103.328,
+   "inicio": 89.525,
+   "fin": 89.824,
    "escena": "mtr"
   },
   {
    "texto": "y",
-   "inicio": 103.341,
-   "fin": 103.406,
+   "inicio": 89.867,
+   "fin": 90.037,
    "escena": "mtr"
   },
   {
    "texto": "las",
-   "inicio": 103.418,
-   "fin": 103.625,
+   "inicio": 90.08,
+   "fin": 90.165,
    "escena": "mtr"
   },
   {
    "texto": "uve",
-   "inicio": 103.638,
-   "fin": 103.883,
+   "inicio": 90.208,
+   "fin": 90.421,
    "escena": "mtr"
   },
   {
    "texto": "erre",
-   "inicio": 103.896,
-   "fin": 104.141,
+   "inicio": 90.507,
+   "fin": 90.72,
    "escena": "mtr"
   },
   {
    "texto": "que",
-   "inicio": 104.154,
-   "fin": 104.283,
+   "inicio": 90.763,
+   "fin": 90.891,
    "escena": "mtr"
   },
   {
    "texto": "operan",
-   "inicio": 104.296,
-   "fin": 104.683,
+   "inicio": 90.933,
+   "fin": 91.061,
    "escena": "mtr"
   },
   {
    "texto": "por",
-   "inicio": 104.696,
-   "fin": 104.85,
+   "inicio": 91.147,
+   "fin": 91.275,
    "escena": "mtr"
   },
   {
    "texto": "encima",
-   "inicio": 104.863,
-   "fin": 105.263,
+   "inicio": 91.317,
+   "fin": 91.616,
    "escena": "mtr"
   },
   {
    "texto": "de",
-   "inicio": 105.276,
-   "fin": 105.392,
+   "inicio": 91.659,
+   "fin": 91.744,
    "escena": "mtr"
   },
   {
    "texto": "mil",
-   "inicio": 105.405,
-   "fin": 105.624,
+   "inicio": 91.787,
+   "fin": 91.957,
    "escena": "mtr"
   },
   {
    "texto": "quinientos",
-   "inicio": 105.637,
-   "fin": 106.218,
+   "inicio": 92.043,
+   "fin": 92.427,
    "escena": "mtr"
   },
   {
-   "texto": "pies",
-   "inicio": 106.231,
-   "fin": 106.579,
+   "texto": "pies,",
+   "inicio": 92.512,
+   "fin": 92.875,
    "escena": "mtr"
   },
   {
    "texto": "y",
-   "inicio": 106.863,
-   "fin": 106.953,
+   "inicio": 93.067,
+   "fin": 93.195,
    "escena": "mtr"
   },
   {
    "texto": "las",
-   "inicio": 106.966,
-   "fin": 107.211,
+   "inicio": 93.237,
+   "fin": 93.323,
    "escena": "mtr"
   },
   {
    "texto": "i",
-   "inicio": 107.224,
-   "fin": 107.353,
+   "inicio": 93.408,
+   "fin": 93.493,
    "escena": "mtr"
   },
   {
    "texto": "erre",
-   "inicio": 107.366,
-   "fin": 107.572,
+   "inicio": 93.536,
+   "fin": 93.749,
    "escena": "mtr"
   },
   {
    "texto": "se",
-   "inicio": 107.585,
-   "fin": 107.74,
+   "inicio": 93.792,
+   "fin": 93.835,
    "escena": "mtr"
   },
   {
    "texto": "vuelan",
-   "inicio": 107.753,
-   "fin": 108.101,
+   "inicio": 93.877,
+   "fin": 94.133,
    "escena": "mtr"
   },
   {
    "texto": "siempre",
-   "inicio": 108.114,
-   "fin": 108.501,
+   "inicio": 94.176,
+   "fin": 94.432,
    "escena": "mtr"
   },
   {
    "texto": "bajo",
-   "inicio": 108.514,
-   "fin": 108.798,
+   "inicio": 94.475,
+   "fin": 94.688,
    "escena": "mtr"
   },
   {
    "texto": "reglas",
-   "inicio": 108.811,
-   "fin": 109.34,
+   "inicio": 94.731,
+   "fin": 95.029,
    "escena": "mtr"
   },
   {
    "texto": "i",
-   "inicio": 109.352,
-   "fin": 109.52,
+   "inicio": 95.157,
+   "fin": 95.413,
    "escena": "mtr"
   },
   {
    "texto": "efe",
-   "inicio": 109.533,
-   "fin": 109.804,
+   "inicio": 95.456,
+   "fin": 95.669,
    "escena": "mtr"
   },
   {
-   "texto": "erre",
-   "inicio": 109.817,
-   "fin": 110.126,
+   "texto": "erre,",
+   "inicio": 95.797,
+   "fin": 96.331,
    "escena": "mtr"
   },
   {
    "texto": "con",
-   "inicio": 110.346,
-   "fin": 110.526,
+   "inicio": 96.48,
+   "fin": 96.565,
    "escena": "mtr"
   },
   {
    "texto": "cualquier",
-   "inicio": 110.539,
-   "fin": 110.978,
+   "inicio": 96.608,
+   "fin": 96.906,
    "escena": "mtr"
   },
   {
-   "texto": "tiempo",
-   "inicio": 110.991,
-   "fin": 111.442,
+   "texto": "tiempo.",
+   "inicio": 96.992,
+   "fin": 97.453,
    "escena": "mtr"
   },
   {
    "texto": "Las",
-   "inicio": 112.332,
-   "fin": 112.59,
+   "inicio": 97.7,
+   "fin": 97.871,
    "escena": "tfr"
   },
   {
    "texto": "restricciones",
-   "inicio": 112.603,
-   "fin": 113.313,
+   "inicio": 97.914,
+   "fin": 98.468,
    "escena": "tfr"
   },
   {
    "texto": "temporales",
-   "inicio": 113.326,
-   "fin": 113.906,
+   "inicio": 98.511,
+   "fin": 98.938,
    "escena": "tfr"
   },
   {
    "texto": "de",
-   "inicio": 113.919,
-   "fin": 113.983,
+   "inicio": 98.98,
+   "fin": 99.066,
    "escena": "tfr"
   },
   {
-   "texto": "vuelo",
-   "inicio": 113.996,
-   "fin": 114.37,
+   "texto": "vuelo,",
+   "inicio": 99.108,
+   "fin": 99.471,
    "escena": "tfr"
   },
   {
    "texto": "o",
-   "inicio": 114.641,
-   "fin": 114.757,
+   "inicio": 99.62,
+   "fin": 99.706,
    "escena": "tfr"
   },
   {
    "texto": "te",
-   "inicio": 114.77,
-   "fin": 114.964,
+   "inicio": 99.748,
+   "fin": 99.834,
    "escena": "tfr"
   },
   {
    "texto": "efe",
-   "inicio": 114.977,
-   "fin": 115.248,
+   "inicio": 99.876,
+   "fin": 100.047,
    "escena": "tfr"
   },
   {
-   "texto": "erre",
-   "inicio": 115.261,
-   "fin": 115.583,
+   "texto": "erre,",
+   "inicio": 100.132,
+   "fin": 100.559,
    "escena": "tfr"
   },
   {
    "texto": "se",
-   "inicio": 115.88,
-   "fin": 115.996,
+   "inicio": 100.73,
+   "fin": 100.858,
    "escena": "tfr"
   },
   {
    "texto": "activan",
-   "inicio": 116.009,
-   "fin": 116.447,
+   "inicio": 100.9,
+   "fin": 101.114,
    "escena": "tfr"
   },
   {
    "texto": "cuando",
-   "inicio": 116.46,
-   "fin": 116.718,
+   "inicio": 101.284,
+   "fin": 101.54,
    "escena": "tfr"
   },
   {
    "texto": "el",
-   "inicio": 116.731,
-   "fin": 116.834,
+   "inicio": 101.583,
+   "fin": 101.626,
    "escena": "tfr"
   },
   {
    "texto": "tráfico",
-   "inicio": 116.847,
-   "fin": 117.312,
+   "inicio": 101.668,
+   "fin": 101.967,
    "escena": "tfr"
   },
   {
    "texto": "pondría",
-   "inicio": 117.325,
-   "fin": 117.776,
+   "inicio": 102.01,
+   "fin": 102.394,
    "escena": "tfr"
   },
   {
    "texto": "en",
-   "inicio": 117.789,
-   "fin": 117.892,
+   "inicio": 102.436,
+   "fin": 102.479,
    "escena": "tfr"
   },
   {
    "texto": "peligro",
-   "inicio": 117.905,
-   "fin": 118.434,
+   "inicio": 102.522,
+   "fin": 102.863,
    "escena": "tfr"
   },
   {
    "texto": "o",
-   "inicio": 118.447,
-   "fin": 118.563,
+   "inicio": 102.948,
+   "fin": 103.247,
    "escena": "tfr"
   },
   {
    "texto": "estorbaría",
-   "inicio": 118.576,
-   "fin": 119.221,
+   "inicio": 103.29,
+   "fin": 103.802,
    "escena": "tfr"
   },
   {
    "texto": "una",
-   "inicio": 119.234,
-   "fin": 119.414,
+   "inicio": 103.844,
+   "fin": 103.972,
    "escena": "tfr"
   },
   {
    "texto": "actividad",
-   "inicio": 119.427,
-   "fin": 119.969,
+   "inicio": 104.015,
+   "fin": 104.442,
    "escena": "tfr"
   },
   {
    "texto": "en",
-   "inicio": 119.982,
-   "fin": 120.085,
+   "inicio": 104.484,
+   "fin": 104.527,
    "escena": "tfr"
   },
   {
    "texto": "el",
-   "inicio": 120.098,
-   "fin": 120.253,
+   "inicio": 104.57,
+   "fin": 104.655,
    "escena": "tfr"
   },
   {
    "texto": "aire",
-   "inicio": 120.266,
-   "fin": 120.601,
+   "inicio": 104.698,
+   "fin": 104.826,
    "escena": "tfr"
   },
   {
    "texto": "o",
-   "inicio": 120.614,
-   "fin": 120.743,
+   "inicio": 104.954,
+   "fin": 104.996,
    "escena": "tfr"
   },
   {
    "texto": "en",
-   "inicio": 120.756,
-   "fin": 120.898,
+   "inicio": 105.039,
+   "fin": 105.082,
    "escena": "tfr"
   },
   {
-   "texto": "tierra",
-   "inicio": 120.911,
-   "fin": 121.311,
+   "texto": "tierra:",
+   "inicio": 105.124,
+   "fin": 105.487,
    "escena": "tfr"
   },
   {
    "texto": "un",
-   "inicio": 121.633,
-   "fin": 121.749,
+   "inicio": 105.551,
+   "fin": 105.978,
    "escena": "tfr"
   },
   {
    "texto": "incendio",
-   "inicio": 121.762,
-   "fin": 122.278,
+   "inicio": 106.02,
+   "fin": 106.319,
    "escena": "tfr"
   },
   {
-   "texto": "forestal",
-   "inicio": 122.291,
-   "fin": 122.859,
+   "texto": "forestal,",
+   "inicio": 106.362,
+   "fin": 106.895,
    "escena": "tfr"
   },
   {
    "texto": "un",
-   "inicio": 123.155,
-   "fin": 123.246,
+   "inicio": 107.002,
+   "fin": 107.258,
    "escena": "tfr"
   },
   {
    "texto": "accidente",
-   "inicio": 123.258,
-   "fin": 123.839,
+   "inicio": 107.3,
+   "fin": 107.642,
    "escena": "tfr"
   },
   {
-   "texto": "químico",
-   "inicio": 123.852,
-   "fin": 124.381,
+   "texto": "químico,",
+   "inicio": 107.77,
+   "fin": 108.332,
    "escena": "tfr"
   },
   {
    "texto": "una",
-   "inicio": 124.639,
-   "fin": 124.845,
+   "inicio": 108.51,
+   "fin": 108.766,
    "escena": "tfr"
   },
   {
    "texto": "inundación",
-   "inicio": 124.858,
-   "fin": 125.503,
+   "inicio": 108.809,
+   "fin": 109.406,
    "escena": "tfr"
   },
   {
    "texto": "o",
-   "inicio": 125.516,
-   "fin": 125.555,
+   "inicio": 109.62,
+   "fin": 109.918,
    "escena": "tfr"
   },
   {
    "texto": "una",
-   "inicio": 125.568,
-   "fin": 125.8,
+   "inicio": 109.961,
+   "fin": 110.132,
    "escena": "tfr"
   },
   {
    "texto": "operación",
-   "inicio": 125.813,
-   "fin": 126.354,
+   "inicio": 110.174,
+   "fin": 110.558,
    "escena": "tfr"
   },
   {
    "texto": "de",
-   "inicio": 126.367,
-   "fin": 126.445,
+   "inicio": 110.601,
+   "fin": 110.686,
    "escena": "tfr"
   },
   {
    "texto": "ayuda",
-   "inicio": 126.458,
-   "fin": 126.819,
+   "inicio": 110.729,
+   "fin": 110.985,
    "escena": "tfr"
   },
   {
    "texto": "en",
-   "inicio": 126.832,
-   "fin": 126.922,
+   "inicio": 111.028,
+   "fin": 111.07,
    "escena": "tfr"
   },
   {
    "texto": "un",
-   "inicio": 126.935,
-   "fin": 127.051,
+   "inicio": 111.113,
+   "fin": 111.198,
    "escena": "tfr"
   },
   {
-   "texto": "desastre",
-   "inicio": 127.064,
-   "fin": 127.683,
+   "texto": "desastre.",
+   "inicio": 111.241,
+   "fin": 111.966,
    "escena": "tfr"
   },
   {
    "texto": "Se",
-   "inicio": 128.573,
-   "fin": 128.805,
+   "inicio": 112.265,
+   "fin": 112.393,
    "escena": "tfr"
   },
   {
    "texto": "publican",
-   "inicio": 128.818,
-   "fin": 129.321,
+   "inicio": 112.436,
+   "fin": 112.692,
    "escena": "tfr"
   },
   {
    "texto": "por",
-   "inicio": 129.334,
-   "fin": 129.528,
+   "inicio": 112.82,
+   "fin": 112.948,
    "escena": "tfr"
   },
   {
-   "texto": "notam",
-   "inicio": 129.541,
-   "fin": 130.005,
+   "texto": "notam,",
+   "inicio": 113.033,
+   "fin": 113.63,
    "escena": "tfr"
   },
   {
    "texto": "que",
-   "inicio": 130.289,
-   "fin": 130.418,
+   "inicio": 113.886,
+   "fin": 114.014,
    "escena": "tfr"
   },
   {
    "texto": "hoy",
-   "inicio": 130.431,
-   "fin": 130.573,
+   "inicio": 114.057,
+   "fin": 114.142,
    "escena": "tfr"
   },
   {
    "texto": "significa",
-   "inicio": 130.586,
-   "fin": 131.256,
+   "inicio": 114.185,
+   "fin": 114.526,
    "escena": "tfr"
   },
   {
    "texto": "aviso",
-   "inicio": 131.269,
-   "fin": 131.605,
+   "inicio": 114.697,
+   "fin": 115.166,
    "escena": "tfr"
   },
   {
    "texto": "a",
-   "inicio": 131.618,
-   "fin": 131.643,
+   "inicio": 115.251,
+   "fin": 115.337,
    "escena": "tfr"
   },
   {
    "texto": "misiones",
-   "inicio": 131.656,
-   "fin": 132.185,
+   "inicio": 115.379,
+   "fin": 115.721,
    "escena": "tfr"
   },
   {
-   "texto": "aéreas",
-   "inicio": 132.198,
-   "fin": 132.804,
+   "texto": "aéreas.",
+   "inicio": 115.763,
+   "fin": 116.397,
    "escena": "tfr"
   },
   {
    "texto": "Las",
-   "inicio": 133.695,
-   "fin": 133.978,
+   "inicio": 116.646,
+   "fin": 116.774,
    "escena": "nsa"
   },
   {
    "texto": "áreas",
-   "inicio": 133.991,
-   "fin": 134.301,
+   "inicio": 116.817,
+   "fin": 117.03,
    "escena": "nsa"
   },
   {
    "texto": "de",
-   "inicio": 134.314,
-   "fin": 134.391,
+   "inicio": 117.073,
+   "fin": 117.158,
    "escena": "nsa"
   },
   {
    "texto": "seguridad",
-   "inicio": 134.404,
-   "fin": 134.959,
+   "inicio": 117.201,
+   "fin": 117.5,
    "escena": "nsa"
   },
   {
-   "texto": "nacional",
-   "inicio": 134.972,
-   "fin": 135.5,
+   "texto": "nacional,",
+   "inicio": 117.542,
+   "fin": 117.99,
    "escena": "nsa"
   },
   {
    "texto": "o",
-   "inicio": 135.784,
-   "fin": 135.913,
+   "inicio": 118.225,
+   "fin": 118.353,
    "escena": "nsa"
   },
   {
    "texto": "ene",
-   "inicio": 135.926,
-   "fin": 136.197,
+   "inicio": 118.396,
+   "fin": 118.524,
    "escena": "nsa"
   },
   {
    "texto": "ese",
-   "inicio": 136.21,
-   "fin": 136.494,
+   "inicio": 118.652,
+   "fin": 118.822,
    "escena": "nsa"
   },
   {
-   "texto": "a",
-   "inicio": 136.507,
-   "fin": 136.687,
+   "texto": "a,",
+   "inicio": 118.865,
+   "fin": 119.185,
    "escena": "nsa"
   },
   {
    "texto": "protegen",
-   "inicio": 136.984,
-   "fin": 137.487,
+   "inicio": 119.42,
+   "fin": 119.804,
    "escena": "nsa"
   },
   {
    "texto": "instalaciones",
-   "inicio": 137.5,
-   "fin": 138.3,
+   "inicio": 119.846,
+   "fin": 120.401,
    "escena": "nsa"
   },
   {
    "texto": "en",
-   "inicio": 138.313,
-   "fin": 138.467,
+   "inicio": 120.444,
+   "fin": 120.529,
    "escena": "nsa"
   },
   {
    "texto": "tierra",
-   "inicio": 138.48,
-   "fin": 138.829,
+   "inicio": 120.572,
+   "fin": 120.87,
    "escena": "nsa"
   },
   {
    "texto": "que",
-   "inicio": 138.842,
-   "fin": 138.983,
+   "inicio": 120.913,
+   "fin": 121.041,
    "escena": "nsa"
   },
   {
    "texto": "necesitan",
-   "inicio": 138.996,
-   "fin": 139.68,
+   "inicio": 121.084,
+   "fin": 121.51,
    "escena": "nsa"
   },
   {
    "texto": "más",
-   "inicio": 139.693,
-   "fin": 139.899,
+   "inicio": 121.553,
+   "fin": 121.766,
    "escena": "nsa"
   },
   {
-   "texto": "seguridad",
-   "inicio": 139.912,
-   "fin": 140.622,
+   "texto": "seguridad.",
+   "inicio": 121.852,
+   "fin": 122.493,
    "escena": "nsa"
   },
   {
    "texto": "Allí",
-   "inicio": 141.512,
-   "fin": 141.86,
+   "inicio": 122.75,
+   "fin": 123.091,
    "escena": "nsa"
   },
   {
    "texto": "el",
-   "inicio": 141.873,
-   "fin": 141.963,
+   "inicio": 123.176,
+   "fin": 123.219,
    "escena": "nsa"
   },
   {
    "texto": "vuelo",
-   "inicio": 141.976,
-   "fin": 142.273,
+   "inicio": 123.262,
+   "fin": 123.475,
    "escena": "nsa"
   },
   {
    "texto": "puede",
-   "inicio": 142.286,
-   "fin": 142.57,
+   "inicio": 123.518,
+   "fin": 123.731,
    "escena": "nsa"
   },
   {
    "texto": "prohibirse",
-   "inicio": 142.583,
-   "fin": 143.15,
+   "inicio": 123.774,
+   "fin": 124.328,
    "escena": "nsa"
   },
   {
    "texto": "temporalmente",
-   "inicio": 143.163,
-   "fin": 143.95,
+   "inicio": 124.371,
+   "fin": 125.054,
    "escena": "nsa"
   },
   {
    "texto": "según",
-   "inicio": 143.963,
-   "fin": 144.285,
+   "inicio": 125.224,
+   "fin": 125.48,
    "escena": "nsa"
   },
   {
    "texto": "la",
-   "inicio": 144.298,
-   "fin": 144.401,
+   "inicio": 125.523,
+   "fin": 125.608,
    "escena": "nsa"
   },
   {
    "texto": "parte",
-   "inicio": 144.414,
-   "fin": 144.75,
+   "inicio": 125.651,
+   "fin": 125.864,
    "escena": "nsa"
   },
   {
    "texto": "noventa",
-   "inicio": 144.763,
-   "fin": 145.124,
+   "inicio": 125.95,
+   "fin": 126.291,
    "escena": "nsa"
   },
   {
    "texto": "y",
-   "inicio": 145.137,
-   "fin": 145.175,
+   "inicio": 126.334,
+   "fin": 126.376,
    "escena": "nsa"
   },
   {
    "texto": "nueve",
-   "inicio": 145.188,
-   "fin": 145.459,
+   "inicio": 126.419,
+   "fin": 126.675,
    "escena": "nsa"
   },
   {
    "texto": "del",
-   "inicio": 145.472,
-   "fin": 145.653,
+   "inicio": 126.718,
+   "fin": 126.803,
    "escena": "nsa"
   },
   {
    "texto": "catorce",
-   "inicio": 145.666,
-   "fin": 146.182,
+   "inicio": 126.846,
+   "fin": 127.315,
    "escena": "nsa"
   },
   {
    "texto": "ce",
-   "inicio": 146.195,
-   "fin": 146.607,
+   "inicio": 127.358,
+   "fin": 127.571,
    "escena": "nsa"
   },
   {
    "texto": "efe",
-   "inicio": 146.62,
-   "fin": 146.917,
+   "inicio": 127.614,
+   "fin": 127.784,
    "escena": "nsa"
   },
   {
-   "texto": "erre",
-   "inicio": 146.93,
-   "fin": 147.252,
+   "texto": "erre,",
+   "inicio": 127.912,
+   "fin": 128.296,
    "escena": "nsa"
   },
   {
    "texto": "y",
-   "inicio": 147.562,
-   "fin": 147.691,
+   "inicio": 128.51,
+   "fin": 128.68,
    "escena": "nsa"
   },
   {
    "texto": "esa",
-   "inicio": 147.704,
-   "fin": 147.923,
+   "inicio": 128.723,
+   "fin": 128.851,
    "escena": "nsa"
   },
   {
    "texto": "prohibición",
-   "inicio": 147.936,
-   "fin": 148.581,
+   "inicio": 128.894,
+   "fin": 129.406,
    "escena": "nsa"
   },
   {
    "texto": "se",
-   "inicio": 148.594,
-   "fin": 148.723,
+   "inicio": 129.448,
+   "fin": 129.576,
    "escena": "nsa"
   },
   {
    "texto": "difunde",
-   "inicio": 148.736,
-   "fin": 149.162,
+   "inicio": 129.619,
+   "fin": 129.96,
    "escena": "nsa"
   },
   {
    "texto": "por",
-   "inicio": 149.174,
-   "fin": 149.381,
+   "inicio": 130.003,
+   "fin": 130.131,
    "escena": "nsa"
   },
   {
-   "texto": "notam",
-   "inicio": 149.394,
-   "fin": 149.858,
+   "texto": "notam.",
+   "inicio": 130.174,
+   "fin": 130.745,
    "escena": "nsa"
   },
   {
    "texto": "Información",
-   "inicio": 150.761,
-   "fin": 151.496,
+   "inicio": 131.019,
+   "fin": 131.573,
    "escena": "cierre"
   },
   {
    "texto": "basada",
-   "inicio": 151.509,
-   "fin": 151.909,
+   "inicio": 131.616,
+   "fin": 131.915,
    "escena": "cierre"
   },
   {
    "texto": "en",
-   "inicio": 151.922,
-   "fin": 152.012,
+   "inicio": 132.043,
+   "fin": 132.085,
    "escena": "cierre"
   },
   {
    "texto": "el",
-   "inicio": 152.025,
-   "fin": 152.141,
+   "inicio": 132.128,
+   "fin": 132.171,
    "escena": "cierre"
   },
   {
    "texto": "manual",
-   "inicio": 152.154,
-   "fin": 152.49,
+   "inicio": 132.256,
+   "fin": 132.512,
    "escena": "cierre"
   },
   {
    "texto": "Instrument",
-   "inicio": 152.503,
-   "fin": 152.98,
+   "inicio": 132.64,
+   "fin": 133.067,
    "escena": "cierre"
   },
   {
    "texto": "Flying",
-   "inicio": 152.993,
-   "fin": 153.315,
+   "inicio": 133.237,
+   "fin": 133.493,
    "escena": "cierre"
   },
   {
    "texto": "Handbook",
-   "inicio": 153.328,
-   "fin": 153.78,
+   "inicio": 133.621,
+   "fin": 134.048,
    "escena": "cierre"
   },
   {
    "texto": "de",
-   "inicio": 153.793,
-   "fin": 153.909,
+   "inicio": 134.304,
+   "fin": 134.517,
    "escena": "cierre"
   },
   {
    "texto": "la",
-   "inicio": 153.922,
-   "fin": 154.115,
+   "inicio": 134.56,
+   "fin": 134.645,
    "escena": "cierre"
   },
   {
    "texto": "efe",
-   "inicio": 154.128,
-   "fin": 154.425,
+   "inicio": 134.688,
+   "fin": 134.901,
    "escena": "cierre"
   },
   {
    "texto": "a",
-   "inicio": 154.438,
-   "fin": 154.567,
+   "inicio": 135.072,
+   "fin": 135.243,
    "escena": "cierre"
   },
   {
    "texto": "a",
-   "inicio": 154.579,
-   "fin": 154.618,
+   "inicio": 135.285,
+   "fin": 135.371,
    "escena": "cierre"
   },
   {
    "texto": "de",
-   "inicio": 154.631,
-   "fin": 154.747,
+   "inicio": 135.413,
+   "fin": 135.541,
    "escena": "cierre"
   },
   {
    "texto": "Estados",
-   "inicio": 154.76,
-   "fin": 155.25,
+   "inicio": 135.584,
+   "fin": 135.883,
    "escena": "cierre"
   },
   {
-   "texto": "Unidos",
-   "inicio": 155.263,
-   "fin": 155.818,
+   "texto": "Unidos.",
+   "inicio": 135.925,
+   "fin": 136.48,
    "escena": "cierre"
   },
   {
    "texto": "Próximo",
-   "inicio": 156.708,
-   "fin": 157.147,
+   "inicio": 136.693,
+   "fin": 137.035,
    "escena": "cierre"
   },
   {
-   "texto": "episodio",
-   "inicio": 157.159,
-   "fin": 157.753,
+   "texto": "episodio:",
+   "inicio": 137.077,
+   "fin": 137.653,
    "escena": "cierre"
   },
   {
    "texto": "las",
-   "inicio": 158.062,
-   "fin": 158.23,
+   "inicio": 137.803,
+   "fin": 138.016,
    "escena": "cierre"
   },
   {
    "texto": "aerovías",
-   "inicio": 158.243,
-   "fin": 158.836,
+   "inicio": 138.059,
+   "fin": 138.528,
    "escena": "cierre"
   },
   {
-   "texto": "federales",
-   "inicio": 158.849,
-   "fin": 159.61,
+   "texto": "federales.",
+   "inicio": 138.613,
+   "fin": 139.275,
    "escena": "cierre"
   },
   {
    "texto": "Síguenos",
-   "inicio": 160.5,
-   "fin": 161.107,
+   "inicio": 139.595,
+   "fin": 139.979,
    "escena": "cta"
   },
   {
    "texto": "para",
-   "inicio": 161.12,
-   "fin": 161.313,
+   "inicio": 140.064,
+   "fin": 140.235,
    "escena": "cta"
   },
   {
-   "texto": "más",
-   "inicio": 161.326,
-   "fin": 161.674,
+   "texto": "más.",
+   "inicio": 140.235,
+   "fin": 140.61,
    "escena": "cta"
   },
   {
-   "texto": "muy",
-   "inicio": 161.958,
-   "fin": 162.165,
+   "texto": "Muy",
+   "inicio": 140.857,
+   "fin": 141.071,
    "escena": "cta"
   },
   {
-   "texto": "pronto",
-   "inicio": 162.178,
-   "fin": 162.552,
+   "texto": "pronto…",
+   "inicio": 141.113,
+   "fin": 141.519,
    "escena": "cta"
   },
   {
    "texto": "nuestra",
-   "inicio": 162.565,
-   "fin": 162.9,
+   "inicio": 141.796,
+   "fin": 142.137,
    "escena": "cta"
   },
   {
    "texto": "serie",
-   "inicio": 162.913,
-   "fin": 163.261,
+   "inicio": 142.18,
+   "fin": 142.479,
    "escena": "cta"
   },
   {
    "texto": "teórica",
-   "inicio": 163.274,
-   "fin": 163.738,
+   "inicio": 142.521,
+   "fin": 142.948,
    "escena": "cta"
   },
   {
    "texto": "de",
-   "inicio": 163.751,
-   "fin": 163.867,
+   "inicio": 142.991,
+   "fin": 143.076,
    "escena": "cta"
   },
   {
-   "texto": "Vuelo",
-   "inicio": 163.88,
-   "fin": 164.203,
+   "texto": "vuelo",
+   "inicio": 143.119,
+   "fin": 143.332,
    "escena": "cta"
   },
   {
    "texto": "por",
-   "inicio": 164.216,
-   "fin": 164.396,
+   "inicio": 143.417,
+   "fin": 143.503,
    "escena": "cta"
   },
   {
-   "texto": "Instrumentos",
-   "inicio": 164.409,
-   "fin": 165.106,
+   "texto": "instrumentos",
+   "inicio": 143.545,
+   "fin": 144.1,
    "escena": "cta"
   },
   {
-   "texto": "Avanzados",
-   "inicio": 165.119,
-   "fin": 165.867,
+   "texto": "avanzados.",
+   "inicio": 144.143,
+   "fin": 144.875,
    "escena": "cta"
   }
  ]

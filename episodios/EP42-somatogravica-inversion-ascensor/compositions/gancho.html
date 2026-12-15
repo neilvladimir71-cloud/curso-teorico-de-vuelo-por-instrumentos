@@ -32,7 +32,7 @@
 
   <script>
     const ANCLAS = {"ep": "episodio-0.05", "sub": "somatográvica-0.1", "emp": "empinado-0.1"};
-    const T = {"ep": 7.213, "sub": 9.575, "emp": 5.69, "dur": 13.2, "fin": 12.87};
+    const T = {"ep": 6.862, "sub": 9.031, "emp": 6.001, "dur": 11.76, "fin": 11.43};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#g-fan", { scale: 1 }, { scale: 1.15, svgOrigin: "300 200", duration: 0.25, yoyo: true, repeat: 1 }, T.emp);
     tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);

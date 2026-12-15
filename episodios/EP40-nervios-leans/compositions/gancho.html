@@ -28,7 +28,7 @@
 
   <script>
     const ANCLAS = {"ep": "episodio-0.05", "sub": "inclinación-0.1", "ins": "instrumentos-0.1"};
-    const T = {"ep": 9.56, "sub": 12.49, "ins": 3.072, "dur": 14.27, "fin": 13.94};
+    const T = {"ep": 7.545, "sub": 10.183, "ins": 2.545, "dur": 11.04, "fin": 10.71};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#g-hz", { scale: 1 }, { scale: 1.15, svgOrigin: "170 170", duration: 0.25, yoyo: true, repeat: 1 }, T.ins);
     tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);

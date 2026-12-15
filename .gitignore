@@ -10,3 +10,9 @@ __pycache__/
 .waveform-cache/
 episodios/*/borrador/
 para-tiktok/
+
+# Originales con la portada al inicio (tools/sin_portada.py)
+respaldo-portada/
+rehacer_voz*.log
+episodios/*/renders/
+prueba-voz/

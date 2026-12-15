@@ -35,7 +35,7 @@
 
   <script>
     const ANCLAS = {"ep": "episodio-0.05", "sub": "fuerzas-0.1", "eje": "ejes-0.1"};
-    const T = {"ep": 4.039, "sub": 0.156, "eje": 7.33, "dur": 8.82, "fin": 8.49};
+    const T = {"ep": 3.449, "sub": 0.412, "eje": 6.556, "dur": 7.25, "fin": 6.92};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#g-todo", { scale: 1 }, { scale: 1.15, svgOrigin: "320 170", duration: 0.25, yoyo: true, repeat: 1 }, T.sub);
     tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);

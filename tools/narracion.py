@@ -31,6 +31,9 @@ from pathlib import Path
 import edge_tts
 
 VOZ_POR_DEFECTO = "es-US-AlonsoNeural"
+# Voz HeyGen elegida por el usuario el 2026-12-14 (más natural que edge-tts): Hernando, a velocidad normal (el 5 % sonaba acelerado en el episodio completo).
+HERNANDO = "808183ead2aa4d57a4b5f432808bc73e"
+HEYGEN_TTS = Path.home() / ".claude" / "skills" / "media-use" / "audio" / "scripts" / "heygen-tts.mjs"
 VELOCIDAD_MAX = 5  # % — ritmo humano natural, nunca acelerar artificialmente
 TICKS = 10_000_000  # edge-tts expresa offset/duración en unidades de 100 ns
 
@@ -76,6 +79,18 @@ async def sintetizar(texto: str, mp3: Path, voz: str, velocidad: str, tono: str)
     return palabras
 
 
+def sintetizar_heygen(texto: str, mp3: Path, voz: str, velocidad: str) -> list[dict]:
+    """Una sola llamada a HeyGen (bloque continuo), con marcas por palabra."""
+    v = 1 + int(re.fullmatch(r"([+-]\d+)%", velocidad).group(1)) / 100
+    txt, js = mp3.with_suffix(".txt"), mp3.with_suffix(".words.json")
+    txt.write_text(texto, encoding="utf-8")
+    subprocess.run(["node", str(HEYGEN_TTS), "--voice", voz, "--lang", "es", "--speed", f"{v:g}", "-o", str(mp3),
+                    "--words", str(js), str(txt)], check=True)
+    w = json.loads(js.read_text(encoding="utf-8")); w = w.get("words", w) if isinstance(w, dict) else w
+    txt.unlink(); js.unlink()
+    return [{"texto": x["text"], "inicio": x["start"], "fin": x["end"]} for x in w if norm(x["text"])]
+
+
 def asignar_escenas(escenas: list[dict], palabras: list[dict]) -> None:
     """Etiqueta cada palabra con su escena recorriendo el guion token a token."""
     tokens = []  # (token normalizado, escena) en el orden del texto
@@ -95,11 +110,14 @@ def asignar_escenas(escenas: list[dict], palabras: list[dict]) -> None:
             i += 1
 
 
-async def generar(guion: Path, salida: Path, voz: str, velocidad: str, tono: str) -> None:
+async def generar(guion: Path, salida: Path, voz: str, velocidad: str, tono: str, motor: str = "edge") -> None:
     escenas = leer_escenas(guion)
     salida.parent.mkdir(parents=True, exist_ok=True)
     texto = " ".join(e["texto"] for e in escenas)
-    palabras = await sintetizar(texto, salida, voz, velocidad, tono)
+    if motor == "heygen":
+        palabras = sintetizar_heygen(texto, salida, voz, velocidad)
+    else:
+        palabras = await sintetizar(texto, salida, voz, velocidad, tono)
     asignar_escenas(escenas, palabras)
 
     total = duracion(salida)
@@ -126,14 +144,18 @@ def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("guion", type=Path)
     p.add_argument("salida", type=Path)
-    p.add_argument("--voz", default=VOZ_POR_DEFECTO)
-    p.add_argument("--velocidad", default="+2%")
+    p.add_argument("--motor", choices=["edge", "heygen"], default="heygen",
+                   help="heygen (por defecto desde 2026-12-14, voz Hernando) o edge (Alonso, la voz original)")
+    p.add_argument("--voz", default=None)
+    p.add_argument("--velocidad", default=None)
     p.add_argument("--tono", default="-2Hz")
     a = p.parse_args()
+    a.voz = a.voz or (HERNANDO if a.motor == "heygen" else VOZ_POR_DEFECTO)
+    a.velocidad = a.velocidad or ("+0%" if a.motor == "heygen" else "+2%")
     m = re.fullmatch(r"([+-]\d+)%", a.velocidad)
     if not m or not 0 <= int(m.group(1)) <= VELOCIDAD_MAX:
         sys.exit(f"--velocidad debe estar entre +0% y +{VELOCIDAD_MAX}% (ritmo natural). Ajusta el guion, no la velocidad.")
-    asyncio.run(generar(a.guion, a.salida, a.voz, a.velocidad, a.tono))
+    asyncio.run(generar(a.guion, a.salida, a.voz, a.velocidad, a.tono, a.motor))
 
 
 if __name__ == "__main__":

@@ -31,7 +31,7 @@
 
   <script>
     const ANCLAS = {"ep": "episodio-0.05", "sub": "secuencia-0.1", "pun": "orden-0.1"};
-    const T = {"ep": 6.464, "sub": 8.259, "pun": 1.55, "dur": 12.45, "fin": 12.12};
+    const T = {"ep": 5.198, "sub": 6.684, "pun": 1.564, "dur": 9.34, "fin": 9.01};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#g-av", { scale: 1 }, { scale: 1.15, svgOrigin: "560 160", duration: 0.25, yoyo: true, repeat: 1 }, T.sub);
     tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);

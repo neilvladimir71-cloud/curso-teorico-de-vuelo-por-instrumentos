@@ -32,7 +32,7 @@
 
   <script>
     const ANCLAS = {"carta": "altitud-0.1", "ep": "episodio-0.05", "sub": "vista-0.1"};
-    const T = {"carta": 0.866, "ep": 4.891, "sub": 6.479, "dur": 8.47, "fin": 8.14};
+    const T = {"carta": 1.052, "ep": 4.345, "sub": 6.001, "dur": 7.21, "fin": 6.88};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
     tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);

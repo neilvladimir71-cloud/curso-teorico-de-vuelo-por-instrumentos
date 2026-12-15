@@ -25,7 +25,7 @@
 
   <script>
     const ANCLAS = {"ep": "episodio-0.05", "sub": "tipos-0.1", "fre": "frena-0.1"};
-    const T = {"ep": 3.755, "sub": 5.382, "fre": 0.75, "dur": 7.62, "fin": 7.29};
+    const T = {"ep": 3.15, "sub": 4.551, "fre": 0.881, "dur": 5.93, "fin": 5.6};
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#g-f path", { strokeDashoffset: 0 }, { strokeDashoffset: -1125, duration: 7.5, ease: "none" }, 0);
     tl.fromTo("#g-d", { scale: 1 }, { scale: 1.15, svgOrigin: "170 170", duration: 0.25, yoyo: true, repeat: 1 }, T.fre);
