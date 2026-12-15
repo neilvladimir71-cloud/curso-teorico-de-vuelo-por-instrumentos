@@ -1,0 +1,639 @@
+{
+ "duracion": 34.299,
+ "voz": "808183ead2aa4d57a4b5f432808bc73e",
+ "velocidad": "+0%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0,
+   "fin": 3.371,
+   "texto": "¿Cómo se vuela un avión cuando lo único que ves son instrumentos?"
+  },
+  {
+   "id": "metodo",
+   "inicio": 3.712,
+   "fin": 8.616,
+   "texto": "El secreto es sencillo: primero pones la actitud correcta, y después revisas el resultado."
+  },
+  {
+   "id": "barrido",
+   "inicio": 8.742,
+   "fin": 13.584,
+   "texto": "Tus ojos aprenden a saltar de un instrumento a otro, en un orden que nunca se detiene."
+  },
+  {
+   "id": "trampas",
+   "inicio": 13.904,
+   "fin": 20.636,
+   "texto": "Y conocerás las tres trampas: quedarte mirando uno solo, olvidarte de otro, o creerle demasiado a uno."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 20.883,
+   "fin": 34.05,
+   "texto": "Esto es el capítulo seis: el vuelo por actitud en avión. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a volar con los ojos en tu cabina, y vuela con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Cómo",
+   "inicio": 0,
+   "fin": 0.469,
+   "escena": "portada"
+  },
+  {
+   "texto": "se",
+   "inicio": 0.512,
+   "fin": 0.64,
+   "escena": "portada"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 0.683,
+   "fin": 0.853,
+   "escena": "portada"
+  },
+  {
+   "texto": "un",
+   "inicio": 0.896,
+   "fin": 0.939,
+   "escena": "portada"
+  },
+  {
+   "texto": "avión",
+   "inicio": 0.981,
+   "fin": 1.195,
+   "escena": "portada"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 1.28,
+   "fin": 1.536,
+   "escena": "portada"
+  },
+  {
+   "texto": "lo",
+   "inicio": 1.579,
+   "fin": 1.664,
+   "escena": "portada"
+  },
+  {
+   "texto": "único",
+   "inicio": 1.707,
+   "fin": 1.963,
+   "escena": "portada"
+  },
+  {
+   "texto": "que",
+   "inicio": 2.005,
+   "fin": 2.048,
+   "escena": "portada"
+  },
+  {
+   "texto": "ves",
+   "inicio": 2.091,
+   "fin": 2.219,
+   "escena": "portada"
+  },
+  {
+   "texto": "son",
+   "inicio": 2.347,
+   "fin": 2.432,
+   "escena": "portada"
+  },
+  {
+   "texto": "instrumentos?",
+   "inicio": 2.475,
+   "fin": 3.371,
+   "escena": "portada"
+  },
+  {
+   "texto": "El",
+   "inicio": 3.712,
+   "fin": 3.883,
+   "escena": "metodo"
+  },
+  {
+   "texto": "secreto",
+   "inicio": 3.925,
+   "fin": 4.224,
+   "escena": "metodo"
+  },
+  {
+   "texto": "es",
+   "inicio": 4.267,
+   "fin": 4.309,
+   "escena": "metodo"
+  },
+  {
+   "texto": "sencillo:",
+   "inicio": 4.352,
+   "fin": 5.035,
+   "escena": "metodo"
+  },
+  {
+   "texto": "primero",
+   "inicio": 5.291,
+   "fin": 5.547,
+   "escena": "metodo"
+  },
+  {
+   "texto": "pones",
+   "inicio": 5.589,
+   "fin": 5.803,
+   "escena": "metodo"
+  },
+  {
+   "texto": "la",
+   "inicio": 5.845,
+   "fin": 5.931,
+   "escena": "metodo"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 5.973,
+   "fin": 6.272,
+   "escena": "metodo"
+  },
+  {
+   "texto": "correcta,",
+   "inicio": 6.357,
+   "fin": 6.848,
+   "escena": "metodo"
+  },
+  {
+   "texto": "y",
+   "inicio": 7.04,
+   "fin": 7.168,
+   "escena": "metodo"
+  },
+  {
+   "texto": "después",
+   "inicio": 7.211,
+   "fin": 7.467,
+   "escena": "metodo"
+  },
+  {
+   "texto": "revisas",
+   "inicio": 7.552,
+   "fin": 7.893,
+   "escena": "metodo"
+  },
+  {
+   "texto": "el",
+   "inicio": 7.936,
+   "fin": 7.979,
+   "escena": "metodo"
+  },
+  {
+   "texto": "resultado.",
+   "inicio": 8.064,
+   "fin": 8.616,
+   "escena": "metodo"
+  },
+  {
+   "texto": "Tus",
+   "inicio": 8.742,
+   "fin": 8.87,
+   "escena": "barrido"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 8.912,
+   "fin": 9.168,
+   "escena": "barrido"
+  },
+  {
+   "texto": "aprenden",
+   "inicio": 9.254,
+   "fin": 9.595,
+   "escena": "barrido"
+  },
+  {
+   "texto": "a",
+   "inicio": 9.638,
+   "fin": 9.723,
+   "escena": "barrido"
+  },
+  {
+   "texto": "saltar",
+   "inicio": 9.766,
+   "fin": 10.064,
+   "escena": "barrido"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.107,
+   "fin": 10.192,
+   "escena": "barrido"
+  },
+  {
+   "texto": "un",
+   "inicio": 10.235,
+   "fin": 10.278,
+   "escena": "barrido"
+  },
+  {
+   "texto": "instrumento",
+   "inicio": 10.32,
+   "fin": 10.832,
+   "escena": "barrido"
+  },
+  {
+   "texto": "a",
+   "inicio": 10.918,
+   "fin": 10.96,
+   "escena": "barrido"
+  },
+  {
+   "texto": "otro,",
+   "inicio": 11.003,
+   "fin": 11.366,
+   "escena": "barrido"
+  },
+  {
+   "texto": "en",
+   "inicio": 11.558,
+   "fin": 11.728,
+   "escena": "barrido"
+  },
+  {
+   "texto": "un",
+   "inicio": 11.771,
+   "fin": 11.856,
+   "escena": "barrido"
+  },
+  {
+   "texto": "orden",
+   "inicio": 11.899,
+   "fin": 12.155,
+   "escena": "barrido"
+  },
+  {
+   "texto": "que",
+   "inicio": 12.198,
+   "fin": 12.368,
+   "escena": "barrido"
+  },
+  {
+   "texto": "nunca",
+   "inicio": 12.411,
+   "fin": 12.795,
+   "escena": "barrido"
+  },
+  {
+   "texto": "se",
+   "inicio": 12.838,
+   "fin": 12.923,
+   "escena": "barrido"
+  },
+  {
+   "texto": "detiene.",
+   "inicio": 12.966,
+   "fin": 13.584,
+   "escena": "barrido"
+  },
+  {
+   "texto": "Y",
+   "inicio": 13.904,
+   "fin": 13.99,
+   "escena": "trampas"
+  },
+  {
+   "texto": "conocerás",
+   "inicio": 14.032,
+   "fin": 14.459,
+   "escena": "trampas"
+  },
+  {
+   "texto": "las",
+   "inicio": 14.502,
+   "fin": 14.672,
+   "escena": "trampas"
+  },
+  {
+   "texto": "tres",
+   "inicio": 14.715,
+   "fin": 14.928,
+   "escena": "trampas"
+  },
+  {
+   "texto": "trampas:",
+   "inicio": 15.014,
+   "fin": 15.654,
+   "escena": "trampas"
+  },
+  {
+   "texto": "quedarte",
+   "inicio": 15.91,
+   "fin": 16.251,
+   "escena": "trampas"
+  },
+  {
+   "texto": "mirando",
+   "inicio": 16.294,
+   "fin": 16.635,
+   "escena": "trampas"
+  },
+  {
+   "texto": "uno",
+   "inicio": 16.678,
+   "fin": 16.848,
+   "escena": "trampas"
+  },
+  {
+   "texto": "solo,",
+   "inicio": 16.891,
+   "fin": 17.275,
+   "escena": "trampas"
+  },
+  {
+   "texto": "olvidarte",
+   "inicio": 17.403,
+   "fin": 18.086,
+   "escena": "trampas"
+  },
+  {
+   "texto": "de",
+   "inicio": 18.128,
+   "fin": 18.214,
+   "escena": "trampas"
+  },
+  {
+   "texto": "otro,",
+   "inicio": 18.256,
+   "fin": 18.555,
+   "escena": "trampas"
+  },
+  {
+   "texto": "o",
+   "inicio": 18.64,
+   "fin": 18.982,
+   "escena": "trampas"
+  },
+  {
+   "texto": "creerle",
+   "inicio": 19.024,
+   "fin": 19.408,
+   "escena": "trampas"
+  },
+  {
+   "texto": "demasiado",
+   "inicio": 19.451,
+   "fin": 20.091,
+   "escena": "trampas"
+  },
+  {
+   "texto": "a",
+   "inicio": 20.134,
+   "fin": 20.176,
+   "escena": "trampas"
+  },
+  {
+   "texto": "uno.",
+   "inicio": 20.219,
+   "fin": 20.636,
+   "escena": "trampas"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 20.883,
+   "fin": 21.139,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 21.182,
+   "fin": 21.224,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 21.267,
+   "fin": 21.31,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 21.352,
+   "fin": 21.694,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "seis:",
+   "inicio": 21.736,
+   "fin": 22.035,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 22.163,
+   "fin": 22.547,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 22.59,
+   "fin": 22.846,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "por",
+   "inicio": 22.931,
+   "fin": 23.016,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 23.059,
+   "fin": 23.486,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 23.528,
+   "fin": 23.571,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "avión.",
+   "inicio": 23.614,
+   "fin": 24.19,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 24.51,
+   "fin": 24.894,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 24.936,
+   "fin": 25.022,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 25.064,
+   "fin": 25.32,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 25.363,
+   "fin": 25.832,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 25.918,
+   "fin": 26.131,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales,",
+   "inicio": 26.174,
+   "fin": 26.664,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 26.856,
+   "fin": 26.899,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 26.942,
+   "fin": 27.027,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 27.07,
+   "fin": 27.112,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 27.155,
+   "fin": 27.411,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 27.454,
+   "fin": 27.667,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido,",
+   "inicio": 27.71,
+   "fin": 28.307,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 28.435,
+   "fin": 28.648,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 28.734,
+   "fin": 29.032,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 29.203,
+   "fin": 29.331,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte.",
+   "inicio": 29.374,
+   "fin": 29.95,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "¡Aprende",
+   "inicio": 30.057,
+   "fin": 30.676,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 30.719,
+   "fin": 30.804,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "volar",
+   "inicio": 30.847,
+   "fin": 31.06,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 31.103,
+   "fin": 31.231,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 31.274,
+   "fin": 31.359,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 31.402,
+   "fin": 31.7,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 31.743,
+   "fin": 31.828,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "tu",
+   "inicio": 31.871,
+   "fin": 31.956,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "cabina,",
+   "inicio": 31.999,
+   "fin": 32.49,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 32.724,
+   "fin": 32.852,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 32.895,
+   "fin": 33.151,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 33.236,
+   "fin": 33.322,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros!",
+   "inicio": 33.364,
+   "fin": 34.05,
+   "escena": "invitacion"
+  }
+ ]
+}
