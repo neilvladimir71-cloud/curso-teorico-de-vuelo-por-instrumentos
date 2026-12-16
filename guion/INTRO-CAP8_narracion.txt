@@ -1,0 +1,23 @@
+# Guion INTRODUCCIÓN CAPÍTULO 8 · Vuelo por actitud en helicóptero (tráiler, ≈ 37 s con Hernando)
+# Sin portada de 10 s ni número de episodio. Fotograma 0: "CAPÍTULO 8" + título (portada distinta de Cap. 1–7).
+# Fuentes: control de cabeceo y alabeo con el cíclico; potencia con el colectivo (y el acelerador cuando aplica);
+# altitud fuera por más de 100 ft o velocidad por más de 10 kt → colectivo; si es menos, un leve ascenso o descenso con el cíclico (8-3).
+# Viraje estándar: a 60 nudos ≈ 9° de alabeo (60 ÷ 10 = 6, 6 + 3 = 9) (8-13).
+# Autorrotación por instrumentos: bajar el colectivo con suavidad para mantener las RPM del rotor, pedal para centrar la bola,
+# actitud casi nivelada, el velocímetro es el instrumento primario de cabeceo (8-17). Cita FAA en pantalla en el cierre.
+# Guion FONÉTICO. Aprobado por el usuario el 2026-12-15.
+
+## portada
+¿Y si lo que vuelas dentro de la nube no es un avión, sino un helicóptero?
+
+## mandos
+Aquí el cíclico pone la actitud y el colectivo pone la potencia, y sabrás cuándo usar cada uno.
+
+## viraje
+Harás virajes estándar: a sesenta nudos, apenas nueve grados de inclinación.
+
+## autorrotacion
+Y si el motor se apaga, entrarás en autorrotación mirando solo los instrumentos.
+
+## invitacion
+Esto es el capítulo ocho, el último de esta serie: el vuelo por actitud en helicóptero. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a volar con los ojos en tu cabina, y vuela con nosotros!

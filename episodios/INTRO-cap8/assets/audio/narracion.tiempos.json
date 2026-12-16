@@ -1,0 +1,657 @@
+{
+ "duracion": 35.866,
+ "voz": "808183ead2aa4d57a4b5f432808bc73e",
+ "velocidad": "+0%",
+ "escenas": [
+  {
+   "id": "portada",
+   "inicio": 0,
+   "fin": 3.776,
+   "texto": "¿Y si lo que vuelas dentro de la nube no es un avión, sino un helicóptero?"
+  },
+  {
+   "id": "mandos",
+   "inicio": 4.011,
+   "fin": 9.835,
+   "texto": "Aquí el cíclico pone la actitud y el colectivo pone la potencia, y sabrás cuándo usar cada uno."
+  },
+  {
+   "id": "viraje",
+   "inicio": 9.984,
+   "fin": 14.805,
+   "texto": "Harás virajes estándar: a sesenta nudos, apenas nueve grados de inclinación."
+  },
+  {
+   "id": "autorrotacion",
+   "inicio": 15.061,
+   "fin": 19.637,
+   "texto": "Y si el motor se apaga, entrarás en autorrotación mirando solo los instrumentos."
+  },
+  {
+   "id": "invitacion",
+   "inicio": 19.904,
+   "fin": 35.629,
+   "texto": "Esto es el capítulo ocho, el último de esta serie: el vuelo por actitud en helicóptero. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a volar con los ojos en tu cabina, y vuela con nosotros!"
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Y",
+   "inicio": 0,
+   "fin": 0.384,
+   "escena": "portada"
+  },
+  {
+   "texto": "si",
+   "inicio": 0.427,
+   "fin": 0.555,
+   "escena": "portada"
+  },
+  {
+   "texto": "lo",
+   "inicio": 0.597,
+   "fin": 0.64,
+   "escena": "portada"
+  },
+  {
+   "texto": "que",
+   "inicio": 0.683,
+   "fin": 0.725,
+   "escena": "portada"
+  },
+  {
+   "texto": "vuelas",
+   "inicio": 0.768,
+   "fin": 0.981,
+   "escena": "portada"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 1.024,
+   "fin": 1.28,
+   "escena": "portada"
+  },
+  {
+   "texto": "de",
+   "inicio": 1.323,
+   "fin": 1.365,
+   "escena": "portada"
+  },
+  {
+   "texto": "la",
+   "inicio": 1.408,
+   "fin": 1.493,
+   "escena": "portada"
+  },
+  {
+   "texto": "nube",
+   "inicio": 1.536,
+   "fin": 1.792,
+   "escena": "portada"
+  },
+  {
+   "texto": "no",
+   "inicio": 1.877,
+   "fin": 2.005,
+   "escena": "portada"
+  },
+  {
+   "texto": "es",
+   "inicio": 2.048,
+   "fin": 2.091,
+   "escena": "portada"
+  },
+  {
+   "texto": "un",
+   "inicio": 2.133,
+   "fin": 2.219,
+   "escena": "portada"
+  },
+  {
+   "texto": "avión,",
+   "inicio": 2.261,
+   "fin": 2.624,
+   "escena": "portada"
+  },
+  {
+   "texto": "sino",
+   "inicio": 2.731,
+   "fin": 2.944,
+   "escena": "portada"
+  },
+  {
+   "texto": "un",
+   "inicio": 2.987,
+   "fin": 3.029,
+   "escena": "portada"
+  },
+  {
+   "texto": "helicóptero?",
+   "inicio": 3.072,
+   "fin": 3.776,
+   "escena": "portada"
+  },
+  {
+   "texto": "Aquí",
+   "inicio": 4.011,
+   "fin": 4.352,
+   "escena": "mandos"
+  },
+  {
+   "texto": "el",
+   "inicio": 4.395,
+   "fin": 4.437,
+   "escena": "mandos"
+  },
+  {
+   "texto": "cíclico",
+   "inicio": 4.48,
+   "fin": 4.907,
+   "escena": "mandos"
+  },
+  {
+   "texto": "pone",
+   "inicio": 4.949,
+   "fin": 5.12,
+   "escena": "mandos"
+  },
+  {
+   "texto": "la",
+   "inicio": 5.248,
+   "fin": 5.333,
+   "escena": "mandos"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 5.376,
+   "fin": 5.76,
+   "escena": "mandos"
+  },
+  {
+   "texto": "y",
+   "inicio": 5.845,
+   "fin": 6.187,
+   "escena": "mandos"
+  },
+  {
+   "texto": "el",
+   "inicio": 6.229,
+   "fin": 6.272,
+   "escena": "mandos"
+  },
+  {
+   "texto": "colectivo",
+   "inicio": 6.357,
+   "fin": 6.827,
+   "escena": "mandos"
+  },
+  {
+   "texto": "pone",
+   "inicio": 6.869,
+   "fin": 7.04,
+   "escena": "mandos"
+  },
+  {
+   "texto": "la",
+   "inicio": 7.125,
+   "fin": 7.211,
+   "escena": "mandos"
+  },
+  {
+   "texto": "potencia,",
+   "inicio": 7.253,
+   "fin": 7.829,
+   "escena": "mandos"
+  },
+  {
+   "texto": "y",
+   "inicio": 7.979,
+   "fin": 8.192,
+   "escena": "mandos"
+  },
+  {
+   "texto": "sabrás",
+   "inicio": 8.235,
+   "fin": 8.533,
+   "escena": "mandos"
+  },
+  {
+   "texto": "cuándo",
+   "inicio": 8.619,
+   "fin": 8.917,
+   "escena": "mandos"
+  },
+  {
+   "texto": "usar",
+   "inicio": 8.96,
+   "fin": 9.173,
+   "escena": "mandos"
+  },
+  {
+   "texto": "cada",
+   "inicio": 9.216,
+   "fin": 9.387,
+   "escena": "mandos"
+  },
+  {
+   "texto": "uno.",
+   "inicio": 9.472,
+   "fin": 9.835,
+   "escena": "mandos"
+  },
+  {
+   "texto": "Harás",
+   "inicio": 9.984,
+   "fin": 10.24,
+   "escena": "viraje"
+  },
+  {
+   "texto": "virajes",
+   "inicio": 10.283,
+   "fin": 10.666,
+   "escena": "viraje"
+  },
+  {
+   "texto": "estándar:",
+   "inicio": 10.709,
+   "fin": 11.328,
+   "escena": "viraje"
+  },
+  {
+   "texto": "a",
+   "inicio": 11.477,
+   "fin": 11.648,
+   "escena": "viraje"
+  },
+  {
+   "texto": "sesenta",
+   "inicio": 11.691,
+   "fin": 12.075,
+   "escena": "viraje"
+  },
+  {
+   "texto": "nudos,",
+   "inicio": 12.117,
+   "fin": 12.544,
+   "escena": "viraje"
+  },
+  {
+   "texto": "apenas",
+   "inicio": 12.672,
+   "fin": 13.141,
+   "escena": "viraje"
+  },
+  {
+   "texto": "nueve",
+   "inicio": 13.184,
+   "fin": 13.482,
+   "escena": "viraje"
+  },
+  {
+   "texto": "grados",
+   "inicio": 13.525,
+   "fin": 13.824,
+   "escena": "viraje"
+  },
+  {
+   "texto": "de",
+   "inicio": 13.867,
+   "fin": 13.952,
+   "escena": "viraje"
+  },
+  {
+   "texto": "inclinación.",
+   "inicio": 13.995,
+   "fin": 14.805,
+   "escena": "viraje"
+  },
+  {
+   "texto": "Y",
+   "inicio": 15.061,
+   "fin": 15.146,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 15.189,
+   "fin": 15.317,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 15.36,
+   "fin": 15.402,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "motor",
+   "inicio": 15.445,
+   "fin": 15.659,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "se",
+   "inicio": 15.701,
+   "fin": 15.787,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "apaga,",
+   "inicio": 15.829,
+   "fin": 16.277,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "entrarás",
+   "inicio": 16.427,
+   "fin": 16.896,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 16.981,
+   "fin": 17.024,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "autorrotación",
+   "inicio": 17.067,
+   "fin": 17.792,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "mirando",
+   "inicio": 17.834,
+   "fin": 18.176,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "solo",
+   "inicio": 18.218,
+   "fin": 18.56,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 18.602,
+   "fin": 18.73,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "instrumentos.",
+   "inicio": 18.773,
+   "fin": 19.637,
+   "escena": "autorrotacion"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 19.904,
+   "fin": 20.16,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 20.203,
+   "fin": 20.288,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 20.331,
+   "fin": 20.416,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "capítulo",
+   "inicio": 20.459,
+   "fin": 20.885,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "ocho,",
+   "inicio": 20.928,
+   "fin": 21.376,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 21.568,
+   "fin": 21.696,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "último",
+   "inicio": 21.738,
+   "fin": 22.122,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 22.208,
+   "fin": 22.293,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "esta",
+   "inicio": 22.336,
+   "fin": 22.506,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "serie:",
+   "inicio": 22.549,
+   "fin": 23.04,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 23.274,
+   "fin": 23.445,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 23.488,
+   "fin": 23.787,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "por",
+   "inicio": 23.872,
+   "fin": 24.0,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "actitud",
+   "inicio": 24.043,
+   "fin": 24.427,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 24.512,
+   "fin": 24.555,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "helicóptero.",
+   "inicio": 24.597,
+   "fin": 25.429,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 25.749,
+   "fin": 26.133,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 26.218,
+   "fin": 26.261,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestras",
+   "inicio": 26.304,
+   "fin": 26.602,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "distintas",
+   "inicio": 26.645,
+   "fin": 27.072,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "redes",
+   "inicio": 27.2,
+   "fin": 27.413,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "sociales,",
+   "inicio": 27.456,
+   "fin": 27.968,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 28.181,
+   "fin": 28.352,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "si",
+   "inicio": 28.395,
+   "fin": 28.523,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "te",
+   "inicio": 28.565,
+   "fin": 28.608,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "gusta",
+   "inicio": 28.651,
+   "fin": 28.864,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nuestro",
+   "inicio": 28.907,
+   "fin": 29.12,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "contenido,",
+   "inicio": 29.163,
+   "fin": 29.803,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "dale",
+   "inicio": 29.973,
+   "fin": 30.186,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "laik",
+   "inicio": 30.314,
+   "fin": 30.57,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 30.656,
+   "fin": 30.784,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "comparte.",
+   "inicio": 30.826,
+   "fin": 31.43,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "¡Aprende",
+   "inicio": 31.606,
+   "fin": 32.252,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 32.294,
+   "fin": 32.337,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "volar",
+   "inicio": 32.38,
+   "fin": 32.593,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 32.678,
+   "fin": 32.764,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "los",
+   "inicio": 32.806,
+   "fin": 32.934,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "ojos",
+   "inicio": 32.977,
+   "fin": 33.233,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 33.276,
+   "fin": 33.361,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "tu",
+   "inicio": 33.404,
+   "fin": 33.489,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "cabina,",
+   "inicio": 33.532,
+   "fin": 34.001,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 34.257,
+   "fin": 34.342,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "vuela",
+   "inicio": 34.385,
+   "fin": 34.684,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "con",
+   "inicio": 34.769,
+   "fin": 34.854,
+   "escena": "invitacion"
+  },
+  {
+   "texto": "nosotros!",
+   "inicio": 34.897,
+   "fin": 35.629,
+   "escena": "invitacion"
+  }
+ ]
+}

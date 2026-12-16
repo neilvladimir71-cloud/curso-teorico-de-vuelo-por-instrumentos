@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #o-cap { font-size: 120px; line-height: 1; color: var(--ink); white-space: nowrap; } #o-num { font-size: 300px; line-height: 0.9; color: var(--violet); } #o-tit { position: absolute; left: 140px; top: 790px; width: 640px; padding: 14px 24px 20px; background: var(--violet); font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1.1; text-transform: uppercase; color: var(--ground); }
+  </style>
+  <div id="root" data-composition-id="portada" data-width="1080" data-height="1920">
+    <div id="o-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="o-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="o-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0b3d" /><stop offset="1" stop-color="#7c5cc4" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#o-g)" /><g id="o-niebla"><g fill="#e6e9f2" opacity="0.45"><ellipse cx="200" cy="1150" rx="135" ry="45" /><ellipse cx="260" cy="1114" rx="84" ry="48" /><ellipse cx="134" cy="1132" rx="66" ry="36" /></g><g fill="#e6e9f2" opacity="0.4"><ellipse cx="880" cy="1220" rx="117" ry="39" /><ellipse cx="932" cy="1189" rx="73" ry="42" /><ellipse cx="823" cy="1204" rx="57" ry="31" /></g><g fill="#e6e9f2" opacity="0.55"><ellipse cx="560" cy="1640" rx="180" ry="60" /><ellipse cx="640" cy="1592" rx="112" ry="64" /><ellipse cx="472" cy="1616" rx="88" ry="48" /></g><g fill="#e6e9f2" opacity="0.5"><ellipse cx="120" cy="1560" rx="126" ry="42" /><ellipse cx="176" cy="1526" rx="78" ry="45" /><ellipse cx="58" cy="1543" rx="62" ry="34" /></g></g><g id="o-h"><g transform="translate(540 1400) scale(1.25)"><ellipse cx="0" cy="0" rx="70" ry="62" fill="#0a0f14" /><ellipse cx="0" cy="-8" rx="52" ry="40" fill="#3b5a7a" opacity="0.85" /><path d="M-4 -62 L-4 -92 L4 -92 L4 -62 Z" fill="#0a0f14" /><g id="o-h-pala"><rect x="-300" y="-98" width="600" height="9" rx="4" fill="#0a0f14" /></g><path d="M-40 56 L-62 92 M40 56 L62 92" stroke="#0a0f14" stroke-width="9" /><path d="M-96 92 L-30 92 M30 92 L96 92" stroke="#0a0f14" stroke-width="10" stroke-linecap="round" /></g></g><g id="o-niebla2"><g fill="#e6e9f2" opacity="0.35"><ellipse cx="820" cy="1480" rx="144" ry="48" /><ellipse cx="884" cy="1442" rx="90" ry="51" /><ellipse cx="750" cy="1461" rx="70" ry="38" /></g><g fill="#e6e9f2" opacity="0.4"><ellipse cx="330" cy="1700" rx="162" ry="54" /><ellipse cx="402" cy="1657" rx="101" ry="58" /><ellipse cx="251" cy="1678" rx="79" ry="43" /></g></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="o-b0" class="beat"><div class="et" style="background: var(--violet)">CURSO IFR EN ESPAÑOL</div><div class="tit"><span id="o-cap">Capítulo <span id="o-num">8</span></span></div></div>
+    <div id="o-tit">Vuelo por actitud en helicóptero</div>
+  </div>
+  <script>
+    const ANCLAS = {"hel": "helicóptero-0.2"};
+    const T = {"hel": 2.872, "dur": 4.01, "fin": 3.68};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#o-h-pala", { scaleX: 1 }, { scaleX: 0.15, transformOrigin: "50% 50%", duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 31 }, 0);
+    tl.to("#o-h", { y: -14, duration: 1.0, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0);
+    tl.to("#o-niebla", { x: -90, duration: 4.0, ease: "none" }, 0);
+    tl.to("#o-niebla2", { x: 110, duration: 4.0, ease: "none" }, 0);
+    window.__timelines["portada"] = tl;
+  </script>
+</template>

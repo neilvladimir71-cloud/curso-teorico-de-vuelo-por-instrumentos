@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    
+  </style>
+  <div id="root" data-composition-id="viraje" data-width="1080" data-height="1920">
+    <div id="v-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="v-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="v-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061c33" /><stop offset="1" stop-color="#0b4f6c" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#v-g)" /><defs><clipPath id="v-wclip"><rect x="140" y="690" width="800" height="190" rx="30" /></clipPath></defs><g clip-path="url(#v-wclip)"><g id="v-win"><rect x="-200" y="85" width="1480" height="700" fill="var(--sky)" /><rect x="-200" y="785" width="1480" height="700" fill="var(--earth)" /><path d="M-200 785 L120 785 Q220 745 330 773 Q420 735 520 785 L760 785 Q850 749 960 775 Q1060 755 1280 785 Z" fill="#3f6b4a" /><line x1="-200" y1="785" x2="1280" y2="785" stroke="var(--ink)" stroke-width="5" /><rect x="211" y="771" width="8" height="22" fill="#5a3a1e" /><path d="M215 735 L233 774 L197 774 Z" fill="#1f7a3a" /><rect x="258" y="776" width="8" height="17" fill="#5a3a1e" /><path d="M262 749 L275 778 L249 778 Z" fill="#1f7a3a" /><rect x="606" y="769" width="8" height="25" fill="#5a3a1e" /><path d="M610 729 L630 772 L590 772 Z" fill="#1f7a3a" /><rect x="664" y="775" width="8" height="18" fill="#5a3a1e" /><path d="M668 745 L683 777 L653 777 Z" fill="#1f7a3a" /><rect x="846" y="773" width="8" height="21" fill="#5a3a1e" /><path d="M850 739 L867 775 L833 775 Z" fill="#1f7a3a" /><rect x="891" y="778" width="8" height="15" fill="#5a3a1e" /><path d="M895 753 L907 780 L883 780 Z" fill="#1f7a3a" /></g></g><rect x="140" y="690" width="800" height="190" rx="30" fill="none" stroke="#0a0f14" stroke-width="14" /><rect x="533" y="690" width="14" height="190" fill="#0a0f14" /><defs><clipPath id="v1-clip"><circle cx="540" cy="1010" r="100" /></clipPath></defs><g clip-path="url(#v1-clip)"><g id="v1-hz"><rect x="340" y="810" width="400" height="200" fill="var(--sky)" /><rect x="340" y="1010" width="400" height="200" fill="var(--earth)" /><line x1="340" y1="1010" x2="740" y2="1010" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="540" cy="1010" r="100" fill="none" stroke="#3b4652" stroke-width="8" /><line x1="540" y1="914" x2="540" y2="930" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 540 1010)" /><line x1="540" y1="914" x2="540" y2="930" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 540 1010)" /><line x1="540" y1="914" x2="540" y2="922" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 540 1010)" /><line x1="540" y1="914" x2="540" y2="922" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 540 1010)" /><line x1="540" y1="914" x2="540" y2="922" stroke="var(--ink)" stroke-width="4" transform="rotate(10 540 1010)" /><line x1="540" y1="914" x2="540" y2="922" stroke="var(--ink)" stroke-width="4" transform="rotate(20 540 1010)" /><line x1="540" y1="914" x2="540" y2="930" stroke="var(--ink)" stroke-width="4" transform="rotate(30 540 1010)" /><line x1="540" y1="914" x2="540" y2="930" stroke="var(--ink)" stroke-width="4" transform="rotate(60 540 1010)" /><path d="M540 916 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M480 1010 L520 1010 L540 1026 L560 1010 L600 1010" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="540" cy="1010" r="5" fill="var(--amber)" /></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="v-b0" class="beat"><div class="et" style="background: var(--cyan)">VIRAJE ESTÁNDAR</div><div class="tit">A 60<br />nudos</div></div>
+    <div id="v-b1" class="beat"><div class="et" style="background: var(--amber)">60 ÷ 10 = 6 · 6 + 3</div><div class="tit">9° de<br />alabeo</div></div>
+
+  </div>
+  <script>
+    const ANCLAS = {"ses": "sesenta-0.2", "nue": "nueve-0.2"};
+    const T = {"ses": 1.511, "nue": 3.004, "dur": 5.08, "fin": 4.75};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#v-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#v-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.nue-0.22);
+    tl.fromTo("#v-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.nue);
+    tl.to("#v-win", { rotation: 9, svgOrigin: "540 785", duration: 1.0, ease: "sine.inOut" }, T.ses);
+    tl.to("#v1-hz", { rotation: 9, svgOrigin: "540 1010", duration: 1.0, ease: "sine.inOut" }, T.ses);
+    window.__timelines["viraje"] = tl;
+  </script>
+</template>
