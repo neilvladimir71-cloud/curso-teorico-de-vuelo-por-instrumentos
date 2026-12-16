@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #f-wrap { position: absolute; inset: 0; }
+    #f-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #f-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="fuerzas" data-width="1080" data-height="1920">
+    <div id="f-wrap">
+      <div id="f-chip" class="k-chip">PÁG. 4-4 · FIG. 4-4</div>
+      <div id="f-tit" class="k-tit">Dos fuerzas</div>
+      <div id="f-visor">
+      <div id="f-pg-pag4-4" class="cz-pg"><div id="f-cam-pag4-4" class="cz-cam"><img src="assets/cartas/pag4-4.png" width="3564" height="4644" alt="Carta FAA pag4-4" /><div id="f-mk1" class="cz-mk" style="left: 206.4px; top: 2291.2px; width: 669.0px; height: 88.0px; border: 9.37px solid var(--red); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--red);"></div><div id="f-mk2" class="cz-mk" style="left: 876.6px; top: 2291.2px; width: 771.0px; height: 88.0px; border: 9.37px solid var(--cyan); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--cyan);"></div><div id="f-mk3" class="cz-mk" style="left: 650.0px; top: 2441.2px; width: 579.7px; height: 88.0px; border: 9.37px solid var(--amber); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--amber);"></div></div></div>
+        <div id="f-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><path id="f-tray" d="M20 120 L300 120" fill="none" stroke="var(--cyan)" stroke-width="4" stroke-dasharray="14 10" opacity="0.7" /><g id="f-grp"><g id="f-av"><g transform="translate(300 120) scale(1.0)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="var(--ink)" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="var(--ink)" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="var(--ink)" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g><g id="f-gL"><g id="f-L"><line x1="310" y1="106" x2="310.0" y2="38.0" stroke="var(--green)" stroke-width="10" /><path d="M310 20 L298.0 42.0 L322.0 42.0 Z" fill="var(--green)" /></g></g><g id="f-gD"><g id="f-D"><line x1="170" y1="120" x2="68.0" y2="120.0" stroke="var(--amber)" stroke-width="10" /><path d="M50 120 L72.0 132.0 L72.0 108.0 Z" fill="var(--amber)" /></g></g><g id="f-gW"><g id="f-W"><line x1="290" y1="134" x2="290.0" y2="212.0" stroke="var(--red)" stroke-width="10" /><path d="M290 230 L302.0 208.0 L278.0 208.0 Z" fill="var(--red)" /></g></g></g><text id="f-Lt" x="330" y="46" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">SUSTENTACIÓN</text><text id="f-Dt" x="20" y="160" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">RESISTENCIA</text><text id="f-Wt" x="310" y="220" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">GRAVEDAD</text><g id="f-pot" opacity="0"><rect x="440" y="150" width="190" height="50" rx="10" fill="var(--amber)" /><text x="535" y="185" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ground)">POTENCIA ↓</text></g><circle cx="200" cy="330" r="72" fill="#0a0f14" /><circle cx="200" cy="330" r="72" fill="none" stroke="#3b4652" stroke-width="6" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(0 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(30 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(60 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(90 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(120 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(150 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(180 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(210 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(240 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(270 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(300 200 330)" /><line x1="200" y1="264" x2="200" y2="273" stroke="#e9f1f5" stroke-width="3" transform="rotate(330 200 330)" /><path d="M232.0 274.6 A64 64 0 0 1 260.1 351.9" fill="none" stroke="#e9f1f5" stroke-width="8" /><path d="M248.5 302.0 A56 56 0 0 1 164.0 372.9" fill="none" stroke="#3ddc84" stroke-width="8" /><path d="M164.0 372.9 A56 56 0 0 1 144.0 330.0" fill="none" stroke="#ffb020" stroke-width="8" /><line x1="200" y1="262" x2="200" y2="286" stroke="#ff4d4d" stroke-width="6" transform="rotate(272 200 330)" /><g id="f-as-ag"><path d="M196 339 L200 271 L204 339 Z" fill="#e9f1f5" /></g><circle cx="200" cy="330" r="5" fill="#e9f1f5" /><text  x="200" y="362.4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="16" fill="#e9f1f5">KNOTS</text><circle cx="450" cy="330" r="72" fill="#0a0f14" /><circle cx="450" cy="330" r="72" fill="none" stroke="#3b4652" stroke-width="6" /><text x="408" y="339" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">0</text><text x="442" y="298" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">↑</text><text x="442" y="380" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">↓</text><g id="f-vs-ag"><path d="M460 326 L396 330 L460 334 Z" fill="var(--ink)" /></g><circle cx="450" cy="330" r="6" fill="var(--ink)" /></svg></div>
+        <div id="f-fuente">FAA-H-8083-15B · pág. 4-4</div>
+      </div>
+      <div id="f-n1" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">SIEMPRE PRESENTES</span><b>Gravedad</b> y <b>resistencia</b>.</div>
+      <div id="f-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">TÚ LAS COMPENSAS</span>Con el <b>cabeceo</b> y la <b>potencia</b>.</div>
+      <div id="f-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SI REDUCES POTENCIA</span>La resistencia <b>frena</b> el avión…</div>
+      <div id="f-n4" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">MÁS LENTO</span>…<b>menos sustentación</b> y la gravedad lo hace <b>descender</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"gra": "gravedad-0.2", "res": "resistencia-0.2", "cab": "cabeceo-0.2", "red": "reduces-0.2", "fre": "frena-0.2", "len": "lento-0.3", "sus": "sustentación-0.2", "des": "descender-0.4"};
+    const T = {"gra": 2.958, "res": 3.854, "cab": 6.608, "red": 10.704, "fre": 13.818, "len": 15.403, "sus": 16.314, "des": 18.077, "dur": 19.71, "fin": 19.38};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#f-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#f-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#f-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#f-cam-pag4-4", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#f-pg-pag4-4", { opacity: 1 }, 0);
+    tl.to("#f-cam-pag4-4", { ...{"x": -79.36, "y": -861.36, "rotation": 0, "scale": 0.42667}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#f-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.gra);
+    tl.to("#f-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cab);
+    tl.to("#f-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.red);
+    tl.to("#f-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.gra);
+    tl.to("#f-n1", { opacity: 0, duration: 0.2 }, T.cab-0.25);
+    tl.fromTo("#f-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cab);
+    tl.to("#f-n2", { opacity: 0, duration: 0.2 }, T.red-0.25);
+    tl.fromTo("#f-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.red);
+    tl.to("#f-n3", { opacity: 0, duration: 0.2 }, T.sus-0.25);
+    tl.fromTo("#f-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sus);
+    tl.fromTo("#f-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.red-0.3);
+    tl.to("#f-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set("#f-as-ag", { rotation: 200, svgOrigin: "200 330" }, 0);
+    tl.to("#f-pot", { opacity: 1, duration: 0.3 }, T.red);
+    tl.fromTo("#f-D", { scaleX: 1 }, { scaleX: 1.4, svgOrigin: "170 120", duration: 0.25, yoyo: true, repeat: 3 }, T.fre);
+    tl.to("#f-as-ag", { rotation: 140, svgOrigin: "200 330", duration: 2.2, ease: "power1.out" }, T.fre);
+    tl.to("#f-L", { scaleY: 0.55, svgOrigin: "310 106", duration: 1.0, ease: "power2.inOut" }, T.sus);
+    tl.to("#f-grp", { y: 70, x: 60, duration: 2.0, ease: "power1.in" }, T.des-0.4);
+    tl.to("#f-av", { rotation: 8, svgOrigin: "300 120", duration: 1.2 }, T.des-0.4);
+    tl.to("#f-vs-ag", { rotation: -40, svgOrigin: "450 330", duration: 1.4, ease: "power2.out" }, T.des-0.2);
+    tl.to("#f-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["fuerzas"] = tl;
+  </script>
+</template>

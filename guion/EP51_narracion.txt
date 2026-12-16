@@ -1,0 +1,38 @@
+# Guion EP51 · Cap. 4 · Las tres leyes de Newton
+# FAA-H-8083-15B, Cap. 4, Newton's First Law (Inertia), Second Law (Momentum), Third Law (Reaction), págs. 4-4 y 4-5, Fig. 4-4 a 4-6.
+# Ala fija y rotativa (regla 4C): el manual no distingue en esta sección; no se inventan diferencias.
+# Gráficos: página 4-4 original con zoom a las Fig. 4-4 y 4-5, y página 4-5 con la Fig. 4-6;
+#   avión lateral SVG: reduce potencia → la resistencia lo frena → menos sustentación → desciende, con velocímetro y vario reaccionando;
+#   F = m · a con los dos aviones de 2,000 lb (300 hp contra 150 hp, Fig. 4-5); flechas de acción y reacción (hélice, ala que desvía el aire).
+# Guion FONÉTICO; en pantalla van las cifras reales (2,000 lb, 300 hp, 150 hp, F = m · a). Aprobado por el usuario el 2026-12-15.
+
+## gancho
+¿Por qué tu avión empieza a bajar si solo le quitaste potencia? Episodio cincuenta y uno: las tres leyes de Newton.
+
+## inercia
+La primera es la ley de la inercia. Un cuerpo en reposo sigue en reposo, y un cuerpo en movimiento sigue a la misma velocidad y en la misma dirección, hasta que una fuerza externa lo cambie. La fuerza con la que se resiste a ese cambio se llama fuerza de inercia.
+
+## fuerzas
+En vuelo siempre hay dos fuerzas externas sobre tu avión: la gravedad y la resistencia. Tú las compensas o las cambias con el cabeceo y la potencia para mantener la trayectoria que quieres. Por ejemplo, si reduces la potencia en vuelo recto y nivelado, la resistencia frena el avión. Al ir más lento baja la sustentación, y la gravedad lo hace descender.
+
+## momento
+La segunda es la ley del momento. Un cuerpo acelera en la misma dirección de la fuerza que actúa sobre él, y esa aceleración es mayor cuanto mayor es la fuerza neta y menor cuanto mayor es la masa. Fuerza entre masa es igual a aceleración.
+
+## ejemplo
+Mira el ejemplo del manual: dos aviones de dos mil libras, uno con trescientos caballos de fuerza y el otro con ciento cincuenta. Con la misma masa, el de más potencia acelera más.
+
+## aceleraciones
+Y ojo, acelerar no es solo ir más rápido. También es frenar, subir, bajar y virar. Todas esas aceleraciones las controlas tú con la actitud, el cabeceo y el alabeo, y con el empuje.
+
+## reaccion
+La tercera es la ley de la reacción: a toda acción le corresponde una reacción igual y opuesta. El empuje del motor a reacción o la tracción de la hélice mueven el avión hacia adelante. Y esta ley explica una parte de la sustentación: el ala desvía el aire hacia abajo, y el aire empuja el ala hacia arriba con una fuerza igual.
+
+## repaso
+Recuerda: inercia, momento y reacción. Tres leyes que vuelan contigo en cada maniobra.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la atmósfera, sus capas y la atmósfera estándar.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.

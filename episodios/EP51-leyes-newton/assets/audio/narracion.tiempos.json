@@ -1,0 +1,2247 @@
+{
+ "duracion": 117.42,
+ "voz": "808183ead2aa4d57a4b5f432808bc73e",
+ "velocidad": "+0%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0,
+   "fin": 6.272,
+   "texto": "¿Por qué tu avión empieza a bajar si solo le quitaste potencia? Episodio cincuenta y uno: las tres leyes de Newton."
+  },
+  {
+   "id": "inercia",
+   "inicio": 6.485,
+   "fin": 21.126,
+   "texto": "La primera es la ley de la inercia. Un cuerpo en reposo sigue en reposo, y un cuerpo en movimiento sigue a la misma velocidad y en la misma dirección, hasta que una fuerza externa lo cambie. La fuerza con la que se resiste a ese cambio se llama fuerza de inercia."
+  },
+  {
+   "id": "fuerzas",
+   "inicio": 21.36,
+   "fin": 40.583,
+   "texto": "En vuelo siempre hay dos fuerzas externas sobre tu avión: la gravedad y la resistencia. Tú las compensas o las cambias con el cabeceo y la potencia para mantener la trayectoria que quieres. Por ejemplo, si reduces la potencia en vuelo recto y nivelado, la resistencia frena el avión. Al ir más lento baja la sustentación, y la gravedad lo hace descender."
+  },
+  {
+   "id": "momento",
+   "inicio": 41.074,
+   "fin": 55.429,
+   "texto": "La segunda es la ley del momento. Un cuerpo acelera en la misma dirección de la fuerza que actúa sobre él, y esa aceleración es mayor cuanto mayor es la fuerza neta y menor cuanto mayor es la masa. Fuerza entre masa es igual a aceleración."
+  },
+  {
+   "id": "ejemplo",
+   "inicio": 55.671,
+   "fin": 65.348,
+   "texto": "Mira el ejemplo del manual: dos aviones de dos mil libras, uno con trescientos caballos de fuerza y el otro con ciento cincuenta. Con la misma masa, el de más potencia acelera más."
+  },
+  {
+   "id": "aceleraciones",
+   "inicio": 65.638,
+   "fin": 77.763,
+   "texto": "Y ojo, acelerar no es solo ir más rápido. También es frenar, subir, bajar y virar. Todas esas aceleraciones las controlas tú con la actitud, el cabeceo y el alabeo, y con el empuje."
+  },
+  {
+   "id": "reaccion",
+   "inicio": 77.984,
+   "fin": 96.117,
+   "texto": "La tercera es la ley de la reacción: a toda acción le corresponde una reacción igual y opuesta. El empuje del motor a reacción o la tracción de la hélice mueven el avión hacia adelante. Y esta ley explica una parte de la sustentación: el ala desvía el aire hacia abajo, y el aire empuja el ala hacia arriba con una fuerza igual."
+  },
+  {
+   "id": "repaso",
+   "inicio": 96.394,
+   "fin": 101.938,
+   "texto": "Recuerda: inercia, momento y reacción. Tres leyes que vuelan contigo en cada maniobra."
+  },
+  {
+   "id": "cierre",
+   "inicio": 102.173,
+   "fin": 111.484,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: la atmósfera, sus capas y la atmósfera estándar."
+  },
+  {
+   "id": "cta",
+   "inicio": 111.75,
+   "fin": 117.172,
+   "texto": "Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0,
+   "fin": 0.427,
+   "escena": "gancho"
+  },
+  {
+   "texto": "qué",
+   "inicio": 0.469,
+   "fin": 0.555,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tu",
+   "inicio": 0.597,
+   "fin": 0.64,
+   "escena": "gancho"
+  },
+  {
+   "texto": "avión",
+   "inicio": 0.683,
+   "fin": 0.896,
+   "escena": "gancho"
+  },
+  {
+   "texto": "empieza",
+   "inicio": 0.939,
+   "fin": 1.237,
+   "escena": "gancho"
+  },
+  {
+   "texto": "a",
+   "inicio": 1.323,
+   "fin": 1.365,
+   "escena": "gancho"
+  },
+  {
+   "texto": "bajar",
+   "inicio": 1.408,
+   "fin": 1.621,
+   "escena": "gancho"
+  },
+  {
+   "texto": "si",
+   "inicio": 1.707,
+   "fin": 1.835,
+   "escena": "gancho"
+  },
+  {
+   "texto": "solo",
+   "inicio": 1.877,
+   "fin": 2.091,
+   "escena": "gancho"
+  },
+  {
+   "texto": "le",
+   "inicio": 2.133,
+   "fin": 2.176,
+   "escena": "gancho"
+  },
+  {
+   "texto": "quitaste",
+   "inicio": 2.219,
+   "fin": 2.603,
+   "escena": "gancho"
+  },
+  {
+   "texto": "potencia?",
+   "inicio": 2.645,
+   "fin": 3.2,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 3.371,
+   "fin": 3.84,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 3.883,
+   "fin": 4.224,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 4.309,
+   "fin": 4.352,
+   "escena": "gancho"
+  },
+  {
+   "texto": "uno:",
+   "inicio": 4.395,
+   "fin": 4.672,
+   "escena": "gancho"
+  },
+  {
+   "texto": "las",
+   "inicio": 4.821,
+   "fin": 4.992,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tres",
+   "inicio": 5.077,
+   "fin": 5.291,
+   "escena": "gancho"
+  },
+  {
+   "texto": "leyes",
+   "inicio": 5.376,
+   "fin": 5.632,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 5.675,
+   "fin": 5.803,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Newton.",
+   "inicio": 5.845,
+   "fin": 6.272,
+   "escena": "gancho"
+  },
+  {
+   "texto": "La",
+   "inicio": 6.485,
+   "fin": 6.613,
+   "escena": "inercia"
+  },
+  {
+   "texto": "primera",
+   "inicio": 6.656,
+   "fin": 6.955,
+   "escena": "inercia"
+  },
+  {
+   "texto": "es",
+   "inicio": 6.997,
+   "fin": 7.083,
+   "escena": "inercia"
+  },
+  {
+   "texto": "la",
+   "inicio": 7.168,
+   "fin": 7.253,
+   "escena": "inercia"
+  },
+  {
+   "texto": "ley",
+   "inicio": 7.296,
+   "fin": 7.424,
+   "escena": "inercia"
+  },
+  {
+   "texto": "de",
+   "inicio": 7.467,
+   "fin": 7.552,
+   "escena": "inercia"
+  },
+  {
+   "texto": "la",
+   "inicio": 7.595,
+   "fin": 7.637,
+   "escena": "inercia"
+  },
+  {
+   "texto": "inercia.",
+   "inicio": 7.68,
+   "fin": 8.172,
+   "escena": "inercia"
+  },
+  {
+   "texto": "Un",
+   "inicio": 8.281,
+   "fin": 8.452,
+   "escena": "inercia"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 8.494,
+   "fin": 8.793,
+   "escena": "inercia"
+  },
+  {
+   "texto": "en",
+   "inicio": 8.836,
+   "fin": 8.921,
+   "escena": "inercia"
+  },
+  {
+   "texto": "reposo",
+   "inicio": 8.964,
+   "fin": 9.305,
+   "escena": "inercia"
+  },
+  {
+   "texto": "sigue",
+   "inicio": 9.39,
+   "fin": 9.732,
+   "escena": "inercia"
+  },
+  {
+   "texto": "en",
+   "inicio": 9.774,
+   "fin": 9.817,
+   "escena": "inercia"
+  },
+  {
+   "texto": "reposo,",
+   "inicio": 9.86,
+   "fin": 10.5,
+   "escena": "inercia"
+  },
+  {
+   "texto": "y",
+   "inicio": 10.756,
+   "fin": 10.884,
+   "escena": "inercia"
+  },
+  {
+   "texto": "un",
+   "inicio": 10.926,
+   "fin": 11.012,
+   "escena": "inercia"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 11.054,
+   "fin": 11.31,
+   "escena": "inercia"
+  },
+  {
+   "texto": "en",
+   "inicio": 11.353,
+   "fin": 11.396,
+   "escena": "inercia"
+  },
+  {
+   "texto": "movimiento",
+   "inicio": 11.438,
+   "fin": 11.908,
+   "escena": "inercia"
+  },
+  {
+   "texto": "sigue",
+   "inicio": 11.993,
+   "fin": 12.334,
+   "escena": "inercia"
+  },
+  {
+   "texto": "a",
+   "inicio": 12.377,
+   "fin": 12.42,
+   "escena": "inercia"
+  },
+  {
+   "texto": "la",
+   "inicio": 12.462,
+   "fin": 12.505,
+   "escena": "inercia"
+  },
+  {
+   "texto": "misma",
+   "inicio": 12.548,
+   "fin": 12.804,
+   "escena": "inercia"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 12.846,
+   "fin": 13.316,
+   "escena": "inercia"
+  },
+  {
+   "texto": "y",
+   "inicio": 13.486,
+   "fin": 13.529,
+   "escena": "inercia"
+  },
+  {
+   "texto": "en",
+   "inicio": 13.572,
+   "fin": 13.614,
+   "escena": "inercia"
+  },
+  {
+   "texto": "la",
+   "inicio": 13.657,
+   "fin": 13.742,
+   "escena": "inercia"
+  },
+  {
+   "texto": "misma",
+   "inicio": 13.785,
+   "fin": 13.998,
+   "escena": "inercia"
+  },
+  {
+   "texto": "dirección,",
+   "inicio": 14.041,
+   "fin": 14.617,
+   "escena": "inercia"
+  },
+  {
+   "texto": "hasta",
+   "inicio": 14.766,
+   "fin": 15.15,
+   "escena": "inercia"
+  },
+  {
+   "texto": "que",
+   "inicio": 15.193,
+   "fin": 15.236,
+   "escena": "inercia"
+  },
+  {
+   "texto": "una",
+   "inicio": 15.278,
+   "fin": 15.406,
+   "escena": "inercia"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 15.449,
+   "fin": 15.748,
+   "escena": "inercia"
+  },
+  {
+   "texto": "externa",
+   "inicio": 15.833,
+   "fin": 16.217,
+   "escena": "inercia"
+  },
+  {
+   "texto": "lo",
+   "inicio": 16.345,
+   "fin": 16.558,
+   "escena": "inercia"
+  },
+  {
+   "texto": "cambie.",
+   "inicio": 16.601,
+   "fin": 17.103,
+   "escena": "inercia"
+  },
+  {
+   "texto": "La",
+   "inicio": 17.307,
+   "fin": 17.478,
+   "escena": "inercia"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 17.52,
+   "fin": 17.776,
+   "escena": "inercia"
+  },
+  {
+   "texto": "con",
+   "inicio": 17.819,
+   "fin": 17.947,
+   "escena": "inercia"
+  },
+  {
+   "texto": "la",
+   "inicio": 17.99,
+   "fin": 18.032,
+   "escena": "inercia"
+  },
+  {
+   "texto": "que",
+   "inicio": 18.075,
+   "fin": 18.16,
+   "escena": "inercia"
+  },
+  {
+   "texto": "se",
+   "inicio": 18.203,
+   "fin": 18.288,
+   "escena": "inercia"
+  },
+  {
+   "texto": "resiste",
+   "inicio": 18.331,
+   "fin": 18.758,
+   "escena": "inercia"
+  },
+  {
+   "texto": "a",
+   "inicio": 18.8,
+   "fin": 18.843,
+   "escena": "inercia"
+  },
+  {
+   "texto": "ese",
+   "inicio": 18.886,
+   "fin": 19.014,
+   "escena": "inercia"
+  },
+  {
+   "texto": "cambio",
+   "inicio": 19.056,
+   "fin": 19.355,
+   "escena": "inercia"
+  },
+  {
+   "texto": "se",
+   "inicio": 19.398,
+   "fin": 19.526,
+   "escena": "inercia"
+  },
+  {
+   "texto": "llama",
+   "inicio": 19.568,
+   "fin": 19.654,
+   "escena": "inercia"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 19.824,
+   "fin": 20.251,
+   "escena": "inercia"
+  },
+  {
+   "texto": "de",
+   "inicio": 20.336,
+   "fin": 20.422,
+   "escena": "inercia"
+  },
+  {
+   "texto": "inercia.",
+   "inicio": 20.464,
+   "fin": 21.126,
+   "escena": "inercia"
+  },
+  {
+   "texto": "En",
+   "inicio": 21.36,
+   "fin": 21.488,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 21.531,
+   "fin": 21.744,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "siempre",
+   "inicio": 21.83,
+   "fin": 22.128,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "hay",
+   "inicio": 22.171,
+   "fin": 22.256,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "dos",
+   "inicio": 22.299,
+   "fin": 22.427,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "fuerzas",
+   "inicio": 22.512,
+   "fin": 22.811,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "externas",
+   "inicio": 22.896,
+   "fin": 23.366,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 23.408,
+   "fin": 23.536,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "tu",
+   "inicio": 23.622,
+   "fin": 23.707,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "avión:",
+   "inicio": 23.75,
+   "fin": 24.134,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 24.347,
+   "fin": 24.475,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "gravedad",
+   "inicio": 24.518,
+   "fin": 24.859,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "y",
+   "inicio": 25.03,
+   "fin": 25.243,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 25.286,
+   "fin": 25.371,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "resistencia.",
+   "inicio": 25.414,
+   "fin": 26.193,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "Tú",
+   "inicio": 26.376,
+   "fin": 26.546,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "las",
+   "inicio": 26.589,
+   "fin": 26.674,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "compensas",
+   "inicio": 26.717,
+   "fin": 27.229,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "o",
+   "inicio": 27.314,
+   "fin": 27.357,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "las",
+   "inicio": 27.4,
+   "fin": 27.485,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "cambias",
+   "inicio": 27.528,
+   "fin": 27.826,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "con",
+   "inicio": 27.912,
+   "fin": 27.997,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "el",
+   "inicio": 28.04,
+   "fin": 28.082,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "cabeceo",
+   "inicio": 28.168,
+   "fin": 28.594,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "y",
+   "inicio": 28.68,
+   "fin": 28.722,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 28.765,
+   "fin": 28.808,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "potencia",
+   "inicio": 28.85,
+   "fin": 29.277,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "para",
+   "inicio": 29.32,
+   "fin": 29.533,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "mantener",
+   "inicio": 29.576,
+   "fin": 29.746,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 29.917,
+   "fin": 30.002,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "trayectoria",
+   "inicio": 30.045,
+   "fin": 30.514,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "que",
+   "inicio": 30.557,
+   "fin": 30.642,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "quieres.",
+   "inicio": 30.685,
+   "fin": 31.112,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "Por",
+   "inicio": 31.282,
+   "fin": 31.368,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "ejemplo,",
+   "inicio": 31.41,
+   "fin": 31.88,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "si",
+   "inicio": 32.05,
+   "fin": 32.221,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "reduces",
+   "inicio": 32.264,
+   "fin": 32.562,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 32.605,
+   "fin": 32.648,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "potencia",
+   "inicio": 32.69,
+   "fin": 33.117,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "en",
+   "inicio": 33.16,
+   "fin": 33.202,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 33.245,
+   "fin": 33.458,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "recto",
+   "inicio": 33.501,
+   "fin": 33.842,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "y",
+   "inicio": 33.885,
+   "fin": 33.928,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "nivelado,",
+   "inicio": 33.97,
+   "fin": 34.482,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 34.61,
+   "fin": 34.781,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "resistencia",
+   "inicio": 34.824,
+   "fin": 35.336,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "frena",
+   "inicio": 35.378,
+   "fin": 35.677,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "el",
+   "inicio": 35.72,
+   "fin": 35.762,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "avión.",
+   "inicio": 35.805,
+   "fin": 36.285,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "Al",
+   "inicio": 36.508,
+   "fin": 36.679,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "ir",
+   "inicio": 36.722,
+   "fin": 36.807,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "más",
+   "inicio": 36.85,
+   "fin": 37.02,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "lento",
+   "inicio": 37.063,
+   "fin": 37.319,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "baja",
+   "inicio": 37.447,
+   "fin": 37.746,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 37.788,
+   "fin": 37.831,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "sustentación,",
+   "inicio": 37.874,
+   "fin": 38.621,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "y",
+   "inicio": 38.77,
+   "fin": 38.898,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "la",
+   "inicio": 38.941,
+   "fin": 38.983,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "gravedad",
+   "inicio": 39.026,
+   "fin": 39.41,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "lo",
+   "inicio": 39.495,
+   "fin": 39.581,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "hace",
+   "inicio": 39.623,
+   "fin": 39.794,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "descender.",
+   "inicio": 39.837,
+   "fin": 40.583,
+   "escena": "fuerzas"
+  },
+  {
+   "texto": "La",
+   "inicio": 41.074,
+   "fin": 41.159,
+   "escena": "momento"
+  },
+  {
+   "texto": "segunda",
+   "inicio": 41.202,
+   "fin": 41.586,
+   "escena": "momento"
+  },
+  {
+   "texto": "es",
+   "inicio": 41.629,
+   "fin": 41.714,
+   "escena": "momento"
+  },
+  {
+   "texto": "la",
+   "inicio": 41.799,
+   "fin": 41.885,
+   "escena": "momento"
+  },
+  {
+   "texto": "ley",
+   "inicio": 41.927,
+   "fin": 42.055,
+   "escena": "momento"
+  },
+  {
+   "texto": "del",
+   "inicio": 42.098,
+   "fin": 42.183,
+   "escena": "momento"
+  },
+  {
+   "texto": "momento.",
+   "inicio": 42.269,
+   "fin": 42.776,
+   "escena": "momento"
+  },
+  {
+   "texto": "Un",
+   "inicio": 43.027,
+   "fin": 43.24,
+   "escena": "momento"
+  },
+  {
+   "texto": "cuerpo",
+   "inicio": 43.283,
+   "fin": 43.624,
+   "escena": "momento"
+  },
+  {
+   "texto": "acelera",
+   "inicio": 43.667,
+   "fin": 44.008,
+   "escena": "momento"
+  },
+  {
+   "texto": "en",
+   "inicio": 44.093,
+   "fin": 44.136,
+   "escena": "momento"
+  },
+  {
+   "texto": "la",
+   "inicio": 44.179,
+   "fin": 44.221,
+   "escena": "momento"
+  },
+  {
+   "texto": "misma",
+   "inicio": 44.264,
+   "fin": 44.52,
+   "escena": "momento"
+  },
+  {
+   "texto": "dirección",
+   "inicio": 44.563,
+   "fin": 44.947,
+   "escena": "momento"
+  },
+  {
+   "texto": "de",
+   "inicio": 44.989,
+   "fin": 45.075,
+   "escena": "momento"
+  },
+  {
+   "texto": "la",
+   "inicio": 45.117,
+   "fin": 45.16,
+   "escena": "momento"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 45.203,
+   "fin": 45.502,
+   "escena": "momento"
+  },
+  {
+   "texto": "que",
+   "inicio": 45.544,
+   "fin": 45.672,
+   "escena": "momento"
+  },
+  {
+   "texto": "actúa",
+   "inicio": 45.715,
+   "fin": 45.971,
+   "escena": "momento"
+  },
+  {
+   "texto": "sobre",
+   "inicio": 46.014,
+   "fin": 46.227,
+   "escena": "momento"
+  },
+  {
+   "texto": "él,",
+   "inicio": 46.312,
+   "fin": 46.654,
+   "escena": "momento"
+  },
+  {
+   "texto": "y",
+   "inicio": 46.91,
+   "fin": 47.08,
+   "escena": "momento"
+  },
+  {
+   "texto": "esa",
+   "inicio": 47.123,
+   "fin": 47.336,
+   "escena": "momento"
+  },
+  {
+   "texto": "aceleración",
+   "inicio": 47.422,
+   "fin": 48.019,
+   "escena": "momento"
+  },
+  {
+   "texto": "es",
+   "inicio": 48.147,
+   "fin": 48.446,
+   "escena": "momento"
+  },
+  {
+   "texto": "mayor",
+   "inicio": 48.531,
+   "fin": 48.872,
+   "escena": "momento"
+  },
+  {
+   "texto": "cuanto",
+   "inicio": 49,
+   "fin": 49.299,
+   "escena": "momento"
+  },
+  {
+   "texto": "mayor",
+   "inicio": 49.342,
+   "fin": 49.597,
+   "escena": "momento"
+  },
+  {
+   "texto": "es",
+   "inicio": 49.64,
+   "fin": 49.683,
+   "escena": "momento"
+  },
+  {
+   "texto": "la",
+   "inicio": 49.725,
+   "fin": 49.811,
+   "escena": "momento"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 49.853,
+   "fin": 50.152,
+   "escena": "momento"
+  },
+  {
+   "texto": "neta",
+   "inicio": 50.195,
+   "fin": 50.408,
+   "escena": "momento"
+  },
+  {
+   "texto": "y",
+   "inicio": 50.536,
+   "fin": 50.963,
+   "escena": "momento"
+  },
+  {
+   "texto": "menor",
+   "inicio": 51.005,
+   "fin": 51.261,
+   "escena": "momento"
+  },
+  {
+   "texto": "cuanto",
+   "inicio": 51.389,
+   "fin": 51.688,
+   "escena": "momento"
+  },
+  {
+   "texto": "mayor",
+   "inicio": 51.731,
+   "fin": 51.987,
+   "escena": "momento"
+  },
+  {
+   "texto": "es",
+   "inicio": 52.029,
+   "fin": 52.072,
+   "escena": "momento"
+  },
+  {
+   "texto": "la",
+   "inicio": 52.115,
+   "fin": 52.157,
+   "escena": "momento"
+  },
+  {
+   "texto": "masa.",
+   "inicio": 52.2,
+   "fin": 52.669,
+   "escena": "momento"
+  },
+  {
+   "texto": "Fuerza",
+   "inicio": 52.925,
+   "fin": 53.267,
+   "escena": "momento"
+  },
+  {
+   "texto": "entre",
+   "inicio": 53.352,
+   "fin": 53.523,
+   "escena": "momento"
+  },
+  {
+   "texto": "masa",
+   "inicio": 53.608,
+   "fin": 53.864,
+   "escena": "momento"
+  },
+  {
+   "texto": "es",
+   "inicio": 53.95,
+   "fin": 54.163,
+   "escena": "momento"
+  },
+  {
+   "texto": "igual",
+   "inicio": 54.206,
+   "fin": 54.462,
+   "escena": "momento"
+  },
+  {
+   "texto": "a",
+   "inicio": 54.547,
+   "fin": 54.632,
+   "escena": "momento"
+  },
+  {
+   "texto": "aceleración.",
+   "inicio": 54.675,
+   "fin": 55.429,
+   "escena": "momento"
+  },
+  {
+   "texto": "Mira",
+   "inicio": 55.671,
+   "fin": 55.842,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "el",
+   "inicio": 55.885,
+   "fin": 55.927,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "ejemplo",
+   "inicio": 55.97,
+   "fin": 56.226,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "del",
+   "inicio": 56.269,
+   "fin": 56.311,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "manual:",
+   "inicio": 56.354,
+   "fin": 56.802,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "dos",
+   "inicio": 57.037,
+   "fin": 57.25,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "aviones",
+   "inicio": 57.293,
+   "fin": 57.591,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "de",
+   "inicio": 57.634,
+   "fin": 57.719,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "dos",
+   "inicio": 57.762,
+   "fin": 57.847,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "mil",
+   "inicio": 57.89,
+   "fin": 58.018,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "libras,",
+   "inicio": 58.103,
+   "fin": 58.466,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "uno",
+   "inicio": 58.573,
+   "fin": 58.786,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "con",
+   "inicio": 58.829,
+   "fin": 58.914,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "trescientos",
+   "inicio": 58.957,
+   "fin": 59.383,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "caballos",
+   "inicio": 59.469,
+   "fin": 59.767,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "de",
+   "inicio": 59.81,
+   "fin": 59.853,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 59.895,
+   "fin": 60.151,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "y",
+   "inicio": 60.279,
+   "fin": 60.45,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "el",
+   "inicio": 60.493,
+   "fin": 60.535,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "otro",
+   "inicio": 60.578,
+   "fin": 60.749,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "con",
+   "inicio": 60.791,
+   "fin": 60.919,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "ciento",
+   "inicio": 60.962,
+   "fin": 61.218,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "cincuenta.",
+   "inicio": 61.303,
+   "fin": 61.943,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "Con",
+   "inicio": 62.199,
+   "fin": 62.327,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "la",
+   "inicio": 62.37,
+   "fin": 62.455,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "misma",
+   "inicio": 62.498,
+   "fin": 62.754,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "masa,",
+   "inicio": 62.797,
+   "fin": 63.138,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "el",
+   "inicio": 63.223,
+   "fin": 63.479,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "de",
+   "inicio": 63.522,
+   "fin": 63.65,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "más",
+   "inicio": 63.693,
+   "fin": 63.821,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "potencia",
+   "inicio": 63.863,
+   "fin": 64.333,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "acelera",
+   "inicio": 64.418,
+   "fin": 64.802,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "más.",
+   "inicio": 64.93,
+   "fin": 65.348,
+   "escena": "ejemplo"
+  },
+  {
+   "texto": "Y",
+   "inicio": 65.638,
+   "fin": 65.766,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "ojo,",
+   "inicio": 65.808,
+   "fin": 66.214,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "acelerar",
+   "inicio": 66.406,
+   "fin": 66.96,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "no",
+   "inicio": 67.088,
+   "fin": 67.259,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "es",
+   "inicio": 67.302,
+   "fin": 67.344,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "solo",
+   "inicio": 67.387,
+   "fin": 67.643,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "ir",
+   "inicio": 67.728,
+   "fin": 67.771,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "más",
+   "inicio": 67.856,
+   "fin": 67.984,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "rápido.",
+   "inicio": 68.027,
+   "fin": 68.582,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "También",
+   "inicio": 68.838,
+   "fin": 69.094,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "es",
+   "inicio": 69.136,
+   "fin": 69.179,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "frenar,",
+   "inicio": 69.222,
+   "fin": 69.734,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "subir,",
+   "inicio": 69.862,
+   "fin": 70.288,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "bajar",
+   "inicio": 70.416,
+   "fin": 70.758,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "y",
+   "inicio": 70.971,
+   "fin": 71.056,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "virar.",
+   "inicio": 71.099,
+   "fin": 71.718,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "Todas",
+   "inicio": 72.081,
+   "fin": 72.337,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "esas",
+   "inicio": 72.379,
+   "fin": 72.55,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "aceleraciones",
+   "inicio": 72.593,
+   "fin": 73.275,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "las",
+   "inicio": 73.318,
+   "fin": 73.446,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "controlas",
+   "inicio": 73.489,
+   "fin": 73.787,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "tú",
+   "inicio": 73.915,
+   "fin": 74.043,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "con",
+   "inicio": 74.086,
+   "fin": 74.214,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "la",
+   "inicio": 74.257,
+   "fin": 74.299,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "actitud,",
+   "inicio": 74.342,
+   "fin": 74.854,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "el",
+   "inicio": 74.982,
+   "fin": 75.153,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "cabeceo",
+   "inicio": 75.195,
+   "fin": 75.665,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "y",
+   "inicio": 75.75,
+   "fin": 75.921,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "el",
+   "inicio": 75.963,
+   "fin": 76.006,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "alabeo,",
+   "inicio": 76.049,
+   "fin": 76.539,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "y",
+   "inicio": 76.689,
+   "fin": 76.859,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "con",
+   "inicio": 76.902,
+   "fin": 77.03,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "el",
+   "inicio": 77.073,
+   "fin": 77.115,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "empuje.",
+   "inicio": 77.158,
+   "fin": 77.763,
+   "escena": "aceleraciones"
+  },
+  {
+   "texto": "La",
+   "inicio": 77.984,
+   "fin": 78.112,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "tercera",
+   "inicio": 78.155,
+   "fin": 78.454,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "es",
+   "inicio": 78.539,
+   "fin": 78.667,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "la",
+   "inicio": 78.71,
+   "fin": 78.838,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "ley",
+   "inicio": 78.88,
+   "fin": 79.008,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "de",
+   "inicio": 79.051,
+   "fin": 79.136,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "la",
+   "inicio": 79.179,
+   "fin": 79.264,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "reacción:",
+   "inicio": 79.307,
+   "fin": 79.734,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "a",
+   "inicio": 79.819,
+   "fin": 80.16,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "toda",
+   "inicio": 80.203,
+   "fin": 80.416,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "acción",
+   "inicio": 80.502,
+   "fin": 80.8,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "le",
+   "inicio": 80.843,
+   "fin": 80.886,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "corresponde",
+   "inicio": 80.928,
+   "fin": 81.312,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "una",
+   "inicio": 81.44,
+   "fin": 81.526,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "reacción",
+   "inicio": 81.568,
+   "fin": 81.952,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "igual",
+   "inicio": 82.08,
+   "fin": 82.379,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "y",
+   "inicio": 82.592,
+   "fin": 82.635,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "opuesta.",
+   "inicio": 82.678,
+   "fin": 83.254,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "El",
+   "inicio": 83.488,
+   "fin": 83.702,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "empuje",
+   "inicio": 83.744,
+   "fin": 84.128,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "del",
+   "inicio": 84.171,
+   "fin": 84.214,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "motor",
+   "inicio": 84.256,
+   "fin": 84.512,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "a",
+   "inicio": 84.555,
+   "fin": 84.598,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "reacción",
+   "inicio": 84.64,
+   "fin": 85.024,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "o",
+   "inicio": 85.11,
+   "fin": 85.238,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "la",
+   "inicio": 85.28,
+   "fin": 85.366,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "tracción",
+   "inicio": 85.408,
+   "fin": 85.707,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "de",
+   "inicio": 85.75,
+   "fin": 85.835,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "la",
+   "inicio": 85.878,
+   "fin": 85.92,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "hélice",
+   "inicio": 85.963,
+   "fin": 86.176,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "mueven",
+   "inicio": 86.347,
+   "fin": 86.774,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "el",
+   "inicio": 86.859,
+   "fin": 86.944,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "avión",
+   "inicio": 86.987,
+   "fin": 87.2,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 87.243,
+   "fin": 87.414,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "adelante.",
+   "inicio": 87.456,
+   "fin": 87.979,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "Y",
+   "inicio": 88.287,
+   "fin": 88.415,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "esta",
+   "inicio": 88.458,
+   "fin": 88.629,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "ley",
+   "inicio": 88.671,
+   "fin": 88.842,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "explica",
+   "inicio": 88.927,
+   "fin": 89.311,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "una",
+   "inicio": 89.354,
+   "fin": 89.525,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "parte",
+   "inicio": 89.567,
+   "fin": 89.823,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "de",
+   "inicio": 89.866,
+   "fin": 89.909,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "la",
+   "inicio": 89.951,
+   "fin": 89.994,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "sustentación:",
+   "inicio": 90.037,
+   "fin": 90.762,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "el",
+   "inicio": 90.933,
+   "fin": 91.146,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "ala",
+   "inicio": 91.189,
+   "fin": 91.359,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "desvía",
+   "inicio": 91.445,
+   "fin": 91.871,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "el",
+   "inicio": 91.914,
+   "fin": 91.957,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "aire",
+   "inicio": 91.999,
+   "fin": 92.127,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 92.213,
+   "fin": 92.383,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "abajo,",
+   "inicio": 92.426,
+   "fin": 92.832,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "y",
+   "inicio": 92.981,
+   "fin": 93.237,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "el",
+   "inicio": 93.279,
+   "fin": 93.322,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "aire",
+   "inicio": 93.365,
+   "fin": 93.535,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "empuja",
+   "inicio": 93.663,
+   "fin": 94.09,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "el",
+   "inicio": 94.133,
+   "fin": 94.175,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "ala",
+   "inicio": 94.218,
+   "fin": 94.389,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 94.474,
+   "fin": 94.688,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "arriba",
+   "inicio": 94.73,
+   "fin": 94.901,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "con",
+   "inicio": 94.986,
+   "fin": 95.114,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "una",
+   "inicio": 95.157,
+   "fin": 95.285,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 95.328,
+   "fin": 95.626,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "igual.",
+   "inicio": 95.669,
+   "fin": 96.117,
+   "escena": "reaccion"
+  },
+  {
+   "texto": "Recuerda:",
+   "inicio": 96.394,
+   "fin": 96.864,
+   "escena": "repaso"
+  },
+  {
+   "texto": "inercia,",
+   "inicio": 96.949,
+   "fin": 97.653,
+   "escena": "repaso"
+  },
+  {
+   "texto": "momento",
+   "inicio": 97.76,
+   "fin": 98.186,
+   "escena": "repaso"
+  },
+  {
+   "texto": "y",
+   "inicio": 98.272,
+   "fin": 98.485,
+   "escena": "repaso"
+  },
+  {
+   "texto": "reacción.",
+   "inicio": 98.528,
+   "fin": 99.134,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Tres",
+   "inicio": 99.357,
+   "fin": 99.528,
+   "escena": "repaso"
+  },
+  {
+   "texto": "leyes",
+   "inicio": 99.656,
+   "fin": 99.954,
+   "escena": "repaso"
+  },
+  {
+   "texto": "que",
+   "inicio": 100.082,
+   "fin": 100.21,
+   "escena": "repaso"
+  },
+  {
+   "texto": "vuelan",
+   "inicio": 100.253,
+   "fin": 100.466,
+   "escena": "repaso"
+  },
+  {
+   "texto": "contigo",
+   "inicio": 100.509,
+   "fin": 100.936,
+   "escena": "repaso"
+  },
+  {
+   "texto": "en",
+   "inicio": 100.978,
+   "fin": 101.021,
+   "escena": "repaso"
+  },
+  {
+   "texto": "cada",
+   "inicio": 101.064,
+   "fin": 101.234,
+   "escena": "repaso"
+  },
+  {
+   "texto": "maniobra.",
+   "inicio": 101.362,
+   "fin": 101.938,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Información",
+   "inicio": 102.173,
+   "fin": 102.728,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 102.77,
+   "fin": 103.026,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 103.112,
+   "fin": 103.154,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 103.197,
+   "fin": 103.24,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 103.325,
+   "fin": 103.538,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 103.709,
+   "fin": 104.093,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 104.221,
+   "fin": 104.434,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 104.605,
+   "fin": 104.904,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 105.074,
+   "fin": 105.202,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 105.245,
+   "fin": 105.288,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 105.33,
+   "fin": 105.501,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 105.629,
+   "fin": 105.757,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 105.8,
+   "fin": 105.842,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 105.885,
+   "fin": 105.928,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 105.97,
+   "fin": 106.269,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 106.312,
+   "fin": 106.93,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 107.25,
+   "fin": 107.549,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio:",
+   "inicio": 107.634,
+   "fin": 108.232,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 108.445,
+   "fin": 108.616,
+   "escena": "cierre"
+  },
+  {
+   "texto": "atmósfera,",
+   "inicio": 108.658,
+   "fin": 109.192,
+   "escena": "cierre"
+  },
+  {
+   "texto": "sus",
+   "inicio": 109.298,
+   "fin": 109.469,
+   "escena": "cierre"
+  },
+  {
+   "texto": "capas",
+   "inicio": 109.554,
+   "fin": 109.896,
+   "escena": "cierre"
+  },
+  {
+   "texto": "y",
+   "inicio": 110.024,
+   "fin": 110.194,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 110.237,
+   "fin": 110.322,
+   "escena": "cierre"
+  },
+  {
+   "texto": "atmósfera",
+   "inicio": 110.365,
+   "fin": 110.834,
+   "escena": "cierre"
+  },
+  {
+   "texto": "estándar.",
+   "inicio": 110.877,
+   "fin": 111.484,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 111.75,
+   "fin": 112.091,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 112.177,
+   "fin": 112.347,
+   "escena": "cta"
+  },
+  {
+   "texto": "más.",
+   "inicio": 112.39,
+   "fin": 112.774,
+   "escena": "cta"
+  },
+  {
+   "texto": "Muy",
+   "inicio": 113.03,
+   "fin": 113.201,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto…",
+   "inicio": 113.243,
+   "fin": 113.755,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 114.097,
+   "fin": 114.438,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 114.481,
+   "fin": 114.694,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 114.737,
+   "fin": 115.163,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 115.206,
+   "fin": 115.291,
+   "escena": "cta"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 115.334,
+   "fin": 115.547,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 115.59,
+   "fin": 115.718,
+   "escena": "cta"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 115.761,
+   "fin": 116.315,
+   "escena": "cta"
+  },
+  {
+   "texto": "avanzados.",
+   "inicio": 116.358,
+   "fin": 117.172,
+   "escena": "cta"
+  }
+ ]
+}

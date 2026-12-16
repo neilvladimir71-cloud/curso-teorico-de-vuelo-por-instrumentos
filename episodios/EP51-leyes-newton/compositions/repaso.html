@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-p1 { top: 568px; height: 340px; }
+    #k-c1 { top: 928px; border-color: var(--amber); } #k-c1 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">REPASO</div>
+      <div id="k-tit" class="k-tit">Recuerda</div>
+      <div id="k-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><g id="k-l0" opacity="0"><rect x="30" y="30" width="580" height="80" rx="14" fill="#13283d" stroke="var(--cyan)" stroke-width="4" /><text x="70" y="82" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">1</text><text x="120" y="82" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">INERCIA</text></g><g id="k-l1" opacity="0"><rect x="30" y="130" width="580" height="80" rx="14" fill="#13283d" stroke="var(--amber)" stroke-width="4" /><text x="70" y="182" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">2</text><text x="120" y="182" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">MOMENTO · F = m · a</text></g><g id="k-l2" opacity="0"><rect x="30" y="230" width="580" height="80" rx="14" fill="#13283d" stroke="var(--green)" stroke-width="4" /><text x="70" y="282" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">3</text><text x="120" y="282" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">REACCIÓN</text></g>
+        </svg>
+      </div>
+      <div id="k-c1" class="k-card"><span class="k-k">TRES LEYES</span>Vuelan contigo en <b>cada maniobra</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "l0": "inercia-0.2", "l1": "momento-0.2", "l2": "reacción-0.2", "vue": "vuelan-0.2"};
+    const T = {"ini": 0.0, "l0": 0.359, "l1": 1.17, "l2": 1.938, "vue": 3.663, "dur": 5.78, "fin": 5.45};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#k-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#k-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#k-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.vue);
+    tl.to("#k-l0", { opacity: 1, duration: 0.35 }, T.l0);
+    tl.to("#k-l1", { opacity: 1, duration: 0.35 }, T.l1);
+    tl.to("#k-l2", { opacity: 1, duration: 0.35 }, T.l2);
+    tl.to("#k-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

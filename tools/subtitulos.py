@@ -15,6 +15,11 @@ from pathlib import Path
 
 # Secuencias fonéticas -> texto en pantalla (las más largas primero)
 SUSTITUCIONES = [
+    ("dos mil libras", "2,000 lb"),
+    ("trescientos caballos de fuerza", "300 hp"),
+    ("ciento cincuenta", "150 hp"),
+    ("episodio cincuenta y uno", "episodio 51"),
+    ("cincuenta y uno", "51"),
     ("junto a la ce", "junto a la C"),
     ("junto a la erre", "junto a la R"),
     ("junto a la efe", "junto a la F"),
@@ -370,6 +375,9 @@ def aplicar_sustituciones(palabras: list[dict]) -> list[dict]:
             n = len(fon.split())
             trozo = palabras[i : i + n]
             if len(trozo) == n and [limpiar(p["texto"]) for p in trozo] == fon.split() and len({p["escena"] for p in trozo}) == 1:
+                cola = re.search(r"[^\wáéíóúüñÁÉÍÓÚÜÑ]+$", trozo[-1]["texto"])
+                if cola and not esc.endswith(cola.group()):
+                    esc = esc + cola.group()   # conserva la puntuación final (p. ej. "uno:" → "51:")
                 out.append({"texto": esc, "inicio": trozo[0]["inicio"], "fin": trozo[-1]["fin"], "escena": trozo[0]["escena"]})
                 i += n
                 hecho = True
