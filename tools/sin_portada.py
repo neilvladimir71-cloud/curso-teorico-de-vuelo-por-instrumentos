@@ -20,15 +20,15 @@ AMBAR, FONDO, TINTA = (255, 176, 32), (5, 8, 11), (233, 241, 245)
 def fuente(t, peso=b'Bold'):
     f = ImageFont.truetype(str(RAIZ / 'tools' / 'fonts' / 'Oswald-Variable.woff2'), t); f.set_variation_by_name(peso); return f
 
-def insignia(n, ruta):
+def insignia(n, ruta, sub='CURSO IFR'):
     im = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     f, fs = fuente(200), fuente(46, b'SemiBold')
-    txt = f'EP {n}'; x0, y0, x1, y1 = d.textbbox((0, 0), txt, font=f); w, h = x1 - x0, y1 - y0
+    txt = n if not str(n).isdigit() else f'EP {n}'; x0, y0, x1, y1 = d.textbbox((0, 0), txt, font=f); w, h = x1 - x0, y1 - y0
     cx, top = 540, 640
     caja = (cx - w // 2 - 46, top, cx + w // 2 + 46, top + h + 70)
     d.rounded_rectangle(caja, 20, fill=FONDO + (205,), outline=AMBAR + (255,), width=9)
     d.text((cx - w // 2 - x0, top + 35 - y0), txt, font=f, fill=AMBAR + (255,))
-    s = 'CURSO IFR'; sx0, _, sx1, _ = d.textbbox((0, 0), s, font=fs)
+    s = sub; sx0, _, sx1, _ = d.textbbox((0, 0), s, font=fs)
     d.rounded_rectangle((cx - (sx1 - sx0) // 2 - 24, caja[3] + 18, cx + (sx1 - sx0) // 2 + 24, caja[3] + 90), 12, fill=FONDO + (205,))
     d.text((cx - (sx1 - sx0) // 2 - sx0, caja[3] + 24), s, font=fs, fill=TINTA + (255,))
     im.save(ruta)
@@ -38,12 +38,14 @@ def duracion(f):
                                 capture_output=True, text=True, check=True).stdout)
 
 def main(src, dst=None, nuevo=False):
-    src = Path(src); n = re.match(r'EP(\d+)', src.name).group(1)
+    src = Path(src); m = re.match(r'EP(\d+)', src.name)
+    # videos extra (EXTRA-ISA.mp4): insignia 'EXTRA' + tema, sin número
+    n, sub = (m.group(1), 'CURSO IFR') if m else ('EXTRA', src.stem.split('-', 1)[-1].upper() + ' · CURSO IFR')
     resp = RAIZ / 'respaldo-portada' / src.name
     resp.parent.mkdir(exist_ok=True)
     if nuevo or not resp.exists(): shutil.copy2(src, resp)          # el original con portada, una sola vez
     dst = Path(dst) if dst else src
-    png = RAIZ / '.hyperframes' / f'insignia_EP{n}.png'; png.parent.mkdir(exist_ok=True); insignia(n, png)
+    png = RAIZ / '.hyperframes' / f'insignia_{src.stem}.png'; png.parent.mkdir(exist_ok=True); insignia(n, png, sub)
     D = duracion(resp); m0, m1 = MARCA; dm = m1 - m0
     fc = (f"[0:v]trim={INTRO}:{D},setpts=PTS-STARTPTS[cv];"
           f"[1:v]format=rgba,fade=t=out:st=1.1:d=0.45:alpha=1[ins];"

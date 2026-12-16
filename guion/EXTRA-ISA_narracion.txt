@@ -5,7 +5,7 @@
 # Temperatura real: ATIS, METAR, AWOS/ASOS en tierra; termómetro de aire exterior (OAT) en vuelo. En el METAR el grupo "20/12"
 #   = temperatura / punto de rocío en °C (formato vigente). Altitud de presión: altímetro en 29.92 (EP52).
 # Gráficos: pág. 4-5 original (ISA) con resaltados; METAR de ejemplo rotulado "EJEMPLO"; tabla ISA calculada; foto/termómetro OAT si hay material propio.
-# Guion FONÉTICO; en pantalla van las cifras reales. PENDIENTE DE APROBACIÓN.
+# Guion FONÉTICO; en pantalla van las cifras reales. APROBADO por el usuario el 2026-12-16 (pide máxima claridad, "con chapitas").
 
 ## gancho
 ¿Quién le dice al piloto cuál es la temperatura i ese a de hoy? Nadie. En este video extra te explico por qué, y de dónde sale cada dato.

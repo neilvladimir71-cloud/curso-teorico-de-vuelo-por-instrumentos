@@ -1,0 +1,1929 @@
+{
+ "duracion": 99.109,
+ "voz": "808183ead2aa4d57a4b5f432808bc73e",
+ "velocidad": "+0%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0,
+   "fin": 8.595,
+   "texto": "¿Quién le dice al piloto cuál es la temperatura i ese a de hoy? Nadie. En este video extra te explico por qué, y de dónde sale cada dato."
+  },
+  {
+   "id": "que-es",
+   "inicio": 8.742,
+   "fin": 22.718,
+   "texto": "La i ese a, la atmósfera estándar internacional, es un día modelo que en la vida real casi nunca existe. Sirve como regla para comparar: al nivel del mar, quince grados Celsius y una presión de veintinueve punto noventa y dos pulgadas de mercurio."
+  },
+  {
+   "id": "calculo",
+   "inicio": 22.97,
+   "fin": 38.198,
+   "texto": "Como es un modelo fijo, la temperatura i ese a no cambia con el clima: la calculas tú. Empiezas con quince grados y restas dos grados por cada mil pies. A tres mil pies, quince menos seis: nueve grados. A cinco mil pies, quince menos diez: cinco grados."
+  },
+  {
+   "id": "real",
+   "inicio": 38.518,
+   "fin": 58.237,
+   "texto": "Lo que sí cambia cada día es la temperatura real. En tierra la escuchas en el atis, o la lees en el métar del aeropuerto o en una estación automática awos o asos. En el métar es el número antes de la barra: veinte barra doce son veinte grados de temperatura y doce de punto de rocío. Y en vuelo la lees en el termómetro de aire exterior."
+  },
+  {
+   "id": "presion",
+   "inicio": 58.486,
+   "fin": 64.715,
+   "texto": "Te falta un dato más, la altitud de presión: pon veintinueve punto noventa y dos en el altímetro y lee la altitud."
+  },
+  {
+   "id": "comparar",
+   "inicio": 65.014,
+   "fin": 77.047,
+   "texto": "Ahora compara. Si la temperatura real está por encima de la i ese a, el aire está más caliente y menos denso, y tu aeronave rinde menos. Cada grado de más suma unos ciento veinte pies de altitud de densidad."
+  },
+  {
+   "id": "repaso",
+   "inicio": 77.27,
+   "fin": 87.882,
+   "texto": "Recuerda: la temperatura i ese a no te la da nadie, la calculas: quince grados, menos dos por cada mil pies. La real, del atis, del métar o de tu termómetro."
+  },
+  {
+   "id": "cierre",
+   "inicio": 88.041,
+   "fin": 93.374,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos."
+  },
+  {
+   "id": "cta",
+   "inicio": 93.588,
+   "fin": 98.858,
+   "texto": "Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Quién",
+   "inicio": 0,
+   "fin": 0.512,
+   "escena": "gancho"
+  },
+  {
+   "texto": "le",
+   "inicio": 0.555,
+   "fin": 0.597,
+   "escena": "gancho"
+  },
+  {
+   "texto": "dice",
+   "inicio": 0.64,
+   "fin": 0.725,
+   "escena": "gancho"
+  },
+  {
+   "texto": "al",
+   "inicio": 0.853,
+   "fin": 0.896,
+   "escena": "gancho"
+  },
+  {
+   "texto": "piloto",
+   "inicio": 0.939,
+   "fin": 1.195,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cuál",
+   "inicio": 1.323,
+   "fin": 1.621,
+   "escena": "gancho"
+  },
+  {
+   "texto": "es",
+   "inicio": 1.664,
+   "fin": 1.707,
+   "escena": "gancho"
+  },
+  {
+   "texto": "la",
+   "inicio": 1.749,
+   "fin": 1.835,
+   "escena": "gancho"
+  },
+  {
+   "texto": "temperatura",
+   "inicio": 1.877,
+   "fin": 2.389,
+   "escena": "gancho"
+  },
+  {
+   "texto": "i",
+   "inicio": 2.432,
+   "fin": 2.688,
+   "escena": "gancho"
+  },
+  {
+   "texto": "ese",
+   "inicio": 2.731,
+   "fin": 2.901,
+   "escena": "gancho"
+  },
+  {
+   "texto": "a",
+   "inicio": 2.987,
+   "fin": 3.029,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 3.072,
+   "fin": 3.2,
+   "escena": "gancho"
+  },
+  {
+   "texto": "hoy?",
+   "inicio": 3.243,
+   "fin": 3.563,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Nadie.",
+   "inicio": 3.797,
+   "fin": 4.459,
+   "escena": "gancho"
+  },
+  {
+   "texto": "En",
+   "inicio": 4.736,
+   "fin": 4.907,
+   "escena": "gancho"
+  },
+  {
+   "texto": "este",
+   "inicio": 4.949,
+   "fin": 5.12,
+   "escena": "gancho"
+  },
+  {
+   "texto": "video",
+   "inicio": 5.163,
+   "fin": 5.248,
+   "escena": "gancho"
+  },
+  {
+   "texto": "extra",
+   "inicio": 5.504,
+   "fin": 5.589,
+   "escena": "gancho"
+  },
+  {
+   "texto": "te",
+   "inicio": 5.76,
+   "fin": 5.845,
+   "escena": "gancho"
+  },
+  {
+   "texto": "explico",
+   "inicio": 5.888,
+   "fin": 6.229,
+   "escena": "gancho"
+  },
+  {
+   "texto": "por",
+   "inicio": 6.272,
+   "fin": 6.443,
+   "escena": "gancho"
+  },
+  {
+   "texto": "qué,",
+   "inicio": 6.528,
+   "fin": 6.869,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 7.04,
+   "fin": 7.211,
+   "escena": "gancho"
+  },
+  {
+   "texto": "de",
+   "inicio": 7.253,
+   "fin": 7.339,
+   "escena": "gancho"
+  },
+  {
+   "texto": "dónde",
+   "inicio": 7.381,
+   "fin": 7.595,
+   "escena": "gancho"
+  },
+  {
+   "texto": "sale",
+   "inicio": 7.68,
+   "fin": 7.851,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cada",
+   "inicio": 7.936,
+   "fin": 8.107,
+   "escena": "gancho"
+  },
+  {
+   "texto": "dato.",
+   "inicio": 8.235,
+   "fin": 8.595,
+   "escena": "gancho"
+  },
+  {
+   "texto": "La",
+   "inicio": 8.742,
+   "fin": 8.87,
+   "escena": "que-es"
+  },
+  {
+   "texto": "i",
+   "inicio": 8.912,
+   "fin": 9.04,
+   "escena": "que-es"
+  },
+  {
+   "texto": "ese",
+   "inicio": 9.083,
+   "fin": 9.296,
+   "escena": "que-es"
+  },
+  {
+   "texto": "a,",
+   "inicio": 9.382,
+   "fin": 9.659,
+   "escena": "que-es"
+  },
+  {
+   "texto": "la",
+   "inicio": 9.808,
+   "fin": 9.936,
+   "escena": "que-es"
+  },
+  {
+   "texto": "atmósfera",
+   "inicio": 9.979,
+   "fin": 10.363,
+   "escena": "que-es"
+  },
+  {
+   "texto": "estándar",
+   "inicio": 10.406,
+   "fin": 10.747,
+   "escena": "que-es"
+  },
+  {
+   "texto": "internacional,",
+   "inicio": 10.832,
+   "fin": 11.515,
+   "escena": "que-es"
+  },
+  {
+   "texto": "es",
+   "inicio": 11.728,
+   "fin": 11.942,
+   "escena": "que-es"
+  },
+  {
+   "texto": "un",
+   "inicio": 11.984,
+   "fin": 12.112,
+   "escena": "que-es"
+  },
+  {
+   "texto": "día",
+   "inicio": 12.155,
+   "fin": 12.283,
+   "escena": "que-es"
+  },
+  {
+   "texto": "modelo",
+   "inicio": 12.326,
+   "fin": 12.624,
+   "escena": "que-es"
+  },
+  {
+   "texto": "que",
+   "inicio": 12.752,
+   "fin": 12.88,
+   "escena": "que-es"
+  },
+  {
+   "texto": "en",
+   "inicio": 12.923,
+   "fin": 12.966,
+   "escena": "que-es"
+  },
+  {
+   "texto": "la",
+   "inicio": 13.008,
+   "fin": 13.094,
+   "escena": "que-es"
+  },
+  {
+   "texto": "vida",
+   "inicio": 13.136,
+   "fin": 13.307,
+   "escena": "que-es"
+  },
+  {
+   "texto": "real",
+   "inicio": 13.35,
+   "fin": 13.478,
+   "escena": "que-es"
+  },
+  {
+   "texto": "casi",
+   "inicio": 13.648,
+   "fin": 13.947,
+   "escena": "que-es"
+  },
+  {
+   "texto": "nunca",
+   "inicio": 13.99,
+   "fin": 14.331,
+   "escena": "que-es"
+  },
+  {
+   "texto": "existe.",
+   "inicio": 14.374,
+   "fin": 14.943,
+   "escena": "que-es"
+  },
+  {
+   "texto": "Sirve",
+   "inicio": 15.171,
+   "fin": 15.512,
+   "escena": "que-es"
+  },
+  {
+   "texto": "como",
+   "inicio": 15.555,
+   "fin": 15.726,
+   "escena": "que-es"
+  },
+  {
+   "texto": "regla",
+   "inicio": 15.768,
+   "fin": 16.067,
+   "escena": "que-es"
+  },
+  {
+   "texto": "para",
+   "inicio": 16.11,
+   "fin": 16.238,
+   "escena": "que-es"
+  },
+  {
+   "texto": "comparar:",
+   "inicio": 16.28,
+   "fin": 16.856,
+   "escena": "que-es"
+  },
+  {
+   "texto": "al",
+   "inicio": 17.048,
+   "fin": 17.262,
+   "escena": "que-es"
+  },
+  {
+   "texto": "nivel",
+   "inicio": 17.304,
+   "fin": 17.517,
+   "escena": "que-es"
+  },
+  {
+   "texto": "del",
+   "inicio": 17.56,
+   "fin": 17.645,
+   "escena": "que-es"
+  },
+  {
+   "texto": "mar,",
+   "inicio": 17.688,
+   "fin": 18.072,
+   "escena": "que-es"
+  },
+  {
+   "texto": "quince",
+   "inicio": 18.328,
+   "fin": 18.499,
+   "escena": "que-es"
+  },
+  {
+   "texto": "grados",
+   "inicio": 18.669,
+   "fin": 18.883,
+   "escena": "que-es"
+  },
+  {
+   "texto": "Celsius",
+   "inicio": 18.968,
+   "fin": 19.309,
+   "escena": "que-es"
+  },
+  {
+   "texto": "y",
+   "inicio": 19.438,
+   "fin": 19.566,
+   "escena": "que-es"
+  },
+  {
+   "texto": "una",
+   "inicio": 19.608,
+   "fin": 19.736,
+   "escena": "que-es"
+  },
+  {
+   "texto": "presión",
+   "inicio": 19.779,
+   "fin": 20.078,
+   "escena": "que-es"
+  },
+  {
+   "texto": "de",
+   "inicio": 20.12,
+   "fin": 20.206,
+   "escena": "que-es"
+  },
+  {
+   "texto": "veintinueve",
+   "inicio": 20.248,
+   "fin": 20.718,
+   "escena": "que-es"
+  },
+  {
+   "texto": "punto",
+   "inicio": 20.803,
+   "fin": 21.016,
+   "escena": "que-es"
+  },
+  {
+   "texto": "noventa",
+   "inicio": 21.102,
+   "fin": 21.358,
+   "escena": "que-es"
+  },
+  {
+   "texto": "y",
+   "inicio": 21.4,
+   "fin": 21.443,
+   "escena": "que-es"
+  },
+  {
+   "texto": "dos",
+   "inicio": 21.485,
+   "fin": 21.571,
+   "escena": "que-es"
+  },
+  {
+   "texto": "pulgadas",
+   "inicio": 21.613,
+   "fin": 21.997,
+   "escena": "que-es"
+  },
+  {
+   "texto": "de",
+   "inicio": 22.04,
+   "fin": 22.083,
+   "escena": "que-es"
+  },
+  {
+   "texto": "mercurio.",
+   "inicio": 22.125,
+   "fin": 22.718,
+   "escena": "que-es"
+  },
+  {
+   "texto": "Como",
+   "inicio": 22.97,
+   "fin": 23.098,
+   "escena": "calculo"
+  },
+  {
+   "texto": "es",
+   "inicio": 23.141,
+   "fin": 23.184,
+   "escena": "calculo"
+  },
+  {
+   "texto": "un",
+   "inicio": 23.226,
+   "fin": 23.269,
+   "escena": "calculo"
+  },
+  {
+   "texto": "modelo",
+   "inicio": 23.312,
+   "fin": 23.482,
+   "escena": "calculo"
+  },
+  {
+   "texto": "fijo,",
+   "inicio": 23.568,
+   "fin": 23.994,
+   "escena": "calculo"
+  },
+  {
+   "texto": "la",
+   "inicio": 24.122,
+   "fin": 24.208,
+   "escena": "calculo"
+  },
+  {
+   "texto": "temperatura",
+   "inicio": 24.25,
+   "fin": 24.762,
+   "escena": "calculo"
+  },
+  {
+   "texto": "i",
+   "inicio": 24.805,
+   "fin": 25.018,
+   "escena": "calculo"
+  },
+  {
+   "texto": "ese",
+   "inicio": 25.061,
+   "fin": 25.445,
+   "escena": "calculo"
+  },
+  {
+   "texto": "a",
+   "inicio": 25.53,
+   "fin": 25.616,
+   "escena": "calculo"
+  },
+  {
+   "texto": "no",
+   "inicio": 25.786,
+   "fin": 25.914,
+   "escena": "calculo"
+  },
+  {
+   "texto": "cambia",
+   "inicio": 25.957,
+   "fin": 26.213,
+   "escena": "calculo"
+  },
+  {
+   "texto": "con",
+   "inicio": 26.256,
+   "fin": 26.341,
+   "escena": "calculo"
+  },
+  {
+   "texto": "el",
+   "inicio": 26.384,
+   "fin": 26.426,
+   "escena": "calculo"
+  },
+  {
+   "texto": "clima:",
+   "inicio": 26.469,
+   "fin": 26.81,
+   "escena": "calculo"
+  },
+  {
+   "texto": "la",
+   "inicio": 26.938,
+   "fin": 27.066,
+   "escena": "calculo"
+  },
+  {
+   "texto": "calculas",
+   "inicio": 27.109,
+   "fin": 27.408,
+   "escena": "calculo"
+  },
+  {
+   "texto": "tú.",
+   "inicio": 27.45,
+   "fin": 27.77,
+   "escena": "calculo"
+  },
+  {
+   "texto": "Empiezas",
+   "inicio": 28.005,
+   "fin": 28.346,
+   "escena": "calculo"
+  },
+  {
+   "texto": "con",
+   "inicio": 28.389,
+   "fin": 28.474,
+   "escena": "calculo"
+  },
+  {
+   "texto": "quince",
+   "inicio": 28.517,
+   "fin": 28.645,
+   "escena": "calculo"
+  },
+  {
+   "texto": "grados",
+   "inicio": 28.816,
+   "fin": 29.072,
+   "escena": "calculo"
+  },
+  {
+   "texto": "y",
+   "inicio": 29.2,
+   "fin": 29.328,
+   "escena": "calculo"
+  },
+  {
+   "texto": "restas",
+   "inicio": 29.37,
+   "fin": 29.712,
+   "escena": "calculo"
+  },
+  {
+   "texto": "dos",
+   "inicio": 29.754,
+   "fin": 30.01,
+   "escena": "calculo"
+  },
+  {
+   "texto": "grados",
+   "inicio": 30.096,
+   "fin": 30.352,
+   "escena": "calculo"
+  },
+  {
+   "texto": "por",
+   "inicio": 30.437,
+   "fin": 30.565,
+   "escena": "calculo"
+  },
+  {
+   "texto": "cada",
+   "inicio": 30.608,
+   "fin": 30.736,
+   "escena": "calculo"
+  },
+  {
+   "texto": "mil",
+   "inicio": 30.821,
+   "fin": 30.949,
+   "escena": "calculo"
+  },
+  {
+   "texto": "pies.",
+   "inicio": 30.992,
+   "fin": 31.418,
+   "escena": "calculo"
+  },
+  {
+   "texto": "A",
+   "inicio": 31.674,
+   "fin": 31.802,
+   "escena": "calculo"
+  },
+  {
+   "texto": "tres",
+   "inicio": 31.845,
+   "fin": 31.973,
+   "escena": "calculo"
+  },
+  {
+   "texto": "mil",
+   "inicio": 32.016,
+   "fin": 32.144,
+   "escena": "calculo"
+  },
+  {
+   "texto": "pies,",
+   "inicio": 32.186,
+   "fin": 32.549,
+   "escena": "calculo"
+  },
+  {
+   "texto": "quince",
+   "inicio": 32.741,
+   "fin": 32.869,
+   "escena": "calculo"
+  },
+  {
+   "texto": "menos",
+   "inicio": 33.04,
+   "fin": 33.253,
+   "escena": "calculo"
+  },
+  {
+   "texto": "seis:",
+   "inicio": 33.296,
+   "fin": 33.637,
+   "escena": "calculo"
+  },
+  {
+   "texto": "nueve",
+   "inicio": 33.85,
+   "fin": 34.106,
+   "escena": "calculo"
+  },
+  {
+   "texto": "grados.",
+   "inicio": 34.149,
+   "fin": 34.627,
+   "escena": "calculo"
+  },
+  {
+   "texto": "A",
+   "inicio": 34.848,
+   "fin": 34.976,
+   "escena": "calculo"
+  },
+  {
+   "texto": "cinco",
+   "inicio": 35.019,
+   "fin": 35.318,
+   "escena": "calculo"
+  },
+  {
+   "texto": "mil",
+   "inicio": 35.36,
+   "fin": 35.488,
+   "escena": "calculo"
+  },
+  {
+   "texto": "pies,",
+   "inicio": 35.531,
+   "fin": 35.894,
+   "escena": "calculo"
+  },
+  {
+   "texto": "quince",
+   "inicio": 36.043,
+   "fin": 36.256,
+   "escena": "calculo"
+  },
+  {
+   "texto": "menos",
+   "inicio": 36.427,
+   "fin": 36.598,
+   "escena": "calculo"
+  },
+  {
+   "texto": "diez:",
+   "inicio": 36.64,
+   "fin": 37.003,
+   "escena": "calculo"
+  },
+  {
+   "texto": "cinco",
+   "inicio": 37.152,
+   "fin": 37.536,
+   "escena": "calculo"
+  },
+  {
+   "texto": "grados.",
+   "inicio": 37.579,
+   "fin": 38.198,
+   "escena": "calculo"
+  },
+  {
+   "texto": "Lo",
+   "inicio": 38.518,
+   "fin": 38.603,
+   "escena": "real"
+  },
+  {
+   "texto": "que",
+   "inicio": 38.646,
+   "fin": 38.774,
+   "escena": "real"
+  },
+  {
+   "texto": "sí",
+   "inicio": 38.816,
+   "fin": 38.902,
+   "escena": "real"
+  },
+  {
+   "texto": "cambia",
+   "inicio": 38.944,
+   "fin": 39.2,
+   "escena": "real"
+  },
+  {
+   "texto": "cada",
+   "inicio": 39.243,
+   "fin": 39.414,
+   "escena": "real"
+  },
+  {
+   "texto": "día",
+   "inicio": 39.542,
+   "fin": 39.755,
+   "escena": "real"
+  },
+  {
+   "texto": "es",
+   "inicio": 39.798,
+   "fin": 39.968,
+   "escena": "real"
+  },
+  {
+   "texto": "la",
+   "inicio": 40.011,
+   "fin": 40.096,
+   "escena": "real"
+  },
+  {
+   "texto": "temperatura",
+   "inicio": 40.139,
+   "fin": 40.651,
+   "escena": "real"
+  },
+  {
+   "texto": "real.",
+   "inicio": 40.694,
+   "fin": 41.156,
+   "escena": "real"
+  },
+  {
+   "texto": "En",
+   "inicio": 41.448,
+   "fin": 41.576,
+   "escena": "real"
+  },
+  {
+   "texto": "tierra",
+   "inicio": 41.661,
+   "fin": 41.96,
+   "escena": "real"
+  },
+  {
+   "texto": "la",
+   "inicio": 42.002,
+   "fin": 42.088,
+   "escena": "real"
+  },
+  {
+   "texto": "escuchas",
+   "inicio": 42.13,
+   "fin": 42.386,
+   "escena": "real"
+  },
+  {
+   "texto": "en",
+   "inicio": 42.472,
+   "fin": 42.514,
+   "escena": "real"
+  },
+  {
+   "texto": "el",
+   "inicio": 42.557,
+   "fin": 42.6,
+   "escena": "real"
+  },
+  {
+   "texto": "atis,",
+   "inicio": 42.642,
+   "fin": 43.048,
+   "escena": "real"
+  },
+  {
+   "texto": "o",
+   "inicio": 43.197,
+   "fin": 43.41,
+   "escena": "real"
+  },
+  {
+   "texto": "la",
+   "inicio": 43.453,
+   "fin": 43.538,
+   "escena": "real"
+  },
+  {
+   "texto": "lees",
+   "inicio": 43.581,
+   "fin": 43.752,
+   "escena": "real"
+  },
+  {
+   "texto": "en",
+   "inicio": 43.794,
+   "fin": 43.88,
+   "escena": "real"
+  },
+  {
+   "texto": "el",
+   "inicio": 43.922,
+   "fin": 43.965,
+   "escena": "real"
+  },
+  {
+   "texto": "métar",
+   "inicio": 44.008,
+   "fin": 44.221,
+   "escena": "real"
+  },
+  {
+   "texto": "del",
+   "inicio": 44.264,
+   "fin": 44.349,
+   "escena": "real"
+  },
+  {
+   "texto": "aeropuerto",
+   "inicio": 44.392,
+   "fin": 44.861,
+   "escena": "real"
+  },
+  {
+   "texto": "o",
+   "inicio": 44.947,
+   "fin": 45.288,
+   "escena": "real"
+  },
+  {
+   "texto": "en",
+   "inicio": 45.331,
+   "fin": 45.373,
+   "escena": "real"
+  },
+  {
+   "texto": "una",
+   "inicio": 45.416,
+   "fin": 45.501,
+   "escena": "real"
+  },
+  {
+   "texto": "estación",
+   "inicio": 45.544,
+   "fin": 45.885,
+   "escena": "real"
+  },
+  {
+   "texto": "automática",
+   "inicio": 45.928,
+   "fin": 46.44,
+   "escena": "real"
+  },
+  {
+   "texto": "awos",
+   "inicio": 46.525,
+   "fin": 46.909,
+   "escena": "real"
+  },
+  {
+   "texto": "o",
+   "inicio": 47.123,
+   "fin": 47.336,
+   "escena": "real"
+  },
+  {
+   "texto": "asos.",
+   "inicio": 47.379,
+   "fin": 47.926,
+   "escena": "real"
+  },
+  {
+   "texto": "En",
+   "inicio": 48.175,
+   "fin": 48.303,
+   "escena": "real"
+  },
+  {
+   "texto": "el",
+   "inicio": 48.346,
+   "fin": 48.389,
+   "escena": "real"
+  },
+  {
+   "texto": "métar",
+   "inicio": 48.431,
+   "fin": 48.73,
+   "escena": "real"
+  },
+  {
+   "texto": "es",
+   "inicio": 48.815,
+   "fin": 48.986,
+   "escena": "real"
+  },
+  {
+   "texto": "el",
+   "inicio": 49.029,
+   "fin": 49.114,
+   "escena": "real"
+  },
+  {
+   "texto": "número",
+   "inicio": 49.157,
+   "fin": 49.413,
+   "escena": "real"
+  },
+  {
+   "texto": "antes",
+   "inicio": 49.455,
+   "fin": 49.669,
+   "escena": "real"
+  },
+  {
+   "texto": "de",
+   "inicio": 49.711,
+   "fin": 49.797,
+   "escena": "real"
+  },
+  {
+   "texto": "la",
+   "inicio": 49.839,
+   "fin": 49.882,
+   "escena": "real"
+  },
+  {
+   "texto": "barra:",
+   "inicio": 49.925,
+   "fin": 50.415,
+   "escena": "real"
+  },
+  {
+   "texto": "veinte",
+   "inicio": 50.735,
+   "fin": 51.034,
+   "escena": "real"
+  },
+  {
+   "texto": "barra",
+   "inicio": 51.205,
+   "fin": 51.418,
+   "escena": "real"
+  },
+  {
+   "texto": "doce",
+   "inicio": 51.461,
+   "fin": 51.674,
+   "escena": "real"
+  },
+  {
+   "texto": "son",
+   "inicio": 51.759,
+   "fin": 52.1,
+   "escena": "real"
+  },
+  {
+   "texto": "veinte",
+   "inicio": 52.143,
+   "fin": 52.356,
+   "escena": "real"
+  },
+  {
+   "texto": "grados",
+   "inicio": 52.484,
+   "fin": 52.74,
+   "escena": "real"
+  },
+  {
+   "texto": "de",
+   "inicio": 52.783,
+   "fin": 52.826,
+   "escena": "real"
+  },
+  {
+   "texto": "temperatura",
+   "inicio": 52.868,
+   "fin": 53.423,
+   "escena": "real"
+  },
+  {
+   "texto": "y",
+   "inicio": 53.466,
+   "fin": 53.85,
+   "escena": "real"
+  },
+  {
+   "texto": "doce",
+   "inicio": 53.892,
+   "fin": 54.106,
+   "escena": "real"
+  },
+  {
+   "texto": "de",
+   "inicio": 54.191,
+   "fin": 54.276,
+   "escena": "real"
+  },
+  {
+   "texto": "punto",
+   "inicio": 54.319,
+   "fin": 54.532,
+   "escena": "real"
+  },
+  {
+   "texto": "de",
+   "inicio": 54.618,
+   "fin": 54.703,
+   "escena": "real"
+  },
+  {
+   "texto": "rocío.",
+   "inicio": 54.746,
+   "fin": 55.258,
+   "escena": "real"
+  },
+  {
+   "texto": "Y",
+   "inicio": 55.471,
+   "fin": 55.599,
+   "escena": "real"
+  },
+  {
+   "texto": "en",
+   "inicio": 55.642,
+   "fin": 55.684,
+   "escena": "real"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 55.727,
+   "fin": 55.941,
+   "escena": "real"
+  },
+  {
+   "texto": "la",
+   "inicio": 56.069,
+   "fin": 56.282,
+   "escena": "real"
+  },
+  {
+   "texto": "lees",
+   "inicio": 56.325,
+   "fin": 56.538,
+   "escena": "real"
+  },
+  {
+   "texto": "en",
+   "inicio": 56.581,
+   "fin": 56.666,
+   "escena": "real"
+  },
+  {
+   "texto": "el",
+   "inicio": 56.709,
+   "fin": 56.751,
+   "escena": "real"
+  },
+  {
+   "texto": "termómetro",
+   "inicio": 56.794,
+   "fin": 57.263,
+   "escena": "real"
+  },
+  {
+   "texto": "de",
+   "inicio": 57.306,
+   "fin": 57.391,
+   "escena": "real"
+  },
+  {
+   "texto": "aire",
+   "inicio": 57.434,
+   "fin": 57.519,
+   "escena": "real"
+  },
+  {
+   "texto": "exterior.",
+   "inicio": 57.647,
+   "fin": 58.237,
+   "escena": "real"
+  },
+  {
+   "texto": "Te",
+   "inicio": 58.486,
+   "fin": 58.614,
+   "escena": "presion"
+  },
+  {
+   "texto": "falta",
+   "inicio": 58.657,
+   "fin": 58.785,
+   "escena": "presion"
+  },
+  {
+   "texto": "un",
+   "inicio": 58.828,
+   "fin": 58.87,
+   "escena": "presion"
+  },
+  {
+   "texto": "dato",
+   "inicio": 58.913,
+   "fin": 59.084,
+   "escena": "presion"
+  },
+  {
+   "texto": "más,",
+   "inicio": 59.126,
+   "fin": 59.467,
+   "escena": "presion"
+  },
+  {
+   "texto": "la",
+   "inicio": 59.638,
+   "fin": 59.809,
+   "escena": "presion"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 59.852,
+   "fin": 60.193,
+   "escena": "presion"
+  },
+  {
+   "texto": "de",
+   "inicio": 60.236,
+   "fin": 60.278,
+   "escena": "presion"
+  },
+  {
+   "texto": "presión:",
+   "inicio": 60.321,
+   "fin": 60.854,
+   "escena": "presion"
+  },
+  {
+   "texto": "pon",
+   "inicio": 61.046,
+   "fin": 61.174,
+   "escena": "presion"
+  },
+  {
+   "texto": "veintinueve",
+   "inicio": 61.26,
+   "fin": 61.772,
+   "escena": "presion"
+  },
+  {
+   "texto": "punto",
+   "inicio": 61.814,
+   "fin": 62.07,
+   "escena": "presion"
+  },
+  {
+   "texto": "noventa",
+   "inicio": 62.113,
+   "fin": 62.411,
+   "escena": "presion"
+  },
+  {
+   "texto": "y",
+   "inicio": 62.454,
+   "fin": 62.497,
+   "escena": "presion"
+  },
+  {
+   "texto": "dos",
+   "inicio": 62.539,
+   "fin": 62.625,
+   "escena": "presion"
+  },
+  {
+   "texto": "en",
+   "inicio": 62.71,
+   "fin": 62.753,
+   "escena": "presion"
+  },
+  {
+   "texto": "el",
+   "inicio": 62.795,
+   "fin": 62.838,
+   "escena": "presion"
+  },
+  {
+   "texto": "altímetro",
+   "inicio": 62.881,
+   "fin": 63.35,
+   "escena": "presion"
+  },
+  {
+   "texto": "y",
+   "inicio": 63.435,
+   "fin": 63.649,
+   "escena": "presion"
+  },
+  {
+   "texto": "lee",
+   "inicio": 63.691,
+   "fin": 63.862,
+   "escena": "presion"
+  },
+  {
+   "texto": "la",
+   "inicio": 63.947,
+   "fin": 64.033,
+   "escena": "presion"
+  },
+  {
+   "texto": "altitud.",
+   "inicio": 64.076,
+   "fin": 64.715,
+   "escena": "presion"
+  },
+  {
+   "texto": "Ahora",
+   "inicio": 65.014,
+   "fin": 65.228,
+   "escena": "comparar"
+  },
+  {
+   "texto": "compara.",
+   "inicio": 65.27,
+   "fin": 65.842,
+   "escena": "comparar"
+  },
+  {
+   "texto": "Si",
+   "inicio": 66.073,
+   "fin": 66.158,
+   "escena": "comparar"
+  },
+  {
+   "texto": "la",
+   "inicio": 66.201,
+   "fin": 66.243,
+   "escena": "comparar"
+  },
+  {
+   "texto": "temperatura",
+   "inicio": 66.286,
+   "fin": 66.798,
+   "escena": "comparar"
+  },
+  {
+   "texto": "real",
+   "inicio": 66.841,
+   "fin": 66.969,
+   "escena": "comparar"
+  },
+  {
+   "texto": "está",
+   "inicio": 67.139,
+   "fin": 67.31,
+   "escena": "comparar"
+  },
+  {
+   "texto": "por",
+   "inicio": 67.353,
+   "fin": 67.438,
+   "escena": "comparar"
+  },
+  {
+   "texto": "encima",
+   "inicio": 67.481,
+   "fin": 67.779,
+   "escena": "comparar"
+  },
+  {
+   "texto": "de",
+   "inicio": 67.865,
+   "fin": 67.95,
+   "escena": "comparar"
+  },
+  {
+   "texto": "la",
+   "inicio": 67.993,
+   "fin": 68.035,
+   "escena": "comparar"
+  },
+  {
+   "texto": "i",
+   "inicio": 68.078,
+   "fin": 68.163,
+   "escena": "comparar"
+  },
+  {
+   "texto": "ese",
+   "inicio": 68.249,
+   "fin": 68.462,
+   "escena": "comparar"
+  },
+  {
+   "texto": "a,",
+   "inicio": 68.547,
+   "fin": 68.825,
+   "escena": "comparar"
+  },
+  {
+   "texto": "el",
+   "inicio": 69.059,
+   "fin": 69.187,
+   "escena": "comparar"
+  },
+  {
+   "texto": "aire",
+   "inicio": 69.23,
+   "fin": 69.358,
+   "escena": "comparar"
+  },
+  {
+   "texto": "está",
+   "inicio": 69.486,
+   "fin": 69.656,
+   "escena": "comparar"
+  },
+  {
+   "texto": "más",
+   "inicio": 69.699,
+   "fin": 69.827,
+   "escena": "comparar"
+  },
+  {
+   "texto": "caliente",
+   "inicio": 69.87,
+   "fin": 70.296,
+   "escena": "comparar"
+  },
+  {
+   "texto": "y",
+   "inicio": 70.339,
+   "fin": 70.382,
+   "escena": "comparar"
+  },
+  {
+   "texto": "menos",
+   "inicio": 70.424,
+   "fin": 70.595,
+   "escena": "comparar"
+  },
+  {
+   "texto": "denso,",
+   "inicio": 70.68,
+   "fin": 71.171,
+   "escena": "comparar"
+  },
+  {
+   "texto": "y",
+   "inicio": 71.406,
+   "fin": 71.491,
+   "escena": "comparar"
+  },
+  {
+   "texto": "tu",
+   "inicio": 71.534,
+   "fin": 71.662,
+   "escena": "comparar"
+  },
+  {
+   "texto": "aeronave",
+   "inicio": 71.704,
+   "fin": 72.003,
+   "escena": "comparar"
+  },
+  {
+   "texto": "rinde",
+   "inicio": 72.131,
+   "fin": 72.302,
+   "escena": "comparar"
+  },
+  {
+   "texto": "menos.",
+   "inicio": 72.43,
+   "fin": 73.049,
+   "escena": "comparar"
+  },
+  {
+   "texto": "Cada",
+   "inicio": 73.411,
+   "fin": 73.582,
+   "escena": "comparar"
+  },
+  {
+   "texto": "grado",
+   "inicio": 73.667,
+   "fin": 73.88,
+   "escena": "comparar"
+  },
+  {
+   "texto": "de",
+   "inicio": 73.923,
+   "fin": 74.008,
+   "escena": "comparar"
+  },
+  {
+   "texto": "más",
+   "inicio": 74.051,
+   "fin": 74.222,
+   "escena": "comparar"
+  },
+  {
+   "texto": "suma",
+   "inicio": 74.307,
+   "fin": 74.648,
+   "escena": "comparar"
+  },
+  {
+   "texto": "unos",
+   "inicio": 74.691,
+   "fin": 74.862,
+   "escena": "comparar"
+  },
+  {
+   "texto": "ciento",
+   "inicio": 74.947,
+   "fin": 75.203,
+   "escena": "comparar"
+  },
+  {
+   "texto": "veinte",
+   "inicio": 75.288,
+   "fin": 75.459,
+   "escena": "comparar"
+  },
+  {
+   "texto": "pies",
+   "inicio": 75.587,
+   "fin": 75.758,
+   "escena": "comparar"
+  },
+  {
+   "texto": "de",
+   "inicio": 75.843,
+   "fin": 75.928,
+   "escena": "comparar"
+  },
+  {
+   "texto": "altitud",
+   "inicio": 75.971,
+   "fin": 76.27,
+   "escena": "comparar"
+  },
+  {
+   "texto": "de",
+   "inicio": 76.312,
+   "fin": 76.398,
+   "escena": "comparar"
+  },
+  {
+   "texto": "densidad.",
+   "inicio": 76.441,
+   "fin": 77.047,
+   "escena": "comparar"
+  },
+  {
+   "texto": "Recuerda:",
+   "inicio": 77.27,
+   "fin": 77.91,
+   "escena": "repaso"
+  },
+  {
+   "texto": "la",
+   "inicio": 78.123,
+   "fin": 78.251,
+   "escena": "repaso"
+  },
+  {
+   "texto": "temperatura",
+   "inicio": 78.294,
+   "fin": 78.806,
+   "escena": "repaso"
+  },
+  {
+   "texto": "i",
+   "inicio": 78.848,
+   "fin": 79.019,
+   "escena": "repaso"
+  },
+  {
+   "texto": "ese",
+   "inicio": 79.062,
+   "fin": 79.403,
+   "escena": "repaso"
+  },
+  {
+   "texto": "a",
+   "inicio": 79.488,
+   "fin": 79.702,
+   "escena": "repaso"
+  },
+  {
+   "texto": "no",
+   "inicio": 79.744,
+   "fin": 79.872,
+   "escena": "repaso"
+  },
+  {
+   "texto": "te",
+   "inicio": 79.915,
+   "fin": 80,
+   "escena": "repaso"
+  },
+  {
+   "texto": "la",
+   "inicio": 80.043,
+   "fin": 80.086,
+   "escena": "repaso"
+  },
+  {
+   "texto": "da",
+   "inicio": 80.128,
+   "fin": 80.171,
+   "escena": "repaso"
+  },
+  {
+   "texto": "nadie,",
+   "inicio": 80.214,
+   "fin": 80.64,
+   "escena": "repaso"
+  },
+  {
+   "texto": "la",
+   "inicio": 80.811,
+   "fin": 80.982,
+   "escena": "repaso"
+  },
+  {
+   "texto": "calculas:",
+   "inicio": 81.024,
+   "fin": 81.707,
+   "escena": "repaso"
+  },
+  {
+   "texto": "quince",
+   "inicio": 82.006,
+   "fin": 82.176,
+   "escena": "repaso"
+  },
+  {
+   "texto": "grados,",
+   "inicio": 82.347,
+   "fin": 82.816,
+   "escena": "repaso"
+  },
+  {
+   "texto": "menos",
+   "inicio": 82.987,
+   "fin": 83.243,
+   "escena": "repaso"
+  },
+  {
+   "texto": "dos",
+   "inicio": 83.286,
+   "fin": 83.499,
+   "escena": "repaso"
+  },
+  {
+   "texto": "por",
+   "inicio": 83.584,
+   "fin": 83.712,
+   "escena": "repaso"
+  },
+  {
+   "texto": "cada",
+   "inicio": 83.755,
+   "fin": 83.883,
+   "escena": "repaso"
+  },
+  {
+   "texto": "mil",
+   "inicio": 84.011,
+   "fin": 84.096,
+   "escena": "repaso"
+  },
+  {
+   "texto": "pies.",
+   "inicio": 84.182,
+   "fin": 84.566,
+   "escena": "repaso"
+  },
+  {
+   "texto": "La",
+   "inicio": 84.779,
+   "fin": 84.95,
+   "escena": "repaso"
+  },
+  {
+   "texto": "real,",
+   "inicio": 84.992,
+   "fin": 85.334,
+   "escena": "repaso"
+  },
+  {
+   "texto": "del",
+   "inicio": 85.547,
+   "fin": 85.675,
+   "escena": "repaso"
+  },
+  {
+   "texto": "atis,",
+   "inicio": 85.718,
+   "fin": 86.102,
+   "escena": "repaso"
+  },
+  {
+   "texto": "del",
+   "inicio": 86.23,
+   "fin": 86.358,
+   "escena": "repaso"
+  },
+  {
+   "texto": "métar",
+   "inicio": 86.4,
+   "fin": 86.742,
+   "escena": "repaso"
+  },
+  {
+   "texto": "o",
+   "inicio": 86.784,
+   "fin": 86.955,
+   "escena": "repaso"
+  },
+  {
+   "texto": "de",
+   "inicio": 86.998,
+   "fin": 87.083,
+   "escena": "repaso"
+  },
+  {
+   "texto": "tu",
+   "inicio": 87.126,
+   "fin": 87.211,
+   "escena": "repaso"
+  },
+  {
+   "texto": "termómetro.",
+   "inicio": 87.254,
+   "fin": 87.882,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Información",
+   "inicio": 88.041,
+   "fin": 88.638,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 88.681,
+   "fin": 88.937,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 89.022,
+   "fin": 89.065,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 89.108,
+   "fin": 89.15,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 89.236,
+   "fin": 89.492,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 89.62,
+   "fin": 90.046,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 90.174,
+   "fin": 90.43,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 90.601,
+   "fin": 90.985,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 91.198,
+   "fin": 91.454,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 91.497,
+   "fin": 91.582,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 91.625,
+   "fin": 91.838,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 91.924,
+   "fin": 92.094,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 92.137,
+   "fin": 92.308,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 92.35,
+   "fin": 92.478,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 92.521,
+   "fin": 92.82,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 92.862,
+   "fin": 93.374,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 93.588,
+   "fin": 93.972,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 94.057,
+   "fin": 94.185,
+   "escena": "cta"
+  },
+  {
+   "texto": "más.",
+   "inicio": 94.228,
+   "fin": 94.548,
+   "escena": "cta"
+  },
+  {
+   "texto": "Muy",
+   "inicio": 94.74,
+   "fin": 94.91,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto…",
+   "inicio": 94.953,
+   "fin": 95.508,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 95.892,
+   "fin": 96.276,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 96.318,
+   "fin": 96.532,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 96.574,
+   "fin": 97.001,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 97.044,
+   "fin": 97.129,
+   "escena": "cta"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 97.172,
+   "fin": 97.385,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 97.428,
+   "fin": 97.556,
+   "escena": "cta"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 97.598,
+   "fin": 98.11,
+   "escena": "cta"
+  },
+  {
+   "texto": "avanzados.",
+   "inicio": 98.153,
+   "fin": 98.858,
+   "escena": "cta"
+  }
+ ]
+}

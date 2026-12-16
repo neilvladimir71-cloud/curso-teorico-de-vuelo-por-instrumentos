@@ -16,6 +16,18 @@ from pathlib import Path
 # Secuencias fonéticas -> texto en pantalla (las más largas primero)
 SUSTITUCIONES = [
     ("episodio cincuenta y cuatro", "episodio 54"),
+    ("quince grados celsius", "15 °C"),
+    ("veinte barra doce", "20/12"),
+    ("quince menos seis", "15 − 6"),
+    ("quince menos diez", "15 − 10"),
+    ("dos grados por cada mil pies", "2 °C por cada 1,000 ft"),
+    ("menos dos por cada mil pies", "menos 2 °C por cada 1,000 ft"),
+    ("a cinco mil pies", "a 5,000 ft"),
+    ("a tres mil pies", "a 3,000 ft"),
+    ("cinco grados", "5 °C"),
+    ("veinte grados de temperatura y doce", "20 °C de temperatura y 12 °C"),
+    ("ciento veinte pies de altitud", "120 ft de altitud"),
+    ("métar", "METAR"),
     ("dos grados de ángulo de ataque", "2° de ángulo de ataque"),
     ("once grados de ángulo de ataque", "11° de ángulo de ataque"),
     ("veinte grados de ángulo de ataque", "20° de ángulo de ataque"),

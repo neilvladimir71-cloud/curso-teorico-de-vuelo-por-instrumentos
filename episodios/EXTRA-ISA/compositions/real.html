@@ -1,0 +1,66 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-p2 { top: 568px; height: 340px; }
+    #r-p3 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--red); } #r-c1 .k-k { color: var(--red); }
+    #r-c2 { top: 928px; border-color: var(--amber); } #r-c2 .k-k { color: var(--amber); }
+    #r-c3 { top: 928px; border-color: var(--cyan); } #r-c3 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="real" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">TEMPERATURA REAL</div>
+      <div id="r-tit" class="k-tit">La de hoy</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><g id="r-a1"><text x="40" y="80" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="44" fill="var(--cyan)" >ATIS</text><text x="250" y="78" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >la escuchas por radio</text></g><g id="r-a2"><text x="40" y="190" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="44" fill="var(--amber)" >METAR</text><text x="250" y="188" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >la lees en el reporte</text></g><g id="r-a3"><text x="40" y="300" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--green)" >AWOS/ASOS</text><text x="290" y="298" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >estación automática</text></g>
+        </svg>
+      </div>
+      <div id="r-p2" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><rect x="20" y="16" width="150" height="40" rx="6" fill="var(--amber)" /><text x="95" y="46" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#05080b" >EJEMPLO</text><text x="30" y="110" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)" >METAR KMIA 161453Z 09010KT</text><text x="30" y="160" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">10SM FEW030 <tspan id="r-t" fill="var(--ink)">20</tspan>/<tspan id="r-d" fill="var(--ink)">12</tspan> A3001</text><g id="r-lt"><path d="M262 172 L200 234" stroke="var(--red)" stroke-width="4" /><text x="30" y="262" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)" >TEMPERATURA 20 °C</text></g><g id="r-ld"><path d="M322 172 L440 292" stroke="var(--cyan)" stroke-width="4" /><text x="300" y="326" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)" >PUNTO DE ROCÍO 12 °C</text></g>
+        </svg>
+      </div>
+      <div id="r-p3" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><circle cx="320" cy="160" r="122" fill="#0a0f14" stroke="#3b4652" stroke-width="10" /><text x="242.05771365940052" y="214.99999999999997" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >-40</text><text x="242.05771365940052" y="125.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >-20</text><text x="320.0" y="80.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >0</text><text x="397.9422863405995" y="125.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >20</text><text x="397.9422863405995" y="214.99999999999997" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >40</text><text x="320" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)" >OAT °C</text><g id="r-ag"><path d="M314 172 L320 62 L326 172 Z" fill="var(--amber)" /></g><circle cx="320" cy="160" r="9" fill="var(--amber)" /><text x="320" y="326" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)" >TERMÓMETRO DE AIRE EXTERIOR</text>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">ESTA SÍ CAMBIA</span>Cada día. <b>En tierra</b>, de estas fuentes:</div>
+      <div id="r-c2" class="k-card"><span class="k-k">EN EL METAR</span>Antes de la barra: <b>temperatura</b>. Después: <b>punto de rocío</b>.</div>
+      <div id="r-c3" class="k-card"><span class="k-k">EN VUELO</span>Lees el <b>termómetro de aire exterior</b> (OAT).</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"cam": "cambia-0.2", "ati": "atis-0.2", "met": "métar@1-0.2", "awo": "awos-0.2", "num": "número-0.2", "vei": "veinte-0.2", "doc": "doce-0.2", "ter": "vuelo-0.1"};
+    const T = {"cam": 0.224, "ati": 3.922, "met": 5.288, "awo": 7.805, "num": 10.437, "vei": 12.015, "doc": 12.741, "ter": 17.107, "dur": 19.97, "fin": 19.64};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.cam);
+    tl.to("#r-p1", { opacity: 0, duration: 0.3 }, T.num-0.3);
+    tl.fromTo("#r-p2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.num);
+    tl.to("#r-p2", { opacity: 0, duration: 0.3 }, T.ter-0.3);
+    tl.fromTo("#r-p3", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, T.ter);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.cam+0.3);
+    tl.to("#r-c1", { opacity: 0, duration: 0.25 }, T.num+0.3 - 0.3);
+    tl.fromTo("#r-c2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.num+0.3);
+    tl.to("#r-c2", { opacity: 0, duration: 0.25 }, T.ter+0.3 - 0.3);
+    tl.fromTo("#r-c3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.ter+0.3);
+    tl.set(["#r-a1", "#r-a2", "#r-a3", "#r-lt", "#r-ld"], { opacity: 0 }, 0);
+    tl.to("#r-a1", { opacity: 1, duration: 0.35 }, T.ati);
+    tl.to("#r-a2", { opacity: 1, duration: 0.35 }, T.met);
+    tl.to("#r-a3", { opacity: 1, duration: 0.35 }, T.awo);
+    tl.to("#r-t", { fill: "#ef4444", duration: 0.3 }, T.vei);
+    tl.to("#r-lt", { opacity: 1, duration: 0.35 }, T.vei);
+    tl.to("#r-d", { fill: "#22d3ee", duration: 0.3 }, T.doc);
+    tl.to("#r-ld", { opacity: 1, duration: 0.35 }, T.doc);
+    tl.fromTo("#r-ag", { rotation: -120 }, { rotation: 60, svgOrigin: "320 160", duration: 1.2, ease: "power2.out" }, T.ter+0.2);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["real"] = tl;
+  </script>
+</template>
