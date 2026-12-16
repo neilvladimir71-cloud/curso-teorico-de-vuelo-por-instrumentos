@@ -8,6 +8,7 @@ TEXTO = post completo: se pega en TikTok, Instagram y Facebook, y en YouTube va 
 La carpeta se reemplaza entera cada vez que se prepara una semana nueva (la anterior se borra).
 Los textos salen de renders/EPNN-post.txt (primera línea = título). Se puede volver a correr: reemplaza.
 """
+import argparse
 import shutil
 from pathlib import Path
 
@@ -54,4 +55,9 @@ def main():
 
 
 if __name__ == "__main__":
+    # --help muestra la ayuda y sale sin tocar nada; cualquier otra opción desconocida da error y tampoco toca nada.
+    argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="OJO: sin opciones, BORRA la carpeta de OneDrive y la vuelve a llenar con la SEMANA del script.",
+    ).parse_args()
     main()
