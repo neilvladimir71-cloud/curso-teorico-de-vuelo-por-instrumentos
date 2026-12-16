@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    #o-cap { font-size: 120px; line-height: 1; color: var(--ink); white-space: nowrap; } #o-num { font-size: 300px; line-height: 0.9; color: var(--coral); } #o-tit { position: absolute; left: 140px; top: 790px; width: 640px; padding: 14px 24px 20px; background: var(--coral); font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1.1; text-transform: uppercase; color: var(--ground); }
+  </style>
+  <div id="root" data-composition-id="portada" data-width="1080" data-height="1920">
+    <div id="o-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="o-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="o-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0d02" /><stop offset="1" stop-color="#e0622a" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#o-g)" /><g id="o-nubes"><g fill="#f3f7fa" opacity="0.75"><ellipse cx="260" cy="1120" rx="117" ry="39" /><ellipse cx="312" cy="1089" rx="73" ry="42" /><ellipse cx="203" cy="1104" rx="57" ry="31" /></g><g fill="#f3f7fa" opacity="0.6"><ellipse cx="860" cy="1180" rx="99" ry="33" /><ellipse cx="904" cy="1154" rx="62" ry="35" /><ellipse cx="812" cy="1167" rx="48" ry="26" /></g><g fill="#f3f7fa" opacity="0.85"><ellipse cx="640" cy="1560" rx="144" ry="48" /><ellipse cx="704" cy="1522" rx="90" ry="51" /><ellipse cx="570" cy="1541" rx="70" ry="38" /></g><g fill="#f3f7fa" opacity="0.7"><ellipse cx="180" cy="1660" rx="108" ry="36" /><ellipse cx="228" cy="1631" rx="67" ry="38" /><ellipse cx="127" cy="1646" rx="53" ry="29" /></g></g><g id="o-av"><g transform="translate(540 1380) scale(1.25)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="#0a0f14" /><circle cx="0" cy="0" r="30" fill="#0a0f14" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="#0a0f14" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="#0a0f14" /></g></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="o-b0" class="beat"><div class="et" style="background: var(--coral)">CURSO IFR EN ESPAÑOL</div><div class="tit"><span id="o-cap">Capítulo <span id="o-num">7</span></span></div></div>
+    <div id="o-tit">Maniobras básicas en avión</div>
+  </div>
+  <script>
+    const ANCLAS = {"gir": "girar-0.2"};
+    const T = {"gir": 2.104, "dur": 5.5, "fin": 5.17};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#o-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.to("#o-av", { rotation: -25, svgOrigin: "540 1380", duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.1);
+    tl.to("#o-nubes", { x: 120, duration: 5.5, ease: "none" }, 0);
+    window.__timelines["portada"] = tl;
+  </script>
+</template>

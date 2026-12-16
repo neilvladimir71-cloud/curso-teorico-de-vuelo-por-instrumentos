@@ -1,0 +1,21 @@
+# Guion INTRODUCCIÓN CAPÍTULO 7 · Maniobras básicas de vuelo en avión (tráiler, ≈ 35 s con Hernando)
+# Sin portada de 10 s ni número de episodio. Fotograma 0: "CAPÍTULO 7" + título (portada distinta a la del Cap. 6).
+# Fuentes: viraje estándar 360° en 2 min / 3° por segundo y regla del 15 % de la TAS (7-19, 7-51);
+# actitud anormal nariz abajo: reducir potencia, nivelar alas, subir la nariz; el instinto es tirar del mando (7-28);
+# despegue por instrumentos (7-29, 7-60). Cita FAA en pantalla en el cierre.
+# Guion FONÉTICO. Aprobado por el usuario el 2026-12-15.
+
+## portada
+¿Qué haces cuando la nube se cierra y tienes que girar, subir o bajar sin ver nada afuera?
+
+## viraje
+Aprenderás el viraje estándar: tres grados por segundo, una vuelta completa en dos minutos.
+
+## anormal
+Sabrás salir de una actitud anormal, cuando el instinto te pide tirar del mando y el manual te dice otra cosa.
+
+## despegue
+Y despegarás mirando solo los instrumentos, desde la pista hasta las nubes.
+
+## invitacion
+Esto es el capítulo siete: las maniobras básicas de vuelo en avión. Síguenos en nuestras distintas redes sociales, y si te gusta nuestro contenido, dale laik y comparte. ¡Aprende a volar con los ojos en tu cabina, y vuela con nosotros!

@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    
+  </style>
+  <div id="root" data-composition-id="anormal" data-width="1080" data-height="1920">
+    <div id="a-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="a-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="a-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a0a" /><stop offset="1" stop-color="#6b1d1d" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#a-g)" /><defs><clipPath id="a1-clip"><circle cx="540" cy="800" r="130" /></clipPath></defs><g clip-path="url(#a1-clip)"><g id="a1-hz"><rect x="280" y="540" width="520" height="260" fill="var(--sky)" /><rect x="280" y="800" width="520" height="260" fill="var(--earth)" /><line x1="280" y1="800" x2="800" y2="800" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="540" cy="800" r="130" fill="none" stroke="#3b4652" stroke-width="10" /><line x1="540" y1="674" x2="540" y2="696" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 540 800)" /><line x1="540" y1="674" x2="540" y2="696" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 540 800)" /><line x1="540" y1="674" x2="540" y2="686" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 540 800)" /><line x1="540" y1="674" x2="540" y2="686" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 540 800)" /><line x1="540" y1="674" x2="540" y2="686" stroke="var(--ink)" stroke-width="4" transform="rotate(10 540 800)" /><line x1="540" y1="674" x2="540" y2="686" stroke="var(--ink)" stroke-width="4" transform="rotate(20 540 800)" /><line x1="540" y1="674" x2="540" y2="696" stroke="var(--ink)" stroke-width="4" transform="rotate(30 540 800)" /><line x1="540" y1="674" x2="540" y2="696" stroke="var(--ink)" stroke-width="4" transform="rotate(60 540 800)" /><path d="M540 676 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M462 800 L520 800 L540 816 L560 800 L618 800" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="540" cy="800" r="5" fill="var(--amber)" /><g id="a-ins" opacity="0"><rect x="300" y="985" width="480" height="76" rx="38" fill="#ff4d4d" /><text  x="540" y="1036" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="#05080b">INSTINTO: TIRAR ↑</text><line x1="310" y1="1023" x2="770" y2="1023" stroke="#05080b" stroke-width="8" id="a-tacha" opacity="0" /></g><g id="a-p1" opacity="0"><circle cx="230" cy="975" r="26" fill="#3ddc84" /><text  x="230" y="986" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#05080b">1</text><text  x="272" y="987" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#e9f1f5">REDUCE POTENCIA</text></g><g id="a-p2" opacity="0"><circle cx="230" cy="1040" r="26" fill="#3ddc84" /><text  x="230" y="1051" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#05080b">2</text><text  x="272" y="1052" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#e9f1f5">NIVELA LAS ALAS</text></g><g id="a-p3" opacity="0"><circle cx="230" cy="1105" r="26" fill="#3ddc84" /><text  x="230" y="1116" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="#05080b">3</text><text  x="272" y="1117" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="#e9f1f5">SUBE LA NARIZ</text></g></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="a-b0" class="beat"><div class="et" style="background: var(--red)">ACTITUD ANORMAL</div><div class="tit">Nariz<br />abajo</div></div>
+    <div id="a-b1" class="beat"><div class="et" style="background: var(--green)">EL MANUAL DICE</div><div class="tit">En este<br />orden</div></div>
+
+  </div>
+  <script>
+    const ANCLAS = {"anor": "anormal-0.2", "tir": "tirar-0.2", "man": "manual-0.2"};
+    const T = {"anor": 1.081, "tir": 3.086, "man": 4.366, "dur": 6.31, "fin": 5.98};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#a-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#a-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.man-0.22);
+    tl.fromTo("#a-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.man);
+    tl.set("#a1-hz", { rotation: 32, y: -70, svgOrigin: "540 800" }, 0);
+    tl.to("#a1-hz", { rotation: 38, y: -80, svgOrigin: "540 800", duration: 1.6, ease: "sine.inOut" }, 0.2);
+    tl.fromTo("#a-ins", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, T.tir);
+    tl.to("#a-tacha", { opacity: 1, duration: 0.15 }, T.man);
+    tl.to("#a-ins", { opacity: 0, duration: 0.25 }, T.man+0.3);
+    tl.to("#a-p1", { opacity: 1, duration: 0.25 }, T.man+0.4);
+    tl.to("#a-p2", { opacity: 1, duration: 0.25 }, T.man+0.8);
+    tl.to("#a1-hz", { rotation: 0, svgOrigin: "540 800", duration: 0.4, ease: "power2.inOut" }, T.man+0.8);
+    tl.to("#a-p3", { opacity: 1, duration: 0.25 }, T.man+1.2);
+    tl.to("#a1-hz", { y: 0, svgOrigin: "540 800", duration: 0.5, ease: "power2.inOut" }, T.man+1.2);
+    window.__timelines["anormal"] = tl;
+  </script>
+</template>

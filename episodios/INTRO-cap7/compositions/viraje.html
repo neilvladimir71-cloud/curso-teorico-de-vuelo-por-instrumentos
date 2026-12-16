@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground); }
+    .capa { position: absolute; inset: 0; overflow: hidden; }
+    .v { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,11,0.2) 0, rgba(5,8,11,0.5) 300px, rgba(5,8,11,0.45) 600px, rgba(5,8,11,0) 800px, rgba(5,8,11,0) 1920px); }
+    .beat { position: absolute; left: 140px; top: 385px; width: 730px; }
+    .et { display: inline-block; padding: 2px 16px; font-family: var(--font-mono); font-weight: 700; font-size: 32px; color: var(--ground); }
+    .tit { margin-top: 12px; font-family: var(--font-display); font-weight: 700; font-size: 104px; line-height: 1.04; text-transform: uppercase; color: var(--ink); text-shadow: 0 6px 24px rgba(5,8,11,0.9); }
+    
+  </style>
+  <div id="root" data-composition-id="viraje" data-width="1080" data-height="1920">
+    <div id="v-l0" class="capa" data-layout-ignore data-layout-allow-overflow><div id="v-l0-in" class="capa"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="v-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061c33" /><stop offset="1" stop-color="#0b4f6c" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#v-g)" /><circle cx="540" cy="905" r="190" fill="none" stroke="var(--cyan)" stroke-width="6" stroke-dasharray="18 14" opacity="0.7" /><circle id="v-traza" cx="540" cy="905" r="190" fill="none" stroke="var(--cyan)" stroke-width="10" stroke-dasharray="1194" stroke-dashoffset="1194" transform="rotate(-90 540 905)" /><g id="v-av"><g transform="translate(540 715) rotate(90)"><path d="M0 -44 Q7 -40 7 -24 L7 -6 L46 6 L46 14 L7 10 L5 30 L18 38 L18 44 L-18 44 L-18 38 L-5 30 L-7 10 L-46 14 L-46 6 L-7 -6 L-7 -24 Q-7 -40 0 -44 Z" fill="var(--amber)" stroke="#05080b" stroke-width="3" /></g></g><text id="v-reloj" x="540" y="913" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="78" fill="var(--ink)">0:00</text><text id="v-rumbo" x="540" y="969" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--amber)">000°</text></svg></div></div>
+    <div class="velo" data-layout-ignore></div>
+    <div id="v-b0" class="beat"><div class="et" style="background: var(--cyan)">VIRAJE ESTÁNDAR</div><div class="tit">3° por<br />segundo</div></div>
+    <div id="v-b1" class="beat"><div class="et" style="background: var(--amber)">360° COMPLETOS</div><div class="tit">En 2<br />minutos</div></div>
+
+  </div>
+  <script>
+    const ANCLAS = {"tres": "tres-0.2", "vue": "vuelta-0.3", "dos": "dos-0.2"};
+    const T = {"tres": 1.681, "vue": 3.203, "dos": 4.156, "dur": 5.16, "fin": 4.83};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v-l0-in", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#v-b0", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.to("#v-b0", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, T.dos-0.22);
+    tl.fromTo("#v-b1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, T.dos);
+    const v = { s: 0 }; const rel = document.getElementById("v-reloj"); const rum = document.getElementById("v-rumbo");
+    tl.to(v, { s: 120, duration: 4.4, ease: "none", onUpdate: () => { const s = Math.round(v.s); rel.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); rum.textContent = String(Math.min(360, Math.round(v.s * 3))).padStart(3, "0") + "°"; } }, 0.4);
+    tl.to("#v-av", { rotation: 360, svgOrigin: "540 905", duration: 4.4, ease: "none" }, 0.4);
+    tl.to("#v-traza", { strokeDashoffset: 0, duration: 4.4, ease: "none" }, 0.4);
+    tl.to("#v-reloj", { fill: "#3ddc84", duration: 0.2 }, 4.8);
+    window.__timelines["viraje"] = tl;
+  </script>
+</template>
