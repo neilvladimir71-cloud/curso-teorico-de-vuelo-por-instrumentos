@@ -1,0 +1,44 @@
+# Guion EP56 · Cap. 4 · Estabilidad de velocidad: mando normal e inverso
+# FAA-H-8083-15B, Cap. 4, Speed Stability (Normal Command, Reversed Command), pág. 4-8, Fig. 4-11 (Region of speed stability).
+# Cifras del manual: punto A (región normal): vuelo recto y nivelado, sustentación = peso, potencia disponible = requerida.
+#   Si la velocidad aumenta sin tocar la potencia → déficit de potencia → tiende a volver a la velocidad inicial.
+#   Si disminuye → exceso de potencia → tiende a acelerar y recuperar el equilibrio. Mantenerlo compensado refuerza esa tendencia;
+#   la estabilidad longitudinal estática lo devuelve a la condición compensada.
+#   Punto C: equilibrio en la parte plana; un pequeño cambio no crea exceso ni déficit apreciable → estabilidad neutra (se queda en la nueva velocidad).
+#   Punto B (región inversa): si acelera → exceso de potencia → acelera aún más; si frena → déficit → sigue frenando.
+#   La variación de potencia a cada lado de B agranda el cambio original; la estabilidad estática intenta mantener la condición
+#   compensada, pero pesa más la inestabilidad por la mayor resistencia inducida (AOA alto a baja velocidad).
+# Precisión: el manual dice "punto B ... Figure 4-10", pero el punto B está en la Fig. 4-11 (errata). Se muestra la Fig. 4-11 sin comentarlo en la voz.
+# Ala fija y rotativa (regla 4C): el manual no distingue en esta sección; se dice, sin inventar diferencias.
+# Guion FONÉTICO; en pantalla van las cifras reales. APROBADO por el usuario el 2026-12-16.
+
+## gancho
+¿Qué hace tu avión si pierde un poco de velocidad y no tocas la potencia? Depende de dónde estés en la curva. Episodio cincuenta y seis: la estabilidad de velocidad.
+
+## figura
+Esta es la gráfica del manual: la curva de potencia requerida, con tres puntos. A, en la región de mando normal. C, en la parte plana. Y B, en la región de mando inverso.
+
+## puntoA
+Empecemos por el punto A. Vas recto y nivelado: la sustentación es igual al peso, y la potencia que pones es igual a la que necesitas. Si la velocidad sube sin tocar la potencia, te falta potencia, y el avión tiende a volver a su velocidad. Si la velocidad baja, te sobra potencia, y el avión acelera solito hasta recuperarla. Es estable.
+
+## compensado
+Y si lo mantienes bien compensado, esa tendencia se refuerza: la estabilidad del avión lo regresa a la velocidad en que lo compensaste.
+
+## puntoC
+En el punto C, la curva es casi plana. Si cambias un poco la velocidad, casi no sobra ni falta potencia, así que el avión se queda en la nueva velocidad. Es estabilidad neutra.
+
+## puntoB
+Ahora el punto B, en la región inversa. Si aceleras un poco, te sobra potencia, y el avión acelera todavía más. Pero si pierdes un poco de velocidad, te falta potencia, y el avión sigue frenando cada vez más. El cambio se agranda solo.
+
+## porque
+¿Por qué? Porque a baja velocidad volamos con un ángulo de ataque alto, y la resistencia inducida crece. Esa inestabilidad le gana a la estabilidad natural del avión. El manual no compara aquí el avión con el helicóptero.
+
+## repaso
+Recuerda: en el punto A el avión vuelve solo a su velocidad. En C se queda donde lo dejes. Y en B, si pierdes velocidad, la sigues perdiendo: ahí la velocidad no se descuida.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la compensación y el vuelo a baja velocidad.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.

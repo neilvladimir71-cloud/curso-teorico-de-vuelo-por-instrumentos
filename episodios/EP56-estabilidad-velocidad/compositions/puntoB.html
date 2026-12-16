@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #b-wrap { position: absolute; inset: 0; }
+    #b-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #b-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="puntoB" data-width="1080" data-height="1920">
+    <div id="b-wrap">
+      <div id="b-chip" class="k-chip">FIG. 4-11 · PUNTO B</div>
+      <div id="b-tit" class="k-tit">Punto B: inestable</div>
+      <div id="b-visor">
+      <div id="b-pg-pag4-8" class="cz-pg"><div id="b-cam-pag4-8" class="cz-cam"><img src="assets/cartas/pag4-8.png" width="3564" height="4644" alt="Carta FAA pag4-8" /><div id="b-mk1" class="cz-mk" style="left: 576.0px; top: 3096.0px; width: 186.0px; height: 150.0px; border: 11.67px solid var(--cyan); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--cyan);"></div><div id="b-mk2" class="cz-mk" style="left: 306.0px; top: 2946.0px; width: 168.0px; height: 144.0px; border: 11.67px solid var(--red); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--red);"></div><svg class="cz-sobre" viewBox="0 0 594 774" width="3564" height="4644"><circle id="b-dot" cx="78.3" cy="529.3" r="4.6" fill="#ffb020" stroke="#05080b" stroke-width="1" /></svg></div></div>
+
+        <div id="b-fuente">FAA-H-8083-15B · pág. 4-8</div>
+      </div>
+      <div id="b-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">SI ACELERAS UN POCO</span><b>Sobra potencia</b> → acelera <b>todavía más</b>.</div>
+      <div id="b-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">SI PIERDES UN POCO</span><b>Falta potencia</b> → sigue frenando <b>cada vez más</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"inv": "inversa-0.2", "ace": "aceleras-0.1", "sob": "sobra-0.2", "pie": "pierdes-0.1", "fal": "falta-0.2", "fre": "frenando-0.2", "agr": "agranda-0.3"};
+    const T = {"inv": 1.507, "ace": 2.574, "sob": 3.626, "pie": 7.054, "fal": 8.661, "fre": 10.453, "agr": 12.614, "dur": 13.71, "fin": 13.38};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#b-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#b-cam-pag4-8", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#b-pg-pag4-8", { opacity: 1 }, 0);
+    tl.to("#b-cam-pag4-8", { ...{"x": -0.91, "y": -822.69, "rotation": 0, "scale": 0.34286}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#b-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sob);
+    tl.to("#b-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#b-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fal);
+    tl.to("#b-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#b-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ace);
+    tl.to("#b-n1", { opacity: 0, duration: 0.2 }, T.pie-0.25);
+    tl.fromTo("#b-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.pie);
+    tl.to("#b-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    const b_dot = { x: 78.3 }; const b_dot_u = () => { const c = document.querySelector("#b-dot"); const y = 542.7 - (b_dot.x < 130.0 ? 0.005 : 0.00745) * (b_dot.x - 130.0) ** 2; c.setAttribute("cx", b_dot.x); c.setAttribute("cy", y); };
+    tl.to(b_dot, { x: 122, duration: 1.8, ease: "power2.in", onUpdate: b_dot_u }, T.ace);
+    tl.to(b_dot, { x: 78.3, duration: 0.3, ease: "power1.out", onUpdate: b_dot_u }, T.pie-0.3);
+    tl.to(b_dot, { x: 64, duration: 1.6, ease: "power2.in", onUpdate: b_dot_u }, T.fre);
+    tl.to("#b-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["puntoB"] = tl;
+  </script>
+</template>

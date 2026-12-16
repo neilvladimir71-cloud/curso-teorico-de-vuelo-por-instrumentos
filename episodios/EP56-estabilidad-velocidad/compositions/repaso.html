@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #q-wrap { position: absolute; inset: 0; }
+    #q-p1 { top: 568px; height: 340px; }
+    #q-c1 { top: 928px; border-color: var(--red); } #q-c1 .k-k { color: var(--red); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="q-wrap">
+      <div id="q-chip" class="k-chip">REPASO</div>
+      <div id="q-tit" class="k-tit">Recuerda</div>
+      <div id="q-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><polyline points="60,104.2 80,135.4 100,164.0 120,189.8 140,213.0 160,233.4 180,251.0 200,266.0 220,278.2 240,287.8 260,294.6 280,298.6 300,300.0 320,298.6 340,294.6 360,287.8 380,278.2 400,266.0 420,251.0 440,233.4 460,213.0 480,189.8 500,164.0 520,135.4 540,104.2 560,70.2 580,33.4" fill="none" stroke="var(--red)" stroke-width="6" /><g id="q-a"><circle cx="500" cy="164.0" r="12" fill="var(--amber)" /><text x="440" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">A: VUELVE</text></g><g id="q-c"><circle cx="300" cy="300.0" r="12" fill="var(--amber)" /><text x="300" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">C: SE QUEDA</text></g><g id="q-b"><circle cx="190" cy="258.9" r="12" fill="var(--amber)" /><text x="190" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">B: SE ESCAPA</text></g>
+        </svg>
+      </div>
+      <div id="q-c1" class="k-card"><span class="k-k">EN LA REGIÓN INVERSA</span>La velocidad <b>no se descuida</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "c": "queda-0.2", "b": "pierdes-0.2", "des": "descuida-0.3"};
+    const T = {"ini": 0.0, "c": 4.452, "b": 6.826, "des": 10.224, "dur": 11.63, "fin": 11.3};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#q-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#q-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#q-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#q-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.b+0.4);
+    tl.set(["#q-c", "#q-b"], { opacity: 0 }, 0);
+    tl.to("#q-c", { opacity: 1, duration: 0.35 }, T.c);
+    tl.to("#q-b", { opacity: 1, duration: 0.35 }, T.b);
+    tl.to("#q-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #a-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="puntoA" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip" class="k-chip">FIG. 4-11 · PUNTO A</div>
+      <div id="a-tit" class="k-tit">Punto A: estable</div>
+      <div id="a-visor">
+      <div id="a-pg-pag4-8" class="cz-pg"><div id="a-cam-pag4-8" class="cz-cam"><img src="assets/cartas/pag4-8.png" width="3564" height="4644" alt="Carta FAA pag4-8" /><div id="a-mk1" class="cz-mk" style="left: 1452.0px; top: 2742.0px; width: 162.0px; height: 150.0px; border: 11.67px solid var(--red); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--red);"></div><div id="a-mk2" class="cz-mk" style="left: 990.0px; top: 2904.0px; width: 192.0px; height: 150.0px; border: 11.67px solid var(--cyan); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--cyan);"></div><svg class="cz-sobre" viewBox="0 0 594 774" width="3564" height="4644"><circle id="a-dot" cx="219.3" cy="483.3" r="4.6" fill="#ffb020" stroke="#05080b" stroke-width="1" /></svg></div></div>
+
+        <div id="a-fuente">FAA-H-8083-15B · pág. 4-8</div>
+      </div>
+      <div id="a-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">RECTO Y NIVELADO</span>Sustentación = peso · potencia puesta = <b>potencia necesaria</b>.</div>
+      <div id="a-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">SI LA VELOCIDAD SUBE</span><b>Falta potencia</b> → vuelve a su velocidad.</div>
+      <div id="a-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">SI LA VELOCIDAD BAJA</span><b>Sobra potencia</b> → acelera y la recupera. <b>ESTABLE</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"emp": "empecemos-0.2", "niv": "nivelado-0.2", "sub": "sube@1-0.1", "fal": "falta-0.2", "vue": "volver-0.2", "baj": "baja@1-0.1", "sob": "sobra-0.2", "rec": "recuperarla-0.4", "est": "estable-0.3"};
+    const T = {"emp": 0.0, "niv": 2.163, "sub": 8.603, "fal": 10.21, "vue": 12.258, "baj": 14.534, "sob": 15.117, "rec": 17.562, "est": 18.643, "dur": 19.77, "fin": 19.44};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#a-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#a-cam-pag4-8", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#a-pg-pag4-8", { opacity: 1 }, 0);
+    tl.to("#a-cam-pag4-8", { ...{"x": -0.91, "y": -822.69, "rotation": 0, "scale": 0.34286}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#a-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fal);
+    tl.to("#a-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sob);
+    tl.to("#a-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.niv);
+    tl.to("#a-n1", { opacity: 0, duration: 0.2 }, T.sub-0.25);
+    tl.fromTo("#a-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sub);
+    tl.to("#a-n2", { opacity: 0, duration: 0.2 }, T.baj-0.25);
+    tl.fromTo("#a-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.baj);
+    tl.to("#a-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    const a_dot = { x: 219.3 }; const a_dot_u = () => { const c = document.querySelector("#a-dot"); const y = 542.7 - (a_dot.x < 130.0 ? 0.005 : 0.00745) * (a_dot.x - 130.0) ** 2; c.setAttribute("cx", a_dot.x); c.setAttribute("cy", y); };
+    tl.to(a_dot, { x: 239.3, duration: 0.8, ease: "power2.out", onUpdate: a_dot_u }, T.sub);
+    tl.to(a_dot, { x: 219.3, duration: 1.2, ease: "power2.inOut", onUpdate: a_dot_u }, T.vue);
+    tl.to(a_dot, { x: 197.3, duration: 0.8, ease: "power2.out", onUpdate: a_dot_u }, T.baj);
+    tl.to(a_dot, { x: 219.3, duration: 1.2, ease: "power2.inOut", onUpdate: a_dot_u }, T.rec);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["puntoA"] = tl;
+  </script>
+</template>
