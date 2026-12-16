@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #h-wrap { position: absolute; inset: 0; }
+    #h-p1 { top: 568px; height: 340px; }
+    #h-c1 { top: 928px; border-color: var(--cyan); } #h-c1 .k-k { color: var(--cyan); }
+  </style>
+
+  <div id="root" data-composition-id="helicoptero" data-width="1080" data-height="1920">
+    <div id="h-wrap">
+      <div id="h-chip" class="k-chip">ALA ROTATIVA</div>
+      <div id="h-tit" class="k-tit">Helicóptero</div>
+      <div id="h-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><text x="320" y="50" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">ESTA SECCIÓN: AVIÓN</text><g transform="translate(330 170) scale(0.95)"><path d="M-40 -30 Q30 -50 70 -10 Q80 20 40 30 L-40 30 Q-60 0 -40 -30 Z" fill="var(--ink)" /><path d="M30 -30 Q62 -20 70 -6 L36 -6 Z" fill="#3b5a7a" /><path d="M-50 -10 L-190 -4 L-190 4 L-50 12 Z" fill="var(--ink)" /><path d="M-190 -4 L-200 -40 L-186 -40 L-180 0 Z" fill="var(--ink)" /><path d="M-4 -40 L-4 -58 L6 -58 L6 -40 Z" fill="var(--ink)" /><rect x="-170" y="-64" width="340" height="7" rx="3" fill="var(--ink)" /><path d="M-30 30 L-36 48 M30 30 L36 48 M-60 48 L70 48" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" /></g><g id="h-b"><text x="320" y="282" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--amber)">CÍCLICO Y COLECTIVO</text><text x="320" y="322" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">LO VEREMOS EN EL CAP. 8</text></g>
+        </svg>
+      </div>
+      <div id="h-c1" class="k-card"><span class="k-k">REGLA DE LA SERIE</span>El manual no los compara aquí: <b>no inventamos diferencias</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"avi": "avión-0.2", "cic": "cíclico-0.3"};
+    const T = {"avi": 1.424, "cic": 5.022, "dur": 8.55, "fin": 8.22};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#h-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#h-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#h-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.avi+0.3);
+    tl.set(["#h-b"], { opacity: 0 }, 0);
+    tl.to("#h-b", { opacity: 1, duration: 0.35 }, T.cic);
+    tl.to("#h-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["helicoptero"] = tl;
+  </script>
+</template>

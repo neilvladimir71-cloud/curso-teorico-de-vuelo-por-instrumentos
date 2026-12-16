@@ -15,6 +15,11 @@ from pathlib import Path
 
 # Secuencias fonéticas -> texto en pantalla (las más largas primero)
 SUSTITUCIONES = [
+    ("episodio cincuenta y cuatro", "episodio 54"),
+    ("dos grados de ángulo de ataque", "2° de ángulo de ataque"),
+    ("once grados de ángulo de ataque", "11° de ángulo de ataque"),
+    ("veinte grados de ángulo de ataque", "20° de ángulo de ataque"),
+    ("uno coma cinco", "1.5"),
     ("episodio cincuenta y tres", "episodio 53"),
     ("cuatro mil trescientos veinte pies", "4,320 ft"),
     ("mil trescientos veinte pies", "1,320 ft"),

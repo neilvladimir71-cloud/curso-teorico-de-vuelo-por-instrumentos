@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #e-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="ejemplo" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">PÁG. 4-6 · EJEMPLO</div>
+      <div id="e-tit" class="k-tit">Ejemplo</div>
+      <div id="e-visor">
+      <div id="e-pg-pag4-6" class="cz-pg"><div id="e-cam-pag4-6" class="cz-cam"><img src="assets/cartas/pag4-6.png" width="3564" height="4644" alt="Carta FAA pag4-6" /><div id="e-mk1" class="cz-mk" style="left: 1710.0px; top: 3066.0px; width: 1440.0px; height: 144.0px; border: 9.77px solid var(--amber); border-radius: 14.65px; box-shadow: 0 0 39.1px var(--amber);"></div></div></div>
+        <div id="e-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><defs><linearGradient id="e-cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="236" fill="url(#e-cl)" /><rect x="24" y="40" width="34" height="150" rx="6" fill="#0a0f14" stroke="#3b4652" stroke-width="3" /><rect id="e-pot" x="28" y="44" width="26" height="142" rx="4" fill="var(--green)" /><text x="72" y="66" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">POT</text><g id="e-grp"><g id="e-li"><line x1="360" y1="108" x2="360" y2="44" stroke="var(--amber)" stroke-width="10" stroke-linecap="round" /><path d="M344 48 L360 26 L376 48 Z" fill="var(--amber)" /></g><g id="e-av"><g transform="translate(360 120) scale(0.9)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="#16222e" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="#16222e" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="#16222e" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="#16222e" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g></g><rect x="0" y="236" width="640" height="184" fill="#0b1a2a" /><text x="110" y="254" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">VEL</text><text x="320" y="254" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ACTITUD</text><text x="530" y="254" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">ALT</text><circle cx="110" cy="336" r="76" fill="#0a0f14" /><circle cx="110" cy="336" r="76" fill="none" stroke="#3b4652" stroke-width="7" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(-120 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(-90 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(-60 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(-30 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(0 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(30 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(60 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(90 110 336)" /><line x1="110" y1="264" x2="110" y2="276" stroke="var(--ink)" stroke-width="3" transform="rotate(120 110 336)" /><path d="M-30 0 A76 76 0 0 1 30 0" transform="translate(110 272)" fill="none" /><g id="e-asi"><path d="M106 346 L110 274 L114 346 Z" fill="var(--ink)" /></g><circle cx="110" cy="336" r="6" fill="var(--ink)" /><defs><clipPath id="e-ai-clip"><circle cx="320" cy="336" r="76" /></clipPath></defs><g clip-path="url(#e-ai-clip)"><g id="e-ai-hz"><rect x="168" y="184" width="304" height="152" fill="var(--sky)" /><rect x="168" y="336" width="304" height="152" fill="var(--earth)" /><line x1="168" y1="336" x2="472" y2="336" stroke="var(--ink)" stroke-width="4" /></g></g><circle cx="320" cy="336" r="76" fill="none" stroke="#3b4652" stroke-width="6" /><line x1="320" y1="264" x2="320" y2="275" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 320 336)" /><line x1="320" y1="264" x2="320" y2="275" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 320 336)" /><line x1="320" y1="264" x2="320" y2="269" stroke="var(--ink)" stroke-width="4" transform="rotate(-20 320 336)" /><line x1="320" y1="264" x2="320" y2="269" stroke="var(--ink)" stroke-width="4" transform="rotate(-10 320 336)" /><line x1="320" y1="264" x2="320" y2="269" stroke="var(--ink)" stroke-width="4" transform="rotate(10 320 336)" /><line x1="320" y1="264" x2="320" y2="269" stroke="var(--ink)" stroke-width="4" transform="rotate(20 320 336)" /><line x1="320" y1="264" x2="320" y2="275" stroke="var(--ink)" stroke-width="4" transform="rotate(30 320 336)" /><line x1="320" y1="264" x2="320" y2="275" stroke="var(--ink)" stroke-width="4" transform="rotate(60 320 336)" /><path d="M320 266 l-10 -2 l10 18 l10 -18 Z" fill="var(--amber)" /><path d="M274 336 L300 336 L320 352 L340 336 L366 336" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" /><circle cx="320" cy="336" r="5" fill="var(--amber)" /><circle cx="530" cy="336" r="76" fill="#0a0f14" /><circle cx="530" cy="336" r="76" fill="none" stroke="#3b4652" stroke-width="6" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(0 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(36 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(72 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(108 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(144 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(180 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(216 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(252 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(288 530 336)" /><line x1="530" y1="264" x2="530" y2="272" stroke="var(--ink)" stroke-width="3" transform="rotate(324 530 336)" /><text x="530.0" y="299.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">0</text><text x="573.7" y="330.8" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">2</text><text x="557.0" y="382.2" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">4</text><text x="503.0" y="382.2" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">6</text><text x="486.3" y="330.8" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">8</text><g id="e-alt-ag"><path d="M526 346 L530 276 L534 346 Z" fill="var(--ink)" /></g><circle cx="530" cy="336" r="6" fill="var(--ink)" /></svg></div>
+        <div id="e-fuente">FAA-H-8083-15B · pág. 4-6</div>
+      </div>
+      <div id="e-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">ACELERAR A ALTITUD CONSTANTE</span>+ potencia → + velocidad → + sustentación → <b>baja la nariz</b>.</div>
+      <div id="e-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">DESACELERAR</span>− potencia → − sustentación → <b>sube la nariz</b>. Altitud: <b>igual</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"eje": "ejemplo-0.2", "das": "das-0.1", "vel": "velocidad-0.1", "sus": "sustentación@1-0.1", "baj": "bajas-0.1", "des": "desacelerar-0.1", "red": "reduces-0.1", "su2": "sustentación@2-0.1", "sbe": "subes-0.1"};
+    const T = {"eje": 0.0, "das": 2.969, "vel": 4.249, "sus": 5.87, "baj": 7.747, "des": 9.171, "red": 10.067, "su2": 11.518, "sbe": 14.163, "dur": 15.38, "fin": 15.05};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#e-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#e-cam-pag4-6", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#e-pg-pag4-6", { opacity: 1 }, 0);
+    tl.to("#e-cam-pag4-6", { ...{"x": -675.33, "y": -1179.77, "rotation": 0, "scale": 0.4096}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#e-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.eje);
+    tl.to("#e-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.eje);
+    tl.to("#e-n1", { opacity: 0, duration: 0.2 }, T.des-0.25);
+    tl.fromTo("#e-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.des);
+    tl.fromTo("#e-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.das-0.4);
+    tl.to("#e-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#e-dib"], { opacity: 0 }, 0);
+    tl.set("#e-pot", { scaleY: 0.5, svgOrigin: "41 186" }, 0);
+    tl.to("#e-pot", { scaleY: 0.9, svgOrigin: "41 186", duration: 0.6, ease: "power2.out" }, T.das);
+    tl.to("#e-asi", { rotation: 70, svgOrigin: "110 336", duration: 1.4, ease: "power1.inOut" }, T.vel);
+    tl.to("#e-li", { scaleY: 1.35, svgOrigin: "360 108", duration: 0.7 }, T.sus);
+    tl.to("#e-grp", { y: -16, duration: 0.7, ease: "power1.out" }, T.sus);
+    tl.to("#e-alt-ag", { rotation: 40, svgOrigin: "530 336", duration: 0.7 }, T.sus);
+    tl.to("#e-av", { rotation: 5, svgOrigin: "360 120", duration: 0.7, ease: "power2.inOut" }, T.baj);
+    tl.to("#e-ai-hz", { y: -10, duration: 0.7, ease: "power2.inOut" }, T.baj);
+    tl.to("#e-li", { scaleY: 1, svgOrigin: "360 108", duration: 0.7 }, T.baj);
+    tl.to("#e-grp", { y: 0, duration: 0.7 }, T.baj);
+    tl.to("#e-alt-ag", { rotation: 0, svgOrigin: "530 336", duration: 0.7 }, T.baj);
+    tl.to("#e-av", { rotation: 0, svgOrigin: "360 120", duration: 0.6 }, T.des-0.2);
+    tl.to("#e-ai-hz", { y: 0, duration: 0.6 }, T.des-0.2);
+    tl.to("#e-pot", { scaleY: 0.3, svgOrigin: "41 186", duration: 0.6, ease: "power2.out" }, T.red);
+    tl.to("#e-asi", { rotation: -20, svgOrigin: "110 336", duration: 1.4, ease: "power1.inOut" }, T.red+0.2);
+    tl.to("#e-li", { scaleY: 0.7, svgOrigin: "360 108", duration: 0.7 }, T.su2);
+    tl.to("#e-grp", { y: 16, duration: 0.7, ease: "power1.out" }, T.su2);
+    tl.to("#e-alt-ag", { rotation: -40, svgOrigin: "530 336", duration: 0.7 }, T.su2);
+    tl.to("#e-av", { rotation: -7, svgOrigin: "360 120", duration: 0.7, ease: "power2.inOut" }, T.sbe);
+    tl.to("#e-ai-hz", { y: 14, duration: 0.7, ease: "power2.inOut" }, T.sbe);
+    tl.to("#e-li", { scaleY: 1, svgOrigin: "360 108", duration: 0.7 }, T.sbe);
+    tl.to("#e-grp", { y: 0, duration: 0.7 }, T.sbe);
+    tl.to("#e-alt-ag", { rotation: 0, svgOrigin: "530 336", duration: 0.7 }, T.sbe);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["ejemplo"] = tl;
+  </script>
+</template>

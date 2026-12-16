@@ -1,0 +1,48 @@
+# Guion EP54 · Cap. 4 · La sustentación y la relación cabeceo/potencia
+# FAA-H-8083-15B, Cap. 4, Lift y Pitch/Power Relationship, pág. 4-6, Fig. 4-8 (Relationship of lift to AOA).
+# Cifras del manual: la sustentación actúa perpendicular al viento relativo y al eje lateral; referida al ala, no a la Tierra;
+#   no siempre es "hacia arriba". Depende de la densidad, el área del ala, la velocidad, el tipo de ala y el AOA; crece con el AOA
+#   hasta el ángulo de pérdida y luego cae. Fig. 4-8: aviones a 2°, 11° y 20° de AOA; CL-MAX 1.5 cerca de 20°, luego "Stall".
+#   Cabeceo con el elevador (controla el AOA); halar: cola baja, nariz sube, más AOA y sustentación. El elevador suele empujar
+#   la cola hacia abajo; con CG más atrás esa fuerza es menor → más energía para el rendimiento. Acelerador = velocidad.
+#   Método más preciso: cabeceo para la trayectoria + potencia para la velocidad; un cambio de cabeceo pide uno de potencia y viceversa.
+#   Acelerar a altitud constante: más empuje → más sustentación → bajar el cabeceo. Desacelerar: menos empuje → subir el cabeceo.
+# Precisión: el manual dice "directamente proporcional a ... la velocidad"; en realidad crece con el cuadrado de la velocidad.
+#   La narración dice solo "depende de ... la velocidad" (sin "proporcional"), para no repetir el error.
+# Ala fija y rotativa (regla 4C): esta sección trata el avión; el helicóptero (cíclico y colectivo) se ve en el Cap. 8. No se inventan diferencias.
+# Subtítulos: "dos/once/veinte grados de ángulo de ataque" → "2°/11°/20° de ángulo de ataque" (deben ir antes de "veinte grados" → "20 °C" del EP53).
+# Guion FONÉTICO; en pantalla van las cifras reales. APROBADO por el usuario el 2026-12-16.
+
+## gancho
+¿Sabías que la sustentación no siempre apunta hacia arriba? Episodio cincuenta y cuatro: la sustentación y la relación entre cabeceo y potencia.
+
+## direccion
+La sustentación actúa siempre perpendicular al viento relativo y al eje lateral de la aeronave. Está referida al ala, no al suelo. Por eso, cuando inclinas el avión, la sustentación se inclina con él. Olvidar esto es la fuente de muchos errores al aprender a volar.
+
+## magnitud
+¿Y de qué depende cuánta sustentación hay? De la densidad del aire, del área del ala y de la velocidad. También del tipo de ala y del ángulo de ataque.
+
+## grafica
+Mira esta gráfica del manual. Con dos grados de ángulo de ataque, el coeficiente de sustentación es pequeño. Con once grados de ángulo de ataque, ya es mucho mayor. Y cerca de veinte grados de ángulo de ataque llega a su máximo, uno coma cinco. Si sigues subiendo la nariz, la sustentación cae de golpe: es la pérdida. Por eso la sustentación se controla con dos cosas: el ángulo de ataque y la velocidad.
+
+## cabeceo
+Para mantener la misma sustentación cuando la velocidad baja, tienes que subir el cabeceo. El cabeceo lo controlas con el elevador: al halar el mando, la cola baja, la nariz sube, y aumentan el ángulo de ataque y la sustentación. Normalmente el elevador empuja la cola hacia abajo, y eso le cuesta energía al avión. Con el centro de gravedad más atrás, esa fuerza es menor y queda más energía para el rendimiento.
+
+## potencia
+La velocidad la controlas con el acelerador. El método más preciso es este: cabeceo para la trayectoria y potencia para la velocidad, los dos al mismo tiempo. Un cambio de cabeceo pide un cambio de potencia, y al revés.
+
+## ejemplo
+Por ejemplo, quieres acelerar sin cambiar de altitud. Das más potencia, la velocidad sube y con ella la sustentación. Para no subir, bajas la nariz. Para desacelerar, reduces la potencia, la sustentación baja, y para no perder altura, subes la nariz.
+
+## helicoptero
+Esta sección del manual habla del avión. La relación entre cabeceo y potencia en el helicóptero, con el cíclico y el colectivo, la veremos en el capítulo ocho.
+
+## repaso
+Recuerda: la sustentación es perpendicular al viento relativo, crece con el ángulo de ataque hasta la pérdida, y se vuela con cabeceo para la trayectoria y potencia para la velocidad.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: las curvas de resistencia y las regiones de mando.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.
