@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #r-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="rendimiento" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">PÁG. 4-5 · RENDIMIENTO</div>
+      <div id="r-tit" class="k-tit">Rendimiento</div>
+      <div id="r-visor">
+      <div id="r-pg-pag4-5" class="cz-pg"><div id="r-cam-pag4-5" class="cz-cam"><img src="assets/cartas/pag4-5.png" width="3564" height="4644" alt="Carta FAA pag4-5" /><div id="r-mk1" class="cz-mk" style="left: 2256.1px; top: 3353.2px; width: 1102.3px; height: 88.0px; border: 10.54px solid var(--green); border-radius: 15.80px; box-shadow: 0 0 42.1px var(--green);"></div><div id="r-mk2" class="cz-mk" style="left: 2320.3px; top: 3428.2px; width: 727.5px; height: 88.0px; border: 10.54px solid var(--green); border-radius: 15.80px; box-shadow: 0 0 42.1px var(--green);"></div><div id="r-mk3" class="cz-mk" style="left: 1916.4px; top: 3503.2px; width: 1229.0px; height: 88.0px; border: 10.54px solid var(--red); border-radius: 15.80px; box-shadow: 0 0 42.1px var(--red);"></div><div id="r-mk4" class="cz-mk" style="left: 1916.4px; top: 3578.2px; width: 572.3px; height: 88.0px; border: 10.54px solid var(--red); border-radius: 15.80px; box-shadow: 0 0 42.1px var(--red);"></div></div></div>
+        <div id="r-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><text x="320" y="70" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">VALE PARA LOS DOS</text><g id="r-av"><g transform="translate(170 300) scale(1.0)"><path d="M-120 -6 L60 -12 Q112 -10 122 0 Q112 10 60 10 L-120 6 Z" fill="var(--ink)" /><path d="M-118 -6 L-130 -50 L-106 -50 L-84 -8 Z" fill="var(--ink)" /><path d="M-128 -3 L-88 -3 L-88 3 L-128 3 Z" fill="var(--ink)" /><path d="M-22 -2 L42 -2 L46 5 L-26 5 Z" fill="#5b7894" stroke="var(--ink)" stroke-width="2" /><path d="M70 -8 L96 -8 L104 -2 L70 -2 Z" fill="#0b2f63" opacity="0.8" /></g></g><g id="r-he"><g transform="translate(470 300) scale(0.62)"><path d="M-40 -30 Q30 -50 70 -10 Q80 20 40 30 L-40 30 Q-60 0 -40 -30 Z" fill="var(--ink)" /><path d="M30 -30 Q62 -20 70 -6 L36 -6 Z" fill="#3b5a7a" /><path d="M-50 -10 L-190 -4 L-190 4 L-50 12 Z" fill="var(--ink)" /><path d="M-190 -4 L-200 -40 L-186 -40 L-180 0 Z" fill="var(--ink)" /><path d="M-4 -40 L-4 -58 L6 -58 L6 -40 Z" fill="var(--ink)" /><rect x="-170" y="-64" width="340" height="7" rx="3" fill="var(--ink)" /><path d="M-30 30 L-36 48 M30 30 L36 48 M-60 48 L70 48" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" /></g></g><text x="170" y="390" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">AVIÓN</text><text x="470" y="390" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">HELICÓPTERO</text></svg></div>
+        <div id="r-fuente">FAA-H-8083-15B · pág. 4-5</div>
+      </div>
+      <div id="r-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">AIRE MÁS DENSO</span>Altitud de densidad <b>más baja</b> → la aeronave <b>rinde más</b>.</div>
+      <div id="r-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">AIRE MENOS DENSO</span>Altitud de densidad <b>más alta</b> → <b>rinde menos</b>, en el mismo aeropuerto.</div>
+      <div id="r-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">AVIÓN Y HELICÓPTERO</span>El manual no los distingue aquí: <b>vale para ambos</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"imp": "importante-0.2", "den": "denso@1-0.2", "mas": "más@2-0.2", "men": "menos@1-0.2", "sub": "sube-0.2", "aer": "aeropuerto-0.3", "avi": "esto-0.3"};
+    const T = {"imp": 0.442, "den": 2.204, "mas": 5.361, "men": 6.94, "sub": 8.902, "aer": 11.832, "avi": 12.749, "dur": 15.48, "fin": 15.15};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#r-cam-pag4-5", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#r-pg-pag4-5", { opacity: 1 }, 0);
+    tl.to("#r-cam-pag4-5", { ...{"x": -684.58, "y": -1203.48, "rotation": 0, "scale": 0.37966}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#r-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.den);
+    tl.to("#r-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.mas);
+    tl.to("#r-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.men);
+    tl.to("#r-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sub);
+    tl.to("#r-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.den);
+    tl.to("#r-n1", { opacity: 0, duration: 0.2 }, T.men-0.25);
+    tl.fromTo("#r-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.men);
+    tl.to("#r-n2", { opacity: 0, duration: 0.2 }, T.avi-0.25);
+    tl.fromTo("#r-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.avi);
+    tl.fromTo("#r-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.avi-0.3);
+    tl.to("#r-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["rendimiento"] = tl;
+  </script>
+</template>

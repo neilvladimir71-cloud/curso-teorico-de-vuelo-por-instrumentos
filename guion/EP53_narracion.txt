@@ -1,0 +1,42 @@
+# Guion EP53 · Cap. 4 · La altitud de densidad
+# FAA-H-8083-15B, Cap. 4, Density Altitude, págs. 4-5 y 4-6, Fig. 4-7 (Koch chart sample).
+# Cifras del manual: altitud de densidad = altitud de presión corregida por temperatura no estándar;
+#   aire más denso (DA más baja) → más rendimiento; aire menos denso (DA más alta) → menos rendimiento;
+#   en condiciones estándar PA y DA coinciden; se calcula con la carta de Koch o un computador de vuelo;
+#   sin carta: +120 ft por cada °C sobre la ISA. Ejemplo: 3,000 ft PA → ISA 9 °C; real 20 °C → +11 °C × 120 = 1,320 ft → DA 4,320 ft.
+#   Carta de Koch: unir con una recta la temperatura y la altitud de presión del aeropuerto; leer el % que se suma
+#   a la carrera de despegue y el % que disminuye el régimen de ascenso.
+# Ala fija y rotativa (regla 4C): el manual no distingue en esta sección; se dice que vale para ambos, sin inventar diferencias.
+# Fonética: "Koch" se escribe "coc" para la voz; añadir "carta de coc" → "carta de Koch" a SUSTITUCIONES.
+# Guion FONÉTICO; en pantalla van las cifras reales. APROBADO por el usuario el 2026-12-16.
+
+## gancho
+¿Por qué el mismo avión despega peor en una tarde de calor que en una mañana fría? Episodio cincuenta y tres: la altitud de densidad.
+
+## definicion
+En el episodio anterior vimos la altitud de presión. La altitud de densidad es esa misma altitud de presión, pero corregida por la temperatura cuando no es la estándar. Dicho de otra forma, es la altura de la atmósfera estándar donde encontrarías el mismo aire que tienes ahora.
+
+## rendimiento
+Y aquí está lo importante. Cuando el aire es más denso, la altitud de densidad baja y la aeronave rinde más. Cuando el aire es menos denso, la altitud de densidad sube y la aeronave rinde menos, aunque estés en el mismo aeropuerto. Esto vale igual para el avión y para el helicóptero.
+
+## estandar
+Si el día es exactamente estándar, la altitud de presión y la altitud de densidad coinciden. Pero eso casi nunca pasa, por eso la altitud de densidad se usa para calcular el rendimiento.
+
+## koch
+¿Cómo se calcula? Con un computador de vuelo, o con la carta de coc. En la carta unes con una línea recta la temperatura y la altitud de presión del aeropuerto, y lees dos cosas: cuánto por ciento se alarga tu carrera de despegue y cuánto por ciento baja tu régimen de ascenso.
+
+## regla
+Y si no tienes carta, hay un atajo: suma ciento veinte pies por cada grado Celsius por encima de la i ese a.
+
+## ejemplo
+Veamos un ejemplo. Estás a tres mil pies de altitud de presión. La i ese a predice quince grados menos seis, o sea nueve grados. Pero hoy hace veinte grados: son once grados de más. Once por ciento veinte da mil trescientos veinte pies. Súmalos a los tres mil, y tu altitud de densidad es de cuatro mil trescientos veinte pies. Tu aeronave va a rendir como si estuviera más de mil pies más arriba.
+
+## repaso
+Recuerda: calor y altura suben la altitud de densidad, y cuanto más alta, menos rinde tu aeronave. Atajo: ciento veinte pies por cada grado sobre la i ese a.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la sustentación y la relación entre cabeceo y potencia.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.

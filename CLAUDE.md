@@ -117,6 +117,16 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
 
 ## 4. Gráficos según el tipo de tema
 
+**Prioridad de recursos visuales (regla del usuario, 2026-12-16; vale para todos los episodios e introducciones)**:
+1. **Primero, lo original**: figuras, tablas y gráficas de los manuales FAA, cartas y publicaciones oficiales (d-TPP,
+   Chart Supplement, cartas en ruta…), mostradas tal cual (página o figura renderizada en alta resolución).
+2. **Las explicaciones se hacen sobre ese original**: zoom, resaltados ámbar y dibujos/animaciones encima de la carta o
+   figura, sincronizados con la voz (como en la regla 4D).
+3. **Fotos y videos reales propios** (flyhnd: cabina, Garmin G1000 del Écureuil, colectivo, radios…) siempre que haya
+   material disponible y aporte.
+4. **Solo si no existe original**, se redibuja en SVG / se anima desde cero.
+Los primeros episodios se veían faltos de recursos: evitar escenas de solo texto o dibujo cuando hay material real.
+
 **A) Episodios normativos, de espacio aéreo, cartas y procedimientos** (Introducción,
 Cap. 1, Cap. 2, partes regulatorias):
 - Diagramas aeronáuticos animados en **SVG inline** construidos a mano (no imágenes rasterizadas).
@@ -316,4 +326,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP52 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`; EP35 cierra el Cap. 2; EP36 abre el Cap. 3; EP47 cierra el Cap. 3; EP48 abre el Cap. 4). Se produce **uno por uno**: guion → aprobación → producción → aprobación → render. El Cap. 3 (Factores humanos) se dividió en EP36–EP47 (aprobado 2026-12-07). El Cap. 4 (Factores aerodinámicos) se divide en EP48–EP64 (aprobado 2026-12-08). Introducciones terminadas el 2026-12-15: general + Cap. 1 a Cap. 8 (`episodios/INTRO-*`, `tools/trailer.py`). Siguiente: EP53 (altitud de densidad), según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP53 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`; EP35 cierra el Cap. 2; EP36 abre el Cap. 3; EP47 cierra el Cap. 3; EP48 abre el Cap. 4). Se produce **uno por uno**: guion → aprobación → producción → aprobación → render. El Cap. 3 (Factores humanos) se dividió en EP36–EP47 (aprobado 2026-12-07). El Cap. 4 (Factores aerodinámicos) se divide en EP48–EP64 (aprobado 2026-12-08). Introducciones terminadas el 2026-12-15: general + Cap. 1 a Cap. 8 (`episodios/INTRO-*`, `tools/trailer.py`). Siguiente: EP54 (sustentación y cabeceo/potencia), según [EPISODIOS.md](EPISODIOS.md).

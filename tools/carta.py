@@ -75,8 +75,10 @@ def _vista(pag, region, rot, margen=0.9, zmax=1.55):
     return {"x": round(VW / 2 - cx, 2), "y": round(VH / 2 - cy, 2), "rotation": rot, "scale": round(s, 5)}
 
 
-def carta(id_, pfx, chip, tit, anclas, tomas, notas=(), fuente="", extra_js=(), paneles=()):
-    """paneles: [(id, html, t_entra|None, t_sale|None)] paneles propios (p. ej. un diagrama SVG) sobre la carta."""
+def carta(id_, pfx, chip, tit, anclas, tomas, notas=(), fuente="", extra_js=(), paneles=(), sobre=None):
+    """paneles: [(id, html, t_entra|None, t_sale|None)] paneles propios (p. ej. un diagrama SVG) sobre la carta.
+    sobre: {clave_pagina: svg} dibujo encima de la carta original (regla 4D), en PUNTOS PDF de esa página;
+    viaja con la cámara (zoom) y se anima con extra_js por ids."""
     paginas = []
     for tm in tomas:
         if tm.pag not in paginas:
@@ -130,7 +132,10 @@ def carta(id_, pfx, chip, tit, anclas, tomas, notas=(), fuente="", extra_js=(), 
         capas.append(
             f'      <div id="{pfx}-pg-{p.clave}" class="cz-pg"><div id="{pfx}-cam-{p.clave}" class="cz-cam">'
             f'<img src="{p.src}" width="{p.w * K:.0f}" height="{p.h * K:.0f}" alt="Carta FAA {p.clave}" />'
-            + "".join(marcas_html[p.clave]) + "</div></div>")
+            + "".join(marcas_html[p.clave])
+            + (f'<svg class="cz-sobre" viewBox="0 0 {p.w:g} {p.h:g}" width="{p.w * K:.0f}" height="{p.h * K:.0f}">'
+               f'{(sobre or {})[p.clave]}</svg>' if (sobre or {}).get(p.clave) else "")
+            + "</div></div>")
     notas_html = []
     for i, (t, col, clave, texto) in enumerate(notas):
         nid = f"{pfx}-n{i + 1}"
@@ -162,6 +167,7 @@ def carta(id_, pfx, chip, tit, anclas, tomas, notas=(), fuente="", extra_js=(), 
     .cz-cam {{ position: absolute; left: 0; top: 0; }}
     .cz-cam img {{ position: absolute; left: 0; top: 0; display: block; }}
     .cz-capa {{ position: absolute; inset: 0; z-index: 2; background: #0b1218; }}
+    .cz-sobre {{ position: absolute; left: 0; top: 0; overflow: visible; }}
     .cz-mk {{ position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }}
     #{pfx}-fuente {{ position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
       font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }}
