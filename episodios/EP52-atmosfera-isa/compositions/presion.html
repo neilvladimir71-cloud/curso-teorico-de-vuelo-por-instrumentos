@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #a-wrap { position: absolute; inset: 0; }
+    #a-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #a-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="presion" data-width="1080" data-height="1920">
+    <div id="a-wrap">
+      <div id="a-chip" class="k-chip">PÁG. 4-5 · PRESSURE ALTITUDE</div>
+      <div id="a-tit" class="k-tit">Altitud de presión</div>
+      <div id="a-visor">
+      <div id="a-pg-pag4-5" class="cz-pg"><div id="a-cam-pag4-5" class="cz-cam"><img src="assets/cartas/pag4-5.png" width="3564" height="4644" alt="Carta FAA pag4-5" /><div id="a-mk1" class="cz-mk" style="left: 1916.4px; top: 1763.2px; width: 1036.6px; height: 88.0px; border: 9.37px solid var(--amber); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--amber);"></div><div id="a-mk2" class="cz-mk" style="left: 3128.4px; top: 1838.2px; width: 244.2px; height: 88.0px; border: 9.37px solid var(--cyan); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--cyan);"></div><div id="a-mk3" class="cz-mk" style="left: 2848.4px; top: 1988.2px; width: 401.3px; height: 88.0px; border: 9.37px solid var(--amber); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--amber);"></div><div id="a-mk4" class="cz-mk" style="left: 1916.4px; top: 2588.2px; width: 1064.2px; height: 88.0px; border: 9.37px solid var(--green); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--green);"></div><div id="a-mk5" class="cz-mk" style="left: 2150.9px; top: 2663.2px; width: 293.3px; height: 88.0px; border: 9.37px solid var(--cyan); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--cyan);"></div></div></div>
+        <div id="a-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><circle cx="170" cy="210" r="140" fill="#0a0f14" /><circle cx="170" cy="210" r="140" fill="none" stroke="#3b4652" stroke-width="11" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(0 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(36 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(72 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(108 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(144 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(180 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(216 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(252 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(288 170 210)" /><line x1="170" y1="74" x2="170" y2="82" stroke="var(--ink)" stroke-width="3" transform="rotate(324 170 210)" /><text x="170.0" y="109.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">0</text><text x="274.6" y="185.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">2</text><text x="234.7" y="308.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">4</text><text x="105.3" y="308.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">6</text><text x="65.4" y="185.0" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">8</text><g id="a-ag"><path d="M166 220 L170 86 L174 220 Z" fill="var(--ink)" /></g><circle cx="170" cy="210" r="6" fill="var(--ink)" /><rect x="206" y="194" width="108" height="38" rx="4" fill="#05080b" stroke="var(--ink)" stroke-width="2" /><text id="a-win" x="260" y="223" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">29.92</text><line x1="360" y1="300" x2="630" y2="300" stroke="var(--ink)" stroke-width="4" /><text x="630" y="336" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">NIVEL DEL MAR</text><g id="a-sdp"><line x1="360" y1="300" x2="630" y2="300" stroke="var(--amber)" stroke-width="5" stroke-dasharray="14 8" /><text x="630" y="286" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">SDP · 29.92 "Hg</text></g><text id="a-fl" x="345" y="110" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">NIVELES DE VUELO</text><text id="a-fl2" x="345" y="146" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">DESDE 18,000 FT</text></svg></div>
+        <div id="a-fuente">FAA-H-8083-15B · pág. 4-5</div>
+      </div>
+      <div id="a-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">PLANO DE REFERENCIA ESTÁNDAR</span>Nivel teórico con <b>29.92 "Hg</b> (SDP).</div>
+      <div id="a-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">TU ALTÍMETRO</span>Un <b>barómetro sensible</b>.</div>
+      <div id="a-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">CON 29.92 "Hg</span>Lo que marca es la <b>altitud de presión</b>.</div>
+      <div id="a-n4" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">SIRVE PARA</span>El <b>rendimiento</b> y los <b>niveles de vuelo</b> desde 18,000 ft.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "altitud-0.1", "pla": "plano-0.2", "teo": "teórico-0.2", "bar": "barómetro-0.3", "ven": "ventanilla-0.3", "ren": "rendimiento-0.2", "niv": "niveles-0.2"};
+    const T = {"ini": 0.07, "pla": 2.274, "teo": 4.621, "bar": 9.409, "ven": 12.694, "ren": 17.011, "niv": 18.248, "dur": 21.28, "fin": 20.95};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#a-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#a-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#a-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#a-cam-pag4-5", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#a-pg-pag4-5", { opacity: 1 }, 0);
+    tl.to("#a-cam-pag4-5", { ...{"x": -808.96, "y": -620.72, "rotation": 0, "scale": 0.42667}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#a-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ini);
+    tl.to("#a-mk1", { opacity: 0, duration: 0.25 }, T.ren-0.4-1.2);
+    tl.fromTo("#a-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.bar);
+    tl.to("#a-mk2", { opacity: 0, duration: 0.25 }, T.ren-0.4-1.2);
+    tl.fromTo("#a-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ven);
+    tl.to("#a-mk3", { opacity: 0, duration: 0.25 }, T.ren-0.4-1.2);
+    tl.to("#a-cam-pag4-5", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.ren-0.4-1.15);
+    tl.to("#a-cam-pag4-5", { ...{"x": -808.96, "y": -881.84, "rotation": 0, "scale": 0.42667}, duration: 0.95, ease: "power2.inOut" }, T.ren-0.4-0.25);
+    tl.fromTo("#a-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ren);
+    tl.to("#a-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.niv);
+    tl.to("#a-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#a-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.pla);
+    tl.to("#a-n1", { opacity: 0, duration: 0.2 }, T.bar-0.25);
+    tl.fromTo("#a-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.bar);
+    tl.to("#a-n2", { opacity: 0, duration: 0.2 }, T.ven-0.25);
+    tl.fromTo("#a-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ven);
+    tl.to("#a-n3", { opacity: 0, duration: 0.2 }, T.ren-0.25);
+    tl.fromTo("#a-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ren);
+    tl.fromTo("#a-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.bar-0.3);
+    tl.to("#a-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#a-fl", "#a-fl2"], { opacity: 0 }, 0);
+    tl.fromTo("#a-win", { opacity: 0.2 }, { opacity: 1, duration: 0.3, yoyo: true, repeat: 3 }, T.ven);
+    tl.to("#a-ag", { rotation: 216, svgOrigin: "170 210", duration: 1.2, ease: "power2.inOut" }, T.ven+0.3);
+    tl.fromTo("#a-sdp", { y: 0 }, { y: -40, duration: 1.0, ease: "sine.inOut", yoyo: true, repeat: 1 }, T.bar);
+    tl.fromTo("#a-fl", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.niv);
+    tl.fromTo("#a-fl2", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.niv);
+    tl.to("#a-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["presion"] = tl;
+  </script>
+</template>

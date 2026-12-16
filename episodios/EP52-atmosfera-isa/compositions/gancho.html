@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 4 · EP 52</div>
+      <div id="g-tit">La atmósfera</div>
+      <div id="g-sub">ISA y altitud de presión</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<defs><linearGradient id="g-aire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.05" /><stop offset="1" stop-color="#22d3ee" stop-opacity="0.75" /></linearGradient></defs><rect x="250" y="0" width="140" height="250" fill="url(#g-aire)" stroke="var(--cyan)" stroke-width="3" stroke-dasharray="10 8" /><rect x="200" y="252" width="240" height="40" rx="8" fill="#5b7894" /><rect id="g-disp" x="250" y="256" width="140" height="32" rx="4" fill="#05080b" /><text x="320" y="282" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">14.7 lb</text><text x="410" y="60" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#1b2a3a">1 in²</text><text x="20" y="330" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#1b2a3a">NIVEL DEL MAR</text>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 4 · Atmosphere · págs. 4-4 y 4-5</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "estándar-0.2", "pes": "peso-0.2"};
+    const T = {"ep": 3.235, "sub": 6.115, "pes": 1.848, "dur": 8.62, "fin": 8.29};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-disp", { scale: 1 }, { scale: 1.15, svgOrigin: "320 272", duration: 0.25, yoyo: true, repeat: 1 }, T.pes);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

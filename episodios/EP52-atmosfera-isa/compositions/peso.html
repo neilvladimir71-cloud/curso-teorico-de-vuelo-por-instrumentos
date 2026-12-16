@@ -1,0 +1,66 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #p-wrap { position: absolute; inset: 0; }
+    #p-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #p-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="peso" data-width="1080" data-height="1920">
+    <div id="p-wrap">
+      <div id="p-chip" class="k-chip">PÁG. 4-5 · EL AIRE PESA</div>
+      <div id="p-tit" class="k-tit">El aire pesa</div>
+      <div id="p-visor">
+      <div id="p-pg-pag4-5" class="cz-pg"><div id="p-cam-pag4-5" class="cz-cam"><img src="assets/cartas/pag4-5.png" width="3564" height="4644" alt="Carta FAA pag4-5" /><div id="p-mk1" class="cz-mk" style="left: 793.1px; top: 1647.7px; width: 321.2px; height: 88.0px; border: 9.37px solid var(--amber); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--amber);"></div></div></div>
+        <div id="p-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><rect x="60" y="40" width="160" height="340" fill="#13283d" /><rect id="p-mit" x="60" y="250" width="160" height="130" fill="var(--cyan)" opacity="0.8" /><line x1="40" y1="250" x2="600" y2="250" stroke="var(--amber)" stroke-width="4" stroke-dasharray="12 8" id="p-l18" /><text id="p-t18" x="240" y="242" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">18,000 ft</text><text id="p-tm" x="240" y="300" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">≈ MITAD DEL AIRE</text><text id="p-tr1" x="240" y="110" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">EL RESTO: MÁS DE</text><text id="p-tr2" x="240" y="146" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">1,000 MILLAS</text><line x1="40" y1="380" x2="600" y2="380" stroke="var(--ink)" stroke-width="4" /><text x="240" y="412" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">NIVEL DEL MAR</text><g id="p-col"><rect x="545" y="60" width="60" height="240" fill="var(--cyan)" opacity="0.35" stroke="var(--cyan)" stroke-width="3" /><rect x="500" y="304" width="136" height="40" rx="8" fill="#1f3347" stroke="#5b7894" stroke-width="3" /><text x="568" y="333" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">14.7 lb</text></g></svg></div>
+        <div id="p-fuente">FAA-H-8083-15B · pág. 4-5</div>
+      </div>
+      <div id="p-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">AL NIVEL DEL MAR</span>1 pulgada cuadrada de aire: <b>14.7 lb</b>.</div>
+      <div id="p-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">LA MITAD DEL AIRE</span>En los primeros <b>18,000 ft</b>.</div>
+      <div id="p-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">EL RESTO</span>Repartido en <b>más de 1,000 millas</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"pes": "pesa-0.2", "cat": "catorce-0.2", "mit": "mitad-0.2", "die": "dieciocho-0.2", "res": "resto-0.2", "mil": "mil@2-0.2"};
+    const T = {"pes": 1.72, "cat": 5.986, "mit": 8.665, "die": 10.201, "res": 11.822, "mil": 13.187, "dur": 15.01, "fin": 14.68};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#p-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#p-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#p-cam-pag4-5", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#p-pg-pag4-5", { opacity: 1 }, 0);
+    tl.to("#p-cam-pag4-5", { ...{"x": -171.52, "y": -511.92, "rotation": 0, "scale": 0.42667}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#p-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cat);
+    tl.to("#p-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#p-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cat);
+    tl.to("#p-n1", { opacity: 0, duration: 0.2 }, T.mit-0.25);
+    tl.fromTo("#p-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.mit);
+    tl.to("#p-n2", { opacity: 0, duration: 0.2 }, T.res-0.25);
+    tl.fromTo("#p-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.res);
+    tl.fromTo("#p-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.cat+1.4);
+    tl.to("#p-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#p-mit", "#p-l18", "#p-t18", "#p-tm", "#p-tr1", "#p-tr2"], { opacity: 0 }, 0);
+    tl.from("#p-col", { opacity: 0, y: -40, duration: 0.5 }, T.cat+1.6);
+    tl.fromTo("#p-l18", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.die);
+    tl.fromTo("#p-t18", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.die);
+    tl.fromTo("#p-mit", { opacity: 0, scaleY: 0 }, { opacity: 0.8, scaleY: 1, svgOrigin: "140 380", duration: 0.7 }, T.mit);
+    tl.fromTo("#p-tm", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.mit);
+    tl.fromTo("#p-tr1", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.res);
+    tl.fromTo("#p-tr2", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.res);
+    tl.to("#p-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["peso"] = tl;
+  </script>
+</template>

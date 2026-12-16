@@ -1,0 +1,70 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s-wrap { position: absolute; inset: 0; }
+    #s-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #s-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="isa" data-width="1080" data-height="1920">
+    <div id="s-wrap">
+      <div id="s-chip" class="k-chip">PÁG. 4-5 · ISA</div>
+      <div id="s-tit" class="k-tit">Atmósfera ISA</div>
+      <div id="s-visor">
+      <div id="s-pg-pag4-5" class="cz-pg"><div id="s-cam-pag4-5" class="cz-cam"><img src="assets/cartas/pag4-5.png" width="3564" height="4644" alt="Carta FAA pag4-5" /><div id="s-mk1" class="cz-mk" style="left: 422.4px; top: 3603.7px; width: 1179.6px; height: 88.0px; border: 9.37px solid var(--cyan); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--cyan);"></div><div id="s-mk2" class="cz-mk" style="left: 3042.5px; top: 248.2px; width: 315.4px; height: 88.0px; border: 9.37px solid var(--amber); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--amber);"></div><div id="s-mk3" class="cz-mk" style="left: 2535.9px; top: 323.2px; width: 434.5px; height: 88.0px; border: 9.37px solid var(--cyan); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--cyan);"></div><div id="s-mk4" class="cz-mk" style="left: 1916.5px; top: 473.2px; width: 1084.9px; height: 88.0px; border: 9.37px solid var(--amber); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--amber);"></div><div id="s-mk5" class="cz-mk" style="left: 1916.5px; top: 548.2px; width: 814.4px; height: 88.0px; border: 9.37px solid var(--cyan); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--cyan);"></div></div></div>
+        <div id="s-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><text x="40" y="34" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">ALTITUD</text><text x="400" y="34" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">PRESIÓN</text><text x="600" y="34" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">TEMP.</text><g id="s-f0"><line x1="40" y1="405" x2="600" y2="405" stroke="#2c4358" stroke-width="2" /><text x="40" y="395" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">0 ft</text><text x="400" y="395" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">29.92 "Hg</text><text x="600" y="395" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">15 °C</text></g><g id="s-f1"><line x1="40" y1="342" x2="600" y2="342" stroke="#2c4358" stroke-width="2" /><text x="40" y="332" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">2,000 ft</text><text x="400" y="332" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">27.92 "Hg</text><text x="600" y="332" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">11 °C</text></g><g id="s-f2"><line x1="40" y1="279" x2="600" y2="279" stroke="#2c4358" stroke-width="2" /><text x="40" y="269" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">4,000 ft</text><text x="400" y="269" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">25.92 "Hg</text><text x="600" y="269" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">7 °C</text></g><g id="s-f3"><line x1="40" y1="216" x2="600" y2="216" stroke="#2c4358" stroke-width="2" /><text x="40" y="206" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">6,000 ft</text><text x="400" y="206" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">23.92 "Hg</text><text x="600" y="206" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">3 °C</text></g><g id="s-f4"><line x1="40" y1="153" x2="600" y2="153" stroke="#2c4358" stroke-width="2" /><text x="40" y="143" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">8,000 ft</text><text x="400" y="143" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">21.92 "Hg</text><text x="600" y="143" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">-1 °C</text></g><g id="s-f5"><line x1="40" y1="90" x2="600" y2="90" stroke="#2c4358" stroke-width="2" /><text x="40" y="80" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">10,000 ft</text><text x="400" y="80" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--amber)">19.92 "Hg</text><text x="600" y="80" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">-5 °C</text></g></svg></div>
+        <div id="s-fuente">FAA-H-8083-15B · pág. 4-5</div>
+      </div>
+      <div id="s-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">REFERENCIA COMÚN</span>La <b>OACI</b> creó la atmósfera estándar (ISA).</div>
+      <div id="s-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">NIVEL DEL MAR · ISA</span><b>29.92 "Hg</b> y <b>15 °C</b> (59 °F).</div>
+      <div id="s-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">CADA 1,000 FT (TROPOSFERA)</span><b>−1 "Hg</b> de presión y <b>−2 °C</b> de temperatura.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"oac": "oaci-0.2", "ise": "ese@1-0.4", "nmar": "mar-0.2", "vei": "veintinueve-0.2", "qui": "quince-0.2", "sub": "subes-0.2", "pul": "pulgada-0.3", "tem": "temperatura@2-0.2"};
+    const T = {"oac": 1.593, "ise": 4.123, "nmar": 6.104, "vei": 7.128, "qui": 11.266, "sub": 13.427, "pul": 17.679, "tem": 18.803, "dur": 20.87, "fin": 20.54};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#s-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#s-cam-pag4-5", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#s-pg-pag4-5", { opacity: 1 }, 0);
+    tl.to("#s-cam-pag4-5", { ...{"x": -171.52, "y": -1424.56, "rotation": 0, "scale": 0.42667}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#s-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.oac);
+    tl.to("#s-mk1", { opacity: 0, duration: 0.25 }, T.nmar-0.4-1.2);
+    tl.to("#s-cam-pag4-5", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.nmar-0.4-1.15);
+    tl.to("#s-cam-pag4-5", { ...{"x": -808.96, "y": -24.24, "rotation": 0, "scale": 0.42667}, duration: 0.95, ease: "power2.inOut" }, T.nmar-0.4-0.25);
+    tl.fromTo("#s-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vei);
+    tl.to("#s-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#s-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.qui);
+    tl.to("#s-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#s-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.pul);
+    tl.to("#s-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#s-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tem);
+    tl.to("#s-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#s-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.oac);
+    tl.to("#s-n1", { opacity: 0, duration: 0.2 }, T.vei-0.25);
+    tl.fromTo("#s-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.vei);
+    tl.to("#s-n2", { opacity: 0, duration: 0.2 }, T.sub-0.25);
+    tl.fromTo("#s-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sub);
+    tl.fromTo("#s-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.sub-0.2);
+    tl.to("#s-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#s-f1", "#s-f2", "#s-f3", "#s-f4", "#s-f5"], { opacity: 0 }, 0);
+    tl.to(["#s-f1", "#s-f2", "#s-f3", "#s-f4", "#s-f5"], { opacity: 1, duration: 0.3, stagger: 0.45 }, T.sub+0.2);
+    tl.to("#s-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["isa"] = tl;
+  </script>
+</template>

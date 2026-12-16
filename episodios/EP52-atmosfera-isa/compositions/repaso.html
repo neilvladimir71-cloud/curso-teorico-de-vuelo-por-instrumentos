@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-p1 { top: 568px; height: 340px; }
+    #r-c1 { top: 928px; border-color: var(--amber); } #r-c1 .k-k { color: var(--amber); }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">REPASO</div>
+      <div id="r-tit" class="k-tit">Recuerda</div>
+      <div id="r-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><g id="r-a"><text x="40" y="80" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">NIVEL DEL MAR · ISA</text><text x="40" y="130" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--amber)">29.92 "Hg · 15 °C</text></g><g id="r-b"><text x="40" y="220" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">CADA 1,000 FT</text><text x="40" y="270" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--cyan)">−1 "Hg · −2 °C</text></g>
+        </svg>
+      </div>
+      <div id="r-c1" class="k-card"><span class="k-k">ATMÓSFERA ESTÁNDAR</span>La referencia de tus <b>instrumentos</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "mar": "mar-0.3", "cad": "cada-0.3"};
+    const T = {"ini": 0.0, "mar": 4.056, "cad": 6.659, "dur": 8.27, "fin": 7.94};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#r-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#r-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#r-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#r-c1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T.mar);
+    tl.set(["#r-b"], { opacity: 0 }, 0);
+    tl.to("#r-b", { opacity: 1, duration: 0.35 }, T.cad);
+    tl.to("#r-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>
