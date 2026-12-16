@@ -16,6 +16,12 @@ from pathlib import Path
 # Secuencias fonéticas -> texto en pantalla (las más largas primero)
 SUSTITUCIONES = [
     ("episodio cincuenta y cuatro", "episodio 54"),
+    ("episodio cincuenta y cinco", "episodio 55"),
+    ("entre el ochenta y el ochenta y ocho por ciento", "entre el 80 y el 88 %"),
+    ("ciento sesenta caballos", "160 hp"),
+    ("ciento veintiocho caballos", "128 hp"),
+    ("el punto uno", "el punto 1"),
+    ("el punto dos", "el punto 2"),
     ("quince grados celsius", "15 °C"),
     ("veinte barra doce", "20/12"),
     ("quince menos seis", "15 − 6"),

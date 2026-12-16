@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #c-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="curva" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip" class="k-chip">FIG. 4-9 · CURVAS</div>
+      <div id="c-tit" class="k-tit">La curva</div>
+      <div id="c-visor">
+      <div id="c-pg-pag4-7" class="cz-pg"><div id="c-cam-pag4-7" class="cz-cam"><img src="assets/cartas/pag4-7.png" width="3564" height="4644" alt="Carta FAA pag4-7" /><div id="c-mk1" class="cz-mk" style="left: 1314.0px; top: 1122.0px; width: 252.0px; height: 60.0px; border: 11.67px solid var(--green); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--green);"></div><div id="c-mk2" class="cz-mk" style="left: 1596.0px; top: 522.0px; width: 168.0px; height: 120.0px; border: 11.67px solid var(--cyan); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--cyan);"></div><div id="c-mk3" class="cz-mk" style="left: 1146.0px; top: 540.0px; width: 198.0px; height: 72.0px; border: 11.67px solid var(--red); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--red);"></div><div id="c-mk4" class="cz-mk" style="left: 1164.0px; top: 294.0px; width: 288.0px; height: 84.0px; border: 11.67px solid var(--amber); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--amber);"></div><div id="c-mk5" class="cz-mk" style="left: 2352.0px; top: 294.0px; width: 630.0px; height: 84.0px; border: 11.67px solid var(--amber); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--amber);"></div><div id="c-mk6" class="cz-mk" style="left: 2442.0px; top: 564.0px; width: 228.0px; height: 126.0px; border: 11.67px solid var(--red); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--red);"></div></div></div>
+
+        <div id="c-fuente">FAA-H-8083-15B · pág. 4-7</div>
+      </div>
+      <div id="c-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">INDUCIDA + PARÁSITA</span>Juntas dan la <b>resistencia total</b>: la curva de resistencia.</div>
+      <div id="c-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">CADA UNA A SU VELOCIDAD</span>Inducida: alta <b>a baja velocidad</b>. Parásita: crece <b>al ir rápido</b>.</div>
+      <div id="c-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">GRÁFICA A</span><b>Empuje</b> requerido: aviones a <b>reacción</b>.</div>
+      <div id="c-n4" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">GRÁFICA B · LA DE ESTE CAPÍTULO</span><b>Potencia</b> requerida: aviones de <b>hélice</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"jun": "juntas-0.3", "ind": "inducida@1-0.2", "par": "parásita@1-0.2", "tot": "total-0.2", "baj": "baja-0.2", "rap": "rápido-0.3", "rea": "reacción-0.4", "pot": "potencia@1-0.5", "cap": "capítulo-0.3"};
+    const T = {"jun": 0.51, "ind": 1.762, "par": 2.402, "tot": 4.365, "baj": 8.333, "rap": 10.878, "rea": 14.213, "pot": 16.288, "cap": 19.56, "dur": 20.75, "fin": 20.42};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#c-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#c-cam-pag4-7", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#c-pg-pag4-7", { opacity: 1 }, 0);
+    tl.to("#c-cam-pag4-7", { ...{"x": -66.74, "y": -73.89, "rotation": 0, "scale": 0.34286}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#c-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ind);
+    tl.to("#c-mk1", { opacity: 0, duration: 0.25 }, T.pot-1.2);
+    tl.fromTo("#c-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.par);
+    tl.to("#c-mk2", { opacity: 0, duration: 0.25 }, T.pot-1.2);
+    tl.fromTo("#c-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tot);
+    tl.to("#c-mk3", { opacity: 0, duration: 0.25 }, T.pot-1.2);
+    tl.fromTo("#c-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rea);
+    tl.to("#c-mk4", { opacity: 0, duration: 0.25 }, T.pot-1.2);
+    tl.to("#c-cam-pag4-7", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.pot-1.15);
+    tl.to("#c-cam-pag4-7", { ...{"x": -587.2, "y": -73.89, "rotation": 0, "scale": 0.34286}, duration: 0.95, ease: "power2.inOut" }, T.pot-0.25);
+    tl.fromTo("#c-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.pot+0.3);
+    tl.to("#c-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#c-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.pot+0.6);
+    tl.to("#c-mk6", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#c-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ind);
+    tl.to("#c-n1", { opacity: 0, duration: 0.2 }, T.baj-0.25);
+    tl.fromTo("#c-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.baj);
+    tl.to("#c-n2", { opacity: 0, duration: 0.2 }, T.rea-0.25);
+    tl.fromTo("#c-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.rea);
+    tl.to("#c-n3", { opacity: 0, duration: 0.2 }, T.pot-0.25);
+    tl.fromTo("#c-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.pot);
+    tl.to("#c-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.to("#c-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["curva"] = tl;
+  </script>
+</template>

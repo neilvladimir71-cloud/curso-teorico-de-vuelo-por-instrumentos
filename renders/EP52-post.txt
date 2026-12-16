@@ -2,6 +2,8 @@
 
 De qué está hecho el aire, cuánto pesa y por qué la temperatura y la presión cambian su densidad. Conoce la atmósfera estándar (ISA): 29.92 "Hg y 15 °C al nivel del mar, y en la troposfera 1 "Hg y 2 °C menos cada 1,000 ft. Además, qué es la altitud de presión y las dos formas de obtenerla con tu altímetro.
 
+¿De dónde sale la temperatura ISA y dónde encuentras la real? Mira nuestro video extra: https://youtu.be/0huAS44sS6U
+
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
 Material de apoyo teórico con fines educativos. No sustituye la instrucción de un instructor de vuelo certificado.

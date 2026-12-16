@@ -1,0 +1,47 @@
+# Guion EP55 · Cap. 4 · Curvas de resistencia y regiones de mando
+# FAA-H-8083-15B, Cap. 4, Drag Curves, Regions of Command y Control Characteristics, págs. 4-6 a 4-8, Fig. 4-9 y 4-10.
+# Cifras del manual: inducida + parásita = curva de resistencia total ("drag curve"). Fig. 4-9: A = empuje requerido (reactores),
+#   B = potencia requerida (hélice; el capítulo usa esta). Para una velocidad constante, potencia = resistencia. Punto de mínima
+#   resistencia = L/DMAX. Hélices: eficiencia máxima de 80 a 88 %; un motor de 160 hp entrega ≈ 80 % → ≈ 128 hp disponibles.
+#   Regiones de mando: normal = hay que añadir potencia para ir más rápido (por encima de la mínima resistencia; parásita);
+#   inversa = hace falta más potencia para mantener una velocidad más lenta (por debajo; inducida). Fig. 4-10: una misma potencia
+#   da dos velocidades, puntos 1 y 2. Casi todo el vuelo (crucero, ascenso, maniobras) es en la normal; la inversa aparece en las
+#   fases lentas de despegue y aterrizaje; en la mayoría de los aviones de aviación general es muy pequeña y está por debajo de las
+#   velocidades normales de aproximación. Normal: tendencia fuerte a mantener la velocidad compensada; inversa: débil o ninguna →
+#   controlar la velocidad con precisión. No implica peligro, pero amplifica los errores de técnica.
+# Ala fija y rotativa (regla 4C): el manual no distingue en esta sección; se dice, sin inventar diferencias.
+# Guion FONÉTICO; en pantalla van las cifras reales. APROBADO por el usuario el 2026-12-16.
+
+## gancho
+¿Sabías que, a veces, para volar más despacio necesitas más potencia? Episodio cincuenta y cinco: las curvas de resistencia y las regiones de mando.
+
+## curva
+Si en una gráfica juntas la resistencia inducida y la parásita, obtienes la resistencia total del avión: la curva de resistencia. La inducida es alta a baja velocidad, y la parásita crece cuando vas rápido. La gráfica A es de empuje, para aviones a reacción. La gráfica B es de potencia, para aviones de hélice, y es la que usa este capítulo.
+
+## minimo
+Para mantener una velocidad constante, la potencia tiene que ser igual a la resistencia. Por eso esta curva también se llama curva de potencia requerida. Y su punto más bajo es la resistencia mínima, la mejor relación entre sustentación y resistencia.
+
+## helice
+Un detalle: la hélice no aprovecha toda la potencia del motor. Su mejor eficiencia está entre el ochenta y el ochenta y ocho por ciento. Un motor de ciento sesenta caballos entrega apenas unos ciento veintiocho caballos útiles.
+
+## regiones
+Ahora, las regiones de mando. A la derecha del punto de resistencia mínima está la región de mando normal: para ir más rápido, añades potencia. A la izquierda está la región de mando inverso: ahí, para volar más despacio, necesitas más potencia, por culpa de la resistencia inducida.
+
+## dos
+Mira esta gráfica. Con una misma potencia puedes volar a dos velocidades: el punto uno, lento, con mucha resistencia inducida, y el punto dos, rápido, con mucha resistencia parásita.
+
+## control
+Casi todo el vuelo, el crucero, el ascenso y las maniobras, ocurre en la región normal, donde el avión tiende a mantener su velocidad compensada. La región inversa aparece en las fases lentas del despegue y del aterrizaje, y en la mayoría de los aviones pequeños está por debajo de la velocidad normal de aproximación. Ahí el avión casi no tiende a mantener su velocidad, así que tienes que controlarla con precisión.
+
+## peligro
+Volar en la región inversa no es peligroso por sí mismo, pero amplifica cualquier error de técnica. El manual no compara aquí el avión con el helicóptero.
+
+## repaso
+Recuerda: a la derecha del mínimo, más potencia es más velocidad. A la izquierda, para ir más lento necesitas más potencia, y ahí la velocidad se vigila con precisión.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la estabilidad de velocidad, con mando normal e inverso.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.

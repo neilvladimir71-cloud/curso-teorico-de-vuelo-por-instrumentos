@@ -13,4 +13,4 @@
 - Subtítulos: nuevas sustituciones (15 °C, 20/12, 15 − 6, 15 − 10, 2 °C por cada 1,000 ft, 5 °C, METAR, 120 ft de altitud).
 - check: 0 errores (avisos conocidos de la portada). Snapshots revisados y corregidos (contraste en el gancho, textos cortados, líneas sobre etiquetas).
 - Material: manual FAA (dominio público), dibujos SVG propios; marca final con video de flyhnd; música HeyGen; SFX Pixabay.
-- Render: renders/EXTRA-ISA.mp4 (103.83 s tras sin_portada.py: insignia EXTRA al inicio, marca al final; 1080×1920, 30 fps, h264/aac), aprobado por el usuario el 2026-12-16. Post: renders/EXTRA-ISA-post.txt (falta el enlace publicado para EP52/EP53).
+- Render: renders/EXTRA-ISA.mp4 (103.83 s tras sin_portada.py: insignia EXTRA al inicio, marca al final; 1080×1920, 30 fps, h264/aac), aprobado por el usuario el 2026-12-16. Post: renders/EXTRA-ISA-post.txt Publicado en YouTube: https://youtu.be/0huAS44sS6U (añadido a renders/EP52-post.txt y EP53-post.txt el 2026-12-16).

@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-chip { position: absolute; left: 140px; top: 392px; padding: 2px 14px; border: 3px solid var(--amber); font-family: var(--font-mono); font-size: 30px; font-weight: 700; color: var(--amber); }
+    #g-tit { position: absolute; left: 140px; top: 446px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 76px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+    #g-sub { position: absolute; left: 140px; top: 612px; width: 640px; font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--cyan); }
+    #g-carta { top: 680px; height: 340px; }
+    #g-fuente { position: absolute; left: 140px; top: 1040px; width: 640px; font-family: var(--font-mono); font-size: 28px; line-height: 1.3; color: var(--ink-dim); }
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip">CAP. 4 · EP 55</div>
+      <div id="g-tit">Curvas de resistencia</div>
+      <div id="g-sub">Regiones de mando</div>
+      <div id="g-carta" class="k-paper">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<line x1="30" y1="310" x2="620" y2="310" stroke="#1b2a3a" stroke-width="3" /><line x1="30" y1="20" x2="30" y2="310" stroke="#1b2a3a" stroke-width="3" /><text x="44" y="40" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#1b2a3a">POTENCIA</text><text x="610" y="300" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#1b2a3a">VELOCIDAD</text><polyline points="80,96.7 100,132.0 120,163.9 140,192.5 160,217.7 180,239.5 200,258.0 220,273.1 240,284.9 260,293.3 280,298.3 300,300.0 320,298.3 340,293.3 360,284.9 380,273.1 400,258.0 420,239.5 440,217.7 460,192.5 480,163.9 500,132.0 520,96.7 540,58.1" fill="none" stroke="var(--red)" stroke-width="6" /><circle id="g-pt" cx="300" cy="300" r="14" fill="var(--amber)" stroke="#1b2a3a" stroke-width="3" /><g id="g-tx"><text x="300" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#1b2a3a">MÁS LENTO</text><text x="300" y="116" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">= MÁS POTENCIA</text></g>
+        </svg>
+      </div>
+      <div id="g-fuente">Cap. 4 · Drag Curves · Regions of Command · págs. 4-6 a 4-8</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ep": "episodio-0.05", "sub": "regiones-0.2", "des": "despacio-0.3", "mas": "más@2-0.1"};
+    const T = {"ep": 4.601, "sub": 7.992, "des": 2.345, "mas": 3.527, "dur": 9.21, "fin": 8.88};
+    const tl = gsap.timeline({ paused: true });
+    const gp = { x: 300 }; tl.to(gp, { x: 120, duration: 1.6, ease: "power1.inOut", onUpdate: () => { const c = document.querySelector("#g-pt"); c.setAttribute("cx", gp.x); c.setAttribute("cy", 300 - 0.0042 * (gp.x - 300) ** 2); } }, T.des);
+    tl.fromTo("#g-tx", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.mas);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.fromTo("#g-sub", { color: "#22d3ee" }, { color: "#ffb020", duration: 0.3 }, T.sub);
+    tl.to("#g-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>
