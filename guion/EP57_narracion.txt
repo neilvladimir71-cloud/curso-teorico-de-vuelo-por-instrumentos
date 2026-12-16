@@ -1,0 +1,53 @@
+# Guion EP57 · Cap. 4 · Compensación + vuelo a baja velocidad + aviones pequeños
+# FAA-H-8083-15B, Cap. 4: Trim (pág. 4-8), Slow-Speed Flight (págs. 4-8 y 4-9, Fig. 4-12 y 4-13), Small Airplanes (pág. 4-9).
+# Cifras del manual: compensador = pequeña superficie con bisagra en el borde de salida del timón de profundidad, alerón o timón de
+#   dirección (algunos usan estabilizador ajustable); se deflecta al lado contrario; el aire sobre él mueve la superficie principal.
+#   La compensación depende de la velocidad: todo cambio de velocidad pide recompensar; bien compensado busca volver a su velocidad.
+#   Vuelo lento: cerca de la pérdida o en la región inversa (final de aterrizaje normal, inicio de un motor y al aire / go-around, vuelo lento).
+#   Avión de 4,000 lb → sustentación de 4,000 lb; si es menor, desciende. Flaps simple y partido (Fig. 4-12) cambian la curvatura;
+#   con flaps la pérdida llega con menos AOA: 18° sin flaps → 15° con flaps en CL-MAX, pero producen más sustentación que el ala básica a 18°.
+#   Generadores de vórtices (Fig. 4-13): tiras de metal delante de las superficies de control; mezclan aire de alta energía con la capa límite.
+#   Aviones pequeños: aproximación por instrumentos muy por encima de 1.3 VSO; VSO 50 kt → aproximación normal 65 kt; puede mantener 90 kt
+#   (1.8 VSO) en el tramo final; tren abajo al iniciar el descenso a la MDA o al interceptar la senda de planeo; flap intermedio;
+#   a esa velocidad = punto A (Fig. 4-11): cambios leves de cabeceo sin tocar potencia. Justo antes de aterrizar, 65 kt (1.3 VSO) ≈ punto C:
+#   coordinar cabeceo y potencia con precisión; al sacar flaps de aterrizaje, atento a cambios de cabeceo indeseados a baja altura.
+# El texto remite a la "Figure 4-14" para el punto C; se muestra la Fig. 4-11 (errata, sin comentarlo en la voz).
+# Ala fija y rotativa (regla 4C): la sección habla de aviones; el manual no lo compara con el helicóptero aquí.
+# Guion FONÉTICO; en pantalla van las cifras reales. APROBADO por el usuario el 2026-12-16.
+
+## gancho
+¿Por qué un piloto por instrumentos casi nunca vuela empujando o jalando los mandos todo el tiempo? Porque lo compensa. Episodio cincuenta y siete: la compensación y el vuelo a baja velocidad.
+
+## trim
+Compensar es usar pequeñas superficies ajustables para que tú no tengas que sostener presión en los mandos. La más común es la aleta compensadora: una superficie pequeña con bisagra en el borde de salida del timón de profundidad, del alerón o del timón de dirección. Algunos aviones usan un estabilizador ajustable.
+
+## aleta
+El truco es que la aleta se mueve al lado contrario. El aire la empuja, y ella mueve la superficie principal a la posición que necesitas.
+
+## velocidad
+Como funciona con el aire, la compensación depende de la velocidad: si cambias de velocidad, tienes que volver a compensar. Y un avión bien compensado busca volver a su velocidad. Por eso, en vuelo por instrumentos, mantenerlo siempre compensado te quita mucho trabajo.
+
+## lento
+Ahora, el vuelo a baja velocidad. Es cuando vuelas cerca de la pérdida o en la región de mando inverso: en la final de un aterrizaje, al iniciar un motor y al aire, o practicando vuelo lento. Si el avión pesa cuatro mil libras, necesita cuatro mil libras de sustentación. Si tiene menos, desciende.
+
+## flaps
+Para volar lento con ángulos de ataque altos se usan los flaps, que cambian la curvatura del ala. Los más comunes son el flap simple y el flap partido. Ojo: con flaps, el ala entra en pérdida con menos ángulo. Si sin flaps entra a dieciocho grados, con flaps entra a quince. Pero con flaps produce más sustentación que el ala sola a dieciocho grados.
+
+## vortices
+Otra manera es retrasar la separación de la capa límite. En aviones livianos se usan los generadores de vórtices: pequeñas tiras de metal delante de las superficies de control, que mezclan aire con energía con la capa límite.
+
+## pequenos
+Veamos un avión pequeño con velocidad de pérdida de cincuenta nudos. Su aproximación normal es a sesenta y cinco nudos, pero en el tramo final de una aproximación por instrumentos puede mantener noventa nudos, con el tren abajo y un flap intermedio. A esa velocidad está en el punto A: cambios leves de cabeceo, sin tocar la potencia, y la velocidad vuelve sola.
+
+## puntoC
+Justo antes de aterrizar baja a sesenta y cinco nudos, cerca del punto C. Ahí la velocidad ya no vuelve sola: coordina cabeceo y potencia con precisión, y al sacar los flaps de aterrizaje, atento a cambios de cabeceo cerca del suelo.
+
+## repaso
+Recuerda: compensa en cada cambio de velocidad, y cuando vueles lento, el cabeceo y la potencia van juntos.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: aviones grandes, ascensos y aceleración en crucero.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.

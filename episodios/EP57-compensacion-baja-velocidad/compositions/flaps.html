@@ -1,0 +1,67 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #f-wrap { position: absolute; inset: 0; }
+    #f-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #f-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="flaps" data-width="1080" data-height="1920">
+    <div id="f-wrap">
+      <div id="f-chip" class="k-chip">FIG. 4-12 · FLAPS</div>
+      <div id="f-tit" class="k-tit">Flaps</div>
+      <div id="f-visor">
+      <div id="f-pg-pag4-9" class="cz-pg"><div id="f-cam-pag4-9" class="cz-cam"><img src="assets/cartas/pag4-9.png" width="3564" height="4644" alt="Carta FAA pag4-9" /><div id="f-mk1" class="cz-mk" style="left: 432.0px; top: 330.0px; width: 1440.0px; height: 222.0px; border: 9.37px solid var(--green); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--green);"></div><div id="f-mk2" class="cz-mk" style="left: 1080.0px; top: 1524.0px; width: 210.0px; height: 120.0px; border: 11.61px solid var(--cyan); border-radius: 17.41px; box-shadow: 0 0 46.4px var(--cyan);"></div><div id="f-mk3" class="cz-mk" style="left: 1086.0px; top: 2112.0px; width: 198.0px; height: 120.0px; border: 11.61px solid var(--amber); border-radius: 17.41px; box-shadow: 0 0 46.4px var(--amber);"></div><div id="f-mk4" class="cz-mk" style="left: 432.0px; top: 708.0px; width: 1440.0px; height: 294.0px; border: 9.37px solid var(--red); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--red);"></div><div id="f-mk5" class="cz-mk" style="left: 432.0px; top: 930.0px; width: 1440.0px; height: 222.0px; border: 9.37px solid var(--green); border-radius: 14.06px; box-shadow: 0 0 37.5px var(--green);"></div></div></div>
+
+        <div id="f-fuente">FAA-H-8083-15B · pág. 4-9</div>
+      </div>
+      <div id="f-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">FLAPS</span>Cambian la <b>curvatura</b> del ala: <b>simple</b> y <b>partido</b>.</div>
+      <div id="f-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">PÉRDIDA CON MENOS ÁNGULO</span>Sin flaps <b>18°</b> · con flaps <b>15°</b> … pero con <b>más sustentación</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"fla": "flaps@1-0.2", "com": "comunes-0.3", "sim": "simple-0.2", "par": "partido-0.2", "ojo": "ojo-0.2", "die": "dieciocho@1-0.2", "sus": "sustentación-0.2"};
+    const T = {"fla": 2.62, "com": 5.191, "sim": 6.486, "par": 7.553, "ojo": 8.278, "die": 13.313, "sus": 17.683, "dur": 21.16, "fin": 20.83};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#f-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#f-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#f-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#f-cam-pag4-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#f-pg-pag4-9", { opacity: 1 }, 0);
+    tl.to("#f-cam-pag4-9", { ...{"x": -171.52, "y": -90.8, "rotation": 0, "scale": 0.42667}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#f-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.fla);
+    tl.to("#f-mk1", { opacity: 0, duration: 0.25 }, T.com-0.6-1.2);
+    tl.to("#f-cam-pag4-9", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.com-0.6-1.15);
+    tl.to("#f-cam-pag4-9", { ...{"x": -77.0, "y": -405.14, "rotation": 0, "scale": 0.34462}, duration: 0.95, ease: "power2.inOut" }, T.com-0.6-0.25);
+    tl.fromTo("#f-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sim);
+    tl.to("#f-mk2", { opacity: 0, duration: 0.25 }, T.ojo-1.2);
+    tl.fromTo("#f-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.par);
+    tl.to("#f-mk3", { opacity: 0, duration: 0.25 }, T.ojo-1.2);
+    tl.to("#f-cam-pag4-9", { ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682}, duration: 0.75, ease: "power2.inOut" }, T.ojo-1.15);
+    tl.to("#f-cam-pag4-9", { ...{"x": -171.52, "y": -90.8, "rotation": 0, "scale": 0.42667}, duration: 0.95, ease: "power2.inOut" }, T.ojo-0.25);
+    tl.fromTo("#f-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.die);
+    tl.to("#f-mk4", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sus);
+    tl.to("#f-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.fla);
+    tl.to("#f-n1", { opacity: 0, duration: 0.2 }, T.die-0.25);
+    tl.fromTo("#f-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.die);
+    tl.to("#f-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.to("#f-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["flaps"] = tl;
+  </script>
+</template>

@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #q-wrap { position: absolute; inset: 0; }
+    #q-p1 { top: 568px; height: 340px; }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="q-wrap">
+      <div id="q-chip" class="k-chip">REPASO</div>
+      <div id="q-tit" class="k-tit">Recuerda</div>
+      <div id="q-p1" class="k-panel">
+        <svg viewBox="0 0 640 340" width="640" height="340">
+<rect x="0" y="0" width="640" height="340" fill="#0b1a2a" /><rect x="20" y="30" width="290" height="280" rx="14" fill="#10263a" stroke="var(--amber)" stroke-width="4" /><path d="M60 170 Q75 152 120 151 L210 160 L210 172 L120 186 Q75 186 60 170 Z" fill="#5d6f82" /><path d="M212 160 L262 152 L262 158 L212 172 Z" fill="#8fa3b8" /><path d="M264 152 L290 168 L286 171 L263 158 Z" fill="var(--amber)" /><text x="165" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--amber)">COMPENSA</text><text x="165" y="260" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">en cada cambio</text><text x="165" y="292" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">de velocidad</text><g id="q-b"><rect x="330" y="30" width="290" height="280" rx="14" fill="#10263a" stroke="var(--cyan)" stroke-width="4" /><text x="475" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--cyan)">VUELO LENTO</text><text x="475" y="170" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">CABECEO</text><text x="475" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">+</text><text x="475" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">POTENCIA</text><text x="475" y="292" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">van juntos</text></g>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"ini": "recuerda-0.1", "len": "lento-0.2"};
+    const T = {"ini": 0.0, "len": 3.43, "dur": 6.53, "fin": 6.2};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#q-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#q-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#q-p1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.set(["#q-b"], { opacity: 0 }, 0);
+    tl.to("#q-b", { opacity: 1, duration: 0.35 }, T.len);
+    tl.to("#q-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

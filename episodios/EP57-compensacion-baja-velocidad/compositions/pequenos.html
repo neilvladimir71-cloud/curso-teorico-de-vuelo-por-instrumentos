@@ -1,0 +1,72 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #e-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="pequenos" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">PÁG. 4-9 · AVIONES PEQUEÑOS</div>
+      <div id="e-tit" class="k-tit">Un avión pequeño</div>
+      <div id="e-visor">
+      <div id="e-pg-pag4-9" class="cz-pg"><div id="e-cam-pag4-9" class="cz-cam"><img src="assets/cartas/pag4-9.png" width="3564" height="4644" alt="Carta FAA pag4-9" /><div id="e-mk1" class="cz-mk" style="left: 432.0px; top: 3636.0px; width: 1440.0px; height: 366.0px; border: 10.65px solid var(--green); border-radius: 15.98px; box-shadow: 0 0 42.6px var(--green);"></div></div></div>
+      <div id="e-pg-pag4-8" class="cz-pg"><div id="e-cam-pag4-8" class="cz-cam"><img src="assets/cartas/pag4-8.png" width="3564" height="4644" alt="Carta FAA pag4-8" /><div id="e-mk2" class="cz-mk" style="left: 1236.0px; top: 2784.0px; width: 108.0px; height: 138.0px; border: 11.67px solid var(--green); border-radius: 17.50px; box-shadow: 0 0 46.7px var(--green);"></div></div></div>
+        <div id="e-asi" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect x="0" y="0" width="640" height="420" fill="#0b1a2a" /><circle cx="190" cy="210" r="140" fill="#0a0f14" stroke="#3b4652" stroke-width="8" /><line x1="190" y1="76" x2="190" y2="98" stroke="var(--ink)" stroke-width="4" transform="rotate(-150 190 210)" /><text x="150" y="289" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">40</text><line x1="190" y1="76" x2="190" y2="88" stroke="var(--ink)" stroke-width="4" transform="rotate(-120 190 210)" /><line x1="190" y1="76" x2="190" y2="98" stroke="var(--ink)" stroke-width="4" transform="rotate(-90 190 210)" /><text x="110" y="220" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">60</text><line x1="190" y1="76" x2="190" y2="88" stroke="var(--ink)" stroke-width="4" transform="rotate(-60 190 210)" /><line x1="190" y1="76" x2="190" y2="98" stroke="var(--ink)" stroke-width="4" transform="rotate(-30 190 210)" /><text x="150" y="151" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">80</text><line x1="190" y1="76" x2="190" y2="88" stroke="var(--ink)" stroke-width="4" transform="rotate(0 190 210)" /><line x1="190" y1="76" x2="190" y2="98" stroke="var(--ink)" stroke-width="4" transform="rotate(30 190 210)" /><text x="230" y="151" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">100</text><line x1="190" y1="76" x2="190" y2="88" stroke="var(--ink)" stroke-width="4" transform="rotate(60 190 210)" /><line x1="190" y1="76" x2="190" y2="98" stroke="var(--ink)" stroke-width="4" transform="rotate(90 190 210)" /><text x="270" y="220" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">120</text><line x1="190" y1="76" x2="190" y2="88" stroke="var(--ink)" stroke-width="4" transform="rotate(120 190 210)" /><line x1="190" y1="76" x2="190" y2="98" stroke="var(--ink)" stroke-width="4" transform="rotate(150 190 210)" /><text x="230" y="289" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">140</text><text x="190" y="184" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="#8fa3b8">KT</text><g id="e-agu"><path d="M184 228 L190 88 L196 228 Z" fill="var(--amber)" /></g><circle cx="190" cy="210" r="10" fill="var(--ink)" /><g id="e-l1"><text x="360" y="150" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--red)">VSO 50 KT</text></g><g id="e-l2"><text x="360" y="210" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--cyan)">NORMAL 65 KT</text></g><g id="e-l3"><text x="360" y="270" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">FINAL IFR 90 KT</text><text x="360" y="306" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--green)">= 1.8 VSO</text></g></svg></div>
+        <div id="e-fuente">FAA-H-8083-15B · pág. 4-9</div>
+      </div>
+      <div id="e-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">FINAL POR INSTRUMENTOS</span>90 KT · <b>tren abajo</b> · flap intermedio.</div>
+      <div id="e-n2" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">PUNTO A</span>Leves cambios de <b>cabeceo</b> sin tocar la potencia: la velocidad <b>vuelve sola</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"cin": "cincuenta-0.2", "ses": "sesenta-0.2", "nov": "noventa-0.2", "tre": "tren-0.2", "pa": "punto-0.3", "cab": "cabeceo-0.2"};
+    const T = {"cin": 2.448, "ses": 5.221, "nov": 10.341, "tre": 11.749, "pa": 15.304, "cab": 17.153, "dur": 21.49, "fin": 21.16};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#e-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#e-tit", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#e-visor", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.set("#e-cam-pag4-9", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#e-pg-pag4-9", { opacity: 1 }, 0);
+    tl.set("#e-cam-pag4-8", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#e-pg-pag4-8", { opacity: 0 }, 0);
+    tl.to("#e-cam-pag4-9", { ...{"x": -112.48, "y": -1178.67, "rotation": 0, "scale": 0.37542}, duration: 1.0, ease: "power2.inOut" }, 0-0.2);
+    tl.fromTo("#e-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tre);
+    tl.to("#e-mk1", { opacity: 0, duration: 0.25 }, T.pa-1.2);
+    tl.to("#e-pg-pag4-9", { opacity: 0, duration: 0.4 }, T.pa-0.4);
+    tl.to("#e-pg-pag4-8", { opacity: 1, duration: 0.4 }, T.pa-0.4);
+    tl.to("#e-cam-pag4-8", { ...{"x": -0.91, "y": -822.69, "rotation": 0, "scale": 0.34286}, duration: 1.0, ease: "power2.inOut" }, T.pa);
+    tl.fromTo("#e-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.pa+0.6);
+    tl.to("#e-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.tre);
+    tl.to("#e-n1", { opacity: 0, duration: 0.2 }, T.cab-0.25);
+    tl.fromTo("#e-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cab);
+    tl.fromTo("#e-asi", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.cin-0.3);
+    tl.to("#e-asi", { opacity: 0, duration: 0.5 }, T.tre+0.9);
+    tl.to("#e-fuente", { opacity: 0, duration: 0.3 }, 0-0.2);
+    tl.set(["#e-asi", "#e-l1", "#e-l2", "#e-l3"], { opacity: 0 }, 0);
+    tl.fromTo("#e-agu", { rotation: -150, svgOrigin: "190 210" }, { rotation: -120, svgOrigin: "190 210", duration: 0.6 }, T.cin);
+    tl.to("#e-agu", { rotation: -75, svgOrigin: "190 210", duration: 0.6 }, T.ses);
+    tl.to("#e-agu", { rotation: 0, svgOrigin: "190 210", duration: 0.8 }, T.nov);
+    tl.fromTo("#e-l1", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.cin);
+    tl.fromTo("#e-l2", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.ses);
+    tl.fromTo("#e-l3", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.nov);
+    tl.to("#e-wrap", { opacity: 0, duration: 0.3, ease: "power2.in" }, T.fin);
+    window.__timelines["pequenos"] = tl;
+  </script>
+</template>
