@@ -84,7 +84,7 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
 - **"EP NN" el mínimo tiempo + portada aparte (patrón viral aprobado por el usuario el 2026-12-20)**: el "EP NN" ámbar
   (Oswald 220 px) se ve entero hasta 0,35 s y desaparece a 0,55 s (antes ≈ 1,5 s): es solo identificación, nunca se quita.
   `sin_portada.py` guarda además `renders/EPNN-portada.jpg` (fotograma 0,2 s con el EP) para subirla como portada en cada red
-  que lo permita (TikTok, Reels; Shorts con canal verificado). Aplicado a EP15–EP57 (los no publicados) el 2026-12-20.
+  que lo permita (TikTok, Reels; Shorts con canal verificado). Aplicado a EP13–EP57 (los no publicados) el 2026-12-20.
   Si un patrón viral futuro muestra que los virales numeran episodios con un estilo común, se sigue ese tamaño/estilo.
 - **Patrón viral semanal (skill `/patron-viral`, desde 2026-12-20)**: cada domingo 21:00 analiza los videos más virales de
   IFR y helicópteros y deja un patrón de FORMA en `Downloads\neil-claude\moldes-virales\AAAA-MM-DD\`. Se copia la forma

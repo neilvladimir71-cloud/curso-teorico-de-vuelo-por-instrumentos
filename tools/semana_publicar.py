@@ -24,15 +24,16 @@ YTFB = "YouTube Facebook"
 # (carpeta, [(red, hora, pieza)])  — calendario aprobado (CALENDARIO-PUBLICACION.md)
 # pieza: "16" = episodio EP16 · "C02" = clip de mediodía C02 · "INTRO-cap2" = introducción de capítulo
 # Prueba de clips de mediodía (aprobada 2026-12-20): 22–28 dic, solo YouTube y Facebook, 12h.
+# El 20 dic no se publicaron EP13 ni EP14 (dato de Neil): la semana va dos episodios atrás. INTRO-cap2 va antes del EP23.
 SEMANA = [
-    ("1 - Lunes 21 dic", [("Las 4 redes", "19h", "15")]),
-    ("2 - Martes 22 dic", [(YTFB, "12h", "C01"), ("Las 4 redes", "19h", "16")]),
-    ("3 - Miercoles 23 dic", [(YTFB, "12h", "C02"), ("Las 4 redes", "19h", "17")]),
-    ("4 - Jueves 24 dic", [(YTFB, "12h", "C03"), ("Las 4 redes", "19h", "18")]),
-    ("5 - Viernes 25 dic", [(YTFB, "12h", "C04"), ("Las 4 redes", "19h", "19")]),
-    ("6 - Sabado 26 dic", [(YTFB, "12h", "C05"), ("Las 4 redes", "19h", "20")]),
-    ("7 - Domingo 27 dic", [("Las 4 redes", "10h", "21"), (YTFB, "12h", "C06"), ("Las 4 redes", "19h", "22")]),
-    ("8 - Lunes 28 dic", [(YTFB, "12h", "C07"), ("Las 4 redes", "19h", "INTRO-cap2")]),
+    ("1 - Lunes 21 dic", [("Las 4 redes", "19h", "13")]),
+    ("2 - Martes 22 dic", [(YTFB, "12h", "C01"), ("Las 4 redes", "19h", "14")]),
+    ("3 - Miercoles 23 dic", [(YTFB, "12h", "C02"), ("Las 4 redes", "19h", "15")]),
+    ("4 - Jueves 24 dic", [(YTFB, "12h", "C03"), ("Las 4 redes", "19h", "16")]),
+    ("5 - Viernes 25 dic", [(YTFB, "12h", "C04"), ("Las 4 redes", "19h", "17")]),
+    ("6 - Sabado 26 dic", [(YTFB, "12h", "C05"), ("Las 4 redes", "19h", "18")]),
+    ("7 - Domingo 27 dic", [("Las 4 redes", "10h", "19"), (YTFB, "12h", "C06"), ("Las 4 redes", "19h", "20")]),
+    ("8 - Lunes 28 dic", [(YTFB, "12h", "C07"), ("Las 4 redes", "19h", "21")]),
 ]
 
 
@@ -65,7 +66,8 @@ def vaciar(dest):
             except PermissionError:
                 time.sleep(1)
         else:
-            print("AVISO: OneDrive no dejó borrar", f, "(bórrala a mano si queda vacía)")
+            if not (f.is_dir() and f.parent == dest and f.name in {c for c, _ in SEMANA}):
+                print("AVISO: OneDrive no dejó borrar", f, "(bórrala a mano si queda vacía)")
 
 
 def main():
@@ -79,7 +81,7 @@ def main():
     vaciar(DEST)
     for carpeta, pubs in SEMANA:
         d = DEST / carpeta
-        d.mkdir(parents=True)
+        d.mkdir(parents=True, exist_ok=True)  # OneDrive puede dejar la carpeta (bloqueada) vacía
         for i, (red, hora, pieza) in enumerate(pubs, 1):
             v, t, portada, corto = archivos(pieza)
             base = f"{i} {red} {hora} - {corto}"

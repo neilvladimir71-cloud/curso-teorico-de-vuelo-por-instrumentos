@@ -22,7 +22,8 @@
 
 Publicación: Neil publica un episodio diario a las 19:00 (Honduras) en las 4 redes (domingo también 10:00). Desde el
 22 dic, prueba de 2 semanas: + 1 clip corto a las 12:00 solo en YouTube y Facebook. La semana 21–28 dic ya está en
-OneDrive "Publicar esta semana" (el lunes 28 va la INTRO del Cap. 2, antes del EP23).
+OneDrive "Publicar esta semana" (corregida el 20 dic: el EP13 y el EP14 no se publicaron el domingo 20, así que el lunes 21 va el EP13 y
+el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente, justo antes del EP23).
 
 ## Decisiones recientes
 
@@ -45,10 +46,10 @@ OneDrive "Publicar esta semana" (el lunes 28 va la INTRO del Cap. 2, antes del E
   (`.cache\huggingface`, faster-whisper-small, 0,5 GB). Disco externo Toshiba (D:): mecánico, ≈ 80 MB/s, sano;
   sirve para archivar, no para trabajar. Su Papelera guarda 883 imágenes de WhatsApp de la PC anterior (1,6 GB).
 - **Dato medido 20 dic:** Hernando habla a ≈ 2,9–3,0 palabras/s: el tope de 180 s ≈ 500 palabras (ya en CLAUDE.md).
-- **20 dic — patrón aprobado por Neil y aplicado:** "EP NN" de 0,5 s + `renders/EPNN-portada.jpg` en EP15–EP57
+- **20 dic — patrón aprobado por Neil y aplicado:** "EP NN" de 0,5 s + `renders/EPNN-portada.jpg` en EP13–EP57
   (los no publicados; respaldo de los originales en `D:\respaldos-curso-ifr\`); títulos de EP51 y EP54 acortados;
   CLAUDE.md al día; prueba "apertura en movimiento" en EP58–EP60.
-- **20 dic — ¿2 o 3 episodios al día?** No: la reserva (EP15–EP57) duraría hasta el 4–11 ene y quedaría un hueco hasta
+- **20 dic — ¿2 o 3 episodios al día?** No: la reserva (EP13–EP57) duraría hasta el 4–11 ene y quedaría un hueco hasta
   Hotmart (1 mar). En su lugar, **clips cortos de mediodía** (15–30 s recortados de episodios ya publicados, sin voz
   nueva): `tools/clip_corto.py` (ver su ayuda). Nombres `CNN-EPxx-tema.mp4`; en el video sale "CLIP NN" 0,5 s y al
   final "EPISODIO COMPLETO · EP xx en el perfil". Se mide en las revisiones del 28 dic y del 4 ene.
