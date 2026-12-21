@@ -1,7 +1,9 @@
 """Quita la portada de 10 s del inicio de un episodio ya renderizado y la pasa al final (pedido del usuario, 2026-12-14).
 
 - El video arranca directo con el tema (la voz empieza en el segundo 0,1).
-- "EP NN" en ámbar encima de la primera escena durante ~1,5 s (miniatura de la cuadrícula del perfil).
+- "EP NN" en ámbar encima de la primera escena el mínimo tiempo: ~0,5 s (identificación en la cuadrícula del perfil;
+  patrón viral aprobado por Neil el 2026-12-20; antes duraba ~1,5 s).
+- Además guarda la portada aparte renders/EPNN-portada.jpg (fotograma 0,2 s, con el EP) para subirla en cada red.
 - Al final, después de "Síguenos para más…", la marca: "VUELO POR INSTRUMENTOS" + escudo FlyWithMe con su música (3,2 s).
 El original con portada se guarda en respaldo-portada/ (fuera de git).
 
@@ -14,6 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 RAIZ = Path(__file__).resolve().parent.parent
 INTRO = 10.0                 # duración de la portada
+EP_FUNDE, EP_FUNDIDO, EP_FIN = 0.35, 0.2, 0.55   # el EP se ve entero hasta 0,35 s y desaparece a 0,55 s (antes 1,1 / 0,45 / 1,6)
 MARCA = (6.8, INTRO)         # tramo de la portada que se reutiliza como cierre de marca
 AMBAR, FONDO, TINTA = (255, 176, 32), (5, 8, 11), (233, 241, 245)
 
@@ -22,7 +25,7 @@ def fuente(t, peso=b'Bold'):
 
 def insignia(n, ruta, sub='CURSO IFR'):
     im = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    f, fs = fuente(200), fuente(46, b'SemiBold')
+    f, fs = fuente(220), fuente(46, b'SemiBold')
     txt = n if not str(n).isdigit() else f'EP {n}'; x0, y0, x1, y1 = d.textbbox((0, 0), txt, font=f); w, h = x1 - x0, y1 - y0
     cx, top = 540, 640
     caja = (cx - w // 2 - 46, top, cx + w // 2 + 46, top + h + 70)
@@ -48,8 +51,8 @@ def main(src, dst=None, nuevo=False):
     png = RAIZ / '.hyperframes' / f'insignia_{src.stem}.png'; png.parent.mkdir(exist_ok=True); insignia(n, png, sub)
     D = duracion(resp); m0, m1 = MARCA; dm = m1 - m0
     fc = (f"[0:v]trim={INTRO}:{D},setpts=PTS-STARTPTS[cv];"
-          f"[1:v]format=rgba,fade=t=out:st=1.1:d=0.45:alpha=1[ins];"
-          f"[cv][ins]overlay=0:0:enable='lt(t,1.6)'[cv2];"
+          f"[1:v]format=rgba,fade=t=out:st={EP_FUNDE}:d={EP_FUNDIDO}:alpha=1[ins];"
+          f"[cv][ins]overlay=0:0:enable='lt(t,{EP_FIN})'[cv2];"
           f"[0:v]trim={m0}:{m1},setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.35,fade=t=out:st={dm - 0.4}:d=0.4[mv];"
           f"[0:a]atrim={INTRO}:{D},asetpts=PTS-STARTPTS[ca];"
           f"[0:a]atrim={m0}:{m1},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,afade=t=out:st={dm - 0.8}:d=0.8[ma];"
@@ -59,6 +62,8 @@ def main(src, dst=None, nuevo=False):
                     '-map', '[v]', '-map', '[a]', '-r', '30', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p',
                     '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(tmp)], check=True)
     tmp.replace(dst)
+    portada = dst.with_name(dst.name.split('-')[0] + '-portada.jpg') if m else dst.with_name(dst.stem + '-portada.jpg')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0.2', '-i', str(dst), '-frames:v', '1', '-q:v', '2', str(portada)], check=True)
     print('LISTO', dst.name, round(D, 2), '->', round(duracion(dst), 2))
 
 if __name__ == '__main__':

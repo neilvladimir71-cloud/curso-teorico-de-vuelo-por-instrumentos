@@ -38,8 +38,9 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
 - **Duración natural, sin mínimo (desde EP06)**: no hay duración mínima ni franja de 60–90 s.
   Cada episodio dura lo que el tema necesita para explicarse con calma, claridad y profundidad
   técnica real, con un **único tope de 3 minutos (180 s)** contando la portada y el cierre, para mantener la
-  compatibilidad con TikTok, YouTube Shorts, Instagram Reels y Facebook Reels. Con Alonso a
-  ritmo natural (≈ 2,1–2,3 palabras/s) el tope equivale a ≈ 380 palabras de guion. La duración
+  compatibilidad con TikTok, YouTube Shorts, Instagram Reels y Facebook Reels. Con Hernando (voz actual,
+  **≈ 2,9–3,0 palabras/s**, medido en EP54–EP57 el 2026-12-20) el tope equivale a ≈ 500 palabras de guion,
+  contando la marca final de 3,2 s (con Alonso eran ≈ 2,1–2,3 palabras/s y ≈ 380 palabras). La duración
   se regula con el texto, **nunca acelerando la voz** (`--velocidad` entre +0 % y +5 % como
   máximo) y **nunca cortando explicaciones**: si un subtema no cabe en 180 s, se divide en dos
   episodios. Verificar la duración con ffprobe antes de entregar.
@@ -69,13 +70,28 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   aérea", elegida por el usuario) + SFX Pixabay (`media/intro/`). No se rediseña ni se
   sustituye por dibujos sin pedirlo. `escena.montar()` la instala (`intro=True`) y
   `sincronizar.py` retrasa voz, escenas, marco y subtítulos 10 s. El tope de 180 s **incluye** la
-  portada: el guion dispone de ≈ 168 s (≈ 355 palabras). EP01–EP15 se re-renderizaron con la portada el 2026-12-05 (EP06, EP09, EP11 y EP12 con recorte de muletillas en el guion para no pasar de 180 s).
+  portada (histórico: con la portada al inicio el guion disponía de ≈ 168 s; desde el comienzo directo, ver abajo, ya no
+  se descuentan esos 10 s). EP01–EP15 se re-renderizaron con la portada el 2026-12-05 (EP06, EP09, EP11 y EP12 con recorte de muletillas en el guion para no pasar de 180 s).
 - **Comienzo directo, portada al final (decidido por el usuario el 2026-12-14)**: los episodios **no** abren con la portada de 10 s
   (la gente decide en 3 s). El video arranca con la primera escena y la voz desde el segundo 0; encima, el **"EP NN" ámbar grande**
-  (≈1,5 s) para la cuadrícula del perfil; y tras "Síguenos para más…" van ≈3 s de marca (cabina + "VUELO POR INSTRUMENTOS" + escudo,
+  para la cuadrícula del perfil; y tras "Síguenos para más…" van ≈3 s de marca (cabina + "VUELO POR INSTRUMENTOS" + escudo,
   tramo 6,8–10 s de la portada). Se aplica después del render con `python tools/sin_portada.py renders/EPNN-slug.mp4 --nuevo`
   (el render con portada queda en `respaldo-portada/`, fuera de git). Las **introducciones** (general y de capítulo) conservan su portada.
   Aplicado a EP01–EP50 el 2026-12-14.
+  - **`--nuevo` solo con un render recién hecho (con portada).** Para volver a procesar un episodio ya recortado, correr **sin**
+    `--nuevo` (parte de `respaldo-portada/`); con `--nuevo` se pisaría el original y se cortarían 10 s de la clase.
+    Copia de seguridad de `respaldo-portada/` (58 videos, 2026-12-20) en el disco externo: `D:\respaldos-curso-ifr\`.
+- **"EP NN" el mínimo tiempo + portada aparte (patrón viral aprobado por el usuario el 2026-12-20)**: el "EP NN" ámbar
+  (Oswald 220 px) se ve entero hasta 0,35 s y desaparece a 0,55 s (antes ≈ 1,5 s): es solo identificación, nunca se quita.
+  `sin_portada.py` guarda además `renders/EPNN-portada.jpg` (fotograma 0,2 s con el EP) para subirla como portada en cada red
+  que lo permita (TikTok, Reels; Shorts con canal verificado). Aplicado a EP15–EP57 (los no publicados) el 2026-12-20.
+  Si un patrón viral futuro muestra que los virales numeran episodios con un estilo común, se sigue ese tamaño/estilo.
+- **Patrón viral semanal (skill `/patron-viral`, desde 2026-12-20)**: cada domingo 21:00 analiza los videos más virales de
+  IFR y helicópteros y deja un patrón de FORMA en `Downloads\neil-claude\moldes-virales\AAAA-MM-DD\`. Se copia la forma
+  (gancho, ritmo, cortes, colores, voz), nunca el fondo. Las reglas de forma de esta serie pueden cambiar si hay evidencia;
+  el usuario decide cada cambio. **Prueba en curso: "apertura en movimiento" en EP58–EP60** (la imagen cambia antes de 1,5 s,
+  con la figura original del manual desde el fotograma 0; ver `moldes-virales/2026-12-20/MOLDE.md` §7–§9); se compara con
+  EP55–EP57 a las 72 h ("vistos frente a deslizados" / tasa de omisión / retención a los 3 s).
 - Fotograma 0 (**desde EP03**, pedido del usuario 2026-12-05): la portada muestra desde el primer
   fotograma un **"EP NN" grande en ámbar** (Oswald 220 px, recuadro, + "CURSO IFR") en el centro
   (y≈700–960), visible ≈2,2 s y disuelto antes del nombre de la serie; así la cuadrícula del perfil de
@@ -275,7 +291,9 @@ renders/                   MP4 finales: EPNN-slug.mp4
      separan solo con una línea en blanco. Los datos técnicos y de revisión van en
      `episodios/EPNN-slug/REVIEW.md`, nunca en el `.txt`.
    - Contenido, en este orden y como párrafos de texto corrido:
-     1. **título** en una sola línea (≤ 70 caracteres, válido para Shorts/TikTok/Reels),
+     1. **título** en una sola línea (≤ 70 caracteres, válido para Shorts/TikTok/Reels; desde el patrón viral del
+        2026-12-20 se apunta a **≤ 60**, con la pregunta en ≤ 45; una de las frases de la descripción puede ser una
+        pregunta corta al público para provocar comentarios),
      2. **descripción** breve (2–3 frases); si hay una **ACTUALIZACIÓN**, va aquí en una frase,
      3. la **cita de fuente única** textual (regla de la sección 2):
         `Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.`
