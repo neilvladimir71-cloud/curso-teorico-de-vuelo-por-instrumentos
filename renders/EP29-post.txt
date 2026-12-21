@@ -1,6 +1,8 @@
 Radar del TRACON: lluvia, rutas TEC y alerta MSAW | EP29
 
-Cómo combina el controlador el radar ASR con el transpondedor, qué niveles de precipitación debes evitar, cuándo aparece el hielo, las rutas de torre en ruta (TEC) y la alerta MSAW que mira 2 minutos adelante. ACTUALIZACIÓN: las rutas TEC están hoy en el Chart Supplement (antes A/FD) y los TRACON usan STARS en lugar de ARTS.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Cómo combina el controlador el radar ASR con el transpondedor, qué niveles de precipitación debes evitar, cuándo aparece el hielo, las rutas de torre en ruta (TEC) y la alerta MSAW que mira 2 minutos adelante. ACTUALIZACIÓN: las rutas TEC están hoy en el Chart Supplement (antes A/FD) y los TRACON usan STARS en lugar de ARTS. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #TRACON #RadarATC
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #RadarATC

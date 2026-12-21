@@ -1,6 +1,8 @@
 Cómo copiar tu autorización IFR: método C-R-A-F-T | EP27
 
-Límite, ruta, altitud, frecuencia y transpondedor: el método C-R-A-F-T con el ejemplo del manual de la FAA, cómo corregir cambios y por qué la última autorización reemplaza a todas las anteriores.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Límite, ruta, altitud, frecuencia y transpondedor: el método C-R-A-F-T con el ejemplo del manual de la FAA, cómo corregir cambios y por qué la última autorización reemplaza a todas las anteriores. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #CRAFT #AutorizacionIFR
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #AutorizacionIFR

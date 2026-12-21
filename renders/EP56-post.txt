@@ -1,6 +1,8 @@
 ¿Qué hace tu avión si pierde velocidad? Mando normal e inverso | EP56
 
-Tres puntos de la curva de potencia y tres comportamientos: en la región normal el avión vuelve solo a su velocidad, en la parte plana se queda donde lo dejes y en la región de mando inverso, si pierdes velocidad, la sigues perdiendo. Explicado sobre la Figura 4-11 original del manual de la FAA.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Tres puntos de la curva de potencia y tres comportamientos: en la región normal el avión vuelve solo a su velocidad, en la parte plana se queda donde lo dejes y en la región de mando inverso, si pierdes velocidad, la sigues perdiendo. Explicado sobre la Figura 4-11 original del manual de la FAA. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #EstabilidadDeVelocidad #BackSideOfThePowerCurve
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Aerodinamica

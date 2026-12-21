@@ -1,6 +1,8 @@
 Cómo pedirle ayuda al control para evitar el mal tiempo | EP33
 
-Qué puede hacer el controlador por ti ante una tormenta, qué pedir y cómo pedirlo: desvío, altitud, ruta o vectores, los 6 datos para solicitar un desvío, por qué nunca te desvías sin autorización salvo emergencia (14 CFR 91.3) y el valor de tus PIREP. ACTUALIZACIÓN: el AIM vigente agrega pedir vectores radar a las tres opciones del manual.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Qué puede hacer el controlador por ti ante una tormenta, qué pedir y cómo pedirlo: desvío, altitud, ruta o vectores, los 6 datos para solicitar un desvío, por qué nunca te desvías sin autorización salvo emergencia (14 CFR 91.3) y el valor de tus PIREP. ACTUALIZACIÓN: el AIM vigente agrega pedir vectores radar a las tres opciones del manual. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #Tormentas #ControlAereo
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Tormentas

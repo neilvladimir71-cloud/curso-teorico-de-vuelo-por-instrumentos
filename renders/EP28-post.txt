@@ -1,6 +1,8 @@
 La torre y el TRACON: quién te libera y quién te espera | EP28
 
-Controlador local, torres IFR y VFR, la liberación de salida, el TRACON y sus sectores, las MVA y el bloque de datos en el radar. ACTUALIZACIÓN: el AIM 4-1-20 pide hoy el transpondedor en ALT y ADS-B Out activos en toda el área de movimiento, no en standby.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Controlador local, torres IFR y VFR, la liberación de salida, el TRACON y sus sectores, las MVA y el bloque de datos en el radar. ACTUALIZACIÓN: el AIM 4-1-20 pide hoy el transpondedor en ALT y ADS-B Out activos en toda el área de movimiento, no en standby. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #TRACON #Transponder
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Transponder

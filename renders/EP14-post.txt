@@ -1,6 +1,8 @@
 ODP, SID y STAR: salidas y llegadas IFR | EP14
 
-Qué es el TPP, la diferencia entre ODP y SID, las tres condiciones de franqueamiento de obstáculos (35 ft, 400 ft y 200 ft/NM) y cómo funcionan las STAR, con el ODP real de ADA MUNI del manual. ACTUALIZACIÓN: el TPP hoy lo publica FAA AIS (antes AeroNav Products).
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Qué es el TPP, la diferencia entre ODP y SID, las tres condiciones de franqueamiento de obstáculos (35 ft, 400 ft y 200 ft/NM) y cómo funcionan las STAR, con el ODP real de ADA MUNI del manual. ACTUALIZACIÓN: el TPP hoy lo publica FAA AIS (antes AeroNav Products). Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #SID #STAR
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #SID

@@ -92,6 +92,9 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   el usuario decide cada cambio. **Prueba en curso: "apertura en movimiento" en EP58–EP60** (la imagen cambia antes de 1,5 s,
   con la figura original del manual desde el fotograma 0; ver `moldes-virales/2026-12-20/MOLDE.md` §7–§9); se compara con
   EP55–EP57 a las 72 h ("vistos frente a deslizados" / tasa de omisión / retención a los 3 s).
+  **Segunda prueba (aprobada 2026-12-20), después de la primera: gancho de "dato curioso" en EP61–EP63** ("¿Sabías que…?",
+  ≤ 12–15 palabras, idea sorprendente en 2–3 s, dato del manual, sin tono de curiosidades de público general); EP58–EP60
+  conservan el gancho actual. Una prueba a la vez. **Al cumplir 72 h, evaluar cada prueba y avisar a Neil: continuar o parar.**
 - Fotograma 0 (**desde EP03**, pedido del usuario 2026-12-05): la portada muestra desde el primer
   fotograma un **"EP NN" grande en ámbar** (Oswald 220 px, recuadro, + "CURSO IFR") en el centro
   (y≈700–960), visible ≈2,2 s y disuelto antes del nombre de la serie; así la cuadrícula del perfil de
@@ -294,7 +297,12 @@ renders/                   MP4 finales: EPNN-slug.mp4
      1. **título** en una sola línea (≤ 70 caracteres, válido para Shorts/TikTok/Reels; desde el patrón viral del
         2026-12-20 se apunta a **≤ 60**, con la pregunta en ≤ 45; una de las frases de la descripción puede ser una
         pregunta corta al público para provocar comentarios),
-     2. **descripción** breve (2–3 frases); si hay una **ACTUALIZACIÓN**, va aquí en una frase,
+     1b. **invitación a guardar** (desde 2026-12-21, tras la revisión de resultados: en Instagram el EP10 despegó por
+        35 guardados y 42 envíos), textual y justo bajo el título, porque es lo que se ve sin abrir "más":
+        `📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.`
+     2. **descripción** breve (2–3 frases); si hay una **ACTUALIZACIÓN**, va aquí en una frase; termina siempre con la
+        frase de **palabras clave** (para que TikTok no lo muestre solo en Honduras, 92,7 % del público del EP10):
+        `Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.`,
      3. la **cita de fuente única** textual (regla de la sección 2):
         `Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.`
         (sin notas sobre diferencias entre países),
@@ -303,11 +311,12 @@ renders/                   MP4 finales: EPNN-slug.mp4
      5. el **llamado a la acción** textual, sin mencionar Hotmart (regla de la sección 2):
         `Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos Avanzados.`,
      6. la **firma** `flyhnd / FlyWithMe · @flyhnd`,
-     7. al final, el **bloque de hashtags (12–15 en total)** que combina vuelo instrumental,
-        aviación y helicópteros en español e inglés. Base fija: #VueloPorInstrumentos #IFR
-        #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining
-        #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica,
-        más 1–2 hashtags específicos del tema del episodio (máx. 15).
+     7. al final, el **bloque de 5 hashtags** (desde 2026-12-21: Instagram limita a 5 por publicación desde dic. 2025
+        y en TikTok el texto pesa más que los hashtags; antes eran 12–15). Base fija, en español:
+        `#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion` (dos específicos del curso, uno amplio para avión y
+        helicóptero, uno de público) + **1 del tema** del episodio, en español y que la gente busque
+        (p. ej. #CartaDeAproximacion, #DesorientacionEspacial, #Aerodinamica; #Helicoptero en el Cap. 8).
+        Es una hipótesis inicial: se revisa con las estadísticas y el `/patron-viral`.
 
 ## 7. Sincronización por anclas
 

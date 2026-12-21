@@ -1,6 +1,8 @@
 Cartas de aproximación RNAV: LPV, LNAV/VNAV y LNAV | EP22
 
-Las líneas de mínimos de una carta RNAV explicadas sobre la RNAV (GPS) RWY 17 de Asheville: DA frente a MDA, la frustrada, la senda de 3° y el TCH. ACTUALIZACIÓN: el LAAS que cita el manual hoy se llama GBAS (mínimos GLS).
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Las líneas de mínimos de una carta RNAV explicadas sobre la RNAV (GPS) RWY 17 de Asheville: DA frente a MDA, la frustrada, la senda de 3° y el TCH. ACTUALIZACIÓN: el LAAS que cita el manual hoy se llama GBAS (mínimos GLS). Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #RNAV #LPV
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #RNAV

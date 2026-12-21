@@ -1,6 +1,8 @@
 ¿Por qué el aire frena a tu avión? Los tipos de resistencia | EP50
 
-La resistencia inducida es el precio de producir sustentación y baja con la velocidad; la parásita sube con ella y se divide en fricción, interferencia y forma. Mira cómo se equilibran con el empuje, la sustentación y el peso.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+La resistencia inducida es el precio de producir sustentación y baja con la velocidad; la parásita sube con ella y se divide en fricción, interferencia y forma. Mira cómo se equilibran con el empuje, la sustentación y el peso. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #Aerodinamica #Resistencia
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Aerodinamica

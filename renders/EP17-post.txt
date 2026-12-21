@@ -1,6 +1,8 @@
 El área de llegada terminal (TAA) | EP17
 
-Qué es la TAA, sus tres áreas, el diseño en T sin viraje de procedimiento (NoPT), la espera en lugar de PT y los iconos TAA, sobre la carta real RNAV (GPS) RWY 17 de Asheville.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Qué es la TAA, sus tres áreas, el diseño en T sin viraje de procedimiento (NoPT), la espera en lugar de PT y los iconos TAA, sobre la carta real RNAV (GPS) RWY 17 de Asheville. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #TAA #RNAV
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #RNAV

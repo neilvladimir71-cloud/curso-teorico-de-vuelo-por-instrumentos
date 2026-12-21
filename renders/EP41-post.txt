@@ -1,6 +1,8 @@
-Ilusión de Coriolis y espiral mortal: el oído que te engaña | EP41
+¿Mover la cabeza puede hacerte sentir otro giro? | EP41
 
-Por qué mover la cabeza en un viraje largo te hace sentir un giro en otro eje, cómo evitarlo con un barrido de instrumentos con poco movimiento de cabeza, y cómo la espiral mortal te hace perder altitud cuando tiras de los mandos creyendo que vas nivelado.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Si llevas un rato girando y mueves la cabeza, tu oído interno te hace sentir un giro que no existe: es la ilusión de Coriolis. Y la espiral mortal te hace perder altura mientras crees que vas nivelado. ¿Conocías estas dos trampas? Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #DesorientacionEspacial #EspiralMortal
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #DesorientacionEspacial

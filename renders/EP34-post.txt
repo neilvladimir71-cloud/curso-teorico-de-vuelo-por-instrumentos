@@ -1,6 +1,8 @@
 Control de aproximación y PRM: pistas paralelas muy cercanas | EP34
 
-Qué hace el control de aproximación y cómo el PRM (Precision Runway Monitor) permite aproximaciones simultáneas a pistas paralelas separadas menos de 4,300 ft, con su radar de actualización de hasta 1 segundo y la zona de no transgresión (NTZ) vigilada por dos controladores. ACTUALIZACIÓN: según el AIM vigente, las aproximaciones PRM llevan "PRM" en el título de la carta, exigen entrenamiento, la página AAUP y escuchar una segunda frecuencia.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Qué hace el control de aproximación y cómo el PRM (Precision Runway Monitor) permite aproximaciones simultáneas a pistas paralelas separadas menos de 4,300 ft, con su radar de actualización de hasta 1 segundo y la zona de no transgresión (NTZ) vigilada por dos controladores. ACTUALIZACIÓN: según el AIM vigente, las aproximaciones PRM llevan "PRM" en el título de la carta, exigen entrenamiento, la página AAUP y escuchar una segunda frecuencia. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #PRM #ControlAereo
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #ControlAereo

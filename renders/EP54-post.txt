@@ -1,6 +1,8 @@
 ¿Hacia dónde apunta la sustentación? Cabeceo y potencia | EP54
 
-Hacia dónde actúa la sustentación, de qué depende y cómo crece con el ángulo de ataque hasta la pérdida, sobre la Figura 4-8 original del manual de la FAA. Además, la relación cabeceo/potencia: cabeceo para la trayectoria y potencia para la velocidad, con un ejemplo en los instrumentos.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Hacia dónde actúa la sustentación, de qué depende y cómo crece con el ángulo de ataque hasta la pérdida, sobre la Figura 4-8 original del manual de la FAA. Además, la relación cabeceo/potencia: cabeceo para la trayectoria y potencia para la velocidad, con un ejemplo en los instrumentos. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #Sustentacion #AnguloDeAtaque
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Sustentacion

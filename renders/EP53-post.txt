@@ -1,6 +1,8 @@
 ¿Por qué tu aeronave rinde menos con calor? Altitud de densidad | EP53
 
-Qué es la altitud de densidad, por qué el calor y la altura hacen que tu avión o helicóptero rinda como si estuviera más alto, y cómo calcularla con la carta de Koch del manual de la FAA o con el atajo de 120 ft por cada °C sobre la ISA. Ejemplo real: a 3,000 ft de altitud de presión y 20 °C, tu aeronave rinde como a 4,320 ft.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Qué es la altitud de densidad, por qué el calor y la altura hacen que tu avión o helicóptero rinda como si estuviera más alto, y cómo calcularla con la carta de Koch del manual de la FAA o con el atajo de 120 ft por cada °C sobre la ISA. Ejemplo real: a 3,000 ft de altitud de presión y 20 °C, tu aeronave rinde como a 4,320 ft. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 ¿De dónde sale la temperatura ISA y dónde encuentras la real? Mira nuestro video extra: https://youtu.be/0huAS44sS6U
 
@@ -12,4 +14,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #AltitudDeDensidad #DensityAltitude
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #AltitudDeDensidad

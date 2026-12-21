@@ -1,6 +1,8 @@
 ¿Por qué baja el avión sin potencia? Leyes de Newton | EP51
 
-Inercia, momento y reacción: las tres leyes de Newton explicadas en la cabina. Mira por qué el avión desciende al reducir potencia, cómo F = m · a decide quién acelera más con el ejemplo de 2,000 lb y 300 hp contra 150 hp, y por qué el ala empuja el aire hacia abajo para subir.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Inercia, momento y reacción: las tres leyes de Newton explicadas en la cabina. Mira por qué el avión desciende al reducir potencia, cómo F = m · a decide quién acelera más con el ejemplo de 2,000 lb y 300 hp contra 150 hp, y por qué el ala empuja el aire hacia abajo para subir. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #LeyesDeNewton #Aerodinamica
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Aerodinamica

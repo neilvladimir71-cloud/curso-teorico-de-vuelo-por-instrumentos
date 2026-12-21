@@ -1,6 +1,8 @@
 MFD, mapa móvil y EFB: nuevas tecnologías en cabina | EP13
 
-Cómo el mapa móvil de la pantalla multifunción te da conciencia situacional, qué guarda un maletín electrónico de vuelo (EFB) y por qué su base de datos debe estar vigente cada 28 días. ACTUALIZACIÓN: el A/FD que cita el manual hoy se llama Chart Supplement.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Cómo el mapa móvil de la pantalla multifunción te da conciencia situacional, qué guarda un maletín electrónico de vuelo (EFB) y por qué su base de datos debe estar vigente cada 28 días. ACTUALIZACIÓN: el A/FD que cita el manual hoy se llama Chart Supplement. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #EFB #GlassCockpit
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #EFB

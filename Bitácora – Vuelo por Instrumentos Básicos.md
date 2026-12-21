@@ -53,6 +53,9 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
   Hotmart (1 mar). En su lugar, **clips cortos de mediodía** (15–30 s recortados de episodios ya publicados, sin voz
   nueva): `tools/clip_corto.py` (ver su ayuda). Nombres `CNN-EPxx-tema.mp4`; en el video sale "CLIP NN" 0,5 s y al
   final "EPISODIO COMPLETO · EP xx en el perfil". Se mide en las revisiones del 28 dic y del 4 ene.
+- **20 dic — Cap. 3 para público general:** títulos y descripciones de EP36–EP47 reescritos como pregunta cotidiana
+  ("¿Por qué al acelerar sientes que subes?"), con datos del guion y una pregunta al público. Los videos no cambian.
+  Al publicarlos, medir también seguidores por cada 1.000 vistas: si traen vistas sin seguidores, no empujarlo más.
 - `tools/semana_publicar.py` ahora acepta clips (`C01`) e introducciones (`INTRO-cap2`) y copia la PORTADA.jpg.
   OneDrive a veces bloquea carpetas vacías: la herramienta avisa y sigue (borrarlas a mano).
 
@@ -61,6 +64,9 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
 0. **Neil:** borrar a mano en OneDrive "Publicar esta semana" las 7 carpetas vacías de la semana pasada (15–21 dic)
    y subir cada video con su PORTADA.jpg donde la red lo deje.
 1. **EP58**: guion → aprobación de Neil → producción → aprobación → render → GitHub.
+   Pruebas aprobadas (20 dic), una a la vez: **inicio en movimiento en EP58–EP60** (gancho sin tocar) y después
+   **gancho de "dato curioso" en EP61–EP63**. Claude evalúa cada una a las 72 h de publicada y avisa: continuar o parar.
+   En la revisión del lunes 21, mirar si EP52/EP54/EP55 ("¿sabías que…?") retienen más que EP56/EP57.
 2. Luego EP59 (virajes: fuerzas, régimen y radio, Fig. 4-14 y 4-15) y EP60 (coordinación y factor de carga).
    Orden completo en `EPISODIOS.md`. Un episodio a la vez.
 3. **Lunes 21 dic:** revisar juntos los resultados de la primera semana en las redes.

@@ -1,6 +1,8 @@
 La vista en planta de una carta de aproximación | EP16
 
-Leemos la vista en planta sobre la carta real ILS or LOC RWY 35 de Asheville: rutas de alimentación e IAF, sombreado de terreno, círculo MSA, radioayudas y el significado de cada tipo de línea.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Leemos la vista en planta sobre la carta real ILS or LOC RWY 35 de Asheville: rutas de alimentación e IAF, sombreado de terreno, círculo MSA, radioayudas y el significado de cada tipo de línea. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #VistaEnPlanta #CartaDeAproximacion
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #CartaDeAproximacion

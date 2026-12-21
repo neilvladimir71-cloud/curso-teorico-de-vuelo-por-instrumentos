@@ -1,6 +1,8 @@
 Factores aerodinámicos: el ala y el ángulo de ataque | EP48
 
-Empezamos el capítulo 4: por qué el piloto IFR necesita entender la aerodinámica, las partes del perfil alar (bordes, cuerda, curvatura media y máxima) y qué son el viento relativo, la trayectoria y el ángulo de ataque, con las figuras 4-1 y 4-2 originales del manual.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Empezamos el capítulo 4: por qué el piloto IFR necesita entender la aerodinámica, las partes del perfil alar (bordes, cuerda, curvatura media y máxima) y qué son el viento relativo, la trayectoria y el ángulo de ataque, con las figuras 4-1 y 4-2 originales del manual. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #Aerodinamica #AnguloDeAtaque
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Aerodinamica

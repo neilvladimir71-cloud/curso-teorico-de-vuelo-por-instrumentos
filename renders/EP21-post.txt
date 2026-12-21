@@ -1,6 +1,8 @@
 Croquis del aeropuerto y componentes inoperativos | EP21
 
-El croquis del aeropuerto en la carta del ILS 35 de Asheville: ELEV, TDZE, tabla de tiempo y velocidad, luces de aproximación y de pista, el diagrama de pistas y la tabla de componentes inoperativos de la FAA.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+El croquis del aeropuerto en la carta del ILS 35 de Asheville: ELEV, TDZE, tabla de tiempo y velocidad, luces de aproximación y de pista, el diagrama de pistas y la tabla de componentes inoperativos de la FAA. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #AirportDiagram #CartaDeAproximacion
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #CartaDeAproximacion
