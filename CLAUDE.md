@@ -92,9 +92,15 @@ Proyecto HyperFrames para producir una serie secuencial en **español** basada e
   el usuario decide cada cambio. **Prueba en curso: "apertura en movimiento" en EP58–EP60** (la imagen cambia antes de 1,5 s,
   con la figura original del manual desde el fotograma 0; ver `moldes-virales/2026-12-20/MOLDE.md` §7–§9); se compara con
   EP55–EP57 a las 72 h ("vistos frente a deslizados" / tasa de omisión / retención a los 3 s).
-  **Segunda prueba (aprobada 2026-12-20), después de la primera: gancho de "dato curioso" en EP61–EP63** ("¿Sabías que…?",
-  ≤ 12–15 palabras, idea sorprendente en 2–3 s, dato del manual, sin tono de curiosidades de público general); EP58–EP60
+  **Segunda prueba (cambiada por Neil el 2026-12-21; sustituye al "dato curioso"), después de la primera: gancho de
+  curiosidad en tercera persona y sin siglas en EP61–EP63** (p. ej. "¿Cómo sabe un piloto en qué punto exacto del cielo
+  cambiar de radio?" en vez de "¿Sabes cuándo cambiar de frecuencia entre dos VOR?"): ≤ 12–15 palabras, **escrito grande en
+  pantalla desde el fotograma 0** (la gente se va en el segundo 0:01, antes de oír la pregunta), tema y cifras del manual,
+  sin anzuelo falso y **sin aligerar la clase** (el gancho abre la puerta; la clase filtra al estudiante). EP58–EP60
   conservan el gancho actual. Una prueba a la vez. **Al cumplir 72 h, evaluar cada prueba y avisar a Neil: continuar o parar.**
+  Regla de decisión de la prueba 2: vistas, **seguidores por cada 1.000 vistas** (base 21 dic: Facebook ≈ 3, YouTube ≈ 12),
+  guardados y peso de Honduras en el público. Si suben las vistas y se mantienen los seguidores por 1.000 o suben los
+  guardados → se queda; si suben las vistas pero se desploman seguidores por 1.000 y guardados → se para.
 - Fotograma 0 (**desde EP03**, pedido del usuario 2026-12-05): la portada muestra desde el primer
   fotograma un **"EP NN" grande en ámbar** (Oswald 220 px, recuadro, + "CURSO IFR") en el centro
   (y≈700–960), visible ≈2,2 s y disuelto antes del nombre de la serie; así la cuadrícula del perfil de
@@ -284,6 +290,12 @@ renders/                   MP4 finales: EPNN-slug.mp4
 2. Guion (fiel al manual, extensión natural, máx. 180 s incluido el cierre) → aprobación del usuario.
 3. Narración con `tools/narracion.py` → animación sincronizada con los tiempos.
 4. `npx hyperframes check --json` sin errores + snapshots revisados.
+   **Tres preguntas antes de pedir el render (aprobadas por el usuario el 2026-12-22, idea tomada de Impeccable, sin instalarlo)**:
+   mirar los snapshots a tamaño de teléfono y decirle a Neil lo encontrado:
+   1. **¿Se lee en un teléfono?** Ninguna letra que obligue a acercarse, tampoco la del manual original (hacer más zoom).
+   2. **¿Hay algún momento vacío?** Nunca la pantalla sin imagen mientras habla la voz (ojo con los cambios de escena).
+   3. **¿Se aprovecha la pantalla?** La figura o el dibujo, lo más grande posible dentro de la zona segura.
+   En EP58–EP60 solo se corrigen fallas claras; el diseño general no cambia, para no alterar la prueba de apertura.
 5. Previsualizar y **renderizar solo cuando el usuario lo apruebe**.
 6. **Archivo listo para publicar (obligatorio en cada render)**: junto a `renders/EPNN-slug.mp4`
    guardar `renders/EPNN-post.txt`.
