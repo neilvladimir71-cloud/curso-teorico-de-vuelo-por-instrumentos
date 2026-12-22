@@ -3,7 +3,7 @@
 > Claude lee este archivo al empezar cada chat del curso y lo actualiza al terminar.
 > Solo trata de este curso; los otros proyectos tienen su propia bitácora.
 
-**Última actualización:** 20 de diciembre de 2026
+**Última actualización:** 22 de diciembre de 2026
 
 ## En qué punto está
 
@@ -18,7 +18,9 @@
 | Skill **`/patron-viral`** (ingeniería inversa de virales, 7 agentes) | ✅ Creada y probada (20 dic). Corre sola cada domingo 9:07 p. m. |
 | Primer patrón viral (semana 2026-12-20) | ✅ Aprobado por el Revisor. `Downloads\neil-claude\moldes-virales\2026-12-20\RESUMEN-PARA-NEIL.md` |
 | Clips de mediodía C01–C07 (prueba 22–28 dic, YouTube y Facebook, 12h) | ✅ Hechos (20 dic) en `renders/clips-mediodia/` con su texto y portada |
-| **EP58: aviones grandes, ascensos y aceleración en crucero (pág. 4-10)** | ⏳ **Siguiente. Sin guion todavía** (el patrón propone su apertura) |
+| Revisión de resultados de la 1.ª semana (YouTube, Facebook, TikTok, Instagram) | ✅ Hecha (21 dic). Ver "Decisiones recientes" |
+| EP58: aviones grandes, ascensos y aceleración en crucero (pág. 4-10) | ✅ Renderizado (22 dic), con post, portada y clip C58. Abre la prueba "apertura en movimiento" |
+| **EP59: virajes (fuerzas, régimen y radio)** | ⏳ **Siguiente**: guion |
 
 Publicación: Neil publica un episodio diario a las 19:00 (Honduras) en las 4 redes (domingo también 10:00). Desde el
 22 dic, prueba de 2 semanas: + 1 clip corto a las 12:00 solo en YouTube y Facebook. La semana 21–28 dic ya está en
@@ -26,6 +28,32 @@ OneDrive "Publicar esta semana" (corregida el 20 dic: el EP13 y el EP14 no se pu
 el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente, justo antes del EP23).
 
 ## Decisiones recientes
+
+- **22 dic — EP58 terminado.** Regla nueva de Neil: **de cada video se saca un clip de la parte más llamativa** (CLAUDE.md §6.7);
+  desde EP58 el número del clip es el del episodio (C58). Los C08–C14 de la 2.ª semana de prueba siguen pendientes.
+- **22 dic:** para que Neil revise un episodio, mandarle un **MP4 de borrador**, no la página de HyperFrames (no le reprodujo).
+- **22 dic:** el simulador Garmin 1000 no se usa (su licencia no permite publicar imágenes): figuras FAA y pantalla propia animada.
+
+- **21 dic — revisión de resultados (últimos 28–30 días):**
+  - YouTube 2.130 vistas / 25 suscriptores (13 de la intro general). Facebook 8.487 / 27 seguidores; los episodios se ven
+    2–4 s de media. TikTok 6.700 vistas; cada episodio se queda en ≈ 150–190 (grupo de prueba), 6 s de media, **92,7 % del
+    público en Honduras**. Instagram 234 seguidores; EP04, EP10 y EP12 pasan de 1.200 reproducciones (EP10: 35 guardados y
+    42 envíos). *Rotor girando* fue lo más visto en las 4 redes (vistas sí, seguidores pocos).
+  - **Conclusión: la gente se va en el segundo 0:01** (TikTok lo dice textual en EP06, EP10 y EP12). El primer fotograma es
+    una pantalla oscura con texto. Instagram empuja por guardados y envíos (material de estudio).
+  - **Post.txt EP13–EP57** (y regla en CLAUDE.md §6.6): "📌 Guárdalo para repasar y compártelo con tu compañero de vuelo."
+    bajo el título; "Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación." al final de la descripción;
+    **5 hashtags** (`#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion` + 1 del tema), porque Instagram limita a 5
+    y en TikTok el texto pesa más. OneDrive de la semana rehecho. Los clips C01–C07 siguen con 15 (solo YT y FB).
+  - **Prueba 2 cambiada:** EP61–EP63 llevarán un gancho de curiosidad **en tercera persona y sin siglas**, escrito en
+    pantalla desde el fotograma 0. Se mide también con **seguidores por cada 1.000 vistas** (base: FB ≈ 3, YT ≈ 12).
+  - **Forma de trabajar (Neil):** cuestionar cada idea con datos y estadísticas; no darle la razón por darla.
+  - Instagram marca los reels como "Contenido de IA" (voz sintética); de momento no parece frenarlos.
+  - **`/patron-viral` para todas las series, con rotación:** cada domingo IFR + helicópteros, y en semanas alternas
+    Meteorología (desde el 27 dic) o ¡Aspas al vuelo! (desde el 3 ene; analiza el estilo de dibujo/animación para
+    Rotorcito). `scripts/semana.py` dice qué toca. También cuenta los hashtags que se repiten en los virales.
+  - Calendario de pared rehecho (versión del 21 dic, mismo nombre de PDF en `mis-proyectos`): rotación del patrón viral,
+    la revisión del 28 dic y las pruebas de gancho.
 
 - **16 dic:** todo se movió a `Downloads\neil-claude\`. Los chats viejos que usan la carpeta antigua
   (`Downloads\curso-vuelo-instrumentos`) dan "archivo no encontrado". Usar solo chats de la carpeta nueva.
@@ -61,15 +89,15 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
 
 ## Próximos pasos
 
-0. **Neil:** borrar a mano en OneDrive "Publicar esta semana" las 7 carpetas vacías de la semana pasada (15–21 dic)
-   y subir cada video con su PORTADA.jpg donde la red lo deje.
-1. **EP58**: guion → aprobación de Neil → producción → aprobación → render → GitHub.
-   Pruebas aprobadas (20 dic), una a la vez: **inicio en movimiento en EP58–EP60** (gancho sin tocar) y después
-   **gancho de "dato curioso" en EP61–EP63**. Claude evalúa cada una a las 72 h de publicada y avisa: continuar o parar.
-   En la revisión del lunes 21, mirar si EP52/EP54/EP55 ("¿sabías que…?") retienen más que EP56/EP57.
-2. Luego EP59 (virajes: fuerzas, régimen y radio, Fig. 4-14 y 4-15) y EP60 (coordinación y factor de carga).
+0. **Neil:** subir cada video con su PORTADA.jpg donde la red lo deje (las carpetas vacías de la semana pasada ya no están).
+1. **EP59** (virajes, Fig. 4-14 y 4-15): guion → aprobación de Neil → borrador MP4 → aprobación → render → clip → GitHub.
+   Pruebas, una a la vez: **inicio en movimiento en EP58–EP60** (imagen real o figura FAA desde el fotograma 0, nunca
+   pantalla oscura de texto; gancho sin tocar) y después **gancho en tercera persona sin siglas en EP61–EP63** (cambiado
+   21 dic). Claude evalúa cada una a las 72 h de publicada y avisa: continuar o parar. Si la prueba 1 sale bien, proponer
+   aplicar el inicio en movimiento a EP13–EP57 antes de publicarlos.
+2. Luego EP60 (coordinación y factor de carga).
    Orden completo en `EPISODIOS.md`. Un episodio a la vez.
-3. **Lunes 21 dic:** revisar juntos los resultados de la primera semana en las redes.
-4. **Lunes 28 dic:** segunda revisión (también mide las infografías y los clips de mediodía: vistas, seguidores
-   y si suben las visitas a los episodios completos). Antes, preparar los clips C08–C14 para la 2.ª semana de prueba.
-5. Pendiente sin fecha: infografía IG02 (six-pack).
+3. **Lunes 28 dic:** segunda revisión (también mide las infografías y los clips de mediodía: vistas, seguidores
+   y si suben las visitas a los episodios completos) y estrena el efecto del "Guárdalo" y los 5 hashtags. Leer
+   Instagram en el celular ("Ver estadísticas"); en la PC solo se ven las reproducciones. Antes, preparar los clips C08–C14 para la 2.ª semana de prueba.
+4. Pendiente sin fecha: infografía IG02 (six-pack).

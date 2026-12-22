@@ -110,7 +110,8 @@ def carta(id_, pfx, chip, tit, anclas, tomas, notas=(), fuente="", extra_js=(), 
             js.append(f'tl.to("{cam}", {{ ...{json.dumps(vf)}, duration: 0.75, ease: "power2.inOut" }}, {tm.t}-1.15);')
             js.append(f'tl.to("{cam}", {{ ...{json.dumps(v)}, duration: 0.95, ease: "power2.inOut" }}, {tm.t}-0.25);')
         elif prev is not None or tm.region:
-            js.append(f'tl.to("{cam}", {{ ...{json.dumps(v)}, duration: {tm.dur}, ease: "power2.inOut" }}, {tm.t}-0.2);')
+            # nunca en tiempo negativo: GSAP correría toda la escena 0,2 s y el fotograma 0 saldría sin encuadrar
+            js.append(f'tl.to("{cam}", {{ ...{json.dumps(v)}, duration: {tm.dur}, ease: "power2.inOut" }}, Math.max(0, {tm.t}-0.2));')
         # marcas de esta toma (grosor de borde constante en pantalla)
         nxt = tomas[i + 1].t if i + 1 < len(tomas) else "T.fin"
         sig = tomas[i + 1] if i + 1 < len(tomas) else None

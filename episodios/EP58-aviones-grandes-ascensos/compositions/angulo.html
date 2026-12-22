@@ -1,0 +1,62 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #n-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="angulo" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-chip" class="k-chip">PÁG. 4-10 · ANGLE OF CLIMB</div>
+      <div id="n-tit" class="k-tit">Ángulo de ascenso</div>
+      <div id="n-visor">
+      <div id="n-pg-pag4-10" class="cz-pg"><div id="n-cam-pag4-10" class="cz-cam"><img src="assets/cartas/pag4-10.png" width="3564" height="4644" alt="Carta FAA pag4-10" /><div id="n-mk1" class="cz-mk" style="left: 2150.3px; top: 1748.2px; width: 623.8px; height: 88.0px; border: 6.72px solid var(--amber); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--amber);"></div></div></div>
+        <div id="n-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><defs><linearGradient id="n-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="420" fill="url(#n-cielo)" /><line x1="20" y1="210" x2="620" y2="210" stroke="var(--ink)" stroke-width="3" stroke-dasharray="12 12" opacity="0.55" /><g id="n-gir"><g id="n-av"><g transform="translate(320 210) scale(1.05)"><path d="M-104 -12 L-146 -66 L-118 -66 L-70 -16 Z" fill="var(--cyan)" /><path d="M-150 -10 Q-110 -18 -80 -18 L96 -18 Q134 -14 146 0 Q136 14 96 17 L-70 17 Q-120 10 -150 -10 Z" fill="#e9f1f5" /><rect x="-78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><path d="M106 -13 L124 -10 L130 -4 L108 -4 Z" fill="#0b2f63" /><path d="M-134 -10 L-96 -10 L-118 2 L-148 2 Z" fill="#8fa3b8" /><rect x="2" y="17" width="46" height="18" rx="8" fill="#5d6f82" /><path d="M-34 6 L38 4 L-22 28 L-56 28 Z" fill="#8fa3b8" /></g></g><g id="n-emp"><line x1="482" y1="210" x2="556" y2="210" stroke="var(--green)" stroke-width="12" /><path d="M550 195 L572 210 L550 225 Z" fill="var(--green)" /></g><g id="n-res"><line x1="158" y1="210" x2="84" y2="210" stroke="var(--red)" stroke-width="12" /><path d="M90 195 L68 210 L90 225 Z" fill="var(--red)" /></g></g><text x="616" y="56" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--green)">EMPUJE</text><text x="24" y="56" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--red)">RESISTENCIA</text><rect x="0" y="336" width="640" height="84" fill="#0b1a2a" /><g id="n-a"><text x="320" y="384" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--cyan)">IGUALES → NIVELADO</text></g><g id="n-b"><text x="320" y="384" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--green)">MÁS EMPUJE → SUBES</text></g><g id="n-c"><text x="320" y="384" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--red)">MENOS EMPUJE → BAJAS</text></g></svg></div>
+        
+      </div>
+      <div id="n-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">DEPENDE DE</span>Empuje <b>menos</b> resistencia.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"emp": "empuje-0.3", "si": "si-0.1", "may": "mayor-0.3", "men": "menor-0.3", "si2": "si@2-0.1", "si3": "si@3-0.1"};
+    const T = {"emp": 1.28, "si": 3.725, "may": 6.383, "men": 7.834, "si2": 5.901, "si3": 7.778, "dur": 9.41, "fin": 9.08};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#n-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#n-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#n-cam-pag4-10", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#n-pg-pag4-10", { opacity: 1 }, 0);
+    tl.to("#n-cam-pag4-10", { ...{"x": -1255.29, "y": -856.27, "rotation": 0, "scale": 0.59535}, duration: 0.8, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.fromTo("#n-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.emp);
+    tl.to("#n-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.emp);
+    tl.fromTo("#n-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.si-0.3);
+    tl.set(["#n-dib", "#n-a", "#n-b", "#n-c"], { opacity: 0 }, 0);
+    tl.fromTo("#n-a", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.si+0.3);
+    tl.to("#n-a", { opacity: 0, duration: 0.15 }, T.si2);
+    tl.fromTo("#n-b", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.si2+0.15);
+    tl.to("#n-b", { opacity: 0, duration: 0.15 }, T.si3);
+    tl.fromTo("#n-c", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.si3+0.15);
+    tl.to("#n-emp", { scaleX: 1.4, svgOrigin: "482 210", duration: 0.5, ease: "power2.inOut" }, T.si2);
+    tl.to("#n-gir", { rotation: -14, svgOrigin: "320 210", duration: 0.7, ease: "power2.inOut" }, T.may);
+    tl.to("#n-emp", { scaleX: 0.5, svgOrigin: "482 210", duration: 0.4, ease: "power2.inOut" }, T.si3);
+    tl.to("#n-gir", { rotation: 10, svgOrigin: "320 210", duration: 0.7, ease: "power2.inOut" }, T.men-0.1);
+    tl.set("#n-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["angulo"] = tl;
+  </script>
+</template>

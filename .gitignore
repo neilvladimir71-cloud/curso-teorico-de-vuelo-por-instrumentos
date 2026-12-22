@@ -16,3 +16,4 @@ respaldo-portada/
 rehacer_voz*.log
 episodios/*/renders/
 prueba-voz/
+.transcode-cache/

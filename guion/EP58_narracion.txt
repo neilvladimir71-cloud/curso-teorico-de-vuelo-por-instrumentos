@@ -1,0 +1,64 @@
+# Guion EP58 · Cap. 4 · Aviones grandes + ascensos + aceleración en crucero
+# FAA-H-8083-15B, Cap. 4: Large Airplanes, Climbs, Acceleration in Cruise Flight (pág. 4-10, remite a la Fig. 4-11).
+# Cifras del manual:
+#   Aviones grandes (velocidad de pérdida más alta): la velocidad de aproximación puede estar cerca de 1.3 VSO → cerca del punto C
+#   (Fig. 4-11) durante todo el segmento de aproximación final → control preciso de la velocidad todo el tiempo. Puede hacer falta
+#   poner temporalmente más o menos empuje que el valor objetivo para corregir rápido.
+#   Ejemplo: aproximación a 1.3 VSO (cerca de L/DMAX), con una potencia conocida que mantiene esa velocidad; una ligera reducción de
+#   potencia lo deja varios nudos abajo; un ligero aumento lo acelera muy despacio porque está en la "parte plana" de la curva de
+#   resistencia; el piloto sube la potencia más de lo normal, deja que acelere y luego vuelve a la potencia que mantiene la velocidad.
+#   Si se deja frenar varios nudos, puede entrar en la región de mando inverso: régimen de descenso inseguro y sigue perdiendo velocidad
+#   sin corrección rápida.
+#   Ascensos: dependen del exceso de potencia o empuje sobre lo que mantiene el equilibrio. Exceso de potencia = la disponible por encima
+#   de la requerida para vuelo nivelado a una velocidad dada. Potencia ≠ empuje: trabajo = fuerza × distancia; potencia = trabajo por
+#   unidad de tiempo; empuje = fuerza que cambia la velocidad de una masa.
+#   En el despegue no entra en pérdida aunque ascienda cerca de la velocidad de pérdida, porque usa exceso de potencia; si falla un motor
+#   tras el despegue, compensar la pérdida de empuje con cabeceo y velocidad.
+#   Ángulo de ascenso (a un peso dado) = empuje − resistencia (exceso de empuje): cero → vuelo nivelado; empuje > resistencia → asciende;
+#   empuje < resistencia → desciende.
+#   Aceleración en crucero: mismo exceso de potencia que en el ascenso; al nivelar y bajar el cabeceo, acelera a crucero; reducir la
+#   potencia demasiado pronto tras nivelar alarga el tiempo de aceleración.
+# Ala fija y rotativa (regla 4C): la sección habla de aviones; el manual no lo compara con el helicóptero aquí (no se inventa).
+# Recursos (regla de originales primero): pág. 4-10 original con zoom + Fig. 4-11 (curva de resistencia, punto C) con dibujo encima.
+# Revisado 2026-12-21 contra el texto del manual (pág. 4-10, todas las frases verificadas).
+# Guion FONÉTICO; en pantalla: "1.3 VSO", "L/DMAX", "Fig. 4-11", "pág. 4-10".
+
+## gancho
+# PRUEBA 1 «apertura en movimiento» (EP58–EP60, MOLDE 2026-12-20 §7–§9): desde el fotograma 0 la Fig. 4-11 original
+# (curva de resistencia) a pantalla llena bajo el «EP 58» de 0,5 s; antes de 1,5 s la imagen ya cambia (zoom al punto C
+# + aparece el avión en final). Nada de tarjeta de título quieta. El gancho hablado se conserva (la prueba 2 es EP61–EP63).
+¿Por qué en un avión grande un pequeño error de velocidad en la aproximación cuesta tanto corregirlo? Episodio cincuenta y ocho: aviones grandes, ascensos y aceleración en crucero.
+
+## grandes
+Los aviones grandes tienen velocidades de pérdida más altas. Por eso, en una aproximación por instrumentos suelen volar cerca de uno coma tres veces su velocidad de pérdida. Eso los deja cerca del punto C de la curva de resistencia durante toda la aproximación final. Ahí hay que controlar la velocidad con precisión todo el tiempo.
+
+## ejemplo
+Imagina que vuelas la aproximación con una potencia que ya conoces y que mantiene tu velocidad. La reduces un poquito y el avión queda varios nudos más lento. Subes la potencia un poquito, pero acelera muy despacio, porque estás en la parte plana de la curva.
+
+## truco
+La solución es poner más potencia de la normal por un momento, dejar que acelere y luego volver a la potencia que mantiene la velocidad. Si lo dejas frenar, puedes entrar en la región de mando inverso: el avión puede empezar a hundirse y seguir perdiendo velocidad si no corriges de inmediato.
+
+## ascensos
+Ahora, los ascensos. Un avión asciende gracias al exceso de potencia: la que le sobra por encima de lo que necesita para volar nivelado a esa velocidad.
+
+## potencia
+Potencia y empuje no son lo mismo. El empuje es la fuerza que cambia la velocidad del avión. La potencia es qué tan rápido se hace un trabajo.
+
+## despegue
+Por ese exceso de potencia, en el despegue el avión no entra en pérdida aunque suba cerca de su velocidad de pérdida. Y si falla un motor después del despegue, debes compensar la pérdida de empuje con el cabeceo y la velocidad.
+
+## angulo
+El ángulo de ascenso depende del empuje que sobra sobre la resistencia. Si no sobra nada, vuelas nivelado. Si el empuje es mayor, subes. Si es menor, bajas.
+
+## crucero
+Y ese mismo exceso de potencia es el que acelera el avión en crucero. Al llegar a tu altitud bajas el cabeceo y el avión acelera solo. Pero si reduces la potencia demasiado pronto, tardará más en llegar a la velocidad de crucero.
+
+## repaso
+Recuerda: en la parte plana de la curva, corrige con decisión, y al nivelar, deja que acelere antes de reducir.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: los virajes, sus fuerzas, su régimen y su radio.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.

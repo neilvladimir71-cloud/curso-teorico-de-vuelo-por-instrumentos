@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #e-wrap { position: absolute; inset: 0; }
+    #e-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #e-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="ejemplo" data-width="1080" data-height="1920">
+    <div id="e-wrap">
+      <div id="e-chip" class="k-chip">PÁG. 4-10 · EJEMPLO</div>
+      <div id="e-tit" class="k-tit">Un poquito menos</div>
+      <div id="e-visor">
+      <div id="e-pg-pag4-8" class="cz-pg"><div id="e-cam-pag4-8" class="cz-cam"><img src="assets/cartas/pag4-8.png" width="3564" height="4644" alt="Carta FAA pag4-8" /><div id="e-mk1" class="cz-mk" style="left: 636.0px; top: 3204.0px; width: 276.0px; height: 90.0px; border: 5.78px solid var(--amber); border-radius: 8.67px; box-shadow: 0 0 23.1px var(--amber);"></div></div></div>
+        <div id="e-sim" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect width="640" height="420" fill="#0b1a2a" /><svg x="0" y="0" width="460" height="262" viewBox="0 0 460 262"><defs><linearGradient id="e-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="460" height="262" fill="url(#e-cielo)" /><path d="M0 236 Q120 214 240 232 T460 226 L460 262 L0 262 Z" fill="var(--chart-green)" /><line x1="0" y1="70" x2="460" y2="196" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="16 12" /><g id="e-av"><g transform="translate(200 112) scale(0.95)"><g id="e-av-tren"><path d="M-14 12 L-14 44 M104 12 L104 44" stroke="#8fa3b8" stroke-width="6" /><circle cx="-14" cy="46" r="8" fill="#1d1d1b" stroke="#8fa3b8" stroke-width="3" /><circle cx="104" cy="46" r="8" fill="#1d1d1b" stroke="#8fa3b8" stroke-width="3" /></g><path d="M-104 -12 L-146 -66 L-118 -66 L-70 -16 Z" fill="var(--cyan)" /><path d="M-150 -10 Q-110 -18 -80 -18 L96 -18 Q134 -14 146 0 Q136 14 96 17 L-70 17 Q-120 10 -150 -10 Z" fill="#e9f1f5" /><rect x="-78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><path d="M106 -13 L124 -10 L130 -4 L108 -4 Z" fill="#0b2f63" /><path d="M-134 -10 L-96 -10 L-118 2 L-148 2 Z" fill="#8fa3b8" /><rect x="2" y="17" width="46" height="18" rx="8" fill="#5d6f82" /><path d="M-34 6 L38 4 L-22 28 L-56 28 Z" fill="#8fa3b8" /></g></g></svg><text x="20" y="310" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)">POTENCIA</text><rect x="20" y="334" width="420" height="50" rx="8" fill="#0a0f14" stroke="#3b4652" stroke-width="4" /><rect id="e-pot" x="24" y="338" width="412" height="42" rx="5" fill="var(--green)" /><line x1="271" y1="324" x2="271" y2="394" stroke="var(--cyan)" stroke-width="6" /><rect x="500" y="20" width="120" height="340" rx="8" fill="#0a0f14" stroke="#3b4652" stroke-width="4" /><line x1="500" y1="30" x2="530" y2="30" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="50" x2="518" y2="50" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="70" x2="518" y2="70" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="90" x2="518" y2="90" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="110" x2="530" y2="110" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="130" x2="518" y2="130" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="150" x2="518" y2="150" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="170" x2="518" y2="170" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="190" x2="530" y2="190" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="210" x2="518" y2="210" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="230" x2="518" y2="230" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="250" x2="518" y2="250" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="270" x2="530" y2="270" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="290" x2="518" y2="290" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="310" x2="518" y2="310" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="330" x2="518" y2="330" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="350" x2="530" y2="350" stroke="#8fa3b8" stroke-width="4" /><line x1="500" y1="190" x2="620" y2="190" stroke="var(--cyan)" stroke-width="7" /><rect x="332" y="169" width="168" height="42" rx="6" fill="#0a0f14" stroke="var(--cyan)" stroke-width="3" /><text x="416" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">1.3 VSO</text><g id="e-vel"><path d="M536 190 L566 170 L618 170 L618 210 L566 210 Z" fill="var(--amber)" /></g><text x="560" y="402" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">VELOCIDAD</text></svg></div>
+        
+      </div>
+      <div id="e-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">POTENCIA CONOCIDA</span>Mantiene la <b>velocidad objetivo</b>.</div>
+      <div id="e-n2" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">UN POQUITO MENOS</span>Y quedas <b>varios nudos</b> más lento.</div>
+      <div id="e-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">UN POQUITO MÁS</span>Pero acelera <b>muy despacio</b>.</div>
+      <div id="e-n4" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">PARTE PLANA DE LA CURVA</span>Casi no sobra potencia para acelerar.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"red": "reduces-0.1", "nud": "queda-0.1", "sub": "subes-0.1", "ace": "acelera-0.1", "por": "porque-0.1", "pla": "plana-0.3"};
+    const T = {"red": 5.534, "nud": 7.071, "sub": 8.801, "ace": 11.062, "por": 12.641, "pla": 13.465, "dur": 15.11, "fin": 14.78};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#e-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#e-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#e-cam-pag4-8", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#e-pg-pag4-8", { opacity: 1 }, 0);
+    tl.to("#e-cam-pag4-8", { ...{"x": -52.37, "y": -959.28, "rotation": 0, "scale": 0.39529}, duration: 0.2, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.to("#e-cam-pag4-8", { ...{"x": -311.01, "y": -2019.28, "rotation": 0, "scale": 0.69189}, duration: 0.4, ease: "power2.inOut" }, Math.max(0, T.por+0.3-0.2));
+    tl.fromTo("#e-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.pla);
+    tl.to("#e-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#e-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.3);
+    tl.to("#e-n1", { opacity: 0, duration: 0.2 }, T.red-0.25);
+    tl.fromTo("#e-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.red);
+    tl.to("#e-n2", { opacity: 0, duration: 0.2 }, T.sub-0.25);
+    tl.fromTo("#e-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sub);
+    tl.to("#e-n3", { opacity: 0, duration: 0.2 }, T.por-0.25);
+    tl.fromTo("#e-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.por);
+    tl.to("#e-sim", { opacity: 0, duration: 0.5 }, T.por-0.1);
+    tl.set("#e-pot", { scaleX: 0.6, svgOrigin: "24 359" }, 0);
+    tl.to("#e-pot", { scaleX: 0.5, svgOrigin: "24 359", duration: 0.5, ease: "power2.inOut" }, T.red);
+    tl.to("#e-vel", { y: 110, duration: 1.3, ease: "power2.inOut" }, T.nud);
+    tl.to("#e-pot", { scaleX: 0.66, svgOrigin: "24 359", duration: 0.5, ease: "power2.inOut" }, T.sub+0.4);
+    tl.to("#e-vel", { y: 84, duration: 2.0, ease: "none" }, T.ace);
+    tl.fromTo("#e-av", { y: -3 }, { y: 4, duration: 3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0);
+    tl.set("#e-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["ejemplo"] = tl;
+  </script>
+</template>

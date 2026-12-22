@@ -330,6 +330,12 @@ renders/                   MP4 finales: EPNN-slug.mp4
         (p. ej. #CartaDeAproximacion, #DesorientacionEspacial, #Aerodinamica; #Helicoptero en el Cap. 8).
         Es una hipótesis inicial: se revisa con las estadísticas y el `/patron-viral`.
 
+7. **Clip del momento más llamativo (obligatorio desde EP58, pedido del usuario el 2026-12-22)**: tras cada render final se saca
+   también un clip de ≈ 15–30 s con la parte más emotiva o llamativa del episodio (un riesgo, una sorpresa, un "imagina que…"), que se
+   entienda solo y empiece y termine en frase completa: `python tools/clip_corto.py candidatos NN` y luego `hacer NN NN ini fin`.
+   Desde EP58 el número del clip es el del episodio (`C58-EP58-…`), con su `C58-EP58-post.txt` y su portada. Se publica
+   después del episodio completo, nunca antes.
+
 ## 7. Sincronización por anclas
 
 Las animaciones no usan segundos escritos a mano: cada escena declara
@@ -365,4 +371,4 @@ voz: `narracion.py` → `sincronizar.py` → `subtitulos.py` → `check`.
   `neilvladimir71-cloud/curso-teorico-de-vuelo-por-instrumentos` (rama `main`). Al terminar y
   entregar cada episodio: commit (guion, episodio, render y post.txt) y `git push`. No subir
   `.hyperframes/` ni `.render.log` (ya en `.gitignore`).
-- **Estado**: EP01–EP57 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`; EP35 cierra el Cap. 2; EP36 abre el Cap. 3; EP47 cierra el Cap. 3; EP48 abre el Cap. 4). Se produce **uno por uno**: guion → aprobación → producción → aprobación → render. El Cap. 3 (Factores humanos) se dividió en EP36–EP47 (aprobado 2026-12-07). El Cap. 4 (Factores aerodinámicos) se divide en EP48–EP64 (aprobado 2026-12-08). Introducciones terminadas el 2026-12-15: general + Cap. 1 a Cap. 8 (`episodios/INTRO-*`, `tools/trailer.py`). Video extra de la ISA hecho (`episodios/EXTRA-ISA`, 2026-12-16): su enlace va en la descripción de los episodios que nombran la ISA, y esos episodios lo mencionan al final con la voz. Siguiente: EP58 (aviones grandes, ascensos y aceleración en crucero), según [EPISODIOS.md](EPISODIOS.md).
+- **Estado**: EP01–EP58 renderizados y entregados, todos con portada (EP23 abre el Cap. 2; EP28 estrena la foto real de radios de flyhnd, `media/fotos/`; EP35 cierra el Cap. 2; EP36 abre el Cap. 3; EP47 cierra el Cap. 3; EP48 abre el Cap. 4). Se produce **uno por uno**: guion → aprobación → producción → aprobación → render. El Cap. 3 (Factores humanos) se dividió en EP36–EP47 (aprobado 2026-12-07). El Cap. 4 (Factores aerodinámicos) se divide en EP48–EP64 (aprobado 2026-12-08). Introducciones terminadas el 2026-12-15: general + Cap. 1 a Cap. 8 (`episodios/INTRO-*`, `tools/trailer.py`). Video extra de la ISA hecho (`episodios/EXTRA-ISA`, 2026-12-16): su enlace va en la descripción de los episodios que nombran la ISA, y esos episodios lo mencionan al final con la voz. Siguiente: EP59 (virajes: fuerzas, régimen y radio), según [EPISODIOS.md](EPISODIOS.md).

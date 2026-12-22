@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #r-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+  </style>
+
+  <div id="root" data-composition-id="crucero" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">PÁG. 4-10 · CRUISE FLIGHT</div>
+      <div id="r-tit" class="k-tit">Deja que acelere</div>
+      <div id="r-visor">
+      <div id="r-pg-pag4-10" class="cz-pg"><div id="r-cam-pag4-10" class="cz-cam"><img src="assets/cartas/pag4-10.png" width="3564" height="4644" alt="Carta FAA pag4-10" /><div id="r-mk1" class="cz-mk" style="left: 2273.6px; top: 2801.2px; width: 612.5px; height: 88.0px; border: 6.72px solid var(--red); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--red);"></div><div id="r-mk2" class="cz-mk" style="left: 1785.4px; top: 2876.2px; width: 802.4px; height: 88.0px; border: 6.72px solid var(--amber); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--amber);"></div></div></div>
+        <div id="r-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><defs><linearGradient id="r-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="420" fill="url(#r-cielo)" /><line x1="0" y1="130" x2="640" y2="130" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="16 12" /><text x="24" y="60" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--magenta)">TU ALTITUD</text><g id="r-mov"><g id="r-gir"><g id="r-av"><g transform="translate(0 0) scale(0.95)"><path d="M-104 -12 L-146 -66 L-118 -66 L-70 -16 Z" fill="var(--cyan)" /><path d="M-150 -10 Q-110 -18 -80 -18 L96 -18 Q134 -14 146 0 Q136 14 96 17 L-70 17 Q-120 10 -150 -10 Z" fill="#e9f1f5" /><rect x="-78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><path d="M106 -13 L124 -10 L130 -4 L108 -4 Z" fill="#0b2f63" /><path d="M-134 -10 L-96 -10 L-118 2 L-148 2 Z" fill="#8fa3b8" /><rect x="2" y="17" width="46" height="18" rx="8" fill="#5d6f82" /><path d="M-34 6 L38 4 L-22 28 L-56 28 Z" fill="#8fa3b8" /></g></g></g></g><rect x="0" y="296" width="640" height="124" fill="#0b1a2a" /><text x="24" y="338" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)">VELOCIDAD</text><rect x="24" y="356" width="592" height="44" rx="8" fill="#0a0f14" stroke="#3b4652" stroke-width="4" /><rect id="r-vel" x="28" y="360" width="584" height="36" rx="5" fill="var(--amber)" /><text x="616" y="338" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--cyan)">CRUCERO</text></svg></div>
+        
+      </div>
+      <div id="r-n1" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">EL MISMO EXCESO</span>Primero te <b>sube</b>; después te <b>acelera</b>.</div>
+      <div id="r-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">AL LLEGAR</span>Bajas el <b>cabeceo</b> y el avión acelera solo.</div>
+      <div id="r-n3" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">REDUCIR MUY PRONTO</span>Tarda <b>más</b> en llegar a crucero.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"exc": "exceso-0.2", "lle": "llegar-0.2", "baj": "bajas-0.1", "ace": "acelera@2-0.1", "per": "pero-0.1", "red": "reduces-0.3", "tar": "tardará-0.3"};
+    const T = {"exc": 0.615, "lle": 3.845, "baj": 4.755, "ace": 6.249, "per": 7.571, "red": 7.713, "tar": 9.718, "dur": 12.56, "fin": 12.23};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#r-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#r-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#r-cam-pag4-10", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#r-pg-pag4-10", { opacity: 1 }, 0);
+    tl.to("#r-cam-pag4-10", { ...{"x": -998.1, "y": -1483.17, "rotation": 0, "scale": 0.59535}, duration: 0.3, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.to("#r-cam-pag4-10", { ...{"x": -1255.29, "y": -1504.6, "rotation": 0, "scale": 0.59535}, duration: 0.6, ease: "power2.inOut" }, Math.max(0, T.per+0.2-0.2));
+    tl.fromTo("#r-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.red+0.2);
+    tl.to("#r-mk1", { opacity: 0, duration: 0.25 }, T.tar-0.3);
+    tl.to("#r-cam-pag4-10", { ...{"x": -998.1, "y": -1517.11, "rotation": 0, "scale": 0.59535}, duration: 0.5, ease: "power2.inOut" }, Math.max(0, T.tar-0.2));
+    tl.fromTo("#r-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tar+0.4);
+    tl.to("#r-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.exc);
+    tl.to("#r-n1", { opacity: 0, duration: 0.2 }, T.baj-0.25);
+    tl.fromTo("#r-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.baj);
+    tl.to("#r-n2", { opacity: 0, duration: 0.2 }, T.red-0.25);
+    tl.fromTo("#r-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.red);
+    tl.to("#r-dib", { opacity: 0, duration: 0.5 }, T.per-0.1);
+    tl.set("#r-mov", { x: 130, y: 250 }, 0);
+    tl.set("#r-gir", { rotation: -14, svgOrigin: "0 0" }, 0);
+    tl.set("#r-vel", { scaleX: 0.45, svgOrigin: "28 378" }, 0);
+    tl.to("#r-mov", { x: 330, y: 130, duration: 4.6, ease: "none" }, 0.1);
+    tl.to("#r-gir", { rotation: 0, svgOrigin: "0 0", duration: 0.8, ease: "power2.inOut" }, T.baj);
+    tl.to("#r-mov", { x: 480, duration: 2.6, ease: "power1.in" }, T.baj+0.4);
+    tl.to("#r-vel", { scaleX: 0.98, svgOrigin: "28 378", duration: 1.8, ease: "power1.inOut" }, T.ace-0.4);
+    tl.set("#r-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["crucero"] = tl;
+  </script>
+</template>

@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #q-wrap { position: absolute; inset: 0; }
+    #q-p1 { top: 540px; height: 400px; }
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="q-wrap">
+      <div id="q-chip" class="k-chip">REPASO</div>
+      <div id="q-tit" class="k-tit">Recuerda</div>
+      <div id="q-p1" class="k-panel">
+        <svg viewBox="0 0 640 400" width="640" height="400">
+<rect width="640" height="400" fill="#0b1a2a" /><rect x="16" y="16" width="608" height="176" rx="14" fill="#10263a" stroke="var(--amber)" stroke-width="5" /><path d="M44 70 Q96 142 150 142 Q196 142 236 56" fill="none" stroke="var(--coral)" stroke-width="8" /><circle cx="152" cy="142" r="13" fill="var(--amber)" /><text x="270" y="84" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="var(--amber)">PARTE PLANA</text><text x="270" y="142" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">Corrige con decisión</text><g id="q-b"><rect x="16" y="208" width="608" height="176" rx="14" fill="#10263a" stroke="var(--cyan)" stroke-width="5" /><line x1="36" y1="262" x2="246" y2="262" stroke="var(--magenta)" stroke-width="4" stroke-dasharray="12 9" /><g id="q-av"><g transform="translate(140 300) scale(0.6)"><path d="M-104 -12 L-146 -66 L-118 -66 L-70 -16 Z" fill="var(--cyan)" /><path d="M-150 -10 Q-110 -18 -80 -18 L96 -18 Q134 -14 146 0 Q136 14 96 17 L-70 17 Q-120 10 -150 -10 Z" fill="#e9f1f5" /><rect x="-78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="-6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="6" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="18" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="30" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="42" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="54" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="66" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><rect x="78" y="-9" width="5" height="6" rx="2" fill="#0b2f63" /><path d="M106 -13 L124 -10 L130 -4 L108 -4 Z" fill="#0b2f63" /><path d="M-134 -10 L-96 -10 L-118 2 L-148 2 Z" fill="#8fa3b8" /><rect x="2" y="17" width="46" height="18" rx="8" fill="#5d6f82" /><path d="M-34 6 L38 4 L-22 28 L-56 28 Z" fill="#8fa3b8" /></g></g><text x="270" y="276" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="var(--cyan)">AL NIVELAR</text><text x="270" y="326" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">Deja que acelere</text><text x="270" y="362" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">antes de reducir</text></g>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"niv": "nivelar-0.3"};
+    const T = {"niv": 3.54, "dur": 6.74, "fin": 6.41};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#q-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#q-p1", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set(["#q-b"], { opacity: 0 }, 0);
+    tl.to("#q-b", { opacity: 1, duration: 0.35 }, T.niv);
+    tl.set("#q-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>
