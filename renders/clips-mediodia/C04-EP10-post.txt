@@ -1,6 +1,8 @@
 MOCA: el asterisco que te salva del terreno | Clip EP10
 
-La MOCA da el mismo margen sobre obstáculos que la MEA, pero la señal solo está asegurada a 22 NM de la radioayuda. En la carta va con un asterisco. ¿La habías visto? El episodio completo, EP10, está en el perfil.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+La MOCA da el mismo margen sobre los obstáculos que la MEA, pero la señal solo está asegurada dentro de 22 NM de la radioayuda. En la carta va con un asterisco. ¿La habías visto? El episodio completo, EP10, está en el perfil. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #MEA #MOCA
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #CartasIFR

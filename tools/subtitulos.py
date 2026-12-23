@@ -15,6 +15,9 @@ from pathlib import Path
 
 # Secuencias fonéticas -> texto en pantalla (las más largas primero)
 SUSTITUCIONES = [
+    ("uve doscientos ochenta y siete cuatrocientos noventa y cinco quinientos", "V287-495-500"),
+    ("asterisco tres mil cuatrocientos", "*3400"),
+    ("letra uve", "letra V"),
     ("episodio cincuenta y nueve", "episodio 59"),
     ("a cien nudos", "A 100 nudos"),
     ("seis coma cinco grados por segundo", "6.5° por segundo"),

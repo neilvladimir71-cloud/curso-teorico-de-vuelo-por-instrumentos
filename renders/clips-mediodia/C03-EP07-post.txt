@@ -1,6 +1,8 @@
 ¿Por qué hay aerovías pares e impares? | Clip EP07
 
-Las aerovías Victor van desde 1,200 ft AGL hasta 18,000 ft MSL, sin incluirlos, y su número te dice hacia dónde van. ¿Ya las sabes leer en la carta? El episodio completo, EP07, está en el perfil.
+📌 Guárdalo para repasar y compártelo con tu compañero de vuelo.
+
+Las aerovías Victor van desde 1,200 ft sobre el terreno hasta 18,000 ft sobre el nivel del mar, sin incluirlos, y su número suele decirte hacia dónde van: impares de norte a sur, pares de este a oeste. ¿Ya las sabes leer en la carta? El episodio completo, EP07, está en el perfil. Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación.
 
 Información basada en el manual Instrument Flying Handbook (FAA-H-8083-15B) de la FAA USA.
 
@@ -10,4 +12,4 @@ Síguenos para más, muy pronto nuestra serie teórica de Vuelo por Instrumentos
 
 flyhnd / FlyWithMe · @flyhnd
 
-#VueloPorInstrumentos #IFR #PilotoDeHelicoptero #HelicopterPilot #InstrumentRating #Aviacion #FlightTraining #CabinaDeVuelo #IFRHelicopter #FlyWithMe #FlyHND #EstudiantesDeAviacion #Aeronautica #Aerovias #CartasIFR
+#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion #Aerovias

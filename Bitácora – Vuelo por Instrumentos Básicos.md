@@ -30,6 +30,10 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
 
 ## Decisiones recientes
 
+- **22 dic — clips C02–C07 rehechos.** Asomaban restos de la escena vecina al empezar y al terminar; `clip_corto.py` ya corta
+  sin eso. Subtítulos corregidos en C03 (V287-495-500) y C04 (*3400); los videos completos EP07 y EP10, ya publicados, conservan
+  el error. Textos con "Guárdalo", palabras clave y 5 hashtags. El C01 se publicó con el corte viejo y 3 s casi vacíos al inicio:
+  tenerlo en cuenta al comparar el 28 dic. **Elegir clips que empiecen con una imagen llena, no con un dibujo por construir.**
 - **22 dic — EP59 terminado.** Primer clip de mediodía (C01) publicado en YouTube y Facebook el 22 dic.
 - **22 dic:** en OneDrive los archivos empiezan con **CLIP** o **VIDEO** (pedido de Neil); `semana_publicar.py` ya los nombra así.
 - **22 dic — EP58 terminado.** Regla nueva de Neil: **de cada video se saca un clip de la parte más llamativa** (CLAUDE.md §6.7);
@@ -47,7 +51,7 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
   - **Post.txt EP13–EP57** (y regla en CLAUDE.md §6.6): "📌 Guárdalo para repasar y compártelo con tu compañero de vuelo."
     bajo el título; "Curso IFR en español, paso a paso, para pilotos y estudiantes de aviación." al final de la descripción;
     **5 hashtags** (`#VueloPorInstrumentos #IFR #Piloto #EstudiantesDeAviacion` + 1 del tema), porque Instagram limita a 5
-    y en TikTok el texto pesa más. OneDrive de la semana rehecho. Los clips C01–C07 siguen con 15 (solo YT y FB).
+    y en TikTok el texto pesa más. OneDrive de la semana rehecho. El clip C01 salió con 15.
   - **Prueba 2 cambiada:** EP61–EP63 llevarán un gancho de curiosidad **en tercera persona y sin siglas**, escrito en
     pantalla desde el fotograma 0. Se mide también con **seguidores por cada 1.000 vistas** (base: FB ≈ 3, YT ≈ 12).
   - **Forma de trabajar (Neil):** cuestionar cada idea con datos y estadísticas; no darle la razón por darla.

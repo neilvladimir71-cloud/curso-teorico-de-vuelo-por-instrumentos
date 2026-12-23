@@ -10,6 +10,8 @@ Uso:
   python tools/clip_corto.py candidatos 08            → lista tramos de 15–28 s que empiezan y terminan en frase
   python tools/clip_corto.py hacer 01 08 41.6 66.6    → clip C01 del EP08 desde la palabra en 41,6 s hasta 66,6 s
                                                         (tiempos de narracion.tiempos.json, columnas inicio/fin)
+  python tools/clip_corto.py hacer 03 07 40.44 67.29 tramo.mp4 38   → igual, pero la imagen sale de un tramo renderizado aparte
+                                                        (hyperframes render --start 48 …; 38 = 48 − 10 s de portada)
 """
 import json, re, subprocess, sys
 from pathlib import Path
@@ -89,8 +91,23 @@ def tarjeta(ep, ruta):
     im.save(ruta)
 
 
-def hacer(n, ep, ini, fin):
-    ep, carpeta, render, _ = episodio(ep)
+def corte(tiempos, ini, fin):
+    """Inicio y fin del corte sin asomar a la escena ni al subtítulo vecinos (el subtítulo siguiente sale 0,08 s antes de su palabra)."""
+    ini, fin = float(ini), float(fin)
+    a, b = ini + OFF - PRE, fin + OFF + POST
+    antes = [p for p in tiempos['palabras'] if p['inicio'] <= ini + 0.2]
+    sigue = [p for p in tiempos['palabras'] if p['inicio'] >= fin - 0.3 and p['fin'] > fin + 0.1]
+    if antes:
+        esc = next(e for e in tiempos['escenas'] if e['id'] == antes[-1]['escena'])
+        a = max(a, esc['inicio'] + 0.04)
+    if sigue:
+        b = min(b, sigue[0]['inicio'] - 0.12)
+    return a, b
+
+
+def hacer(n, ep, ini, fin, fuente_video=None, desde=0):
+    ep, carpeta, render, tiempos = episodio(ep)
+    render, desde = (Path(fuente_video), float(desde)) if fuente_video else (render, 0.0)
     n = f'{int(n):02d}'
     SALIDA.mkdir(parents=True, exist_ok=True)
     slug = carpeta.name.split('-', 1)[1]
@@ -98,13 +115,13 @@ def hacer(n, ep, ini, fin):
     tmpdir = RAIZ / '.hyperframes'; tmpdir.mkdir(exist_ok=True)
     ins, tar = tmpdir / f'clip_ins_{n}.png', tmpdir / f'clip_tar_{n}.png'
     insignia(f'CLIP {n}', ins, f'DEL EP {ep} · CURSO IFR'); tarjeta(ep, tar)
-    a, b = float(ini) + OFF - PRE, float(fin) + OFF + POST
+    a, b = (x - desde for x in corte(tiempos, ini, fin))
     dur = b - a
     fc = (f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,fps=30[cv];"
           f"[1:v]format=rgba,fade=t=out:st=0.35:d=0.2:alpha=1[ins];"
           f"[cv][ins]overlay=0:0:enable='lt(t,0.55)'[cv2];"
           f"[2:v]fps=30,format=yuv420p,fade=t=in:st=0:d=0.25[tv];"
-          f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=out:st={dur - 0.25}:d=0.25[ca];"
+          f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=out:st={dur - 0.1}:d=0.1[ca];"
           f"[3:a]atrim=0:{TARJETA},asetpts=PTS-STARTPTS,volume=0.45,afade=t=in:st=0:d=0.3,afade=t=out:st={TARJETA - 0.8}:d=0.8[ta];"
           f"[cv2][ca][tv][ta]concat=n=2:v=1:a=1[v][a]")
     subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', str(render), '-loop', '1', '-t', '1', '-i', str(ins),
@@ -122,7 +139,7 @@ def hacer(n, ep, ini, fin):
 if __name__ == '__main__':
     if len(sys.argv) >= 3 and sys.argv[1] == 'candidatos':
         candidatos(sys.argv[2])
-    elif len(sys.argv) == 6 and sys.argv[1] == 'hacer':
+    elif len(sys.argv) in (6, 8) and sys.argv[1] == 'hacer':
         hacer(*sys.argv[2:])
     else:
         print(__doc__)
