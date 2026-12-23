@@ -1,0 +1,76 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #g-wrap { position: absolute; inset: 0; }
+    #g-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #g-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+    #g-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-wrap">
+      <div id="g-chip" class="k-chip">CAP. 4 · EP 59</div>
+      <div id="g-tit" class="k-tit">Los virajes</div>
+      <div id="g-visor">
+      <div id="g-pg-pag4-11" class="cz-pg"><div id="g-cam-pag4-11" class="cz-cam"><img src="assets/cartas/pag4-11.png" width="3564" height="4644" alt="Carta FAA pag4-11" /><div id="g-mk1" class="cz-mk" style="left: 774.0px; top: 3234.0px; width: 144.0px; height: 102.0px; border: 4.88px solid var(--red); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--red);"></div><div id="g-mk2" class="cz-mk" style="left: 1392.0px; top: 3132.0px; width: 186.0px; height: 75.0px; border: 4.88px solid var(--amber); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--amber);"></div><div id="g-mk3" class="cz-mk" style="left: 1398.0px; top: 3480.0px; width: 354.0px; height: 57.6px; border: 4.88px solid var(--amber); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--amber);"></div><div id="g-mk5" class="cz-mk" style="left: 420.0px; top: 696.0px; width: 396.0px; height: 90.0px; border: 6.72px solid var(--cyan); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--cyan);"></div></div></div>
+      <div id="g-pg-pag4-10" class="cz-pg"><div id="g-cam-pag4-10" class="cz-cam"><img src="assets/cartas/pag4-10.png" width="3564" height="4644" alt="Carta FAA pag4-10" /><div id="g-mk4" class="cz-mk" style="left: 1698.0px; top: 3030.0px; width: 228.0px; height: 108.0px; border: 6.72px solid var(--amber); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--amber);"></div></div></div>
+
+        
+      </div>
+      <div id="g-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">MISMA INCLINACIÓN: 30°</span>¿Por qué el <b>más rápido</b> tarda más?</div>
+      <div id="g-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">CAP. 4 · PÁG. 4-10 Y 4-11</span><b>Fuerzas</b>, <b>régimen</b> y <b>radio</b> del viraje.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"con": "con-0.05", "inc": "inclinación-0.1", "rap": "avión-0.15", "tar": "tarda-0.1", "ep": "episodio-0.05", "fue": "fuerzas-0.25", "reg": "régimen-0.1"};
+    const T = {"con": 0.931, "inc": 1.436, "rap": 2.41, "tar": 3.356, "ep": 4.729, "fue": 7.217, "reg": 8.305, "dur": 9.81, "fin": 9.48};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#g-tit", { y: 0 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#g-visor", { y: 0 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#g-cam-pag4-11", { transformOrigin: "0px 0px", ...{"x": -169.04, "y": -1294.85, "rotation": 0, "scale": 0.43355} }, 0);
+    tl.set("#g-pg-pag4-11", { opacity: 1 }, 0);
+    tl.set("#g-cam-pag4-10", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#g-pg-pag4-10", { opacity: 0 }, 0);
+    tl.to("#g-cam-pag4-11", { ...{"x": -169.04, "y": -1294.85, "rotation": 0, "scale": 0.43355}, duration: 0.2, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.to("#g-cam-pag4-11", { ...{"x": -265.13, "y": -2543.56, "rotation": 0, "scale": 0.81951}, duration: 0.4, ease: "power2.inOut" }, Math.max(0, T.con-0.2));
+    tl.fromTo("#g-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.inc);
+    tl.to("#g-mk1", { opacity: 0, duration: 0.25 }, T.rap-0.3);
+    tl.to("#g-cam-pag4-11", { ...{"x": -1002.69, "y": -2543.56, "rotation": 0, "scale": 0.81951}, duration: 0.5, ease: "power2.inOut" }, Math.max(0, T.rap-0.2));
+    tl.fromTo("#g-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rap+0.4);
+    tl.to("#g-mk2", { opacity: 0, duration: 0.25 }, T.ep+0.2-0.3);
+    tl.fromTo("#g-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tar);
+    tl.to("#g-mk3", { opacity: 0, duration: 0.25 }, T.ep+0.2-0.3);
+    tl.to("#g-pg-pag4-11", { opacity: 0, duration: 0.4 }, T.ep+0.2-0.4);
+    tl.to("#g-pg-pag4-10", { opacity: 1, duration: 0.4 }, T.ep+0.2-0.4);
+    tl.to("#g-cam-pag4-10", { ...{"x": -998.1, "y": -1736.79, "rotation": 0, "scale": 0.59535}, duration: 0.6, ease: "power2.inOut" }, T.ep+0.2);
+    tl.fromTo("#g-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.ep+0.9);
+    tl.to("#g-mk4", { opacity: 0, duration: 0.25 }, T.fue-0.3);
+    tl.to("#g-cam-pag4-10", { ...{"x": 11.14, "y": -77.01, "rotation": 0, "scale": 0.33103}, duration: 0.5, ease: "power2.inOut" }, Math.max(0, T.fue-0.2));
+    tl.to("#g-pg-pag4-10", { opacity: 0, duration: 0.4 }, T.reg-0.4);
+    tl.to("#g-pg-pag4-11", { opacity: 1, duration: 0.4 }, T.reg-0.4);
+    tl.to("#g-cam-pag4-11", { ...{"x": -237.25, "y": -322.24, "rotation": 0, "scale": 0.59535}, duration: 0.4, ease: "power2.inOut" }, T.reg);
+    tl.fromTo("#g-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.reg+0.3);
+    tl.to("#g-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#g-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.inc);
+    tl.to("#g-n1", { opacity: 0, duration: 0.2 }, T.ep-0.25);
+    tl.fromTo("#g-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ep);
+    tl.fromTo("#g-chip", { scale: 1 }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, T.ep);
+    tl.set("#g-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

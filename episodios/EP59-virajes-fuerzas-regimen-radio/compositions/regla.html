@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #k-wrap { position: absolute; inset: 0; }
+    #k-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #k-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+    #k-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="regla" data-width="1080" data-height="1920">
+    <div id="k-wrap">
+      <div id="k-chip" class="k-chip">PÁG. 4-11 · RULE OF THUMB</div>
+      <div id="k-tit" class="k-tit">Entre 10, más 7</div>
+      <div id="k-visor">
+      <div id="k-pg-pag4-11" class="cz-pg"><div id="k-cam-pag4-11" class="cz-cam"><img src="assets/cartas/pag4-11.png" width="3564" height="4644" alt="Carta FAA pag4-11" /><div id="k-mk1" class="cz-mk" style="left: 1109.1px; top: 2126.2px; width: 382.9px; height: 88.0px; border: 6.72px solid var(--amber); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--amber);"></div><div id="k-mk2" class="cz-mk" style="left: 1097.2px; top: 2201.2px; width: 659.0px; height: 88.0px; border: 6.72px solid var(--cyan); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--cyan);"></div><div id="k-mk3" class="cz-mk" style="left: 422.4px; top: 2276.2px; width: 150.4px; height: 88.0px; border: 6.72px solid var(--amber); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--amber);"></div></div></div>
+        <div id="k-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect width="640" height="420" fill="#0b1a2a" /><defs><linearGradient id="k-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="210" fill="url(#k-cielo)" /><line x1="60" y1="110" x2="580" y2="110" stroke="var(--ink)" stroke-width="3" stroke-dasharray="12 12" opacity="0.6" /><g id="k-av"><g transform="translate(320 110) scale(0.95)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="#e9f1f5" /><circle cx="0" cy="0" r="30" fill="#e9f1f5" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="#e9f1f5" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="#e9f1f5" /></g></g><text id="k-a" x="80" y="312" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="60" fill="var(--cyan)">90</text><text id="k-a2" x="80" y="368" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink)">NUDOS</text><text id="k-b" x="205" y="312" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="48" fill="var(--ink)">÷ 10</text><text id="k-c" x="330" y="312" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="48" fill="var(--cyan)">= 9</text><text id="k-d" x="438" y="312" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="48" fill="var(--amber)">+ 7</text><g id="k-e"><rect x="500" y="252" width="126" height="84" rx="10" fill="var(--green)" /><text x="563" y="312" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="54" fill="#05080b">16°</text></g></svg></div>
+        
+      </div>
+      <div id="k-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">¿CUÁNTO INCLINARTE?</span>Para virar a <b>3° por segundo</b>.</div>
+      <div id="k-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">REGLA PRÁCTICA</span>Velocidad <b>÷ 10</b>, <b>+ 7</b>.</div>
+      <div id="k-n3" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">EJEMPLO DEL MANUAL</span>A 90 nudos: <b>16°</b> de inclinación.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"cua": "cuánto-0.1", "reg": "regla-0.3", "div": "divide-0.2", "sum": "súmale-0.2", "nov": "noventa-0.3", "nue": "nueve-0.2", "sie": "más-0.1", "die": "dieciséis-0.2"};
+    const T = {"cua": 0.19, "reg": 2.721, "div": 3.973, "sum": 6.149, "nov": 7.457, "nue": 8.495, "sie": 9.022, "die": 9.69, "dur": 11.34, "fin": 11.01};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#k-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#k-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#k-cam-pag4-11", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#k-pg-pag4-11", { opacity: 1 }, 0);
+    tl.to("#k-cam-pag4-11", { ...{"x": -494.44, "y": -1140.25, "rotation": 0, "scale": 0.59535}, duration: 0.4, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.fromTo("#k-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.reg);
+    tl.to("#k-mk1", { opacity: 0, duration: 0.25 }, T.div-0.3);
+    tl.to("#k-cam-pag4-11", { ...{"x": -494.44, "y": -1184.9, "rotation": 0, "scale": 0.59535}, duration: 0.4, ease: "power2.inOut" }, Math.max(0, T.div-0.2));
+    tl.fromTo("#k-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.div+0.2);
+    tl.to("#k-mk2", { opacity: 0, duration: 0.25 }, T.sum-0.3);
+    tl.to("#k-cam-pag4-11", { ...{"x": -237.25, "y": -1184.9, "rotation": 0, "scale": 0.59535}, duration: 0.4, ease: "power2.inOut" }, Math.max(0, T.sum-0.2));
+    tl.fromTo("#k-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.sum+0.3);
+    tl.to("#k-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#k-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.5);
+    tl.to("#k-n1", { opacity: 0, duration: 0.2 }, T.div-0.25);
+    tl.fromTo("#k-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.div);
+    tl.to("#k-n2", { opacity: 0, duration: 0.2 }, T.nov-0.25);
+    tl.fromTo("#k-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.nov);
+    tl.fromTo("#k-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.nov);
+    tl.set(["#k-dib", "#k-b", "#k-c", "#k-d", "#k-e"], { opacity: 0 }, 0);
+    tl.fromTo("#k-b", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.nue-0.3);
+    tl.fromTo("#k-c", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.nue);
+    tl.fromTo("#k-d", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.sie);
+    tl.fromTo("#k-e", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.die);
+    tl.to("#k-av", { rotation: 16, svgOrigin: "320 110", duration: 0.9, ease: "power2.inOut" }, T.die);
+    tl.set("#k-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["regla"] = tl;
+  </script>
+</template>

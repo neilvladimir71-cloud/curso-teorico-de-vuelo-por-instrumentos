@@ -1,0 +1,2319 @@
+{
+ "duracion": 130.926,
+ "voz": "808183ead2aa4d57a4b5f432808bc73e",
+ "velocidad": "+0%",
+ "escenas": [
+  {
+   "id": "gancho",
+   "inicio": 0,
+   "fin": 9.662,
+   "texto": "¿Por qué, con la misma inclinación, un avión más rápido tarda más en virar? Episodio cincuenta y nueve: los virajes, sus fuerzas, su régimen y su radio."
+  },
+  {
+   "id": "fuerza",
+   "inicio": 9.81,
+   "fin": 17.831,
+   "texto": "Para virar, un avión necesita una fuerza que lo empuje hacia un lado. Esa fuerza no sale del timón: sale de las alas, cuando las inclinas."
+  },
+  {
+   "id": "componentes",
+   "inicio": 18.087,
+   "fin": 34.352,
+   "texto": "Al inclinarte, la sustentación se reparte en dos. Una parte sigue hacia arriba y sostiene el peso. La otra apunta hacia el lado y es la que hace virar al avión: es la fuerza centrípeta. La centrífuga, que parece empujarte hacia afuera, es solo una fuerza aparente, por la inercia."
+  },
+  {
+   "id": "regimen",
+   "inicio": 34.608,
+   "fin": 42.735,
+   "texto": "El régimen de viraje es qué tan rápido cambia tu rumbo, y se mide en grados por segundo. Depende de dos cosas: tu velocidad y tu inclinación."
+  },
+  {
+   "id": "velocidad",
+   "inicio": 43.034,
+   "fin": 61.844,
+   "texto": "Mira este ejemplo con treinta grados de inclinación. A cien nudos, viras seis coma cinco grados por segundo, con un radio de unos mil quinientos pies. A doscientos nudos, con la misma inclinación, solo viras tres coma dos grados por segundo, y el radio crece a unos seis mil quinientos pies. Más rápido, el viraje es más lento y más amplio."
+  },
+  {
+   "id": "inclinacion",
+   "inicio": 62.069,
+   "fin": 75.02,
+   "texto": "Ahora deja fija la velocidad en ciento cincuenta nudos. Con quince grados de inclinación, el radio es de unos ocho mil pies. Con cuarenta y cinco grados, baja a unos dos mil. Más inclinación, viraje más rápido y más cerrado."
+  },
+  {
+   "id": "estandar",
+   "inicio": 75.213,
+   "fin": 82.927,
+   "texto": "En vuelo por instrumentos, la referencia es el viraje estándar: tres grados por segundo. Así, una vuelta completa toma dos minutos."
+  },
+  {
+   "id": "regla",
+   "inicio": 83.09,
+   "fin": 94.153,
+   "texto": "¿Y cuánto te inclinas para lograrlo? Hay una regla práctica: divide tu velocidad entre diez y súmale siete. A noventa nudos, nueve más siete: dieciséis grados."
+  },
+  {
+   "id": "anticipo",
+   "inicio": 94.431,
+   "fin": 106.288,
+   "texto": "Esto te sirve para interceptar un curso. Si vas rápido, tu viraje necesita más espacio y debes empezarlo antes. Si ya redujiste para una espera o una aproximación, puedes empezarlo más tarde."
+  },
+  {
+   "id": "repaso",
+   "inicio": 106.608,
+   "fin": 115.905,
+   "texto": "Recuerda: más velocidad, viraje más amplio. Más inclinación, viraje más cerrado. Y para el viraje estándar, velocidad entre diez, más siete."
+  },
+  {
+   "id": "cierre",
+   "inicio": 116.182,
+   "fin": 125.328,
+   "texto": "Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos. Próximo episodio: la coordinación de timón y alerones, y el factor de carga."
+  },
+  {
+   "id": "cta",
+   "inicio": 125.627,
+   "fin": 130.694,
+   "texto": "Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados."
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "¿Por",
+   "inicio": 0,
+   "fin": 0.427,
+   "escena": "gancho"
+  },
+  {
+   "texto": "qué,",
+   "inicio": 0.469,
+   "fin": 0.811,
+   "escena": "gancho"
+  },
+  {
+   "texto": "con",
+   "inicio": 0.981,
+   "fin": 1.152,
+   "escena": "gancho"
+  },
+  {
+   "texto": "la",
+   "inicio": 1.195,
+   "fin": 1.237,
+   "escena": "gancho"
+  },
+  {
+   "texto": "misma",
+   "inicio": 1.28,
+   "fin": 1.493,
+   "escena": "gancho"
+  },
+  {
+   "texto": "inclinación,",
+   "inicio": 1.536,
+   "fin": 2.176,
+   "escena": "gancho"
+  },
+  {
+   "texto": "un",
+   "inicio": 2.261,
+   "fin": 2.517,
+   "escena": "gancho"
+  },
+  {
+   "texto": "avión",
+   "inicio": 2.56,
+   "fin": 2.816,
+   "escena": "gancho"
+  },
+  {
+   "texto": "más",
+   "inicio": 2.859,
+   "fin": 2.987,
+   "escena": "gancho"
+  },
+  {
+   "texto": "rápido",
+   "inicio": 3.029,
+   "fin": 3.413,
+   "escena": "gancho"
+  },
+  {
+   "texto": "tarda",
+   "inicio": 3.456,
+   "fin": 3.712,
+   "escena": "gancho"
+  },
+  {
+   "texto": "más",
+   "inicio": 3.755,
+   "fin": 3.925,
+   "escena": "gancho"
+  },
+  {
+   "texto": "en",
+   "inicio": 3.968,
+   "fin": 4.053,
+   "escena": "gancho"
+  },
+  {
+   "texto": "virar?",
+   "inicio": 4.096,
+   "fin": 4.523,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 4.779,
+   "fin": 5.248,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 5.291,
+   "fin": 5.632,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 5.675,
+   "fin": 5.717,
+   "escena": "gancho"
+  },
+  {
+   "texto": "nueve:",
+   "inicio": 5.76,
+   "fin": 6.165,
+   "escena": "gancho"
+  },
+  {
+   "texto": "los",
+   "inicio": 6.4,
+   "fin": 6.528,
+   "escena": "gancho"
+  },
+  {
+   "texto": "virajes,",
+   "inicio": 6.571,
+   "fin": 7.104,
+   "escena": "gancho"
+  },
+  {
+   "texto": "sus",
+   "inicio": 7.253,
+   "fin": 7.424,
+   "escena": "gancho"
+  },
+  {
+   "texto": "fuerzas,",
+   "inicio": 7.467,
+   "fin": 8.021,
+   "escena": "gancho"
+  },
+  {
+   "texto": "su",
+   "inicio": 8.192,
+   "fin": 8.363,
+   "escena": "gancho"
+  },
+  {
+   "texto": "régimen",
+   "inicio": 8.405,
+   "fin": 8.832,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 8.875,
+   "fin": 9.088,
+   "escena": "gancho"
+  },
+  {
+   "texto": "su",
+   "inicio": 9.131,
+   "fin": 9.216,
+   "escena": "gancho"
+  },
+  {
+   "texto": "radio.",
+   "inicio": 9.259,
+   "fin": 9.662,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Para",
+   "inicio": 9.81,
+   "fin": 9.98,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "virar,",
+   "inicio": 10.023,
+   "fin": 10.386,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "un",
+   "inicio": 10.535,
+   "fin": 10.748,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "avión",
+   "inicio": 10.791,
+   "fin": 11.004,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "necesita",
+   "inicio": 11.047,
+   "fin": 11.431,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "una",
+   "inicio": 11.474,
+   "fin": 11.602,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 11.644,
+   "fin": 11.986,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "que",
+   "inicio": 12.071,
+   "fin": 12.156,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "lo",
+   "inicio": 12.199,
+   "fin": 12.242,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "empuje",
+   "inicio": 12.284,
+   "fin": 12.626,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 12.668,
+   "fin": 12.839,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "un",
+   "inicio": 12.882,
+   "fin": 12.924,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "lado.",
+   "inicio": 12.967,
+   "fin": 13.415,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "Esa",
+   "inicio": 13.65,
+   "fin": 13.863,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 13.906,
+   "fin": 14.162,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "no",
+   "inicio": 14.247,
+   "fin": 14.418,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "sale",
+   "inicio": 14.46,
+   "fin": 14.674,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "del",
+   "inicio": 14.759,
+   "fin": 14.844,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "timón:",
+   "inicio": 14.887,
+   "fin": 15.378,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "sale",
+   "inicio": 15.612,
+   "fin": 15.826,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "de",
+   "inicio": 15.911,
+   "fin": 15.954,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "las",
+   "inicio": 15.996,
+   "fin": 16.082,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "alas,",
+   "inicio": 16.124,
+   "fin": 16.636,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 16.807,
+   "fin": 16.978,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "las",
+   "inicio": 17.02,
+   "fin": 17.106,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "inclinas.",
+   "inicio": 17.191,
+   "fin": 17.831,
+   "escena": "fuerza"
+  },
+  {
+   "texto": "Al",
+   "inicio": 18.087,
+   "fin": 18.172,
+   "escena": "componentes"
+  },
+  {
+   "texto": "inclinarte,",
+   "inicio": 18.215,
+   "fin": 18.855,
+   "escena": "componentes"
+  },
+  {
+   "texto": "la",
+   "inicio": 18.983,
+   "fin": 19.154,
+   "escena": "componentes"
+  },
+  {
+   "texto": "sustentación",
+   "inicio": 19.196,
+   "fin": 19.751,
+   "escena": "componentes"
+  },
+  {
+   "texto": "se",
+   "inicio": 19.794,
+   "fin": 19.922,
+   "escena": "componentes"
+  },
+  {
+   "texto": "reparte",
+   "inicio": 19.964,
+   "fin": 20.306,
+   "escena": "componentes"
+  },
+  {
+   "texto": "en",
+   "inicio": 20.391,
+   "fin": 20.434,
+   "escena": "componentes"
+  },
+  {
+   "texto": "dos.",
+   "inicio": 20.476,
+   "fin": 20.848,
+   "escena": "componentes"
+  },
+  {
+   "texto": "Una",
+   "inicio": 21.092,
+   "fin": 21.305,
+   "escena": "componentes"
+  },
+  {
+   "texto": "parte",
+   "inicio": 21.348,
+   "fin": 21.561,
+   "escena": "componentes"
+  },
+  {
+   "texto": "sigue",
+   "inicio": 21.646,
+   "fin": 21.902,
+   "escena": "componentes"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 21.945,
+   "fin": 22.116,
+   "escena": "componentes"
+  },
+  {
+   "texto": "arriba",
+   "inicio": 22.159,
+   "fin": 22.372,
+   "escena": "componentes"
+  },
+  {
+   "texto": "y",
+   "inicio": 22.5,
+   "fin": 22.543,
+   "escena": "componentes"
+  },
+  {
+   "texto": "sostiene",
+   "inicio": 22.585,
+   "fin": 22.884,
+   "escena": "componentes"
+  },
+  {
+   "texto": "el",
+   "inicio": 23.012,
+   "fin": 23.055,
+   "escena": "componentes"
+  },
+  {
+   "texto": "peso.",
+   "inicio": 23.097,
+   "fin": 23.694,
+   "escena": "componentes"
+  },
+  {
+   "texto": "La",
+   "inicio": 24.078,
+   "fin": 24.206,
+   "escena": "componentes"
+  },
+  {
+   "texto": "otra",
+   "inicio": 24.249,
+   "fin": 24.462,
+   "escena": "componentes"
+  },
+  {
+   "texto": "apunta",
+   "inicio": 24.548,
+   "fin": 24.932,
+   "escena": "componentes"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 25.017,
+   "fin": 25.188,
+   "escena": "componentes"
+  },
+  {
+   "texto": "el",
+   "inicio": 25.23,
+   "fin": 25.273,
+   "escena": "componentes"
+  },
+  {
+   "texto": "lado",
+   "inicio": 25.316,
+   "fin": 25.529,
+   "escena": "componentes"
+  },
+  {
+   "texto": "y",
+   "inicio": 25.614,
+   "fin": 25.956,
+   "escena": "componentes"
+  },
+  {
+   "texto": "es",
+   "inicio": 25.998,
+   "fin": 26.041,
+   "escena": "componentes"
+  },
+  {
+   "texto": "la",
+   "inicio": 26.084,
+   "fin": 26.169,
+   "escena": "componentes"
+  },
+  {
+   "texto": "que",
+   "inicio": 26.212,
+   "fin": 26.297,
+   "escena": "componentes"
+  },
+  {
+   "texto": "hace",
+   "inicio": 26.34,
+   "fin": 26.511,
+   "escena": "componentes"
+  },
+  {
+   "texto": "virar",
+   "inicio": 26.553,
+   "fin": 26.767,
+   "escena": "componentes"
+  },
+  {
+   "texto": "al",
+   "inicio": 26.809,
+   "fin": 26.852,
+   "escena": "componentes"
+  },
+  {
+   "texto": "avión:",
+   "inicio": 26.895,
+   "fin": 27.407,
+   "escena": "componentes"
+  },
+  {
+   "texto": "es",
+   "inicio": 27.663,
+   "fin": 27.748,
+   "escena": "componentes"
+  },
+  {
+   "texto": "la",
+   "inicio": 27.791,
+   "fin": 27.919,
+   "escena": "componentes"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 27.961,
+   "fin": 28.217,
+   "escena": "componentes"
+  },
+  {
+   "texto": "centrípeta.",
+   "inicio": 28.26,
+   "fin": 28.98,
+   "escena": "componentes"
+  },
+  {
+   "texto": "La",
+   "inicio": 29.232,
+   "fin": 29.402,
+   "escena": "componentes"
+  },
+  {
+   "texto": "centrífuga,",
+   "inicio": 29.445,
+   "fin": 30.085,
+   "escena": "componentes"
+  },
+  {
+   "texto": "que",
+   "inicio": 30.213,
+   "fin": 30.341,
+   "escena": "componentes"
+  },
+  {
+   "texto": "parece",
+   "inicio": 30.384,
+   "fin": 30.512,
+   "escena": "componentes"
+  },
+  {
+   "texto": "empujarte",
+   "inicio": 30.64,
+   "fin": 31.109,
+   "escena": "componentes"
+  },
+  {
+   "texto": "hacia",
+   "inicio": 31.152,
+   "fin": 31.28,
+   "escena": "componentes"
+  },
+  {
+   "texto": "afuera,",
+   "inicio": 31.323,
+   "fin": 31.706,
+   "escena": "componentes"
+  },
+  {
+   "texto": "es",
+   "inicio": 31.877,
+   "fin": 32.005,
+   "escena": "componentes"
+  },
+  {
+   "texto": "solo",
+   "inicio": 32.048,
+   "fin": 32.261,
+   "escena": "componentes"
+  },
+  {
+   "texto": "una",
+   "inicio": 32.304,
+   "fin": 32.389,
+   "escena": "componentes"
+  },
+  {
+   "texto": "fuerza",
+   "inicio": 32.432,
+   "fin": 32.73,
+   "escena": "componentes"
+  },
+  {
+   "texto": "aparente,",
+   "inicio": 32.816,
+   "fin": 33.264,
+   "escena": "componentes"
+  },
+  {
+   "texto": "por",
+   "inicio": 33.456,
+   "fin": 33.584,
+   "escena": "componentes"
+  },
+  {
+   "texto": "la",
+   "inicio": 33.627,
+   "fin": 33.712,
+   "escena": "componentes"
+  },
+  {
+   "texto": "inercia.",
+   "inicio": 33.755,
+   "fin": 34.352,
+   "escena": "componentes"
+  },
+  {
+   "texto": "El",
+   "inicio": 34.608,
+   "fin": 34.693,
+   "escena": "regimen"
+  },
+  {
+   "texto": "régimen",
+   "inicio": 34.736,
+   "fin": 35.077,
+   "escena": "regimen"
+  },
+  {
+   "texto": "de",
+   "inicio": 35.12,
+   "fin": 35.163,
+   "escena": "regimen"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 35.205,
+   "fin": 35.547,
+   "escena": "regimen"
+  },
+  {
+   "texto": "es",
+   "inicio": 35.632,
+   "fin": 35.76,
+   "escena": "regimen"
+  },
+  {
+   "texto": "qué",
+   "inicio": 35.845,
+   "fin": 36.016,
+   "escena": "regimen"
+  },
+  {
+   "texto": "tan",
+   "inicio": 36.059,
+   "fin": 36.187,
+   "escena": "regimen"
+  },
+  {
+   "texto": "rápido",
+   "inicio": 36.229,
+   "fin": 36.571,
+   "escena": "regimen"
+  },
+  {
+   "texto": "cambia",
+   "inicio": 36.613,
+   "fin": 36.869,
+   "escena": "regimen"
+  },
+  {
+   "texto": "tu",
+   "inicio": 36.912,
+   "fin": 36.997,
+   "escena": "regimen"
+  },
+  {
+   "texto": "rumbo,",
+   "inicio": 37.04,
+   "fin": 37.466,
+   "escena": "regimen"
+  },
+  {
+   "texto": "y",
+   "inicio": 37.637,
+   "fin": 37.722,
+   "escena": "regimen"
+  },
+  {
+   "texto": "se",
+   "inicio": 37.765,
+   "fin": 37.893,
+   "escena": "regimen"
+  },
+  {
+   "texto": "mide",
+   "inicio": 37.936,
+   "fin": 38.021,
+   "escena": "regimen"
+  },
+  {
+   "texto": "en",
+   "inicio": 38.149,
+   "fin": 38.192,
+   "escena": "regimen"
+  },
+  {
+   "texto": "grados",
+   "inicio": 38.234,
+   "fin": 38.533,
+   "escena": "regimen"
+  },
+  {
+   "texto": "por",
+   "inicio": 38.576,
+   "fin": 38.704,
+   "escena": "regimen"
+  },
+  {
+   "texto": "segundo.",
+   "inicio": 38.746,
+   "fin": 39.311,
+   "escena": "regimen"
+  },
+  {
+   "texto": "Depende",
+   "inicio": 39.535,
+   "fin": 39.834,
+   "escena": "regimen"
+  },
+  {
+   "texto": "de",
+   "inicio": 39.876,
+   "fin": 40.004,
+   "escena": "regimen"
+  },
+  {
+   "texto": "dos",
+   "inicio": 40.047,
+   "fin": 40.132,
+   "escena": "regimen"
+  },
+  {
+   "texto": "cosas:",
+   "inicio": 40.175,
+   "fin": 40.687,
+   "escena": "regimen"
+  },
+  {
+   "texto": "tu",
+   "inicio": 40.9,
+   "fin": 41.028,
+   "escena": "regimen"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 41.071,
+   "fin": 41.455,
+   "escena": "regimen"
+  },
+  {
+   "texto": "y",
+   "inicio": 41.583,
+   "fin": 41.796,
+   "escena": "regimen"
+  },
+  {
+   "texto": "tu",
+   "inicio": 41.839,
+   "fin": 41.924,
+   "escena": "regimen"
+  },
+  {
+   "texto": "inclinación.",
+   "inicio": 41.967,
+   "fin": 42.735,
+   "escena": "regimen"
+  },
+  {
+   "texto": "Mira",
+   "inicio": 43.034,
+   "fin": 43.247,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "este",
+   "inicio": 43.29,
+   "fin": 43.375,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "ejemplo",
+   "inicio": 43.418,
+   "fin": 43.674,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "con",
+   "inicio": 43.716,
+   "fin": 43.802,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "treinta",
+   "inicio": 43.844,
+   "fin": 44.186,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "grados",
+   "inicio": 44.228,
+   "fin": 44.484,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "de",
+   "inicio": 44.527,
+   "fin": 44.612,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "inclinación.",
+   "inicio": 44.655,
+   "fin": 45.21,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "A",
+   "inicio": 45.38,
+   "fin": 45.466,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "cien",
+   "inicio": 45.508,
+   "fin": 45.636,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "nudos,",
+   "inicio": 45.679,
+   "fin": 46.191,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "viras",
+   "inicio": 46.404,
+   "fin": 46.66,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "seis",
+   "inicio": 46.746,
+   "fin": 47.087,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "coma",
+   "inicio": 47.172,
+   "fin": 47.343,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "cinco",
+   "inicio": 47.386,
+   "fin": 47.684,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "grados",
+   "inicio": 47.727,
+   "fin": 47.983,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "por",
+   "inicio": 48.026,
+   "fin": 48.111,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "segundo,",
+   "inicio": 48.154,
+   "fin": 48.644,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "con",
+   "inicio": 48.794,
+   "fin": 48.922,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "un",
+   "inicio": 48.964,
+   "fin": 49.05,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "radio",
+   "inicio": 49.092,
+   "fin": 49.348,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "de",
+   "inicio": 49.391,
+   "fin": 49.476,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "unos",
+   "inicio": 49.519,
+   "fin": 49.647,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "mil",
+   "inicio": 49.69,
+   "fin": 49.86,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "quinientos",
+   "inicio": 49.903,
+   "fin": 50.287,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "pies.",
+   "inicio": 50.33,
+   "fin": 50.769,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "A",
+   "inicio": 51.038,
+   "fin": 51.166,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "doscientos",
+   "inicio": 51.208,
+   "fin": 51.635,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "nudos,",
+   "inicio": 51.678,
+   "fin": 52.083,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "con",
+   "inicio": 52.232,
+   "fin": 52.36,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "la",
+   "inicio": 52.403,
+   "fin": 52.446,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "misma",
+   "inicio": 52.488,
+   "fin": 52.702,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "inclinación,",
+   "inicio": 52.744,
+   "fin": 53.384,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "solo",
+   "inicio": 53.598,
+   "fin": 53.854,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "viras",
+   "inicio": 53.896,
+   "fin": 54.067,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "tres",
+   "inicio": 54.152,
+   "fin": 54.366,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "coma",
+   "inicio": 54.451,
+   "fin": 54.622,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "dos",
+   "inicio": 54.664,
+   "fin": 54.792,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "grados",
+   "inicio": 54.835,
+   "fin": 55.091,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "por",
+   "inicio": 55.134,
+   "fin": 55.262,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "segundo,",
+   "inicio": 55.304,
+   "fin": 55.816,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "y",
+   "inicio": 55.987,
+   "fin": 56.2,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "el",
+   "inicio": 56.243,
+   "fin": 56.286,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "radio",
+   "inicio": 56.328,
+   "fin": 56.584,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "crece",
+   "inicio": 56.627,
+   "fin": 56.883,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "a",
+   "inicio": 56.926,
+   "fin": 56.968,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "unos",
+   "inicio": 57.011,
+   "fin": 57.139,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "seis",
+   "inicio": 57.224,
+   "fin": 57.352,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "mil",
+   "inicio": 57.48,
+   "fin": 57.651,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "quinientos",
+   "inicio": 57.694,
+   "fin": 58.078,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "pies.",
+   "inicio": 58.163,
+   "fin": 58.59,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "Más",
+   "inicio": 58.846,
+   "fin": 59.059,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "rápido,",
+   "inicio": 59.102,
+   "fin": 59.635,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "el",
+   "inicio": 59.784,
+   "fin": 59.912,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 59.955,
+   "fin": 60.254,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "es",
+   "inicio": 60.296,
+   "fin": 60.339,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "más",
+   "inicio": 60.382,
+   "fin": 60.51,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "lento",
+   "inicio": 60.552,
+   "fin": 60.808,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "y",
+   "inicio": 60.894,
+   "fin": 61.064,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "más",
+   "inicio": 61.107,
+   "fin": 61.278,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "amplio.",
+   "inicio": 61.278,
+   "fin": 61.844,
+   "escena": "velocidad"
+  },
+  {
+   "texto": "Ahora",
+   "inicio": 62.069,
+   "fin": 62.325,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "deja",
+   "inicio": 62.367,
+   "fin": 62.581,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "fija",
+   "inicio": 62.623,
+   "fin": 62.879,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "la",
+   "inicio": 62.922,
+   "fin": 62.965,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 63.007,
+   "fin": 63.434,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "en",
+   "inicio": 63.477,
+   "fin": 63.562,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "ciento",
+   "inicio": 63.605,
+   "fin": 63.946,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 64.031,
+   "fin": 64.458,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "nudos.",
+   "inicio": 64.501,
+   "fin": 65.034,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "Con",
+   "inicio": 65.311,
+   "fin": 65.397,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "quince",
+   "inicio": 65.439,
+   "fin": 65.61,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "grados",
+   "inicio": 65.781,
+   "fin": 66.037,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 66.079,
+   "fin": 66.165,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "inclinación,",
+   "inicio": 66.207,
+   "fin": 66.805,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "el",
+   "inicio": 66.933,
+   "fin": 67.018,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "radio",
+   "inicio": 67.061,
+   "fin": 67.359,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "es",
+   "inicio": 67.402,
+   "fin": 67.445,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "de",
+   "inicio": 67.487,
+   "fin": 67.53,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "unos",
+   "inicio": 67.573,
+   "fin": 67.743,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "ocho",
+   "inicio": 67.829,
+   "fin": 67.999,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "mil",
+   "inicio": 68.085,
+   "fin": 68.17,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "pies.",
+   "inicio": 68.255,
+   "fin": 68.703,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "Con",
+   "inicio": 68.981,
+   "fin": 69.066,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "cuarenta",
+   "inicio": 69.109,
+   "fin": 69.365,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 69.45,
+   "fin": 69.493,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "cinco",
+   "inicio": 69.535,
+   "fin": 69.791,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "grados,",
+   "inicio": 69.834,
+   "fin": 70.26,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "baja",
+   "inicio": 70.388,
+   "fin": 70.73,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "a",
+   "inicio": 70.772,
+   "fin": 70.815,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "unos",
+   "inicio": 70.858,
+   "fin": 71.071,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "dos",
+   "inicio": 71.114,
+   "fin": 71.199,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "mil.",
+   "inicio": 71.284,
+   "fin": 71.67,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "Más",
+   "inicio": 71.927,
+   "fin": 72.141,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "inclinación,",
+   "inicio": 72.183,
+   "fin": 72.909,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 73.079,
+   "fin": 73.378,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "más",
+   "inicio": 73.421,
+   "fin": 73.591,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "rápido",
+   "inicio": 73.634,
+   "fin": 73.975,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "y",
+   "inicio": 74.018,
+   "fin": 74.189,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "más",
+   "inicio": 74.231,
+   "fin": 74.402,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "cerrado.",
+   "inicio": 74.445,
+   "fin": 75.02,
+   "escena": "inclinacion"
+  },
+  {
+   "texto": "En",
+   "inicio": 75.213,
+   "fin": 75.298,
+   "escena": "estandar"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 75.341,
+   "fin": 75.554,
+   "escena": "estandar"
+  },
+  {
+   "texto": "por",
+   "inicio": 75.597,
+   "fin": 75.682,
+   "escena": "estandar"
+  },
+  {
+   "texto": "instrumentos,",
+   "inicio": 75.725,
+   "fin": 76.514,
+   "escena": "estandar"
+  },
+  {
+   "texto": "la",
+   "inicio": 76.706,
+   "fin": 76.834,
+   "escena": "estandar"
+  },
+  {
+   "texto": "referencia",
+   "inicio": 76.876,
+   "fin": 77.346,
+   "escena": "estandar"
+  },
+  {
+   "texto": "es",
+   "inicio": 77.388,
+   "fin": 77.431,
+   "escena": "estandar"
+  },
+  {
+   "texto": "el",
+   "inicio": 77.474,
+   "fin": 77.559,
+   "escena": "estandar"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 77.602,
+   "fin": 77.943,
+   "escena": "estandar"
+  },
+  {
+   "texto": "estándar:",
+   "inicio": 77.986,
+   "fin": 78.605,
+   "escena": "estandar"
+  },
+  {
+   "texto": "tres",
+   "inicio": 78.796,
+   "fin": 78.967,
+   "escena": "estandar"
+  },
+  {
+   "texto": "grados",
+   "inicio": 79.01,
+   "fin": 79.308,
+   "escena": "estandar"
+  },
+  {
+   "texto": "por",
+   "inicio": 79.351,
+   "fin": 79.479,
+   "escena": "estandar"
+  },
+  {
+   "texto": "segundo.",
+   "inicio": 79.522,
+   "fin": 80.012,
+   "escena": "estandar"
+  },
+  {
+   "texto": "Así,",
+   "inicio": 80.204,
+   "fin": 80.567,
+   "escena": "estandar"
+  },
+  {
+   "texto": "una",
+   "inicio": 80.631,
+   "fin": 81.058,
+   "escena": "estandar"
+  },
+  {
+   "texto": "vuelta",
+   "inicio": 81.1,
+   "fin": 81.314,
+   "escena": "estandar"
+  },
+  {
+   "texto": "completa",
+   "inicio": 81.356,
+   "fin": 81.698,
+   "escena": "estandar"
+  },
+  {
+   "texto": "toma",
+   "inicio": 81.826,
+   "fin": 82.039,
+   "escena": "estandar"
+  },
+  {
+   "texto": "dos",
+   "inicio": 82.124,
+   "fin": 82.295,
+   "escena": "estandar"
+  },
+  {
+   "texto": "minutos.",
+   "inicio": 82.38,
+   "fin": 82.927,
+   "escena": "estandar"
+  },
+  {
+   "texto": "¿Y",
+   "inicio": 83.09,
+   "fin": 83.337,
+   "escena": "regla"
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 83.38,
+   "fin": 83.721,
+   "escena": "regla"
+  },
+  {
+   "texto": "te",
+   "inicio": 83.764,
+   "fin": 83.892,
+   "escena": "regla"
+  },
+  {
+   "texto": "inclinas",
+   "inicio": 83.935,
+   "fin": 84.319,
+   "escena": "regla"
+  },
+  {
+   "texto": "para",
+   "inicio": 84.361,
+   "fin": 84.575,
+   "escena": "regla"
+  },
+  {
+   "texto": "lograrlo?",
+   "inicio": 84.617,
+   "fin": 85.279,
+   "escena": "regla"
+  },
+  {
+   "texto": "Hay",
+   "inicio": 85.599,
+   "fin": 85.855,
+   "escena": "regla"
+  },
+  {
+   "texto": "una",
+   "inicio": 85.897,
+   "fin": 86.068,
+   "escena": "regla"
+  },
+  {
+   "texto": "regla",
+   "inicio": 86.111,
+   "fin": 86.324,
+   "escena": "regla"
+  },
+  {
+   "texto": "práctica:",
+   "inicio": 86.409,
+   "fin": 86.985,
+   "escena": "regla"
+  },
+  {
+   "texto": "divide",
+   "inicio": 87.263,
+   "fin": 87.604,
+   "escena": "regla"
+  },
+  {
+   "texto": "tu",
+   "inicio": 87.732,
+   "fin": 87.86,
+   "escena": "regla"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 87.903,
+   "fin": 88.372,
+   "escena": "regla"
+  },
+  {
+   "texto": "entre",
+   "inicio": 88.457,
+   "fin": 88.713,
+   "escena": "regla"
+  },
+  {
+   "texto": "diez",
+   "inicio": 88.799,
+   "fin": 89.012,
+   "escena": "regla"
+  },
+  {
+   "texto": "y",
+   "inicio": 89.183,
+   "fin": 89.396,
+   "escena": "regla"
+  },
+  {
+   "texto": "súmale",
+   "inicio": 89.439,
+   "fin": 89.78,
+   "escena": "regla"
+  },
+  {
+   "texto": "siete.",
+   "inicio": 89.865,
+   "fin": 90.335,
+   "escena": "regla"
+  },
+  {
+   "texto": "A",
+   "inicio": 90.591,
+   "fin": 90.804,
+   "escena": "regla"
+  },
+  {
+   "texto": "noventa",
+   "inicio": 90.847,
+   "fin": 91.145,
+   "escena": "regla"
+  },
+  {
+   "texto": "nudos,",
+   "inicio": 91.231,
+   "fin": 91.657,
+   "escena": "regla"
+  },
+  {
+   "texto": "nueve",
+   "inicio": 91.785,
+   "fin": 92.169,
+   "escena": "regla"
+  },
+  {
+   "texto": "más",
+   "inicio": 92.212,
+   "fin": 92.383,
+   "escena": "regla"
+  },
+  {
+   "texto": "siete:",
+   "inicio": 92.425,
+   "fin": 92.788,
+   "escena": "regla"
+  },
+  {
+   "texto": "dieciséis",
+   "inicio": 92.98,
+   "fin": 93.535,
+   "escena": "regla"
+  },
+  {
+   "texto": "grados.",
+   "inicio": 93.62,
+   "fin": 94.153,
+   "escena": "regla"
+  },
+  {
+   "texto": "Esto",
+   "inicio": 94.431,
+   "fin": 94.687,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "te",
+   "inicio": 94.729,
+   "fin": 94.815,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "sirve",
+   "inicio": 94.857,
+   "fin": 95.113,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "para",
+   "inicio": 95.156,
+   "fin": 95.369,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "interceptar",
+   "inicio": 95.412,
+   "fin": 95.881,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "un",
+   "inicio": 95.924,
+   "fin": 96.009,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "curso.",
+   "inicio": 96.052,
+   "fin": 96.53,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "Si",
+   "inicio": 96.752,
+   "fin": 96.922,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "vas",
+   "inicio": 96.965,
+   "fin": 97.05,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "rápido,",
+   "inicio": 97.136,
+   "fin": 97.69,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "tu",
+   "inicio": 97.861,
+   "fin": 97.989,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 98.032,
+   "fin": 98.33,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "necesita",
+   "inicio": 98.373,
+   "fin": 98.8,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "más",
+   "inicio": 98.842,
+   "fin": 99.056,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "espacio",
+   "inicio": 99.098,
+   "fin": 99.568,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "y",
+   "inicio": 99.653,
+   "fin": 99.824,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "debes",
+   "inicio": 99.866,
+   "fin": 100.08,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "empezarlo",
+   "inicio": 100.122,
+   "fin": 100.592,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "antes.",
+   "inicio": 100.677,
+   "fin": 101.274,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "Si",
+   "inicio": 101.573,
+   "fin": 101.701,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "ya",
+   "inicio": 101.744,
+   "fin": 101.872,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "redujiste",
+   "inicio": 101.914,
+   "fin": 102.384,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "para",
+   "inicio": 102.426,
+   "fin": 102.597,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "una",
+   "inicio": 102.64,
+   "fin": 102.768,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "espera",
+   "inicio": 102.81,
+   "fin": 103.194,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "o",
+   "inicio": 103.322,
+   "fin": 103.408,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "una",
+   "inicio": 103.45,
+   "fin": 103.578,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "aproximación,",
+   "inicio": 103.621,
+   "fin": 104.474,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "puedes",
+   "inicio": 104.688,
+   "fin": 104.986,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "empezarlo",
+   "inicio": 105.029,
+   "fin": 105.456,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "más",
+   "inicio": 105.498,
+   "fin": 105.669,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "tarde.",
+   "inicio": 105.712,
+   "fin": 106.288,
+   "escena": "anticipo"
+  },
+  {
+   "texto": "Recuerda:",
+   "inicio": 106.608,
+   "fin": 107.269,
+   "escena": "repaso"
+  },
+  {
+   "texto": "más",
+   "inicio": 107.461,
+   "fin": 107.76,
+   "escena": "repaso"
+  },
+  {
+   "texto": "velocidad,",
+   "inicio": 107.802,
+   "fin": 108.528,
+   "escena": "repaso"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 108.741,
+   "fin": 109.168,
+   "escena": "repaso"
+  },
+  {
+   "texto": "más",
+   "inicio": 109.253,
+   "fin": 109.424,
+   "escena": "repaso"
+  },
+  {
+   "texto": "amplio.",
+   "inicio": 109.466,
+   "fin": 110.008,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Más",
+   "inicio": 110.209,
+   "fin": 110.422,
+   "escena": "repaso"
+  },
+  {
+   "texto": "inclinación,",
+   "inicio": 110.508,
+   "fin": 111.169,
+   "escena": "repaso"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 111.318,
+   "fin": 111.745,
+   "escena": "repaso"
+  },
+  {
+   "texto": "más",
+   "inicio": 111.788,
+   "fin": 111.958,
+   "escena": "repaso"
+  },
+  {
+   "texto": "cerrado.",
+   "inicio": 112.001,
+   "fin": 112.513,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Y",
+   "inicio": 112.726,
+   "fin": 112.812,
+   "escena": "repaso"
+  },
+  {
+   "texto": "para",
+   "inicio": 112.854,
+   "fin": 112.982,
+   "escena": "repaso"
+  },
+  {
+   "texto": "el",
+   "inicio": 113.025,
+   "fin": 113.068,
+   "escena": "repaso"
+  },
+  {
+   "texto": "viraje",
+   "inicio": 113.11,
+   "fin": 113.324,
+   "escena": "repaso"
+  },
+  {
+   "texto": "estándar,",
+   "inicio": 113.366,
+   "fin": 113.878,
+   "escena": "repaso"
+  },
+  {
+   "texto": "velocidad",
+   "inicio": 114.006,
+   "fin": 114.433,
+   "escena": "repaso"
+  },
+  {
+   "texto": "entre",
+   "inicio": 114.476,
+   "fin": 114.646,
+   "escena": "repaso"
+  },
+  {
+   "texto": "diez,",
+   "inicio": 114.689,
+   "fin": 115.073,
+   "escena": "repaso"
+  },
+  {
+   "texto": "más",
+   "inicio": 115.244,
+   "fin": 115.414,
+   "escena": "repaso"
+  },
+  {
+   "texto": "siete.",
+   "inicio": 115.457,
+   "fin": 115.905,
+   "escena": "repaso"
+  },
+  {
+   "texto": "Información",
+   "inicio": 116.182,
+   "fin": 116.737,
+   "escena": "cierre"
+  },
+  {
+   "texto": "basada",
+   "inicio": 116.78,
+   "fin": 117.036,
+   "escena": "cierre"
+  },
+  {
+   "texto": "en",
+   "inicio": 117.121,
+   "fin": 117.164,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 117.206,
+   "fin": 117.249,
+   "escena": "cierre"
+  },
+  {
+   "texto": "manual",
+   "inicio": 117.292,
+   "fin": 117.505,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Instrument",
+   "inicio": 117.676,
+   "fin": 118.06,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Flying",
+   "inicio": 118.23,
+   "fin": 118.444,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Handbook",
+   "inicio": 118.614,
+   "fin": 118.998,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 119.169,
+   "fin": 119.297,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 119.34,
+   "fin": 119.382,
+   "escena": "cierre"
+  },
+  {
+   "texto": "efe",
+   "inicio": 119.425,
+   "fin": 119.638,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 119.724,
+   "fin": 119.809,
+   "escena": "cierre"
+  },
+  {
+   "texto": "a",
+   "inicio": 119.852,
+   "fin": 119.894,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 119.937,
+   "fin": 119.98,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Estados",
+   "inicio": 120.022,
+   "fin": 120.278,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Unidos.",
+   "inicio": 120.321,
+   "fin": 120.862,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Próximo",
+   "inicio": 121.104,
+   "fin": 121.446,
+   "escena": "cierre"
+  },
+  {
+   "texto": "episodio:",
+   "inicio": 121.531,
+   "fin": 122.064,
+   "escena": "cierre"
+  },
+  {
+   "texto": "la",
+   "inicio": 122.256,
+   "fin": 122.427,
+   "escena": "cierre"
+  },
+  {
+   "texto": "coordinación",
+   "inicio": 122.47,
+   "fin": 122.939,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 122.982,
+   "fin": 123.067,
+   "escena": "cierre"
+  },
+  {
+   "texto": "timón",
+   "inicio": 123.11,
+   "fin": 123.323,
+   "escena": "cierre"
+  },
+  {
+   "texto": "y",
+   "inicio": 123.408,
+   "fin": 123.451,
+   "escena": "cierre"
+  },
+  {
+   "texto": "alerones,",
+   "inicio": 123.494,
+   "fin": 123.92,
+   "escena": "cierre"
+  },
+  {
+   "texto": "y",
+   "inicio": 124.134,
+   "fin": 124.176,
+   "escena": "cierre"
+  },
+  {
+   "texto": "el",
+   "inicio": 124.219,
+   "fin": 124.262,
+   "escena": "cierre"
+  },
+  {
+   "texto": "factor",
+   "inicio": 124.304,
+   "fin": 124.603,
+   "escena": "cierre"
+  },
+  {
+   "texto": "de",
+   "inicio": 124.646,
+   "fin": 124.731,
+   "escena": "cierre"
+  },
+  {
+   "texto": "carga.",
+   "inicio": 124.774,
+   "fin": 125.328,
+   "escena": "cierre"
+  },
+  {
+   "texto": "Síguenos",
+   "inicio": 125.627,
+   "fin": 126.054,
+   "escena": "cta"
+  },
+  {
+   "texto": "para",
+   "inicio": 126.096,
+   "fin": 126.224,
+   "escena": "cta"
+  },
+  {
+   "texto": "más.",
+   "inicio": 126.267,
+   "fin": 126.63,
+   "escena": "cta"
+  },
+  {
+   "texto": "Muy",
+   "inicio": 126.864,
+   "fin": 127.035,
+   "escena": "cta"
+  },
+  {
+   "texto": "pronto…",
+   "inicio": 127.078,
+   "fin": 127.462,
+   "escena": "cta"
+  },
+  {
+   "texto": "nuestra",
+   "inicio": 127.718,
+   "fin": 128.059,
+   "escena": "cta"
+  },
+  {
+   "texto": "serie",
+   "inicio": 128.102,
+   "fin": 128.358,
+   "escena": "cta"
+  },
+  {
+   "texto": "teórica",
+   "inicio": 128.4,
+   "fin": 128.784,
+   "escena": "cta"
+  },
+  {
+   "texto": "de",
+   "inicio": 128.827,
+   "fin": 128.912,
+   "escena": "cta"
+  },
+  {
+   "texto": "vuelo",
+   "inicio": 128.955,
+   "fin": 129.168,
+   "escena": "cta"
+  },
+  {
+   "texto": "por",
+   "inicio": 129.211,
+   "fin": 129.339,
+   "escena": "cta"
+  },
+  {
+   "texto": "instrumentos",
+   "inicio": 129.382,
+   "fin": 129.894,
+   "escena": "cta"
+  },
+  {
+   "texto": "avanzados.",
+   "inicio": 129.936,
+   "fin": 130.694,
+   "escena": "cta"
+  }
+ ]
+}

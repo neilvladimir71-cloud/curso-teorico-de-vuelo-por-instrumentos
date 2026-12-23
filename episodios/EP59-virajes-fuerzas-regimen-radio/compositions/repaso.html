@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #q-wrap { position: absolute; inset: 0; }
+    #q-p1 { top: 540px; height: 400px; }
+    #q-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="repaso" data-width="1080" data-height="1920">
+    <div id="q-wrap">
+      <div id="q-chip" class="k-chip">REPASO</div>
+      <div id="q-tit" class="k-tit">Recuerda</div>
+      <div id="q-p1" class="k-panel">
+        <svg viewBox="0 0 640 400" width="640" height="400">
+<rect width="640" height="400" fill="#0b1a2a" /><rect x="16" y="10" width="608" height="118" rx="14" fill="#10263a" stroke="var(--amber)" stroke-width="5" /><text x="40" y="58" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="var(--amber)">MÁS VELOCIDAD</text><text x="40" y="104" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">Viraje más amplio</text><path d="M500 108 A44 44 0 1 1 586 92" fill="none" stroke="var(--amber)" stroke-width="7" /><path d="M574 96 L588 114 L600 90 Z" fill="var(--amber)" /><g id="q-b"><rect x="16" y="141" width="608" height="118" rx="14" fill="#10263a" stroke="var(--green)" stroke-width="5" /><text x="40" y="189" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="var(--green)">MÁS INCLINACIÓN</text><text x="40" y="235" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">Viraje más cerrado</text><path d="M526 216 A20 20 0 1 1 562 206" fill="none" stroke="var(--green)" stroke-width="7" /><path d="M550 208 L562 224 L574 202 Z" fill="var(--green)" /></g><g id="q-c"><rect x="16" y="272" width="608" height="118" rx="14" fill="#10263a" stroke="var(--cyan)" stroke-width="5" /><text x="40" y="320" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="var(--cyan)">VIRAJE ESTÁNDAR</text><text x="40" y="366" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">Velocidad ÷ 10, + 7</text></g>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"b": "más@3-0.1", "c": "estándar-0.5"};
+    const T = {"b": 3.499, "c": 6.256, "dur": 9.57, "fin": 9.24};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#q-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#q-p1", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set(["#q-b", "#q-c"], { opacity: 0 }, 0);
+    tl.to("#q-b", { opacity: 1, duration: 0.35 }, T.b);
+    tl.to("#q-c", { opacity: 1, duration: 0.35 }, T.c);
+    tl.set("#q-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["repaso"] = tl;
+  </script>
+</template>

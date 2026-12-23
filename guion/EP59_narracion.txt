@@ -1,0 +1,49 @@
+# Guion EP59 · Cap. 4 · Virajes: fuerzas, régimen y radio
+# FAA-H-8083-15B, Cap. 4: Turns (pág. 4-10, Fig. 4-14), Rate of Turn y Radius of Turn (pág. 4-11, Fig. 4-15).
+# Cifras del manual:
+#   Fig. 4-15, 30° de inclinación constante: 100 kt → 6.5°/s y ≈ 1,500 ft · 150 kt → 4.4°/s y ≈ 3,500 ft · 200 kt → 3.2°/s y ≈ 6,500 ft.
+#   Fig. 4-15, 150 kt constantes: 15° → 1.8°/s y ≈ 8,000 ft · 30° → 4.4°/s y ≈ 3,500 ft · 45° → 7.2°/s y ≈ 2,000 ft.
+#   Viraje estándar: 3° por segundo. Regla práctica: velocidad / 10 + 7 → 90 kt = 16°.
+#   "Dos minutos" la vuelta completa: aritmética (360° / 3° = 120 s); coincide con el "2 MIN" del coordinador de virajes (Fig. 4-16).
+# Ala fija y rotativa (regla 4C): el manual habla de "aircraft" y dibuja un avión; no da diferencias con el helicóptero (no se inventan).
+# No se adelanta: guiñada adversa, coordinación y factor de carga (EP60).
+# Recursos (originales primero): Fig. 4-14 y Fig. 4-15 con zoom y dibujo encima; pág. 4-11 para la regla práctica.
+# Guion FONÉTICO; en pantalla: "30°", "6.5°/s", "1,500 ft", "90 / 10 + 7 = 16°".
+
+## gancho
+# PRUEBA 1 «apertura en movimiento» (EP58–EP60): Fig. 4-15 desde el fotograma 0 y primer cambio de imagen antes de 1,5 s.
+¿Por qué, con la misma inclinación, un avión más rápido tarda más en virar? Episodio cincuenta y nueve: los virajes, sus fuerzas, su régimen y su radio.
+
+## fuerza
+Para virar, un avión necesita una fuerza que lo empuje hacia un lado. Esa fuerza no sale del timón: sale de las alas, cuando las inclinas.
+
+## componentes
+Al inclinarte, la sustentación se reparte en dos. Una parte sigue hacia arriba y sostiene el peso. La otra apunta hacia el lado y es la que hace virar al avión: es la fuerza centrípeta. La centrífuga, que parece empujarte hacia afuera, es solo una fuerza aparente, por la inercia.
+
+## regimen
+El régimen de viraje es qué tan rápido cambia tu rumbo, y se mide en grados por segundo. Depende de dos cosas: tu velocidad y tu inclinación.
+
+## velocidad
+Mira este ejemplo con treinta grados de inclinación. A cien nudos, viras seis coma cinco grados por segundo, con un radio de unos mil quinientos pies. A doscientos nudos, con la misma inclinación, solo viras tres coma dos grados por segundo, y el radio crece a unos seis mil quinientos pies. Más rápido, el viraje es más lento y más amplio.
+
+## inclinacion
+Ahora deja fija la velocidad en ciento cincuenta nudos. Con quince grados de inclinación, el radio es de unos ocho mil pies. Con cuarenta y cinco grados, baja a unos dos mil. Más inclinación, viraje más rápido y más cerrado.
+
+## estandar
+En vuelo por instrumentos, la referencia es el viraje estándar: tres grados por segundo. Así, una vuelta completa toma dos minutos.
+
+## regla
+¿Y cuánto te inclinas para lograrlo? Hay una regla práctica: divide tu velocidad entre diez y súmale siete. A noventa nudos, nueve más siete: dieciséis grados.
+
+## anticipo
+Esto te sirve para interceptar un curso. Si vas rápido, tu viraje necesita más espacio y debes empezarlo antes. Si ya redujiste para una espera o una aproximación, puedes empezarlo más tarde.
+
+## repaso
+Recuerda: más velocidad, viraje más amplio. Más inclinación, viraje más cerrado. Y para el viraje estándar, velocidad entre diez, más siete.
+
+## cierre
+Información basada en el manual Instrument Flying Handbook de la efe a a de Estados Unidos.
+Próximo episodio: la coordinación de timón y alerones, y el factor de carga.
+
+## cta
+Síguenos para más. Muy pronto… nuestra serie teórica de vuelo por instrumentos avanzados.

@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #r-wrap { position: absolute; inset: 0; }
+    #r-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #r-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+    #r-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="regimen" data-width="1080" data-height="1920">
+    <div id="r-wrap">
+      <div id="r-chip" class="k-chip">PÁG. 4-11 · RATE OF TURN</div>
+      <div id="r-tit" class="k-tit">El régimen</div>
+      <div id="r-visor">
+      <div id="r-pg-pag4-11" class="cz-pg"><div id="r-cam-pag4-11" class="cz-cam"><img src="assets/cartas/pag4-11.png" width="3564" height="4644" alt="Carta FAA pag4-11" /><div id="r-mk1" class="cz-mk" style="left: 1063.0px; top: 776.2px; width: 785.6px; height: 88.0px; border: 6.72px solid var(--amber); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--amber);"></div><div id="r-mk2" class="cz-mk" style="left: 1184.9px; top: 851.2px; width: 346.4px; height: 88.0px; border: 6.72px solid var(--cyan); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--cyan);"></div><div id="r-mk3" class="cz-mk" style="left: 817.7px; top: 851.2px; width: 368.5px; height: 88.0px; border: 6.72px solid var(--green); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--green);"></div></div></div>
+        <div id="r-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect width="640" height="420" fill="#0b1a2a" /><circle cx="250" cy="210" r="184" fill="#0a0f14" stroke="#3b4652" stroke-width="8" /><g id="r-rosa"><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(0 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(10 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(20 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(30 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(40 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(50 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(60 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(70 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(80 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(90 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(100 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(110 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(120 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(130 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(140 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(150 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(160 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(170 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(180 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(190 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(200 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(210 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(220 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(230 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(240 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(250 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(260 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(270 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(280 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(290 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(300 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(310 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(320 250 210)" /><line x1="250" y1="30" x2="250" y2="58" stroke="var(--ink)" stroke-width="4" transform="rotate(330 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(340 250 210)" /><line x1="250" y1="30" x2="250" y2="46" stroke="var(--ink)" stroke-width="4" transform="rotate(350 250 210)" /><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--amber)" transform="rotate(0 250 210)">N</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(30 250 210)">3</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(60 250 210)">6</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--amber)" transform="rotate(90 250 210)">E</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(120 250 210)">12</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(150 250 210)">15</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--amber)" transform="rotate(180 250 210)">S</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(210 250 210)">21</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(240 250 210)">24</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--amber)" transform="rotate(270 250 210)">O</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(300 250 210)">30</text><text x="250" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--ink)" transform="rotate(330 250 210)">33</text></g><path d="M250 34 L236 8 L264 8 Z" fill="var(--magenta)" /><g transform="translate(250 210) rotate(0) scale(1.7)" stroke="#05080b" stroke-width="2" stroke-linejoin="round"><path d="M0 -34 Q7 -26 7 -12 L40 -4 L40 6 L7 6 L4 26 L16 31 L16 37 L-16 37 L-16 31 L-4 26 L-7 6 L-40 6 L-40 -4 L-7 -12 Q-7 -26 0 -34 Z" fill="var(--cyan)" /></g><text x="536" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--magenta)">TU</text><text x="536" y="240" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="40" fill="var(--magenta)">RUMBO</text></svg></div>
+        
+      </div>
+      <div id="r-n1" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">RÉGIMEN DE VIRAJE</span>Qué tan rápido <b>cambia tu rumbo</b>.</div>
+      <div id="r-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SE MIDE EN</span><b>Grados por segundo</b> (°/s).</div>
+      <div id="r-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">DEPENDE DE DOS COSAS</span>Tu <b>velocidad</b> y tu <b>inclinación</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"mide": "mide-0.3", "gra": "grados-0.2", "dep": "depende-0.1", "vel": "velocidad-0.3", "inc": "inclinación-0.3"};
+    const T = {"mide": 3.026, "gra": 3.424, "dep": 4.825, "vel": 6.161, "inc": 7.057, "dur": 8.43, "fin": 8.1};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#r-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#r-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#r-cam-pag4-11", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#r-pg-pag4-11", { opacity: 1 }, 0);
+    tl.to("#r-cam-pag4-11", { ...{"x": -494.44, "y": -304.38, "rotation": 0, "scale": 0.59535}, duration: 0.3, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.fromTo("#r-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.gra);
+    tl.to("#r-mk1", { opacity: 0, duration: 0.25 }, T.dep-0.3);
+    tl.to("#r-cam-pag4-11", { ...{"x": -372.99, "y": -318.67, "rotation": 0, "scale": 0.59535}, duration: 0.5, ease: "power2.inOut" }, Math.max(0, T.dep-0.2));
+    tl.fromTo("#r-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.vel);
+    tl.to("#r-mk2", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.inc);
+    tl.to("#r-mk3", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#r-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.6);
+    tl.to("#r-n1", { opacity: 0, duration: 0.2 }, T.mide-0.25);
+    tl.fromTo("#r-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.mide);
+    tl.to("#r-n2", { opacity: 0, duration: 0.2 }, T.dep-0.25);
+    tl.fromTo("#r-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dep);
+    tl.to("#r-dib", { opacity: 0, duration: 0.5 }, T.mide-0.2);
+    tl.to("#r-rosa", { rotation: -110, svgOrigin: "250 210", duration: 3.6, ease: "none" }, 0);
+    tl.set("#r-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["regimen"] = tl;
+  </script>
+</template>

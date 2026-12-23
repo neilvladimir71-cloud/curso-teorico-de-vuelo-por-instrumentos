@@ -1,0 +1,76 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #v-wrap { position: absolute; inset: 0; }
+    #v-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #v-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+    #v-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="velocidad" data-width="1080" data-height="1920">
+    <div id="v-wrap">
+      <div id="v-chip" class="k-chip">FIG. 4-15 · 30° FIJOS</div>
+      <div id="v-tit" class="k-tit">Más velocidad</div>
+      <div id="v-visor">
+      <div id="v-pg-pag4-11" class="cz-pg"><div id="v-cam-pag4-11" class="cz-cam"><img src="assets/cartas/pag4-11.png" width="3564" height="4644" alt="Carta FAA pag4-11" /><div id="v-mk1" class="cz-mk" style="left: 432.0px; top: 3006.0px; width: 696.0px; height: 102.0px; border: 9.23px solid var(--amber); border-radius: 13.84px; box-shadow: 0 0 36.9px var(--amber);"></div><div id="v-mk2" class="cz-mk" style="left: 480.0px; top: 3132.0px; width: 186.0px; height: 75.0px; border: 4.88px solid var(--cyan); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--cyan);"></div><div id="v-mk3" class="cz-mk" style="left: 480.0px; top: 3480.0px; width: 354.0px; height: 57.6px; border: 4.88px solid var(--amber); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--amber);"></div><div id="v-mk4" class="cz-mk" style="left: 480.0px; top: 3534.0px; width: 354.0px; height: 60.0px; border: 4.88px solid var(--green); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--green);"></div><div id="v-mk5" class="cz-mk" style="left: 1392.0px; top: 3132.0px; width: 186.0px; height: 75.0px; border: 4.88px solid var(--cyan); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--cyan);"></div><div id="v-mk6" class="cz-mk" style="left: 1398.0px; top: 3480.0px; width: 354.0px; height: 57.6px; border: 4.88px solid var(--amber); border-radius: 7.32px; box-shadow: 0 0 19.5px var(--amber);"></div></div></div>
+        <div id="v-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect width="640" height="420" fill="#0b1a2a" /><path d="M56 210 A182 182 0 0 1 420 210 A182 182 0 0 1 56 210" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="5 9" opacity="0.45" /><path id="v-200-r" d="M56 210 A182 182 0 0 1 420 210 A182 182 0 0 1 56 210" pathLength="360" fill="none" stroke="var(--amber)" stroke-width="8" stroke-dasharray="360 360" stroke-dashoffset="360" /><g id="v-200"><g transform="translate(56 210) rotate(0) scale(0.95)" stroke="#05080b" stroke-width="2" stroke-linejoin="round"><path d="M0 -34 Q7 -26 7 -12 L40 -4 L40 6 L7 6 L4 26 L16 31 L16 37 L-16 37 L-16 31 L-4 26 L-7 6 L-40 6 L-40 -4 L-7 -12 Q-7 -26 0 -34 Z" fill="var(--amber)" /></g></g><path d="M56 210 A42 42 0 0 1 140 210 A42 42 0 0 1 56 210" fill="none" stroke="var(--cyan)" stroke-width="3" stroke-dasharray="5 9" opacity="0.45" /><path id="v-100-r" d="M56 210 A42 42 0 0 1 140 210 A42 42 0 0 1 56 210" pathLength="360" fill="none" stroke="var(--cyan)" stroke-width="8" stroke-dasharray="360 360" stroke-dashoffset="360" /><g id="v-100"><g transform="translate(56 210) rotate(0) scale(0.7)" stroke="#05080b" stroke-width="2" stroke-linejoin="round"><path d="M0 -34 Q7 -26 7 -12 L40 -4 L40 6 L7 6 L4 26 L16 31 L16 37 L-16 37 L-16 31 L-4 26 L-7 6 L-40 6 L-40 -4 L-7 -12 Q-7 -26 0 -34 Z" fill="var(--cyan)" /></g></g><text x="622" y="74" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--cyan)">100 NUDOS</text><text x="622" y="114" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--cyan)">1,500 ft</text><text x="622" y="204" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--amber)">200 NUDOS</text><text x="622" y="244" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="34" fill="var(--amber)">6,500 ft</text><text x="622" y="396" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="700" font-size="28" fill="var(--ink-dim)">CÁMARA ×20</text></svg></div>
+        
+      </div>
+      <div id="v-n1" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">A 100 NUDOS</span><b>6.5° por segundo</b> · radio ≈ <b>1,500 ft</b></div>
+      <div id="v-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">A 200 NUDOS</span><b>3.2° por segundo</b> · radio ≈ <b>6,500 ft</b></div>
+      <div id="v-n3" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">MÁS RÁPIDO</span>Viraje <b>más lento</b> y <b>más amplio</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"tre": "treinta-0.2", "cien": "cien-0.3", "seis": "seis-0.1", "rad": "radio-0.1", "dosc": "doscientos-0.3", "tres": "tres-0.1", "crece": "radio@2-0.3", "mas": "más-0.1"};
+    const T = {"tre": 0.614, "cien": 2.178, "seis": 3.616, "rad": 5.962, "dosc": 7.878, "tres": 11.022, "crece": 12.998, "mas": 15.716, "dur": 19.04, "fin": 18.71};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#v-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#v-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#v-cam-pag4-11", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#v-pg-pag4-11", { opacity: 1 }, 0);
+    tl.to("#v-cam-pag4-11", { ...{"x": -169.04, "y": -1294.85, "rotation": 0, "scale": 0.43355}, duration: 0.2, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.fromTo("#v-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tre);
+    tl.to("#v-mk1", { opacity: 0, duration: 0.25 }, T.cien-0.3);
+    tl.to("#v-cam-pag4-11", { ...{"x": -265.13, "y": -2543.56, "rotation": 0, "scale": 0.81951}, duration: 0.6, ease: "power2.inOut" }, Math.max(0, T.cien-0.2));
+    tl.fromTo("#v-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.cien+0.4);
+    tl.to("#v-mk2", { opacity: 0, duration: 0.25 }, T.dosc-0.3);
+    tl.fromTo("#v-mk3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.seis);
+    tl.to("#v-mk3", { opacity: 0, duration: 0.25 }, T.dosc-0.3);
+    tl.fromTo("#v-mk4", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.rad);
+    tl.to("#v-mk4", { opacity: 0, duration: 0.25 }, T.dosc-0.3);
+    tl.to("#v-cam-pag4-11", { ...{"x": -1002.69, "y": -2543.56, "rotation": 0, "scale": 0.81951}, duration: 0.7, ease: "power2.inOut" }, Math.max(0, T.dosc-0.2));
+    tl.fromTo("#v-mk5", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.dosc+0.5);
+    tl.to("#v-mk5", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-mk6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.tres);
+    tl.to("#v-mk6", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#v-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.cien);
+    tl.to("#v-n1", { opacity: 0, duration: 0.2 }, T.dosc-0.25);
+    tl.fromTo("#v-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.dosc);
+    tl.to("#v-n2", { opacity: 0, duration: 0.2 }, T.mas-0.25);
+    tl.fromTo("#v-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.mas);
+    tl.fromTo("#v-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.crece);
+    tl.set(["#v-dib"], { opacity: 0 }, 0);
+    tl.to("#v-100", { rotation: 728, svgOrigin: "98 210", duration: 5.6, ease: "none" }, T.crece+0.2);
+    tl.to("#v-100-r", { strokeDashoffset: 0, duration: 2.769230769230769, ease: "none" }, T.crece+0.2);
+    tl.to("#v-200", { rotation: 358, svgOrigin: "238 210", duration: 5.6, ease: "none" }, T.crece+0.2);
+    tl.to("#v-200-r", { strokeDashoffset: 2, duration: 5.6, ease: "none" }, T.crece+0.2);
+    tl.set("#v-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["velocidad"] = tl;
+  </script>
+</template>

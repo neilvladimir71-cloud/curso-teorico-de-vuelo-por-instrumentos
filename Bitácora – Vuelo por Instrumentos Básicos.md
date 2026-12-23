@@ -20,7 +20,8 @@
 | Clips de mediodía C01–C07 (prueba 22–28 dic, YouTube y Facebook, 12h) | ✅ Hechos (20 dic) en `renders/clips-mediodia/` con su texto y portada |
 | Revisión de resultados de la 1.ª semana (YouTube, Facebook, TikTok, Instagram) | ✅ Hecha (21 dic). Ver "Decisiones recientes" |
 | EP58: aviones grandes, ascensos y aceleración en crucero (pág. 4-10) | ✅ Renderizado (22 dic), con post, portada y clip C58. Abre la prueba "apertura en movimiento" |
-| **EP59: virajes (fuerzas, régimen y radio)** | ⏳ **Siguiente**: guion |
+| EP59: virajes, sus fuerzas, régimen y radio (págs. 4-10 a 4-11) | ✅ Renderizado (22 dic), con post, portada y clip C59. Segundo de la prueba |
+| **EP60: coordinación de timón y alerones, y factor de carga** | ⏳ **Siguiente**: guion |
 
 Publicación: Neil publica un episodio diario a las 19:00 (Honduras) en las 4 redes (domingo también 10:00). Desde el
 22 dic, prueba de 2 semanas: + 1 clip corto a las 12:00 solo en YouTube y Facebook. La semana 21–28 dic ya está en
@@ -29,6 +30,8 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
 
 ## Decisiones recientes
 
+- **22 dic — EP59 terminado.** Primer clip de mediodía (C01) publicado en YouTube y Facebook el 22 dic.
+- **22 dic:** en OneDrive los archivos empiezan con **CLIP** o **VIDEO** (pedido de Neil); `semana_publicar.py` ya los nombra así.
 - **22 dic — EP58 terminado.** Regla nueva de Neil: **de cada video se saca un clip de la parte más llamativa** (CLAUDE.md §6.7);
   desde EP58 el número del clip es el del episodio (C58). Los C08–C14 de la 2.ª semana de prueba siguen pendientes.
 - **22 dic:** para que Neil revise un episodio, mandarle un **MP4 de borrador**, no la página de HyperFrames (no le reprodujo).
@@ -90,12 +93,12 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
 ## Próximos pasos
 
 0. **Neil:** subir cada video con su PORTADA.jpg donde la red lo deje (las carpetas vacías de la semana pasada ya no están).
-1. **EP59** (virajes, Fig. 4-14 y 4-15): guion → aprobación de Neil → borrador MP4 → aprobación → render → clip → GitHub.
+1. **EP60** (coordinación de timón y alerones, factor de carga; pág. 4-11 en adelante): guion → aprobación de Neil → borrador MP4 → aprobación → render → clip → GitHub.
    Pruebas, una a la vez: **inicio en movimiento en EP58–EP60** (imagen real o figura FAA desde el fotograma 0, nunca
    pantalla oscura de texto; gancho sin tocar) y después **gancho en tercera persona sin siglas en EP61–EP63** (cambiado
    21 dic). Claude evalúa cada una a las 72 h de publicada y avisa: continuar o parar. Si la prueba 1 sale bien, proponer
    aplicar el inicio en movimiento a EP13–EP57 antes de publicarlos.
-2. Luego EP60 (coordinación y factor de carga).
+2. Luego EP61 (empieza la prueba 2).
    Orden completo en `EPISODIOS.md`. Un episodio a la vez.
 3. **Lunes 28 dic:** segunda revisión (también mide las infografías y los clips de mediodía: vistas, seguidores
    y si suben las visitas a los episodios completos) y estrena el efecto del "Guárdalo" y los 5 hashtags. Leer

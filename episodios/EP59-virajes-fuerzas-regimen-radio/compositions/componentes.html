@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c-wrap { position: absolute; inset: 0; }
+    #c-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #c-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+    #c-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="componentes" data-width="1080" data-height="1920">
+    <div id="c-wrap">
+      <div id="c-chip" class="k-chip">FIG. 4-14 · FUERZAS</div>
+      <div id="c-tit" class="k-tit">Se reparte en dos</div>
+      <div id="c-visor">
+      <div id="c-pg-pag4-10" class="cz-pg"><div id="c-cam-pag4-10" class="cz-cam"><img src="assets/cartas/pag4-10.png" width="3564" height="4644" alt="Carta FAA pag4-10" /><div id="c-mk1" class="cz-mk" style="left: 1146.3px; top: 309.4px; width: 461.6px; height: 160.2px; border: 5.74px solid var(--green); border-radius: 8.61px; box-shadow: 0 0 23.0px var(--green);"></div><div id="c-mk2" class="cz-mk" style="left: 300.9px; top: 739.6px; width: 461.6px; height: 160.2px; border: 6.02px solid var(--cyan); border-radius: 9.02px; box-shadow: 0 0 24.1px var(--cyan);"></div><svg class="cz-sobre" viewBox="0 0 594 774" width="3564" height="4644"><g id="c-res"><g transform="translate(179.5 157.5) rotate(-131.4)"><line x1="0" y1="0" x2="122.9" y2="0" stroke="#c77700" stroke-width="4.5" /><path d="M120.9 -7 L133.9 0 L120.9 7 Z" fill="#c77700" /></g></g><g id="c-ver"><g transform="translate(179.5 157.5) rotate(-90.0)"><line x1="0" y1="0" x2="96.5" y2="0" stroke="#0a7d33" stroke-width="4.5" /><path d="M94.5 -7 L107.5 0 L94.5 7 Z" fill="#0a7d33" /></g></g><g id="c-hor"><g transform="translate(179.5 157.5) rotate(180.0)"><line x1="0" y1="0" x2="89.5" y2="0" stroke="#0a5fb5" stroke-width="4.5" /><path d="M87.5 -7 L100.5 0 L87.5 7 Z" fill="#0a5fb5" /></g></g><g id="c-pes"><g transform="translate(179.5 157.5) rotate(90.0)"><line x1="0" y1="0" x2="69.5" y2="0" stroke="#1d1d1b" stroke-width="4.5" /><path d="M67.5 -7 L80.5 0 L67.5 7 Z" fill="#1d1d1b" /></g></g><g id="c-cen"><g transform="translate(179.5 157.5) rotate(0.0)"><line x1="0" y1="0" x2="77.5" y2="0" stroke="#c4161c" stroke-width="4.5" stroke-dasharray="9 6" /><path d="M75.5 -7 L88.5 0 L75.5 7 Z" fill="#c4161c" /></g></g><g id="c-l1"><rect x="191" y="82" width="62" height="19" rx="3" fill="#05080b" stroke="var(--green)" stroke-width="1.4" /><text x="222.0" y="96.4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14.5" fill="var(--green)">ARRIBA</text></g><g id="c-l2"><rect x="54" y="178" width="70" height="19" rx="3" fill="#05080b" stroke="var(--cyan)" stroke-width="1.4" /><text x="89.0" y="192.4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14.5" fill="var(--cyan)">AL LADO</text></g><g id="c-l3"><rect x="194" y="171" width="76" height="19" rx="3" fill="#05080b" stroke="var(--red)" stroke-width="1.4" /><text x="232.0" y="185.4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14.5" fill="var(--red)">APARENTE</text></g><g id="c-l4"><rect x="190" y="204" width="44" height="19" rx="3" fill="#05080b" stroke="var(--ink)" stroke-width="1.4" /><text x="212.0" y="218.4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14.5" fill="var(--ink)">PESO</text></g></svg></div></div>
+
+        
+      </div>
+      <div id="c-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SUSTENTACIÓN</span>Al inclinarte se reparte en <b>dos partes</b>.</div>
+      <div id="c-n2" class="cz-nota" style="border-color: var(--green);"><span class="k-k" style="color: var(--green);">PARTE VERTICAL</span>Sigue hacia arriba y <b>sostiene el peso</b>.</div>
+      <div id="c-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">PARTE HORIZONTAL</span>Es la que hace <b>virar</b>: fuerza <b>centrípeta</b>.</div>
+      <div id="c-n4" class="cz-nota" style="border-color: var(--red);"><span class="k-k" style="color: var(--red);">CENTRÍFUGA</span>Solo una fuerza <b>aparente</b>, por la inercia.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"sus": "sustentación-0.2", "una": "una-0.1", "arr": "arriba-0.3", "pes": "peso-0.4", "otra": "otra-0.2", "lado": "lado-0.4", "cen": "centrípeta-0.7", "fuga": "centrífuga-0.2", "afu": "empujarte-0.1", "apa": "aparente-0.2"};
+    const T = {"sus": 0.906, "una": 2.902, "arr": 3.769, "pes": 4.607, "otra": 5.959, "lado": 6.826, "cen": 9.47, "fuga": 11.155, "afu": 12.45, "apa": 14.526, "dur": 16.52, "fin": 16.19};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#c-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#c-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#c-cam-pag4-10", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#c-pg-pag4-10", { opacity: 1 }, 0);
+    tl.to("#c-cam-pag4-10", { ...{"x": 11.14, "y": -77.01, "rotation": 0, "scale": 0.33103}, duration: 0.2, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.to("#c-cam-pag4-10", { ...{"x": -522.19, "y": -174.52, "rotation": 0, "scale": 0.6966}, duration: 0.6, ease: "power2.inOut" }, Math.max(0, T.una-0.2));
+    tl.fromTo("#c-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.una+0.4);
+    tl.to("#c-mk1", { opacity: 0, duration: 0.25 }, T.pes-0.3);
+    tl.to("#c-cam-pag4-10", { ...{"x": 11.14, "y": -77.01, "rotation": 0, "scale": 0.33103}, duration: 0.5, ease: "power2.inOut" }, Math.max(0, T.pes-0.2));
+    tl.to("#c-cam-pag4-10", { ...{"x": -162.74, "y": -410.38, "rotation": 0, "scale": 0.66494}, duration: 0.6, ease: "power2.inOut" }, Math.max(0, T.otra-0.2));
+    tl.fromTo("#c-mk2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.otra+0.4);
+    tl.to("#c-mk2", { opacity: 0, duration: 0.25 }, T.fuga-0.3);
+    tl.to("#c-cam-pag4-10", { ...{"x": 11.14, "y": -77.01, "rotation": 0, "scale": 0.33103}, duration: 0.6, ease: "power2.inOut" }, Math.max(0, T.fuga-0.2));
+    tl.fromTo("#c-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.sus);
+    tl.to("#c-n1", { opacity: 0, duration: 0.2 }, T.una-0.25);
+    tl.fromTo("#c-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.una);
+    tl.to("#c-n2", { opacity: 0, duration: 0.2 }, T.otra-0.25);
+    tl.fromTo("#c-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.otra);
+    tl.to("#c-n3", { opacity: 0, duration: 0.2 }, T.fuga-0.25);
+    tl.fromTo("#c-n4", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.fuga);
+    tl.set(["#c-res", "#c-ver", "#c-hor", "#c-pes", "#c-cen", "#c-l1", "#c-l2", "#c-l3", "#c-l4"], { opacity: 0 }, 0);
+    tl.fromTo("#c-res", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.sus);
+    tl.fromTo("#c-ver", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.una+0.2);
+    tl.fromTo("#c-l1", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.arr);
+    tl.fromTo("#c-pes", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.pes);
+    tl.fromTo("#c-l4", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.pes+0.2);
+    tl.fromTo("#c-hor", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.otra+0.2);
+    tl.fromTo("#c-l2", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.lado);
+    tl.to("#c-l4", { opacity: 0, duration: 0.2 }, T.otra-0.1);
+    tl.to("#c-l4", { opacity: 1, duration: 0.2 }, T.fuga+0.3);
+    tl.fromTo("#c-cen", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.afu);
+    tl.fromTo("#c-l3", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.apa);
+    tl.set("#c-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["componentes"] = tl;
+  </script>
+</template>

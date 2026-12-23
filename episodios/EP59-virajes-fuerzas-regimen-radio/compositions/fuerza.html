@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #f-wrap { position: absolute; inset: 0; }
+    #f-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #f-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+    #f-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="fuerza" data-width="1080" data-height="1920">
+    <div id="f-wrap">
+      <div id="f-chip" class="k-chip">PÁG. 4-10 · TURNS</div>
+      <div id="f-tit" class="k-tit">Hacia un lado</div>
+      <div id="f-visor">
+      <div id="f-pg-pag4-10" class="cz-pg"><div id="f-cam-pag4-10" class="cz-cam"><img src="assets/cartas/pag4-10.png" width="3564" height="4644" alt="Carta FAA pag4-10" /><div id="f-mk1" class="cz-mk" style="left: 2533.1px; top: 3143.8px; width: 608.5px; height: 88.0px; border: 6.72px solid var(--amber); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--amber);"></div></div></div>
+        <div id="f-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect width="640" height="420" fill="#0b1a2a" /><defs><linearGradient id="f-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)" /><stop offset="1" stop-color="var(--sky-low)" /></linearGradient></defs><rect x="0" y="0" width="640" height="420" fill="url(#f-cielo)" /><g id="f-gir"><g id="f-av"><g transform="translate(320 232) scale(0.92)"><path d="M-230 -4 L-26 -10 L26 -10 L230 -4 L230 6 L26 10 L-26 10 L-230 6 Z" fill="#e9f1f5" /><circle cx="0" cy="0" r="30" fill="#e9f1f5" /><path d="M-70 -34 L70 -34 L70 -26 L-70 -26 Z" fill="#e9f1f5" /><path d="M-5 -30 L-4 -92 L4 -92 L5 -30 Z" fill="#e9f1f5" /></g></g><rect id="f-tim" x="312" y="146" width="16" height="58" rx="4" fill="var(--red)" /><g id="f-sus"><line x1="320" y1="200" x2="320" y2="84" stroke="var(--amber)" stroke-width="12" /><path d="M298 92 L320 54 L342 92 Z" fill="var(--amber)" /></g></g><g id="f-lado"><line x1="440" y1="232" x2="560" y2="232" stroke="var(--cyan)" stroke-width="12" /><path d="M552 210 L592 232 L552 254 Z" fill="var(--cyan)" /></g><rect x="0" y="350" width="640" height="70" fill="#0b1a2a" /><text id="f-t1" x="320" y="396" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--red)">NO SALE DEL TIMÓN</text><text id="f-t2" x="320" y="396" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="36" fill="var(--amber)">SALE DE LAS ALAS</text></svg></div>
+        
+      </div>
+      <div id="f-n1" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">PARA VIRAR</span>Una fuerza <b>hacia un lado</b>.</div>
+      <div id="f-n2" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">INCLINA LAS ALAS</span>Y la sustentación también apunta <b>hacia el lado</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"nec": "necesita-0.2", "esa": "esa-0.1", "tim": "no-0.1", "alas": "alas-0.3", "inc": "inclinas-0.4"};
+    const T = {"nec": 1.037, "esa": 3.74, "tim": 4.337, "alas": 6.014, "inc": 6.981, "dur": 8.28, "fin": 7.95};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#f-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#f-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#f-cam-pag4-10", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#f-pg-pag4-10", { opacity: 1 }, 0);
+    tl.to("#f-cam-pag4-10", { ...{"x": -1255.29, "y": -1733.22, "rotation": 0, "scale": 0.59535}, duration: 0.4, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.fromTo("#f-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.nec);
+    tl.to("#f-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#f-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.nec);
+    tl.to("#f-n1", { opacity: 0, duration: 0.2 }, T.alas-0.25);
+    tl.fromTo("#f-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.alas);
+    tl.fromTo("#f-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.esa);
+    tl.set(["#f-dib", "#f-t1", "#f-t2", "#f-tim", "#f-sus", "#f-lado"], { opacity: 0 }, 0);
+    tl.fromTo("#f-t1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.tim);
+    tl.fromTo("#f-tim", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.tim);
+    tl.to(["#f-t1", "#f-tim"], { opacity: 0, duration: 0.2 }, T.alas-0.1);
+    tl.fromTo("#f-t2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.alas+0.1);
+    tl.fromTo("#f-sus", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.alas);
+    tl.to("#f-gir", { rotation: 30, svgOrigin: "320 232", duration: 0.8, ease: "power2.inOut" }, T.inc);
+    tl.fromTo("#f-lado", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.inc+0.5);
+    tl.set("#f-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["fuerza"] = tl;
+  </script>
+</template>

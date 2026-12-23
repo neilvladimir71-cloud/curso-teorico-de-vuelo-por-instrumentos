@@ -1,0 +1,74 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #n-wrap { position: absolute; inset: 0; }
+    #n-visor { position: absolute; left: 140px; top: 528px; width: 640px; height: 420px; overflow: hidden; border-radius: 8px;
+      background: #ffffff; box-shadow: 0 0 0 3px var(--chart-frame), 0 18px 40px rgba(0, 0, 0, 0.55); }
+    .cz-pg { position: absolute; inset: 0; }
+    .cz-cam { position: absolute; left: 0; top: 0; }
+    .cz-cam img { position: absolute; left: 0; top: 0; display: block; }
+    .cz-capa { position: absolute; inset: 0; z-index: 2; background: #0b1218; }
+    .cz-sobre { position: absolute; left: 0; top: 0; overflow: visible; }
+    .cz-mk { position: absolute; opacity: 0; background: rgba(255, 176, 32, 0.16); }
+    #n-fuente { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 2px 10px; border-radius: 6px; background: rgba(5, 8, 11, 0.82);
+      font-family: var(--font-mono); font-size: 28px; color: var(--ink-dim); }
+    .cz-nota { position: absolute; left: 140px; top: 958px; width: 598px; padding: 10px 18px; border-radius: 10px;
+      background: rgba(11, 18, 24, 0.95); border: 3px solid var(--panel-edge); font-family: var(--font-body); font-size: 30px;
+      line-height: 1.22; color: var(--ink); opacity: 0; }
+    .cz-nota b { font-weight: 700; color: var(--amber); }
+    .cz-nota .k-k { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 28px; }
+    #n-chip { top: 382px; }  /* deja sitio a las tildes del título */
+  </style>
+
+  <div id="root" data-composition-id="anticipo" data-width="1080" data-height="1920">
+    <div id="n-wrap">
+      <div id="n-chip" class="k-chip">PÁG. 4-11 · INTERCEPTAR</div>
+      <div id="n-tit" class="k-tit">Empieza a tiempo</div>
+      <div id="n-visor">
+      <div id="n-pg-pag4-11" class="cz-pg"><div id="n-cam-pag4-11" class="cz-cam"><img src="assets/cartas/pag4-11.png" width="3564" height="4644" alt="Carta FAA pag4-11" /><div id="n-mk1" class="cz-mk" style="left: 2431.0px; top: 323.2px; width: 926.8px; height: 88.0px; border: 6.72px solid var(--magenta); border-radius: 10.08px; box-shadow: 0 0 26.9px var(--magenta);"></div></div></div>
+        <div id="n-dib" class="cz-capa"><svg viewBox="0 0 640 420" width="640" height="420"><rect width="640" height="420" fill="#0b1a2a" /><line x1="500" y1="10" x2="500" y2="410" stroke="var(--magenta)" stroke-width="6" stroke-dasharray="18 12" /><text x="518" y="398" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="var(--magenta)">CURSO</text><g id="n-1"><path id="n-r-r" d="M40 330 L270 330 A230 230 0 0 0 500 100 L500 40" pathLength="100" fill="none" stroke="var(--amber)" stroke-width="7" stroke-dasharray="100 100" stroke-dashoffset="100" /><circle id="n-r-p" cx="270" cy="330" r="13" fill="var(--amber)" stroke="#05080b" stroke-width="3" /><g id="n-r-m"><g id="n-r-g"><g transform="translate(0 0) rotate(90) scale(0.95)" stroke="#05080b" stroke-width="2" stroke-linejoin="round"><path d="M0 -34 Q7 -26 7 -12 L40 -4 L40 6 L7 6 L4 26 L16 31 L16 37 L-16 37 L-16 31 L-4 26 L-7 6 L-40 6 L-40 -4 L-7 -12 Q-7 -26 0 -34 Z" fill="var(--amber)" /></g></g></g></g><g id="n-2"><path id="n-l-r" d="M40 330 L440 330 A60 60 0 0 0 500 270 L500 40" pathLength="100" fill="none" stroke="var(--cyan)" stroke-width="7" stroke-dasharray="100 100" stroke-dashoffset="100" /><circle id="n-l-p" cx="440" cy="330" r="13" fill="var(--cyan)" stroke="#05080b" stroke-width="3" /><g id="n-l-m"><g id="n-l-g"><g transform="translate(0 0) rotate(90) scale(0.8)" stroke="#05080b" stroke-width="2" stroke-linejoin="round"><path d="M0 -34 Q7 -26 7 -12 L40 -4 L40 6 L7 6 L4 26 L16 31 L16 37 L-16 37 L-16 31 L-4 26 L-7 6 L-40 6 L-40 -4 L-7 -12 Q-7 -26 0 -34 Z" fill="var(--cyan)" /></g></g></g></g><g id="n-t1"><text x="24" y="56" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="var(--amber)">RÁPIDO</text><text x="24" y="98" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">Vira antes</text></g><g id="n-t2"><text x="24" y="158" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="var(--cyan)">LENTO</text><text x="24" y="200" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="30" fill="var(--ink)">Vira después</text></g></svg></div>
+        
+      </div>
+      <div id="n-n1" class="cz-nota" style="border-color: var(--magenta);"><span class="k-k" style="color: var(--magenta);">INTERCEPTAR UN CURSO</span>¿<b>Cuándo</b> empezar el viraje?</div>
+      <div id="n-n2" class="cz-nota" style="border-color: var(--amber);"><span class="k-k" style="color: var(--amber);">SI VAS RÁPIDO</span>Más espacio: empieza <b>antes</b>.</div>
+      <div id="n-n3" class="cz-nota" style="border-color: var(--cyan);"><span class="k-k" style="color: var(--cyan);">SI YA REDUJISTE</span>Puedes empezar <b>más tarde</b>.</div>
+    </div>
+  </div>
+
+  <script>
+    const ANCLAS = {"int": "interceptar-0.2", "si": "si-0.2", "esp": "espacio-0.3", "ant": "antes-0.4", "ya": "si@2-0.1", "tar": "tarde-0.5"};
+    const T = {"int": 0.782, "si": 2.122, "esp": 4.368, "ant": 5.847, "ya": 7.043, "tar": 10.782, "dur": 12.18, "fin": 11.85};
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#n-tit", { y: 14 }, { y: 0, duration: 0.3, ease: "power3.out" }, 0);
+    tl.fromTo("#n-visor", { y: 14 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.set("#n-cam-pag4-11", { transformOrigin: "0px 0px", ...{"x": 165.28, "y": 8.4, "rotation": 0, "scale": 0.08682} }, 0);
+    tl.set("#n-pg-pag4-11", { opacity: 1 }, 0);
+    tl.to("#n-cam-pag4-11", { ...{"x": -1383.89, "y": -32.9, "rotation": 0, "scale": 0.59535}, duration: 0.3, ease: "power2.inOut" }, Math.max(0, 0-0.2));
+    tl.fromTo("#n-mk1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, T.int);
+    tl.to("#n-mk1", { opacity: 0, duration: 0.25 }, T.fin-0.3);
+    tl.fromTo("#n-n1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.int);
+    tl.to("#n-n1", { opacity: 0, duration: 0.2 }, T.si-0.25);
+    tl.fromTo("#n-n2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.si);
+    tl.to("#n-n2", { opacity: 0, duration: 0.2 }, T.ya-0.25);
+    tl.fromTo("#n-n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T.ya);
+    tl.fromTo("#n-dib", { opacity: 0 }, { opacity: 1, duration: 0.4 }, T.si);
+    tl.set(["#n-dib", "#n-2", "#n-t1", "#n-t2", "#n-r-p", "#n-l-p"], { opacity: 0 }, 0);
+    tl.fromTo("#n-t1", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.si+0.2);
+    tl.set("#n-r-m", { x: 40, y: 330 }, 0);
+    tl.to("#n-r-m", { keyframes: [{ x: 270, y: 330, duration: 1.0594, ease: "none" }, { x: 300.0, y: 328.0, duration: 0.1387, ease: "none" }, { x: 329.5, y: 322.2, duration: 0.1387, ease: "none" }, { x: 358.0, y: 312.5, duration: 0.1387, ease: "none" }, { x: 385.0, y: 299.2, duration: 0.1387, ease: "none" }, { x: 410.0, y: 282.5, duration: 0.1387, ease: "none" }, { x: 432.6, y: 262.6, duration: 0.1387, ease: "none" }, { x: 452.5, y: 240.0, duration: 0.1387, ease: "none" }, { x: 469.2, y: 215.0, duration: 0.1387, ease: "none" }, { x: 482.5, y: 188.0, duration: 0.1387, ease: "none" }, { x: 492.2, y: 159.5, duration: 0.1387, ease: "none" }, { x: 498.0, y: 130.0, duration: 0.1387, ease: "none" }, { x: 500.0, y: 100.0, duration: 0.1387, ease: "none" }, { x: 500, y: 40, duration: 0.2764, ease: "none" }] }, T.si+0.9);
+    tl.to("#n-r-g", { rotation: -90, svgOrigin: "0 0", duration: 1.6642, ease: "none" }, T.si+0.9+1.0594);
+    tl.to("#n-r-r", { strokeDashoffset: 0, duration: 3.0, ease: "none" }, T.si+0.9);
+    tl.fromTo("#n-r-p", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.si+0.9+0.9594);
+    tl.to("#n-1", { opacity: 0.45, duration: 0.3 }, T.ya);
+    tl.fromTo("#n-2", { opacity: 0 }, { opacity: 1, duration: 0.3 }, T.ya);
+    tl.fromTo("#n-t2", { opacity: 0 }, { opacity: 1, duration: 0.35 }, T.ya+0.1);
+    tl.set("#n-l-m", { x: 40, y: 330 }, 0);
+    tl.to("#n-l-m", { keyframes: [{ x: 440, y: 330, duration: 2.3749, ease: "none" }, { x: 447.8, y: 329.5, duration: 0.0466, ease: "none" }, { x: 455.5, y: 328.0, duration: 0.0466, ease: "none" }, { x: 463.0, y: 325.4, duration: 0.0466, ease: "none" }, { x: 470.0, y: 322.0, duration: 0.0466, ease: "none" }, { x: 476.5, y: 317.6, duration: 0.0466, ease: "none" }, { x: 482.4, y: 312.4, duration: 0.0466, ease: "none" }, { x: 487.6, y: 306.5, duration: 0.0466, ease: "none" }, { x: 492.0, y: 300.0, duration: 0.0466, ease: "none" }, { x: 495.4, y: 293.0, duration: 0.0466, ease: "none" }, { x: 498.0, y: 285.5, duration: 0.0466, ease: "none" }, { x: 499.5, y: 277.8, duration: 0.0466, ease: "none" }, { x: 500.0, y: 270.0, duration: 0.0466, ease: "none" }, { x: 500, y: 40, duration: 1.3656, ease: "none" }] }, T.ya+0.2);
+    tl.to("#n-l-g", { rotation: -90, svgOrigin: "0 0", duration: 0.5596, ease: "none" }, T.ya+0.2+2.3749);
+    tl.to("#n-l-r", { strokeDashoffset: 0, duration: 4.3, ease: "none" }, T.ya+0.2);
+    tl.fromTo("#n-l-p", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.ya+0.2+2.2749);
+    tl.set("#n-wrap", { opacity: 1 }, T.fin);
+    window.__timelines["anticipo"] = tl;
+  </script>
+</template>

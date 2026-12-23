@@ -2,8 +2,8 @@
 
 Uso:  python tools/semana_publicar.py            (usa la SEMANA de abajo)
 Cada día es una carpeta "N - Día DD mes"; dentro, por publicación y en orden de hora:
-    "1 YouTube Facebook 12h - C02-EP05.mp4"  (clip corto de mediodía, renders/clips-mediodia/)
-    "2 Las 4 redes 19h - EP16.mp4"           (episodio)        "... 19h - INTRO-cap2.mp4" (introducción)
+    "1 CLIP 12h YouTube Facebook - C02-EP05.mp4"  (clip corto de mediodía, renders/clips-mediodia/)
+    "2 VIDEO 19h Las 4 redes - EP16.mp4"          (episodio)   "2 VIDEO ... - INTRO-cap2.mp4" (introducción)
   y junto a cada video: "- TEXTO.txt", "- TITULO.txt" (salvo TikTok) y "- PORTADA.jpg" si existe.
 TEXTO = post completo: se pega en TikTok, Instagram y Facebook, y en YouTube va en Descripción.
 PORTADA = imagen para elegir como portada en las redes que lo permiten (TikTok, Reels; Shorts si el canal lo deja).
@@ -84,7 +84,8 @@ def main():
         d.mkdir(parents=True, exist_ok=True)  # OneDrive puede dejar la carpeta (bloqueada) vacía
         for i, (red, hora, pieza) in enumerate(pubs, 1):
             v, t, portada, corto = archivos(pieza)
-            base = f"{i} {red} {hora} - {corto}"
+            tipo = "CLIP" if pieza.startswith("C") else "VIDEO"  # pedido de Neil, 2026-12-22
+            base = f"{i} {tipo} {hora} {red} - {corto}"
             shutil.copy2(v, d / f"{base}.mp4")
             texto = t.read_text(encoding="utf-8").strip()
             titulo, _, cuerpo = texto.partition("\n")

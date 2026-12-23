@@ -15,6 +15,22 @@ from pathlib import Path
 
 # Secuencias fonéticas -> texto en pantalla (las más largas primero)
 SUSTITUCIONES = [
+    ("episodio cincuenta y nueve", "episodio 59"),
+    ("a cien nudos", "A 100 nudos"),
+    ("seis coma cinco grados por segundo", "6.5° por segundo"),
+    ("unos mil quinientos pies", "unos 1,500 ft"),
+    ("a doscientos nudos", "A 200 nudos"),
+    ("tres coma dos grados por segundo", "3.2° por segundo"),
+    ("unos seis mil quinientos pies", "unos 6,500 ft"),
+    ("ciento cincuenta nudos", "150 nudos"),
+    ("quince grados de inclinación", "15° de inclinación"),
+    ("unos ocho mil pies", "unos 8,000 ft"),
+    ("a unos dos mil", "a unos 2,000"),
+    ("súmale siete", "súmale 7"),
+    ("a noventa nudos", "A 90 nudos"),
+    ("nueve más siete", "9 más 7"),
+    ("dieciséis grados", "16°"),
+    ("más siete", "más 7"),
     ("episodio cincuenta y ocho", "episodio 58"),
     ("episodio cincuenta y cuatro", "episodio 54"),
     ("episodio cincuenta y cinco", "episodio 55"),
