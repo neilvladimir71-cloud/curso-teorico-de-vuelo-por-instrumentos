@@ -1,0 +1,50 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Hay",
+    "start": 0,
+    "end": 0.4267
+  },
+  {
+    "id": "w1",
+    "text": "lugares",
+    "start": 0.469,
+    "end": 0.768
+  },
+  {
+    "id": "w2",
+    "text": "del",
+    "start": 0.811,
+    "end": 0.896
+  },
+  {
+    "id": "w3",
+    "text": "cielo",
+    "start": 0.939,
+    "end": 1.237
+  },
+  {
+    "id": "w4",
+    "text": "donde",
+    "start": 1.28,
+    "end": 1.493
+  },
+  {
+    "id": "w5",
+    "text": "está",
+    "start": 1.536,
+    "end": 1.7067
+  },
+  {
+    "id": "w6",
+    "text": "prohibido",
+    "start": 1.749,
+    "end": 2.2187
+  },
+  {
+    "id": "w7",
+    "text": "volar?",
+    "start": 2.261,
+    "end": 2.5718367346938775
+  }
+]

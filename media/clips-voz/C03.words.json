@@ -1,0 +1,56 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Sabías",
+    "start": 0,
+    "end": 0.597
+  },
+  {
+    "id": "w1",
+    "text": "que",
+    "start": 0.683,
+    "end": 0.725
+  },
+  {
+    "id": "w2",
+    "text": "en",
+    "start": 0.768,
+    "end": 0.811
+  },
+  {
+    "id": "w3",
+    "text": "el",
+    "start": 0.853,
+    "end": 0.896
+  },
+  {
+    "id": "w4",
+    "text": "cielo",
+    "start": 0.939,
+    "end": 1.28
+  },
+  {
+    "id": "w5",
+    "text": "hay",
+    "start": 1.323,
+    "end": 1.408
+  },
+  {
+    "id": "w6",
+    "text": "carreteras",
+    "start": 1.493,
+    "end": 2.048
+  },
+  {
+    "id": "w7",
+    "text": "con",
+    "start": 2.091,
+    "end": 2.261
+  },
+  {
+    "id": "w8",
+    "text": "número?",
+    "start": 2.304,
+    "end": 2.684671201814059
+  }
+]

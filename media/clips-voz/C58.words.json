@@ -1,0 +1,80 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Por",
+    "start": 0,
+    "end": 0.4267
+  },
+  {
+    "id": "w1",
+    "text": "qué",
+    "start": 0.469,
+    "end": 0.597
+  },
+  {
+    "id": "w2",
+    "text": "un",
+    "start": 0.64,
+    "end": 0.725
+  },
+  {
+    "id": "w3",
+    "text": "poquito",
+    "start": 0.768,
+    "end": 1.109
+  },
+  {
+    "id": "w4",
+    "text": "menos",
+    "start": 1.195,
+    "end": 1.365
+  },
+  {
+    "id": "w5",
+    "text": "de",
+    "start": 1.408,
+    "end": 1.536
+  },
+  {
+    "id": "w6",
+    "text": "potencia",
+    "start": 1.579,
+    "end": 2.005
+  },
+  {
+    "id": "w7",
+    "text": "puede",
+    "start": 2.091,
+    "end": 2.389
+  },
+  {
+    "id": "w8",
+    "text": "hundir",
+    "start": 2.432,
+    "end": 2.645
+  },
+  {
+    "id": "w9",
+    "text": "a",
+    "start": 2.688,
+    "end": 2.731
+  },
+  {
+    "id": "w10",
+    "text": "un",
+    "start": 2.773,
+    "end": 2.816
+  },
+  {
+    "id": "w11",
+    "text": "avión",
+    "start": 2.859,
+    "end": 3.072
+  },
+  {
+    "id": "w12",
+    "text": "grande?",
+    "start": 3.115,
+    "end": 3.477
+  }
+]

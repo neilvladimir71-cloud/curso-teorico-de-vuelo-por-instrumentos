@@ -335,6 +335,9 @@ renders/                   MP4 finales: EPNN-slug.mp4
    entienda solo y empiece y termine en frase completa: `python tools/clip_corto.py candidatos NN` y luego `hacer NN NN ini fin`.
    Desde EP58 el número del clip es el del episodio (`C58-EP58-…`), con su `C58-EP58-post.txt` y su portada. Se publica
    después del episodio completo, nunca antes.
+   **Todo clip empieza con una pregunta de entrada (Neil, 2026-12-22)**: escrita grande desde el fotograma 0 y dicha por Hernando,
+   sin siglas y que la entienda alguien que no es piloto, con el tema y el dibujo ya hecho debajo. La mayoría no lee la descripción:
+   el video solo tiene que decir de qué trata. Se define en `media/clips-voz/clips.json` y la voz va en `media/clips-voz/CNN.mp3`.
 
 ## 7. Sincronización por anclas
 

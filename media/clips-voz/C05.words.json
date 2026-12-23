@@ -1,0 +1,56 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Cuándo",
+    "start": 0,
+    "end": 0.597
+  },
+  {
+    "id": "w1",
+    "text": "tiene",
+    "start": 0.64,
+    "end": 0.768
+  },
+  {
+    "id": "w2",
+    "text": "que",
+    "start": 0.853,
+    "end": 0.9387
+  },
+  {
+    "id": "w3",
+    "text": "avisar",
+    "start": 0.981,
+    "end": 1.28
+  },
+  {
+    "id": "w4",
+    "text": "un",
+    "start": 1.323,
+    "end": 1.365
+  },
+  {
+    "id": "w5",
+    "text": "piloto",
+    "start": 1.408,
+    "end": 1.749
+  },
+  {
+    "id": "w6",
+    "text": "por",
+    "start": 1.877,
+    "end": 2.048
+  },
+  {
+    "id": "w7",
+    "text": "dónde",
+    "start": 2.091,
+    "end": 2.3467
+  },
+  {
+    "id": "w8",
+    "text": "va?",
+    "start": 2.389,
+    "end": 2.537
+  }
+]

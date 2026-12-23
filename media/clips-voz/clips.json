@@ -1,0 +1,10 @@
+{
+ "02": {"pregunta": "¿Hay lugares del cielo donde está prohibido volar?", "ambar": "prohibido volar", "tema": "ÁREAS PROHIBIDAS Y RESTRINGIDAS", "cuadro": [20.5, 542, 902]},
+ "03": {"pregunta": "¿Sabías que en el cielo hay carreteras con número?", "ambar": "carreteras con número", "tema": "LAS AEROVÍAS", "cuadro": [62.0, 566, 915]},
+ "04": {"pregunta": "¿Cómo sabe un piloto a qué altura no chocará con una montaña que no ve?", "ambar": "una montaña que no ve", "tema": "ALTITUDES MÍNIMAS EN RUTA", "cuadro": [43.5, 570, 911]},
+ "05": {"pregunta": "¿Cuándo tiene que avisar un piloto por dónde va?", "ambar": "por dónde va", "tema": "PUNTOS DE NOTIFICACIÓN", "cuadro": [69.0, 566, 911]},
+ "06": {"pregunta": "¿Cómo sabe un piloto en qué punto cambiar de frecuencia?", "ambar": "cambiar de frecuencia", "tema": "EL PUNTO DE CAMBIO", "cuadro": [34.5, 566, 915]},
+ "07": {"pregunta": "¿Cómo despega un avión entre nubes sin chocar?", "ambar": "sin chocar", "tema": "SALIDAS POR INSTRUMENTOS", "cuadro": [77.0, 525, 952]},
+ "58": {"pregunta": "¿Por qué un poquito menos de potencia puede hundir a un avión grande?", "ambar": "hundir a un avión grande", "tema": "LA APROXIMACIÓN", "cuadro": [33.0, 528, 948]},
+ "59": {"pregunta": "¿Por qué un avión más rápido tarda más en dar la vuelta?", "ambar": "tarda más en dar la vuelta", "tema": "LOS VIRAJES", "cuadro": [57.0, 528, 948]}
+}

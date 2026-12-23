@@ -1,0 +1,50 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Cómo",
+    "start": 0,
+    "end": 0.512
+  },
+  {
+    "id": "w1",
+    "text": "despega",
+    "start": 0.555,
+    "end": 0.9387
+  },
+  {
+    "id": "w2",
+    "text": "un",
+    "start": 0.981,
+    "end": 1.0667
+  },
+  {
+    "id": "w3",
+    "text": "avión",
+    "start": 1.109,
+    "end": 1.4507
+  },
+  {
+    "id": "w4",
+    "text": "entre",
+    "start": 1.536,
+    "end": 1.749
+  },
+  {
+    "id": "w5",
+    "text": "nubes",
+    "start": 1.792,
+    "end": 2.133
+  },
+  {
+    "id": "w6",
+    "text": "sin",
+    "start": 2.219,
+    "end": 2.517
+  },
+  {
+    "id": "w7",
+    "text": "chocar?",
+    "start": 2.56,
+    "end": 2.9815419501133786
+  }
+]

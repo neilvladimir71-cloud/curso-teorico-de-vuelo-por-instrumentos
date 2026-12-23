@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Cómo",
+    "start": 0,
+    "end": 0.512
+  },
+  {
+    "id": "w1",
+    "text": "sabe",
+    "start": 0.555,
+    "end": 0.8107
+  },
+  {
+    "id": "w2",
+    "text": "un",
+    "start": 0.853,
+    "end": 0.9387
+  },
+  {
+    "id": "w3",
+    "text": "piloto",
+    "start": 0.981,
+    "end": 1.3227
+  },
+  {
+    "id": "w4",
+    "text": "en",
+    "start": 1.451,
+    "end": 1.536
+  },
+  {
+    "id": "w5",
+    "text": "qué",
+    "start": 1.579,
+    "end": 1.749
+  },
+  {
+    "id": "w6",
+    "text": "punto",
+    "start": 1.792,
+    "end": 2.0907
+  },
+  {
+    "id": "w7",
+    "text": "cambiar",
+    "start": 2.133,
+    "end": 2.432
+  },
+  {
+    "id": "w8",
+    "text": "de",
+    "start": 2.517,
+    "end": 2.56
+  },
+  {
+    "id": "w9",
+    "text": "frecuencia?",
+    "start": 2.603,
+    "end": 3.104
+  }
+]

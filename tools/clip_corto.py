@@ -1,7 +1,10 @@
 """Clips cortos de mediodía (prueba aprobada por el usuario el 2026-12-20).
 
 Un clip = un momento de 15–30 s recortado de un episodio YA RENDERIZADO (sin voz nueva, sin créditos), con:
-  - "CLIP NN" ámbar ≈ 0,5 s al inicio (identificación en la cuadrícula, como el "EP NN" de los episodios),
+  - ENTRADA OBLIGATORIA (Neil, 2026-12-22): una pregunta que entienda cualquiera, sin siglas, escrita grande desde el fotograma 0
+    y dicha por Hernando, con el tema, "CLIP NN" y el dibujo ya hecho debajo. Se define en media/clips-voz/clips.json
+    (pregunta, ambar = palabras en ámbar, tema, cuadro = [segundo del episodio, y0, y1 del recuadro]) y la voz en media/clips-voz/CNN.mp3.
+    Sin esa entrada (solo el C01 salió así) queda el "CLIP NN" ámbar de 0,5 s,
   - el tramo del episodio tal cual (escenas, subtítulos y marca de agua del episodio),
   - tarjeta final de 3,5 s: "EPISODIO COMPLETO · EP NN en el perfil", emblema y cita FAA, con música suave.
 Salida: renders/clips-mediodia/CNN-EPxx-slug.mp4 + CNN-EPxx-portada.jpg
@@ -105,6 +108,41 @@ def corte(tiempos, ini, fin):
     return a, b
 
 
+def lamina(n, x, ruta):
+    """Lámina de la entrada: chip, pregunta grande y tema. Devuelve la caja (x, y, ancho, alto) donde va el dibujo en movimiento."""
+    im = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle((130, 378, 950, 1234), fill=FONDO + (255,))
+    fc = fuente(36, b'SemiBold'); chip = f'CLIP {n} · CURSO IFR'
+    d.rectangle((140, 388, 140 + d.textlength(chip, font=fc) + 28, 440), fill=AMBAR + (255,)); d.text((154, 387), chip, font=fc, fill=FONDO + (255,))
+    pal, clave = x['pregunta'].upper().split(), x['ambar'].upper().split()
+    k = next(i for i in range(len(pal)) if [w.strip('¿?,') for w in pal[i:i + len(clave)]] == clave)
+    for maximo, tam in [(3, z) for z in range(100, 73, -2)] + [(4, z) for z in range(84, 59, -2)]:
+        f = fuente(tam); lineas, act = [], []
+        for i, w in enumerate(pal):
+            if act and d.textlength(' '.join(pal[j] for j in act + [i]), font=f) > 735: lineas.append(act); act = []
+            act.append(i)
+        lineas.append(act)
+        if len(lineas) <= maximo: break
+    y = 452
+    for l in lineas:
+        cx = 140
+        for i in l:
+            col, w = (AMBAR if k <= i < k + len(clave) else TINTA) + (255,), pal[i]
+            if w[0] == '¿':   # la Oswald del proyecto no trae '¿': se dibuja girando el '?'
+                x0, y0_, x1, y1_ = f.getbbox('?'); g = Image.new('L', (x1 - x0, y1_ - y0_), 0)
+                ImageDraw.Draw(g).text((-x0, -y0_), '?', font=f, fill=255); g = g.rotate(180)
+                im.paste(Image.new('RGBA', g.size, col), (int(cx), y + y0_), g); cx += g.width + tam * 0.05; w = w[1:]
+            d.text((cx, y), w, font=f, fill=col); cx += d.textlength(w + ' ', font=f)
+        y += int(tam * 1.16)
+    y += 34
+    _, y0, y1 = x['cuadro']; alto = min(1150 - y, y1 - y0); ancho = min(640, round(640 * alto / (y1 - y0))); alto = round(ancho * (y1 - y0) / 640)
+    ancho -= ancho % 2; alto -= alto % 2
+    d.rectangle((137, y - 3, 140 + ancho + 2, y + alto + 2), outline=CIAN + (255,), width=3)
+    d.text((140, y + alto + 14), x['tema'], font=fuente(44, b'SemiBold'), fill=CIAN + (255,))
+    im.save(ruta)
+    return 140, y, ancho, alto
+
+
 def hacer(n, ep, ini, fin, fuente_video=None, desde=0):
     ep, carpeta, render, tiempos = episodio(ep)
     render, desde = (Path(fuente_video), float(desde)) if fuente_video else (render, 0.0)
@@ -117,15 +155,31 @@ def hacer(n, ep, ini, fin, fuente_video=None, desde=0):
     insignia(f'CLIP {n}', ins, f'DEL EP {ep} · CURSO IFR'); tarjeta(ep, tar)
     a, b = (x - desde for x in corte(tiempos, ini, fin))
     dur = b - a
-    fc = (f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,fps=30[cv];"
-          f"[1:v]format=rgba,fade=t=out:st=0.35:d=0.2:alpha=1[ins];"
-          f"[cv][ins]overlay=0:0:enable='lt(t,0.55)'[cv2];"
-          f"[2:v]fps=30,format=yuv420p,fade=t=in:st=0:d=0.25[tv];"
-          f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=out:st={dur - 0.1}:d=0.1[ca];"
-          f"[3:a]atrim=0:{TARJETA},asetpts=PTS-STARTPTS,volume=0.45,afade=t=in:st=0:d=0.3,afade=t=out:st={TARJETA - 0.8}:d=0.8[ta];"
-          f"[cv2][ca][tv][ta]concat=n=2:v=1:a=1[v][a]")
-    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', str(render), '-loop', '1', '-t', '1', '-i', str(ins),
-                    '-loop', '1', '-t', str(TARJETA), '-i', str(tar), '-i', str(RAIZ / 'media' / 'intro' / 'musica.m4a'),
+    voces = RAIZ / 'media' / 'clips-voz'
+    x = json.loads((voces / 'clips.json').read_text(encoding='utf-8')).get(n)
+    if x:   # entrada con pregunta: escrita, hablada y con el dibujo ya hecho en movimiento
+        voz, lam = voces / f'C{n}.mp3', tmpdir / f'clip_lam_{n}.png'
+        px, py, pw, ph = lamina(n, x, lam)
+        dv = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(voz)],
+                                  capture_output=True, text=True, check=True).stdout) - 0.15 + 0.1
+        t0, y0, y1 = x['cuadro'][0] - desde, x['cuadro'][1], x['cuadro'][2]
+        cabeza = (f"[0:v]trim={t0}:{t0 + dv + 0.45},setpts=PTS-STARTPTS,fps=30,split[e0][e1];[e1]crop=640:{y1 - y0}:140:{y0},scale={pw}:{ph}[e2];"
+                  f"[e0][1:v]overlay=0:0[e3];[e3][e2]overlay={px}:{py}:shortest=1,format=yuv420p,setsar=1,split[i1][i2];[i1]trim=0:{dv},setpts=PTS-STARTPTS[iv];"
+                  f"[i2]trim={dv}:{dv + 0.45},setpts=PTS-STARTPTS,format=yuva420p,fade=t=out:st=0.22:d=0.2:alpha=1[cola];"
+                  f"[4:a]atrim=0.15,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{dv}[ia];"
+                  f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,fps=30[cv];[cv][cola]overlay=0:0:eof_action=pass,format=yuv420p,setsar=1[cv2];")
+        entrada, extra, union = lam, ['-i', str(voz)], "[iv][ia][cv2][ca][tv][ta]concat=n=3:v=1:a=1[v][a]"
+    else:
+        cabeza = (f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,fps=30[cv];[1:v]format=rgba,fade=t=out:st=0.35:d=0.2:alpha=1[ins];"
+                  f"[cv][ins]overlay=0:0:enable='lt(t,0.55)',setsar=1[cv2];")
+        entrada, extra, union = ins, [], "[cv2][ca][tv][ta]concat=n=2:v=1:a=1[v][a]"
+    fc = (cabeza
+          + f"[2:v]fps=30,format=yuv420p,setsar=1,fade=t=in:st=0:d=0.25[tv];"
+          f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,afade=t=out:st={dur - 0.1}:d=0.1[ca];"
+          f"[3:a]atrim=0:{TARJETA},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=0.45,afade=t=in:st=0:d=0.3,afade=t=out:st={TARJETA - 0.8}:d=0.8[ta];"
+          + union)
+    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', str(render), '-loop', '1', '-t', '8', '-i', str(entrada),
+                    '-loop', '1', '-t', str(TARJETA), '-i', str(tar), '-i', str(RAIZ / 'media' / 'intro' / 'musica.m4a'), *extra,
                     '-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-r', '30', '-c:v', 'libx264', '-crf', '18',
                     '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
                     '-movflags', '+faststart', str(dst)], check=True)

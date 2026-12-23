@@ -1,0 +1,92 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Cómo",
+    "start": 0,
+    "end": 0.512
+  },
+  {
+    "id": "w1",
+    "text": "sabe",
+    "start": 0.555,
+    "end": 0.768
+  },
+  {
+    "id": "w2",
+    "text": "un",
+    "start": 0.811,
+    "end": 0.896
+  },
+  {
+    "id": "w3",
+    "text": "piloto",
+    "start": 0.939,
+    "end": 1.237
+  },
+  {
+    "id": "w4",
+    "text": "a",
+    "start": 1.365,
+    "end": 1.4507
+  },
+  {
+    "id": "w5",
+    "text": "qué",
+    "start": 1.493,
+    "end": 1.664
+  },
+  {
+    "id": "w6",
+    "text": "altura",
+    "start": 1.707,
+    "end": 2.0907
+  },
+  {
+    "id": "w7",
+    "text": "no",
+    "start": 2.133,
+    "end": 2.261
+  },
+  {
+    "id": "w8",
+    "text": "chocará",
+    "start": 2.304,
+    "end": 2.688
+  },
+  {
+    "id": "w9",
+    "text": "con",
+    "start": 2.731,
+    "end": 2.816
+  },
+  {
+    "id": "w10",
+    "text": "una",
+    "start": 2.859,
+    "end": 2.9867
+  },
+  {
+    "id": "w11",
+    "text": "montaña",
+    "start": 3.029,
+    "end": 3.4987
+  },
+  {
+    "id": "w12",
+    "text": "que",
+    "start": 3.541,
+    "end": 3.669
+  },
+  {
+    "id": "w13",
+    "text": "no",
+    "start": 3.712,
+    "end": 3.7547
+  },
+  {
+    "id": "w14",
+    "text": "ve?",
+    "start": 3.797,
+    "end": 3.956780045351474
+  }
+]
