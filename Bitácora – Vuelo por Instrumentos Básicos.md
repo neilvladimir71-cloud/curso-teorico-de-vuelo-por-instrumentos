@@ -3,7 +3,7 @@
 > Claude lee este archivo al empezar cada chat del curso y lo actualiza al terminar.
 > Solo trata de este curso; los otros proyectos tienen su propia bitácora.
 
-**Última actualización:** 22 de diciembre de 2026
+**Última actualización:** 24 de diciembre de 2026
 
 ## En qué punto está
 
@@ -29,6 +29,9 @@ OneDrive "Publicar esta semana" (corregida el 20 dic: el EP13 y el EP14 no se pu
 el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente, justo antes del EP23).
 
 ## Decisiones recientes
+
+- **24 dic — saludo de Navidad hecho** (`renders/EXTRA-NAVIDAD-2026.mp4`, 18,5 s, con texto y portada): Santa reparte regalos desde un
+  helicóptero. Tomas generadas con IA: marcar esa casilla al publicar. Aprobado por Neil y copiado a su OneDrive (jueves 24). El EP60 espera su autorización.
 
 - **22 dic — clips C02–C07 rehechos.** Asomaban restos de la escena vecina al empezar y al terminar; `clip_corto.py` ya corta
   sin eso. Subtítulos corregidos en C03 (V287-495-500) y C04 (*3400); los videos completos EP07 y EP10, ya publicados, conservan

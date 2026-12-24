@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Feliz Navidad 2026 · flyhnd</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+:root{--crema:#fff6e3;--oro:#ffcf5c;--noche:#050b1a}
+*{box-sizing:border-box;margin:0} body{background:var(--noche)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--noche);font-family:"Playfair Display",serif;color:var(--crema)}
+.toma{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover} #toma-e{z-index:2}
+.cap{position:absolute;left:120px;width:660px;z-index:5;text-align:center;font-weight:700;font-size:80px;line-height:1.12}
+.cap p,.fin{text-shadow:0 3px 6px rgba(0,0,0,.9),0 0 28px rgba(0,0,0,.85),0 0 60px rgba(0,0,0,.7)}
+#cap-d,#cap-d2{font-size:74px} #cap-c{font-size:70px} #cap-a{font-size:60px;white-space:nowrap} .w{display:inline-block} .oro{color:var(--oro)}
+#final{position:absolute;inset:0;z-index:6} .fin{position:absolute;left:120px;width:720px;text-align:center}
+#titulo{top:772px;font-weight:900;font-style:italic;font-size:144px;line-height:.94;color:var(--oro)}
+#familia{top:1062px;font-size:48px;font-weight:700}
+#firma{position:absolute;left:120px;width:720px;top:1136px;display:flex;align-items:center;justify-content:center;gap:20px;font-family:Inter,sans-serif;font-weight:700;font-size:32px;text-shadow:0 2px 8px #000,0 0 24px #000}
+#firma img{width:112px;height:112px;clip-path:circle(48.5%)}
+#chispas{position:absolute;inset:0;z-index:4} #chispas i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:var(--oro);box-shadow:0 0 14px 3px rgba(255,190,70,.65);opacity:0}
+</style></head><body>
+<div id="root" data-composition-id="navidad" data-start="0" data-duration="18.5" data-width="1080" data-height="1920" data-fps="30">
+<video id="toma-a" class="clip toma" src="assets/clips/a.mp4" muted playsinline data-start="0" data-duration="3.55" data-track-index="0"></video>
+<video id="toma-b" class="clip toma" src="assets/clips/b.mp4" muted playsinline data-start="3.55" data-duration="2.13" data-track-index="0"></video>
+<video id="toma-c" class="clip toma" src="assets/clips/c.mp4" muted playsinline data-start="5.68" data-duration="2.02" data-track-index="0"></video>
+<video id="toma-d" class="clip toma" src="assets/clips/d.mp4" muted playsinline data-start="7.7" data-duration="3.7" data-track-index="0"></video>
+<video id="toma-e" class="clip toma" src="assets/clips/e.mp4" muted playsinline data-start="10.95" data-duration="7.55" data-track-index="1"></video>
+<div id="cap-a" class="clip cap" style="top:1086px" data-start="0" data-duration="3.55" data-track-index="2"><p><span class="w" data-t="0.97">Este</span> <span class="w" data-t="1.37">año</span> <span class="w" data-t="1.60">has</span> <span class="w" data-t="1.69">sido</span> <span class="w" data-t="1.96">parte</span> <br><span class="w" data-t="2.32">de</span> <span class="w" data-t="2.45">esta</span> <span class="w oro" data-t="2.63">tripulación…</span></p></div>
+<div id="cap-b" class="clip cap" style="top:1044px" data-start="3.55" data-duration="2.13" data-track-index="2"><p><span class="w" data-t="3.66">y</span> <span class="w" data-t="3.80">ese</span> <span class="w" data-t="4.11">ha</span> <span class="w" data-t="4.25">sido</span> <br><span class="w" data-t="4.52">mi</span> <span class="w" data-t="4.65">mayor</span> <span class="w oro" data-t="5.01">regalo.</span></p></div>
+<div id="cap-c" class="clip cap" style="top:312px" data-start="5.68" data-duration="2.02" data-track-index="2"><p><span class="w oro" data-t="5.82">Gracias,</span> <br><span class="w" data-t="6.49">de</span> <span class="w" data-t="6.63">todo</span> <span class="w" data-t="6.85">corazón.</span></p></div>
+<div id="cap-d" class="clip cap" style="top:1080px" data-start="7.7" data-duration="1.40" data-track-index="2"><p><span class="w" data-t="7.80">Que</span> <span class="w" data-t="7.93">en</span> <span class="w" data-t="8.02">tu</span> <span class="w" data-t="8.16">casa</span> <br><span class="w" data-t="8.43">nunca</span> <span class="w" data-t="8.78">falten</span></p></div>
+<div id="cap-d2" class="clip cap" style="top:1080px" data-start="9.1" data-duration="2.05" data-track-index="2"><p><span class="w" data-t="9.14">la</span> <span class="w oro" data-t="9.28">salud,</span> <span class="w" data-t="9.77">la</span> <span class="w oro" data-t="10.00">paz</span> <br><span class="w" data-t="10.40">y</span> <span class="w" data-t="10.58">el</span> <span class="w oro" data-t="10.67">amor.</span></p></div>
+<div id="chispas-clip" class="clip" data-start="11.15" data-duration="7.35" data-track-index="3" style="position:absolute;inset:0;z-index:4"><div id="chispas"><i style="left:789px;top:1012px;--s:6px"></i><i style="left:283px;top:791px;--s:6px"></i><i style="left:233px;top:713px;--s:6px"></i><i style="left:885px;top:910px;--s:5px"></i><i style="left:511px;top:1098px;--s:5px"></i><i style="left:88px;top:1149px;--s:6px"></i><i style="left:563px;top:1074px;--s:8px"></i><i style="left:571px;top:707px;--s:8px"></i><i style="left:923px;top:781px;--s:8px"></i><i style="left:372px;top:696px;--s:8px"></i><i style="left:736px;top:654px;--s:6px"></i><i style="left:383px;top:967px;--s:5px"></i><i style="left:378px;top:719px;--s:6px"></i><i style="left:741px;top:1230px;--s:6px"></i><i style="left:898px;top:1121px;--s:8px"></i><i style="left:332px;top:1195px;--s:8px"></i><i style="left:262px;top:715px;--s:10px"></i><i style="left:863px;top:777px;--s:6px"></i><i style="left:392px;top:1111px;--s:6px"></i><i style="left:746px;top:1238px;--s:6px"></i><i style="left:547px;top:1137px;--s:8px"></i><i style="left:581px;top:851px;--s:6px"></i><i style="left:146px;top:759px;--s:8px"></i><i style="left:380px;top:1175px;--s:6px"></i><i style="left:460px;top:831px;--s:8px"></i><i style="left:473px;top:688px;--s:10px"></i><i style="left:431px;top:953px;--s:8px"></i><i style="left:853px;top:809px;--s:10px"></i><i style="left:409px;top:874px;--s:8px"></i><i style="left:94px;top:679px;--s:10px"></i><i style="left:779px;top:940px;--s:10px"></i><i style="left:519px;top:711px;--s:5px"></i><i style="left:143px;top:955px;--s:10px"></i><i style="left:890px;top:1005px;--s:10px"></i><i style="left:650px;top:1156px;--s:10px"></i><i style="left:930px;top:1025px;--s:6px"></i><i style="left:348px;top:930px;--s:8px"></i><i style="left:360px;top:769px;--s:8px"></i><i style="left:822px;top:684px;--s:5px"></i><i style="left:992px;top:888px;--s:5px"></i><i style="left:768px;top:1049px;--s:10px"></i><i style="left:707px;top:1022px;--s:8px"></i><i style="left:333px;top:1081px;--s:10px"></i><i style="left:753px;top:1000px;--s:8px"></i><i style="left:952px;top:628px;--s:10px"></i><i style="left:990px;top:639px;--s:10px"></i></div></div>
+<div id="final" class="clip" data-start="11.15" data-duration="7.35" data-track-index="2">
+<h1 id="titulo" class="fin"><span id="t1" style="display:block">¡Feliz</span><span id="t2" style="display:block">Navidad!</span></h1>
+<p id="familia" class="fin">para ti y toda tu familia</p>
+<div id="firma"><img src="assets/brand/logo.jpg" alt="Escudo Fly With Me"><span>flyhnd / FlyWithMe<br>@flyhnd</span></div></div>
+<audio id="mezcla" src="assets/audio/mezcla.wav" data-start="0" data-duration="18.4" data-track-index="9" data-volume="1"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+document.querySelectorAll('.cap').forEach(c=>{ if(c.id==='cap-a')return;
+ c.querySelectorAll('.w').forEach(s=>tl.fromTo(s,{opacity:0,y:16},{opacity:1,y:0,duration:.22,ease:'power2.out'},Math.max(+s.dataset.t-.12,+c.dataset.start)));});
+tl.fromTo('#toma-e',{opacity:0},{opacity:1,duration:.4,ease:'none'},10.95);
+tl.fromTo('#t1',{opacity:0,y:40,scale:.9},{opacity:1,y:0,scale:1,duration:.5,ease:'power3.out'},11.2);
+tl.fromTo('#t2',{opacity:0,y:40,scale:.9},{opacity:1,y:0,scale:1,duration:.55,ease:'power3.out'},11.68);
+tl.fromTo('#familia',{opacity:0,y:14},{opacity:1,y:0,duration:.5,ease:'power2.out'},12.28);
+tl.fromTo('#firma',{opacity:0},{opacity:1,duration:.6,ease:'power1.out'},13.6);
+document.querySelectorAll('#chispas i').forEach((e,k)=>{const a=11.25+(k*37%46)/46*4.6;
+ tl.fromTo(e,{opacity:0,y:-60,scale:.4},{opacity:.95,y:0,scale:1,duration:.6,ease:'power1.out'},a).to(e,{opacity:0,y:120,scale:.5,duration:1.7,ease:'sine.in'},a+.6);});
+window.__timelines=window.__timelines||{};window.__timelines['navidad']=tl;
+</script></body></html>
