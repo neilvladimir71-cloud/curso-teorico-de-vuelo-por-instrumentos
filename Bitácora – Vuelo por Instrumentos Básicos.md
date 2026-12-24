@@ -32,6 +32,8 @@ el domingo 27 el EP19 y el EP20; la INTRO del Cap. 2 pasa a la semana siguiente,
 
 - **24 dic — saludo de Navidad hecho** (`renders/EXTRA-NAVIDAD-2026.mp4`, 18,5 s, con texto y portada): Santa reparte regalos desde un
   helicóptero. Tomas generadas con IA: marcar esa casilla al publicar. Aprobado por Neil y copiado a su OneDrive (jueves 24). El EP60 espera su autorización.
+- **24 dic — saludo en inglés** (`renders/EXTRA-CHRISTMAS-2026-EN.mp4`, 19,6 s, voz Craig) para los grupos de helicópteros de Facebook.
+  Aprobado por Neil y copiado a su OneDrive (jueves 24).
 
 - **22 dic — clips C02–C07 rehechos.** Asomaban restos de la escena vecina al empezar y al terminar; `clip_corto.py` ya corta
   sin eso. Subtítulos corregidos en C03 (V287-495-500) y C04 (*3400); los videos completos EP07 y EP10, ya publicados, conservan
